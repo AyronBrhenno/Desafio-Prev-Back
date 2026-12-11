@@ -1,0 +1,117 @@
+{
+  "situacao": "concluida",
+  "data_referencia": "2026-12-10",
+  "grupo_regras": "regras_transicao",
+  "regras": [
+    {
+      "codigo": "TRANSICAO_PONTOS",
+      "nome": "Regra de transição 1 — Pontuação",
+      "fundamento": "Art. 4º da EC 103/2019 (ingresso até 21/08/2020)",
+      "atende": true,
+      "requisitos": [
+        {
+          "nome": "Idade mínima",
+          "exigido": "57 anos",
+          "informado": "60 ano(s) e 9 mês(es)",
+          "atende": true,
+          "pagina": 25,
+          "observacao": null
+        },
+        {
+          "nome": "Tempo de contribuição",
+          "exigido": "30 anos",
+          "informado": "33 ano(s)",
+          "atende": true,
+          "pagina": 25,
+          "observacao": null
+        },
+        {
+          "nome": "Tempo de serviço público",
+          "exigido": "20 anos",
+          "informado": "32 ano(s)",
+          "atende": true,
+          "pagina": 25,
+          "observacao": null
+        },
+        {
+          "nome": "Tempo no cargo efetivo",
+          "exigido": "5 anos",
+          "informado": "29 ano(s)",
+          "atende": true,
+          "pagina": 25,
+          "observacao": null
+        },
+        {
+          "nome": "Pontuação (idade + contribuição)",
+          "exigido": "93 pontos em 2026",
+          "informado": "93.7 pontos",
+          "atende": true,
+          "pagina": 26,
+          "observacao": null
+        }
+      ],
+      "projecao_data": null,
+      "observacoes": []
+    },
+    {
+      "codigo": "TRANSICAO_PEDAGIO",
+      "nome": "Regra de transição 2 — Pedágio 100%",
+      "fundamento": "Art. 20 da EC 103/2019 (ingresso até 21/08/2020)",
+      "atende": false,
+      "requisitos": [
+        {
+          "nome": "Idade mínima",
+          "exigido": "57 anos",
+          "informado": "60 ano(s) e 9 mês(es)",
+          "atende": true,
+          "pagina": 25,
+          "observacao": null
+        },
+        {
+          "nome": "Tempo de contribuição + pedágio (100%)",
+          "exigido": "33 ano(s) e 4 mês(es) (30 + pedágio 3 ano(s) e 4 mês(es))",
+          "informado": "33 ano(s)",
+          "atende": false,
+          "pagina": 25,
+          "observacao": null
+        },
+        {
+          "nome": "Tempo de serviço público",
+          "exigido": "20 anos",
+          "informado": "32 ano(s)",
+          "atende": true,
+          "pagina": 25,
+          "observacao": null
+        },
+        {
+          "nome": "Tempo no cargo efetivo",
+          "exigido": "5 anos",
+          "informado": "29 ano(s)",
+          "atende": true,
+          "pagina": 25,
+          "observacao": null
+        }
+      ],
+      "projecao_data": "2027-04-09",
+      "observacoes": []
+    }
+  ],
+  "premissas": [
+    "Data de referência: 2026-12-10.",
+    "Tempo de contribuição em 21/08/2020 estimado supondo contribuição contínua desde então (informe o valor exato para maior precisão).",
+    "Ingresso no serviço público até 21/08/2020: aplicam-se as regras de transição (Cartilha, p. 24)."
+  ],
+  "limitacoes": [
+    "Não calcula o valor dos proventos.",
+    "Não considera averbações, abonos, licenças ou tempos especiais não informados.",
+    "Regras para policiais, agentes nocivos e pessoa com deficiência não implementadas nesta versão.",
+    "Projeções supõem continuidade da contribuição no mesmo cargo."
+  ],
+  "fonte": {
+    "id": "DOC-cartilha-regras-2026-02",
+    "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)",
+    "vigencia_inicio": "2026-02-12"
+  },
+  "versao_regras": "cartilha-2026-02/motor-1.0",
+  "aviso": "Simulação acadêmica e orientativa, baseada na Cartilha MTPrev (fev/2026). Não constitui reconhecimento, concessão ou promessa de direito previdenciário. A análise oficial é feita exclusivamente pelo MTPrev."
+}

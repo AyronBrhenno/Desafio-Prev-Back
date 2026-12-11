@@ -1,0 +1,854 @@
+{
+  "protocolo": "MTP-2026-000001",
+  "eventos": [
+    {
+      "seq": 6,
+      "id": "94083f00-4379-47af-a455-93a286bbda0f",
+      "ocorrido_em": "2026-12-10T15:09:36.236932+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": "729c0529-951e-4f9b-8be7-71b39d1bee85",
+      "perfil": "CIDADAO",
+      "acao": "solicitacao.criada",
+      "recurso": "solicitacao",
+      "recurso_id": "d8b02804-6766-4156-818b-379bea68800d",
+      "protocolo": "MTP-2026-000001",
+      "etapa": "RECEBIDA",
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "anexos": 7,
+        "servico": "MTP03"
+      },
+      "hash": "2cee2567d75e160b692225824d05c3ddc798f7aef8552075109a39807d8be66b"
+    },
+    {
+      "seq": 7,
+      "id": "87301514-58c5-4fde-aff5-1a92dc6e4b73",
+      "ocorrido_em": "2026-12-10T15:09:36.286914+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": "729c0529-951e-4f9b-8be7-71b39d1bee85",
+      "perfil": null,
+      "acao": "documento.recebido",
+      "recurso": "documento",
+      "recurso_id": "efae018e-81af-40c3-96a5-d31ae3ce2ff7",
+      "protocolo": "MTP-2026-000001",
+      "etapa": null,
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "sha256": "dfc1014ff6e506f66c83722b493de5ebff9c0d1745635ca7c551119919d7236a",
+        "formato": "texto",
+        "tamanho": 201
+      },
+      "hash": "e23051b45f88cff07df800a4a0715c89ad4ee920fe65550f351118ca0d73a785"
+    },
+    {
+      "seq": 8,
+      "id": "47b39d8a-3a34-4051-b96e-d1ea104847da",
+      "ocorrido_em": "2026-12-10T15:09:36.313477+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": "729c0529-951e-4f9b-8be7-71b39d1bee85",
+      "perfil": null,
+      "acao": "documento.recebido",
+      "recurso": "documento",
+      "recurso_id": "6e1fa7e5-fb23-41e7-996f-a21b6f2af9a6",
+      "protocolo": "MTP-2026-000001",
+      "etapa": null,
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "sha256": "89d0f62265f332ce34fe9de22696ea38cb0e610b5f72d410163cdec885e03455",
+        "formato": "texto",
+        "tamanho": 184
+      },
+      "hash": "d879e8ca430118af745e5569536c32556aee094ed6e5ce2ee8014d5ee040f2b1"
+    },
+    {
+      "seq": 9,
+      "id": "2f94cc09-254a-468e-9bea-d089c040ceeb",
+      "ocorrido_em": "2026-12-10T15:09:36.355219+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": "729c0529-951e-4f9b-8be7-71b39d1bee85",
+      "perfil": null,
+      "acao": "documento.recebido",
+      "recurso": "documento",
+      "recurso_id": "c6648c96-bf99-4d7e-8311-7f5b05dd2ab2",
+      "protocolo": "MTP-2026-000001",
+      "etapa": null,
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "sha256": "356ae2571929278771fee9c9729713b26e62fe996a9dcf36387a8a99b0fc4b31",
+        "formato": "texto",
+        "tamanho": 267
+      },
+      "hash": "360b1ccf96294657c45e2ee5804b468c519126b0b8e7b91e20d83696c53c97f9"
+    },
+    {
+      "seq": 10,
+      "id": "9d6e0a50-116d-4287-af90-297f89c4bf88",
+      "ocorrido_em": "2026-12-10T15:09:36.381391+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": "729c0529-951e-4f9b-8be7-71b39d1bee85",
+      "perfil": null,
+      "acao": "documento.recebido",
+      "recurso": "documento",
+      "recurso_id": "c28e4968-9134-4007-a6ec-8bcce25d0b8a",
+      "protocolo": "MTP-2026-000001",
+      "etapa": null,
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "sha256": "9b2742bb594dd6f935026d991439e456a7b1178f422b9691513fc41e956fc10b",
+        "formato": "texto",
+        "tamanho": 328
+      },
+      "hash": "1e8cb983986234cbe61a31c89f9f138425521f7f7c6daf4a4f83c6eaabdfa9ec"
+    },
+    {
+      "seq": 11,
+      "id": "cf439477-232e-4e2b-b06e-905a4426b6e6",
+      "ocorrido_em": "2026-12-10T15:09:36.425670+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": "729c0529-951e-4f9b-8be7-71b39d1bee85",
+      "perfil": null,
+      "acao": "documento.recebido",
+      "recurso": "documento",
+      "recurso_id": "3f14fdd1-d395-40a5-9f59-a7c7e4a9cb95",
+      "protocolo": "MTP-2026-000001",
+      "etapa": null,
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "sha256": "2ad78f44ed892853d98ee142f7b009478c7fcb880079f64f9dbfdd0ee21d4740",
+        "formato": "texto",
+        "tamanho": 228
+      },
+      "hash": "a550e2f65095586f861742b30d6138efc6104b8e0eee8fcf26863a55ce7682bf"
+    },
+    {
+      "seq": 12,
+      "id": "b7ebd668-4283-42f9-bfbd-0a6af8bfac42",
+      "ocorrido_em": "2026-12-10T15:09:36.457534+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": "729c0529-951e-4f9b-8be7-71b39d1bee85",
+      "perfil": null,
+      "acao": "documento.recebido",
+      "recurso": "documento",
+      "recurso_id": "e0bd108f-d2d1-44e1-9bc9-ea72782074a5",
+      "protocolo": "MTP-2026-000001",
+      "etapa": null,
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "sha256": "84bceb9da17dce497c7724acacb5f0f882156096e381d8c13a6546e3036be665",
+        "formato": "texto",
+        "tamanho": 303
+      },
+      "hash": "8c3bc19be40d196862f401b058493eab1ad12698beab60ec622962f1653734c4"
+    },
+    {
+      "seq": 13,
+      "id": "4eedc6b3-4efb-4b83-b964-3ef7083770da",
+      "ocorrido_em": "2026-12-10T15:09:36.482605+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": "729c0529-951e-4f9b-8be7-71b39d1bee85",
+      "perfil": null,
+      "acao": "documento.recebido",
+      "recurso": "documento",
+      "recurso_id": "b70460ff-e75d-4f3a-8592-297a3d514417",
+      "protocolo": "MTP-2026-000001",
+      "etapa": null,
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "sha256": "449d3832b2bfc22f15b8f5650bca652decde21105b9a8fb929f3c888d3a249be",
+        "formato": "texto",
+        "tamanho": 201
+      },
+      "hash": "d3c0bb0d443a3066480a9fbefbc67e4804ad799b9df432c47d1921cb400eb721"
+    },
+    {
+      "seq": 14,
+      "id": "fbe301dc-668e-4208-be9d-cf49bd27d2fa",
+      "ocorrido_em": "2026-12-10T15:09:36.605975+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": null,
+      "perfil": "AGENTE",
+      "acao": "solicitacao.transicao.processamento_iniciado",
+      "recurso": "solicitacao",
+      "recurso_id": "d8b02804-6766-4156-818b-379bea68800d",
+      "protocolo": "MTP-2026-000001",
+      "etapa": "EM_PROCESSAMENTO",
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "de": "RECEBIDA",
+        "para": "EM_PROCESSAMENTO",
+        "tarefa": "processar_solicitacao"
+      },
+      "hash": "1920355ec647e17bf371a166b3cb650078560b34d01ce941825218593d77a342"
+    },
+    {
+      "seq": 15,
+      "id": "78e379ef-f617-4281-a2fc-954aab91ef87",
+      "ocorrido_em": "2026-12-10T15:09:37.355833+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": null,
+      "perfil": "AGENTE",
+      "acao": "solicitacao.transicao.encaminhada_revisao",
+      "recurso": "solicitacao",
+      "recurso_id": "d8b02804-6766-4156-818b-379bea68800d",
+      "protocolo": "MTP-2026-000001",
+      "etapa": "AGUARDANDO_REVISAO",
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "de": "EM_PROCESSAMENTO",
+        "para": "AGUARDANDO_REVISAO",
+        "motivo": "minuta v1 (documentacao_completa); evidências: completa"
+      },
+      "hash": "e3f2995171d8f89cd6a06d7aef4f438828174be4e4207cbdf07719ab54d6d011"
+    },
+    {
+      "seq": 16,
+      "id": "de4e3acf-7704-4268-8128-9853c4fdd58f",
+      "ocorrido_em": "2026-12-10T15:09:37.413288+00:00",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "usuario_id": null,
+      "perfil": null,
+      "acao": "agente.processamento_concluido",
+      "recurso": "solicitacao",
+      "recurso_id": "d8b02804-6766-4156-818b-379bea68800d",
+      "protocolo": "MTP-2026-000001",
+      "etapa": "AGUARDANDO_REVISAO",
+      "resultado": "sucesso",
+      "versao_artefato": 1,
+      "detalhes": {
+        "fontes": [
+          {
+            "pagina": null,
+            "identificador": "PAG-9cfbb2c260-pensao-por-mor-1"
+          },
+          {
+            "pagina": null,
+            "identificador": "PAG-pensao-por-morte"
+          },
+          {
+            "pagina": 4,
+            "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+          },
+          {
+            "pagina": 1,
+            "identificador": "DOC-ad1169487e-mt-prev-treinamento-tecnico-em-pensao-por-morte-di"
+          },
+          {
+            "pagina": 36,
+            "identificador": "DOC-cartilha-regras-2026-02"
+          },
+          {
+            "pagina": 2,
+            "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+          }
+        ],
+        "modelo": "extrativo-deterministico-v1",
+        "chamadas": 15,
+        "situacao": "AGUARDANDO_REVISAO",
+        "pendencias": 0,
+        "duplicidades": [],
+        "classificacao": "MTP03",
+        "minuta_versao": 1,
+        "versao_prompt": "previa-prompts-v1.0",
+        "evidencia_suficiente": true
+      },
+      "hash": "ddc528ea72e4c671f678a366f9cb72ab5d1a53a7aa83e94274cbb3095696ebc5"
+    },
+    {
+      "seq": 17,
+      "id": "e4da09ca-71bb-4467-b20b-f6a5711a3b63",
+      "ocorrido_em": "2026-12-10T15:09:37.996852+00:00",
+      "correlation_id": "35d42d1fe074495e9c53671291e385a0",
+      "usuario_id": "a422a549-f725-4fac-bfe4-c28f783c266a",
+      "perfil": "REVISOR",
+      "acao": "solicitacao.transicao.aprovada",
+      "recurso": "solicitacao",
+      "recurso_id": "d8b02804-6766-4156-818b-379bea68800d",
+      "protocolo": "MTP-2026-000001",
+      "etapa": "APROVADA",
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "de": "AGUARDANDO_REVISAO",
+        "para": "APROVADA",
+        "versao": 1,
+        "revisao_id": "7eb4a474-2f06-472e-88e6-bb75b147e09a"
+      },
+      "hash": "7731c051e752e5a06d054bfb4911f23a803750d3e3998e52840cad456adc4997"
+    },
+    {
+      "seq": 18,
+      "id": "db7c0f42-93bc-435d-88a2-d4ebcd48f231",
+      "ocorrido_em": "2026-12-10T15:09:38.033973+00:00",
+      "correlation_id": "35d42d1fe074495e9c53671291e385a0",
+      "usuario_id": "a422a549-f725-4fac-bfe4-c28f783c266a",
+      "perfil": "REVISOR",
+      "acao": "revisao_individual.aprovar",
+      "recurso": "minuta",
+      "recurso_id": "8f7f6503-07f2-45be-bcc7-8dc1c61870f1",
+      "protocolo": "MTP-2026-000001",
+      "etapa": "APROVADA",
+      "resultado": "sucesso",
+      "versao_artefato": 1,
+      "detalhes": {
+        "hash": "dd5f9e63901fe3a09d2356e43a87cff4f1bf427548879681088c584de376b899",
+        "justificativa": "Conferido com a lista oficial de documentos e com as fontes citadas."
+      },
+      "hash": "a623896decd36e021f44a99ea849d203ea3db507837f5de565ec86e19109298a"
+    },
+    {
+      "seq": 19,
+      "id": "7c9215d7-6a32-4406-b75e-bbdf070ca70d",
+      "ocorrido_em": "2026-12-10T15:09:38.056517+00:00",
+      "correlation_id": "35d42d1fe074495e9c53671291e385a0",
+      "usuario_id": "a422a549-f725-4fac-bfe4-c28f783c266a",
+      "perfil": "REVISOR",
+      "acao": "solicitacao.transicao.respondida",
+      "recurso": "solicitacao",
+      "recurso_id": "d8b02804-6766-4156-818b-379bea68800d",
+      "protocolo": "MTP-2026-000001",
+      "etapa": "RESPONDIDA",
+      "resultado": "sucesso",
+      "versao_artefato": null,
+      "detalhes": {
+        "de": "APROVADA",
+        "para": "RESPONDIDA",
+        "versao": 1,
+        "resposta_id": "a2dc1ee2-7913-4c62-b03f-339347cf18c9"
+      },
+      "hash": "6188bce9dc3e4308080afcedcfae84606813757203cde527d003a0dca8a8d4a3"
+    }
+  ],
+  "execucoes_agente": [
+    {
+      "id": "311d3580-cc13-442b-97fa-6b0e522521de",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "tarefa": "processar_solicitacao",
+      "protocolo": "MTP-2026-000001",
+      "situacao": "concluida",
+      "modelo": "extrativo-deterministico-v1",
+      "versao_prompt": "previa-prompts-v1.0",
+      "chamadas_ferramentas": 15,
+      "tentativa": 1,
+      "tokens_entrada": 0,
+      "tokens_saida": 0,
+      "custo_estimado_usd": 0.0,
+      "fontes": [
+        {
+          "pagina": null,
+          "identificador": "PAG-9cfbb2c260-pensao-por-mor-1"
+        },
+        {
+          "pagina": null,
+          "identificador": "PAG-pensao-por-morte"
+        },
+        {
+          "pagina": 4,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        },
+        {
+          "pagina": 1,
+          "identificador": "DOC-ad1169487e-mt-prev-treinamento-tecnico-em-pensao-por-morte-di"
+        },
+        {
+          "pagina": 36,
+          "identificador": "DOC-cartilha-regras-2026-02"
+        },
+        {
+          "pagina": 2,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        }
+      ],
+      "erro": null,
+      "iniciado_em": "2026-12-10T15:09:36.631912+00:00",
+      "duracao_ms": 762,
+      "plano": [
+        "classificar_solicitacao",
+        "extrair_documento:efae018e-81af-40c3-96a5-d31ae3ce2ff7",
+        "extrair_documento:6e1fa7e5-fb23-41e7-996f-a21b6f2af9a6",
+        "extrair_documento:c6648c96-bf99-4d7e-8311-7f5b05dd2ab2",
+        "extrair_documento:c28e4968-9134-4007-a6ec-8bcce25d0b8a",
+        "extrair_documento:3f14fdd1-d395-40a5-9f59-a7c7e4a9cb95",
+        "extrair_documento:e0bd108f-d2d1-44e1-9bc9-ea72782074a5",
+        "extrair_documento:b70460ff-e75d-4f3a-8592-297a3d514417",
+        "validar_dados",
+        "verificar_duplicidade",
+        "identificar_pendencias",
+        "buscar_acervo",
+        "consultar_regras",
+        "gerar_minuta_individual",
+        "encaminhar_revisao"
+      ],
+      "ferramentas": [
+        {
+          "ordem": 1,
+          "ferramenta": "classificar_solicitacao",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 0,
+          "entrada": {
+            "texto": "Solicito pensão por morte do meu cônjuge.",
+            "servico_informado": "MTP03"
+          },
+          "saida": {
+            "metodo": "palavras_chave_catalogo",
+            "ranking": [
+              [
+                "MTP03",
+                2
+              ]
+            ],
+            "servico_sugerido": "MTP03",
+            "consistente_com_informado": true
+          }
+        },
+        {
+          "ordem": 2,
+          "ferramenta": "extrair_documento",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 42,
+          "entrada": {
+            "documento_id": "efae018e-81af-40c3-96a5-d31ae3ce2ff7"
+          },
+          "saida": {
+            "erro": null,
+            "avisos": [],
+            "metodo": "texto",
+            "status": "processado",
+            "trechos": 5,
+            "documento_id": "efae018e-81af-40c3-96a5-d31ae3ce2ff7",
+            "reaproveitado": false,
+            "tipo_documental": "certidao_obito",
+            "suspeita_injecao": false
+          }
+        },
+        {
+          "ordem": 3,
+          "ferramenta": "extrair_documento",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 42,
+          "entrada": {
+            "documento_id": "6e1fa7e5-fb23-41e7-996f-a21b6f2af9a6"
+          },
+          "saida": {
+            "erro": null,
+            "avisos": [],
+            "metodo": "texto",
+            "status": "processado",
+            "trechos": 5,
+            "documento_id": "6e1fa7e5-fb23-41e7-996f-a21b6f2af9a6",
+            "reaproveitado": false,
+            "tipo_documental": "documento_identificacao_falecido",
+            "suspeita_injecao": false
+          }
+        },
+        {
+          "ordem": 4,
+          "ferramenta": "extrair_documento",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 28,
+          "entrada": {
+            "documento_id": "c6648c96-bf99-4d7e-8311-7f5b05dd2ab2"
+          },
+          "saida": {
+            "erro": null,
+            "avisos": [],
+            "metodo": "texto",
+            "status": "processado",
+            "trechos": 5,
+            "documento_id": "c6648c96-bf99-4d7e-8311-7f5b05dd2ab2",
+            "reaproveitado": false,
+            "tipo_documental": "requerimento_pensao",
+            "suspeita_injecao": false
+          }
+        },
+        {
+          "ordem": 5,
+          "ferramenta": "extrair_documento",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 28,
+          "entrada": {
+            "documento_id": "c28e4968-9134-4007-a6ec-8bcce25d0b8a"
+          },
+          "saida": {
+            "erro": null,
+            "avisos": [],
+            "metodo": "texto",
+            "status": "processado",
+            "trechos": 5,
+            "documento_id": "c28e4968-9134-4007-a6ec-8bcce25d0b8a",
+            "reaproveitado": false,
+            "tipo_documental": "documento_identificacao",
+            "suspeita_injecao": false
+          }
+        },
+        {
+          "ordem": 6,
+          "ferramenta": "extrair_documento",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 32,
+          "entrada": {
+            "documento_id": "3f14fdd1-d395-40a5-9f59-a7c7e4a9cb95"
+          },
+          "saida": {
+            "erro": null,
+            "avisos": [],
+            "metodo": "texto",
+            "status": "processado",
+            "trechos": 5,
+            "documento_id": "3f14fdd1-d395-40a5-9f59-a7c7e4a9cb95",
+            "reaproveitado": false,
+            "tipo_documental": "declaracao_nao_acumulo",
+            "suspeita_injecao": false
+          }
+        },
+        {
+          "ordem": 7,
+          "ferramenta": "extrair_documento",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 34,
+          "entrada": {
+            "documento_id": "e0bd108f-d2d1-44e1-9bc9-ea72782074a5"
+          },
+          "saida": {
+            "erro": null,
+            "avisos": [],
+            "metodo": "texto",
+            "status": "processado",
+            "trechos": 5,
+            "documento_id": "e0bd108f-d2d1-44e1-9bc9-ea72782074a5",
+            "reaproveitado": false,
+            "tipo_documental": "comprovante_endereco",
+            "suspeita_injecao": false
+          }
+        },
+        {
+          "ordem": 8,
+          "ferramenta": "extrair_documento",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 32,
+          "entrada": {
+            "documento_id": "b70460ff-e75d-4f3a-8592-297a3d514417"
+          },
+          "saida": {
+            "erro": null,
+            "avisos": [],
+            "metodo": "texto",
+            "status": "processado",
+            "trechos": 5,
+            "documento_id": "b70460ff-e75d-4f3a-8592-297a3d514417",
+            "reaproveitado": false,
+            "tipo_documental": "termo_consentimento_dados",
+            "suspeita_injecao": false
+          }
+        },
+        {
+          "ordem": 9,
+          "ferramenta": "validar_dados",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 92,
+          "entrada": {
+            "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+          },
+          "saida": {
+            "dados": {
+              "data_obito": {
+                "linha": null,
+                "valor": "2025-01-10",
+                "origem": "formulario",
+                "pagina": null,
+                "trecho": null,
+                "documento": null
+              },
+              "nome_segurado": {
+                "linha": null,
+                "valor": "José Fictício",
+                "origem": "formulario",
+                "pagina": null,
+                "trecho": null,
+                "documento": null
+              },
+              "vinculo_requerente": {
+                "linha": null,
+                "valor": "conjuge",
+                "origem": "formulario",
+                "pagina": null,
+                "trecho": null,
+                "documento": null
+              }
+            },
+            "verificacoes": [
+              {
+                "fonte": "catalogo",
+                "codigo": "CAMPO_VINCULO_REQUERENTE",
+                "detalhe": null,
+                "descricao": "Campo: Vínculo com o servidor falecido",
+                "resultado": "conforme"
+              },
+              {
+                "fonte": "catalogo",
+                "codigo": "CAMPO_NOME_SEGURADO",
+                "detalhe": null,
+                "descricao": "Campo: Nome do servidor falecido",
+                "resultado": "conforme"
+              },
+              {
+                "fonte": "catalogo",
+                "codigo": "CAMPO_DATA_OBITO",
+                "detalhe": null,
+                "descricao": "Campo: Data do óbito",
+                "resultado": "conforme"
+              }
+            ],
+            "nao_conformes": 0
+          }
+        },
+        {
+          "ordem": 10,
+          "ferramenta": "verificar_duplicidade",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 32,
+          "entrada": {
+            "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+          },
+          "saida": {
+            "documentos_repetidos": [],
+            "solicitacoes_abertas_mesmo_servico": []
+          }
+        },
+        {
+          "ordem": 11,
+          "ferramenta": "identificar_pendencias",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 33,
+          "entrada": {
+            "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+          },
+          "saida": {
+            "abertas": [],
+            "bloqueantes": 0,
+            "documentos_orgao_origem": []
+          }
+        },
+        {
+          "ordem": 12,
+          "ferramenta": "consultar_regras",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 0,
+          "entrada": {
+            "dados": {
+              "data_obito": "2025-01-10",
+              "nome_segurado": "José Fictício",
+              "vinculo_requerente": "conjuge"
+            },
+            "servico": "MTP03"
+          },
+          "saida": {
+            "nome": "Pensão por morte",
+            "campos": [
+              {
+                "nome": "vinculo_requerente",
+                "tipo": "opcao",
+                "opcoes": [
+                  "conjuge",
+                  "companheiro",
+                  "ex_conjuge",
+                  "filho",
+                  "filho_invalido",
+                  "pai_mae",
+                  "irmao"
+                ],
+                "rotulo": "Vínculo com o servidor falecido",
+                "obrigatorio": true
+              },
+              {
+                "nome": "nome_segurado",
+                "tipo": "texto",
+                "rotulo": "Nome do servidor falecido",
+                "obrigatorio": true
+              },
+              {
+                "nome": "data_obito",
+                "tipo": "data",
+                "rotulo": "Data do óbito",
+                "obrigatorio": true
+              }
+            ],
+            "fontes": [
+              {
+                "id": "PAG-pensao-por-morte",
+                "url": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+                "titulo": "Auxílio Pensão por Morte — portal MTPrev"
+              },
+              {
+                "id": "DOC-checklist-pensao-ex-conjuge",
+                "url": "https://www.mtprev.mt.gov.br/documents/5342163/18975255/CHECKLIST+PENS%C3%83O+-+Benefici%C3%A1rio+-+Ex-conjuge.pdf/bd9dce69-75cb-a07b-6381-435f75ba0c1",
+                "titulo": "Checklist Pensão — Beneficiário Ex-cônjuge"
+              },
+              {
+                "id": "DOC-cartilha-regras-2026-02",
+                "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-12-02-2026-pdf",
+                "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)"
+              }
+            ],
+            "regras": [
+              {
+                "fonte": "PAG-pensao-por-morte",
+                "codigo": "R03-DIGITAL",
+                "descricao": "Documentos enviados digitalizados pelo requerimento online não precisam ser autenticados."
+              },
+              {
+                "fonte": "DOC-cartilha-regras-2026-02",
+                "codigo": "R03-DURACAO",
+                "descricao": "Duração da pensão para cônjuge varia conforme a idade do cônjuge na data do óbito (tabela da Cartilha, p. 34)."
+              }
+            ],
+            "servico": "MTP03",
+            "limitacoes": "O acervo coletado contém o checklist completo apenas para ex-cônjuge; para os demais vínculos foram adotados os documentos comuns listados na página oficial. Documentos específicos de outros vínculos devem ser conferidos pelo analista.",
+            "disponibilidade": "disponivel",
+            "documentos_exigidos": [
+              {
+                "tipo": "certidao_obito",
+                "fonte": "DOC-checklist-pensao-ex-conjuge",
+                "rotulo": "Certidão de óbito do segurado",
+                "obrigatorio": true,
+                "responsavel": "requerente"
+              },
+              {
+                "tipo": "documento_identificacao_falecido",
+                "fonte": "DOC-checklist-pensao-ex-conjuge",
+                "rotulo": "CPF e RG do servidor falecido",
+                "obrigatorio": true,
+                "responsavel": "requerente"
+              },
+              {
+                "tipo": "requerimento_pensao",
+                "fonte": "PAG-pensao-por-morte",
+                "rotulo": "Requerimento para Auxílio Pensão por Morte",
+                "obrigatorio": true,
+                "responsavel": "requerente"
+              },
+              {
+                "tipo": "documento_identificacao",
+                "fonte": "DOC-checklist-pensao-ex-conjuge",
+                "rotulo": "Documento de identificação oficial com foto (RG, CNH, CIN ou registro profissional)",
+                "obrigatorio": true,
+                "responsavel": "requerente"
+              },
+              {
+                "tipo": "declaracao_nao_acumulo",
+                "fonte": "PAG-pensao-por-morte",
+                "rotulo": "Declaração de acúmulo/não acúmulo de cargos e benefícios",
+                "obrigatorio": true,
+                "responsavel": "requerente"
+              },
+              {
+                "tipo": "comprovante_endereco",
+                "fonte": "DOC-checklist-pensao-ex-conjuge",
+                "rotulo": "Comprovante de endereço residencial ou declaração de residência",
+                "obrigatorio": true,
+                "responsavel": "requerente"
+              },
+              {
+                "tipo": "termo_consentimento_dados",
+                "fonte": "PAG-pensao-por-morte",
+                "rotulo": "Termo de ciência e consentimento de uso de dados pessoais",
+                "obrigatorio": true,
+                "responsavel": "requerente"
+              }
+            ]
+          }
+        },
+        {
+          "ordem": 13,
+          "ferramenta": "buscar_acervo",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 39,
+          "entrada": {
+            "k": 6,
+            "servico": "MTP03",
+            "consulta": "Pensão por morte: Solicito pensão por morte do meu cônjuge.",
+            "historico": false
+          },
+          "saida": {
+            "resumo": "{'evidencias': [{'documento_id': '44625829-0fa1-4d02-87c3-d0799972ad63', 'identificador': 'PAG-9cfbb2c260-pensao-por-mor-1', 'titulo': 'Regras de Pensão por Morte', 'url': 'https://www.mtprev.mt.gov.br/-/pensao-por-mor-1', 'pagina': None, 'trecho': 'Regras de Pensão por Morte\\n# Regras de Pensão por Morte\\nÉ o benefício previdenciário concedido aos dependentes do servidor falecido, previsto nas legislações e normas constitucionais vigentes na data do óbito do servidor.\\nQuem pode solicitar?\\n- Dependentes de servidores ativos ou aposentados falecidos\\nOnde solicitar?\\n- Requerimento de Pensão Online Novo\\n- Órgão de origem\\n- Pessoalmente no MT PREV\\n- Via Correios\\nQuais as Regras?\\nConfira a cartilha com as novas regras após a Emenda Constitucional 92/2020 (clique aqui)\\nQual a documentação necessária?\\nDocumentos Pensão Por Morte\\nCÔNJUGE\\nFILHO/\\nENTEADO/\\nTUTELADO\\nCOMPANHEIRO(A)\\nPAIS\\nEX - CÔNJUGE PENSÃO ALIMENTÍCIA\\n1 - REQUERIMENTO DE PENSÃO POR MORTE\\nX\\n2 - DOCUMENTOS DO SERVIDOR FALECIDO (Certidão de Óbito, RG e CPF)\\nX\\n3 - RG DO REQUERENTE\\nX\\n4 - CPF DO REQUERENTE\\nX\\n5 - COMPROVANTE DE ENDEREÇO DO REQUERENTE\\nX\\n6 - CERTIDÃO DE CASAMENTO COM AVERBAÇÃO DO ÓBITO E/OU SEPARAÇÃO/DIVÓRCIO\\nX\\nCertidão de Casamento com averbação de óbito.\\nX Certidão de Casamento com averbação de separação/divórcio.\\n7 - SENTENÇA UNIÃO ESTÁVEL\\nX', 'situacao_vigencia': 'vigente', 'pontuacao': 0.04032}, {'documento_id': 'c7dd18a0-64a5-40c6-831d-01bef27e0435', 'identificador': 'PAG-pensao-por-morte', 'titulo': 'Auxílio Pensão por Morte — portal MTPrev', 'url': 'https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte', 'pagina': None, 'trecho': 'Auxílio Pensão por Morte\\n# Auxílio Pensão por Morte\\nÉ o benefício previdenciário concedido aos dependentes do servidor falecido, previsto nas legislações e normas constitucionais vigentes na data do óbito do servidor.\\nQuem pode solicitar?\\n- Dependentes de servidores falecidos\\nOnde solicitar?\\n- Órgão de origem\\n- Pessoalmente no MTPrev\\n- Via Correios\\nQual a documentação necessária?\\nClique abaixo para abrir a lista de documentos de acordo com o vínculo do(a) requerente com o(a) servidor(a) falecido(a):', 'situacao_vigencia': 'vigente', 'pontuacao': 0.03606}, {'documento_id': 'e3d2ee07-d059-4ff6-96f0-42489b4c25b8', 'identificador': 'DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por', 'titulo': 'Manual de Revisão do Benefício Pensão por Morte', 'url': 'https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio++Pens%C3%A3o+por+Morte.pdf/4719407f-5dd1-6e71-100a-4d300eb4b8e2?t=1786029226710', 'pagina': 4, 'trecho': 'PROCEDIMENTO OPERACIONAL PADRÃO \\nUnidade Responsável: Diretoria Jurídica – Coordenadoria de Análise \\nJurídica – Revisão Jurídica \\nData de Elaboração: 05/2019 \\nRevisões: 11/2021, 01/2023; 09/23 e 09/2025 \\nPOP - Revisão de Pensão por Morte\\nREVISÃO DE BENEFÍCIO – PENSÃO POR MORTE \\n  1. Abertura de Processo;  2. Instrução Processual;  3. Implantação da Revisão de Benefício;  4. Validação da Revisão do Benefício.\\n1.1 Solicitação presencial na Gerência de Protocolo e Arquivo : o  servidor preencherá requerimento padrão e anexará as documentações exigidas (RG, \\nCPF e comprovante de endereço);  1.2 Após, será conferida a documentação e requerimento para protocolizar  a documentação, viabilizando a posterior instrução processual, implantação e  validação do benefício;  1.3 Solicitação de Revisão de Pensão por Morte: o requerent…"
+          }
+        },
+        {
+          "ordem": 14,
+          "ferramenta": "gerar_minuta_individual",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 140,
+          "entrada": {
+            "simulacao": null,
+            "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+          },
+          "saida": {
+            "fontes": 6,
+            "versao": 1,
+            "cobertura": "completa",
+            "minuta_id": "8f7f6503-07f2-45be-bcc7-8dc1c61870f1",
+            "modo_geracao": "extrativo",
+            "tokens_saida": 0,
+            "reaproveitada": false,
+            "tokens_entrada": 0,
+            "custo_estimado_usd": 0.0,
+            "resultado_proposto": "documentacao_completa"
+          }
+        },
+        {
+          "ordem": 15,
+          "ferramenta": "encaminhar_revisao",
+          "sucesso": true,
+          "erro": null,
+          "tentativas": 1,
+          "duracao_ms": 56,
+          "entrada": {
+            "motivo": "minuta v1 (documentacao_completa); evidências: completa",
+            "destino": "revisao",
+            "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+          },
+          "saida": {
+            "situacao": "AGUARDANDO_REVISAO"
+          }
+        }
+      ]
+    }
+  ]
+}

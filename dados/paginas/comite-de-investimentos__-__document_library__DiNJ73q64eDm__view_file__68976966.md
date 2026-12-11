@@ -1,0 +1,26 @@
+---
+url: https://www.mtprev.mt.gov.br/comite-de-investimentos/-/document_library/DiNJ73q64eDm/view_file/68976966
+titulo: MT PREV
+---
+
+# MT PREV
+
+# 03 - Ata Reunião Extraordinária 11.2024
+
+03 - Ata Reunião Extraordinária 11.2024.pdf
+
+- Detalhes
+
+- Versões
+
+[Baixar](https://www.mtprev.mt.gov.br/documents/d/mt-prev/03-ata-reuniao-extraordinaria-11-2024?download=true)
+
+[Leia mais.]({0})
+
+[2024](https://www.mtprev.mt.gov.br/comite-de-investimentos/-/document_library/DiNJ73q64eDm/view/69986189?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_DiNJ73q64eDm_redirect=https%3A%2F%2Fwww.mtprev.mt.gov.br%2Fcomite-de-investimentos%2F-%2Fdocument_library%2FDiNJ73q64eDm%2Fview_file%2F68976966)
+
+- pt-BR Padrão
+
+- Versão 1.0 Por Mariana Oliveira de Campos, em 09/12/24 10:01 Nenhum registro de alterações
+
+### 03 - Ata Reunião Extraordinária 11.2024

@@ -1,0 +1,268 @@
+arquivo: documentos_originais/70919724/07_Reunião_Comitê_12072022_5d23e034.pdf
+
+[página 1]
+ANÁLISE DA 
+CARTEIRA DE 
+INVESTIMENTOS 
+DO MTPREV
+USANDO PYTHON
+Equipe:
+Afonso Maciel 
+Kelliton Rodrigues de Souza
+Rogério de Oliveira e Sá
+Silvia Furtado de Mendonça Rondon
+Vallência Maíra Gomes
+12/07/2022
+
+[página 2]
+Análise da Carteira de Investimentos do MT PREV
+❖Carteira com aplicação em Fundos de Previdência:
+- BB Previdenciário Renda Fixa IRF-M1 Títulos Públicos FIC FI – BBP IRF-M1
+- CNPJ 11.328.882/0001-35
+- início: 08/12/2009
+- BB PREVID RF IDKA 2 TITULOS PUBLICOS FI – BBP RF IDKA2
+- CNPJ 13.322.205/0001-35
+- início: 28/04/2011
+- BB PREVID RF IMA-B 5 LP FIC FI– BBP IMA-B5
+- CNPJ 03.543.447/0001-03
+- início: 17/12/1999
+- BB Previd Renda Fixa IMA-B FI – BBP IMA-B
+- CNPJ 07.861.554/0001-22
+- início: 09/03/2006
+OBS.: Para análise, tomou-se como datas iniciais o dia 28/04/2011 e 04/07/2019.
+
+[página 3]
+Análise da Carteira de Investimentos do MT PREV
+❖Síntese dos Fundos de Previdência:
+BB Previd RF IRF-M1 Títulos Públicos FIC FI – BBP IRF-M1
+CNPJ: 11.328.882/0001-35
+Enquadramento CMN art. 7º, I, “b”, Res. CMN 4.963
+Taxa de administração 0,1% a 0,3% a.a.
+Grau Risco 1,5
+Objetivo do Fundo
+O FUNDO tem como objetivo proporcionar a rentabilidade de suas cotas, mediante aplicação 
+de seus recursos em cotas de fundos de investimento que têm em sua composição 100% em 
+Títulos Públicos Federais, e atendam aos limites e garantias exigidas pela Resolução 3922/10 
+do CMN, doravante denominados FIs.
+BB PREVID RF IDKA 2 TITULOS PUBLICOS FI – BBP RF IDKA2
+CNPJ: 13.322.205/0001-35
+Enquadramento CMN art. 7º, I, “b”, Res. CMN 4.963
+Taxa de administração 0,2% a.a.
+Grau Risco 2,5
+Objetivo do Fundo O FUNDO tem como objetivo proporcionar a rentabilidade de suas cotas, mediante aplicação de seus recursos em ativos financeiros e/ou modalidades operacionais disponíveis no âmbito 
+do mercado financeiro.
+
+[página 4]
+Análise da Carteira de Investimentos do MT PREV
+❖Síntese dos Fundos de Previdência:
+BB PREVID RF IMA-B 5 LP FIC FI  – BBP IMA-B5
+CNPJ: 03.543.447/0001-03
+Enquadramento CMN art. 7º, I, “b”, Res. CMN 4.963
+Taxa de administração 0,2% a.a.
+Grau Risco 2,5
+Objetivo do Fundo O FUNDO tem como objetivo a aplicação dos recursos dos condôminos em carteira diversificada de ativos financeiros de longo prazo e demais modalidades operacionais 
+disponíveis no âmbito do mercado financeiro, observadas as limitações legais.
+BB PREVID RF IMA-B 5 LP FIC FI – BBP IMA-B
+CNPJ: 03.543.447/0001-03
+Enquadramento CMN art. 7º, I, “b”, Res. CMN 4.963
+Taxa de administração 0,2% a.a.
+Grau Risco 2,5
+Objetivo do Fundo O FUNDO tem como objetivo a aplicação dos recursos dos condôminos em carteira diversificada de ativos financeiros de longo prazo e demais modalidades operacionais 
+disponíveis no âmbito do mercado financeiro, observadas as limitações legais.
+
+[página 5]
+Análise da Carteira de Investimentos do MT PREV
+Evolução dos valores das Cotas dos Fundos de Previdência, 28/04/2011 a  07/07/2022
+
+
+[página 6]
+Variação dos Retornos Diários dos Fundos (últimos 2 anos)
+BBP_IRFM1 BBP_RFIDKA2
+BBP_IMAB5
+ BBP_IMAB
+
+[página 7]
+Variação dos Retornos Diários  e Anual dos Fundos
+Período dos dados da variação 04/07/19 a 07/07/22
+Período dos dados da variação 28/11/11 a 07/07/22 (Em %)
+Fundos
+Variação 
+Médio  Diário 
+do Período
+Desvio 
+Padrão Diário
+Variação 
+Médio Anual
+BBP IRF-M1 0,0332 0,0706 8,3594
+BBP RF IDKA2 0,0416 0,1863 10,4785
+BBP IMA-B5 0,0396 0,2972 9,9765
+BBP IMA-B 0,0436 0,5019 10,9837
+Fundos
+Variação 
+Médio  Diário 
+do Período
+Desvio 
+Padrão 
+Diário
+Variação 
+Médio 
+Anual
+BBP IRF-M1 0,0185 0,0367 4,6690
+BBP RF IDKA2 0,0303 0,1951 7,6323
+BBP IMA-B5 0,0301 0,2219 7,5896
+BBP IMA-B 0,0195 0,5325 4,9113
+
+[página 8]
+Resultado (índice de Sharpe máximo): 
+Para a carteira proposta com pesos de 20%, 30%, 30% e 20%, respectivamente, BBP IRF-M1, BBP RF IDKA2, BBP
+IMA-B5 e BBP IMA-B , o retorno anualizado da carteira é de 10,0051% e a volatilidade é de 3,5837%.
+Retornos Fundos Carteira MTPREV (28/04/11 a 07/07/22)
+Observação: Via simulação de Monte Carlo 25000 simulaçoes
+Fundos Sharpe¹
+Retorno 
+Médio 
+Anual %
+Desvio 
+Padrão 
+Percentual 
+(%) Valor Inicial Valor Final Entrada Saída
+BBP IRF-M1 2,79135 10,0051 3,5837 20,00  R$   28.605.704,87  R$   31.467.734,25 29/04/2011 07/07/2022
+BBP RF IDKA2 2,79135 10,0051 3,5837 30,00  R$   42.908.557,31  R$   47.201.601,38 24/04/2011 07/07/2022
+BBP IMA-B5 2,79135 10,0051 3,5837 30,00  R$   42.908.557,31  R$   47.201.601,38 29/04/2011 07/07/2022
+BBP IMA-B 2,79135 10,0051 3,5837 20,00  R$   28.605.704,87  R$   31.467.734,25 24/04/2011 07/07/2022
+Total 2,79135 10,0051 3,5837 100,00  R$ 143.028.524,37  R$ 157.338.671,26 
+
+[página 9]
+Resultado (índice de Sharpe máximo):
+Para a carteira proposta com pesos de 20%, 30%, 30% e 20%, respectivamente, BBP IRF-M1, BBP RF IDKA2, BBP
+IMA-B5 e BBP IMA-B , o retorno anualizado da carteira é de 6,4826% e a volatilidade é de 3,6039%.
+Retornos Fundos Carteira MTPREV (04/07/19 a 07/07/22)
+Observação: Via simulação de Monte Carlo 25000 simulações
+Fundos Sharpe¹
+Retorno 
+Médio 
+Anual %
+Desvio 
+Padrão 
+Percentual 
+(%) Valor Inicial Valor Final Entrada Saída
+BBP IRF-M1 1,79877 6,4826 3,6039 20,00  R$   28.605.704,87  R$   30.460.098,30 04/07/2019 07/07/2022
+BBP RF IDKA2 1,79877 6,4826 3,6039 30,00  R$   42.908.557,31  R$   45.690.147,45 04/07/2019 07/07/2022
+BBP IMA-B5 1,79877 6,4826 3,6039 30,00  R$   42.908.557,31  R$   45.690.147,45 04/07/2019 07/07/2022
+BBP IMA-B 1,79877 6,4826 3,6039 20,00  R$   28.605.704,87  R$   30.460.098,30 04/07/2019 07/07/2022
+Total 1,79877 6,4826 3,6039 100,00  R$ 143.028.524,37  R$ 152.300.491,49 
+
+[página 10]
+Resultado :
+Para a carteira proposta com pesos de 92,6470%, 2,3858%, 1,9447% e 3,0225%, respectivamente, BBP IRF-M1, BBP
+RF IDKA2, BBP IMA-B5 e BBP IMA-B , o retorno anualizado da carteira é de 8,5207% e a volatilidade é de 0,7824%.
+Retornos Fundos Carteira Otimizada (28/04/11 a 07/07/22)
+Observação: Modelo de Fronteira de Markowitz via simulação de Monte Carlo
+Fundos Sharpe¹
+Retorno 
+Médio 
+Anual %
+Desvio 
+Padrão 
+Percentual 
+(%) Valor Inicial Valor Final Entrada Saída
+BBP IRF-M1 10,890677 8,5207 0,7824 92,6470  R$ 132.511.636,97  R$ 143.802.556,02 29/04/2011 07/07/2022
+BBP RF IDKA2 10,890677 8,5207 0,7824 2,3858  R$     3.412.374,53  R$     3.703.132,73 24/04/2011 07/07/2022
+BBP IMA-B5 10,890677 8,5207 0,7824 1,9447  R$     2.781.475,71  R$     3.018.476,91 29/04/2011 07/07/2022
+BBP IMA-B 10,890677 8,5207 0,7824 3,0225  R$     4.322.965,63  R$     4.691.312,57 24/04/2011 07/07/2022
+Total 10,890677 8,5207 0,7824 100,0000  R$ 143.028.452,86  R$ 155.215.478,24 
+
+[página 11]
+Fronteira Fundos Carteira Otimizada (28/04/11 a 07/07/22)
+Observação: Modelo de Fronteira de Markowitz via simulação de Monte Carlo
+
+
+[página 12]
+Fronteira dos Fundos Carteira Otimizada (28/04/11 a 07/07/22)
+Observação: Modelo de Fronteira de Markowitz via simulação de Monte Carlo
+BBP_IRFM1 BBP_RFIDKA2 BBP_IMAB5 BBP_IMAB
+13879 7,0858 2,9998 2,3621 16,3481303 11,3220806 71,1678493 1,1619398
+9107 6,0900 2,9998 2,0302 35,7132226 32,0812533 14,646943217,5585809
+7381 6,4986 2,9997 2,1664 26,9290784 35,6662853 25,468077711,9365586
+17747 6,4526 2,9996 2,1511 28,2441404 28,7816769 30,862858112,1113246
+16040 6,1981 2,9996 2,0663 33,4192153 32,0077660 18,551994816,0210240
+7345 6,0885 2,9990 2,0302 35,7296032 32,5610568 14,105298317,6040417
+15855 5,2097 2,9989 1,7372 56,3887455 6,6159235 9,522964027,4723670
+14468 6,6403 2,9989 2,2143 24,3779599 28,8180890 37,4837392 9,3202119
+14639 5,7999 2,9988 1,9341 42,4617548 22,7776668 13,880559720,8800188
+7996 7,2664 2,9987 2,4232 10,9282928 47,5896577 40,5730473 0,9090022
+4185 6,8138 2,9987 2,2723 20,8797914 28,3004326 44,1699256 6,6498504
+24637 7,1994 2,9980 2,4015 11,4881077 62,4496713 23,0265375 3,0356835
+6831 5,8324 2,9979 1,9455 41,3068061 31,6229095 6,000349421,0699350
+16 6,4217 2,9979 2,1421 30,0616711 7,1089254 51,892731810,9366717
+11038 5,7943 2,9979 1,9328 42,3059849 28,3058966 8,040880621,3472379
+16280 6,6733 2,9977 2,2262 23,7441481 28,3192204 39,1665027 8,7701288
+15345 6,1669 2,9976 2,0573 33,8413676 37,1279675 12,221803416,8088616
+802 7,0425 2,9973 2,3496 15,0272696 53,4682684 26,6125456 4,8919164
+Pesos da CarteiraSharpeDesvio Médio RetornosSimulações
+
+[página 13]
+Resultado:
+Para a carteira proposta com pesos de 86,3047%, 7,2496%, 5,2037% e 1,2420%, respectivamente, BBP IRF-M1, BBP
+RF IDKA2, BBP IMA-B5 e BBP IMA-B , o retorno anualizado da carteira é de 5,0388% e a volatilidade é de 0,9058%.
+Retornos dos Fundos Carteira Otimizada (04/07/19 a 07/07/22)
+Observação: Modelo de Fronteira de Markowitz via simulação de Monte Carlo
+Fundos Sharpe¹
+Retorno 
+Médio 
+Anual %
+Desvio 
+Padrão 
+Percentual 
+(%) Valor Inicial Valor Final Entrada Saída
+BBP IRF-M1 5,562527 5,0388 0,9058 86,3047  R$      123.440.338,87  R$      129.660.250,67 04/07/2019 07/07/2022
+BBP RF IDKA2 5,562527 5,0388 0,9058 7,2496  R$        10.368.995,90  R$        10.891.468,87 04/07/2019 07/07/2022
+BBP IMA-B5 5,562527 5,0388 0,9058 5,2037  R$          7.442.775,32  R$          7.817.801,89 04/07/2019 07/07/2022
+BBP IMA-B 5,562527 5,0388 0,9058 1,2420  R$          1.776.414,27  R$          1.865.924,24 04/07/2019 07/07/2022
+Total 5,562527 5,0388 0,9058 100,0000  R$      143.028.524,37  R$      150.235.445,66 
+
+[página 14]
+Resultado:
+Para a carteira proposta com pesos de 86,3047%, 7,2496%, 5,2037% e 1,2420%, respectivamente, BBP IRF-M1, BBP
+RF IDKA2, BBP IMA-B5 e BBP IMA-B , o retorno anualizado da carteira é de 5,0388% e a volatilidade é de 0,9058%.
+Retornos dos Fundos Carteira Otimizada (04/07/19 a 07/07/22)
+Observação: Modelo de Fronteira de Markowitz via simulação de Monte Carlo
+Fundos Sharpe¹
+Retorno 
+Médio 
+Anual %
+Desvio 
+Padrão 
+Percentual 
+(%) Valor Inicial Valor Final Entrada Saída
+BBP IRF-M1 5,562527 5,0388 0,9058 86,3047  R$      123.440.338,87  R$      129.660.250,67 04/07/2019 07/07/2022
+BBP RF IDKA2 5,562527 5,0388 0,9058 7,2496  R$        10.368.995,90  R$        10.891.468,87 04/07/2019 07/07/2022
+BBP IMA-B5 5,562527 5,0388 0,9058 5,2037  R$          7.442.775,32  R$          7.817.801,89 04/07/2019 07/07/2022
+BBP IMA-B 5,562527 5,0388 0,9058 1,2420  R$          1.776.414,27  R$          1.865.924,24 04/07/2019 07/07/2022
+Total 5,562527 5,0388 0,9058 100,0000  R$      143.028.524,37  R$      150.235.445,66 
+
+[página 15]
+Fronteira dos Fundos Carteira Otimizada (07/07/19 a 07/07/22)
+Observação: Modelo de Fronteira de Markowitz via simulação de Monte Carlo
+BBP_IRFM1 BBP_RFIDKA2 BBP_IMAB5 BBP_IMAB
+22695 6,2678 3,0000 2,0893 32,07117828 29,50055675 23,57993075 14,84833422
+18025 6,2878 2,9998 2,0960 31,3937505 34,49906167 19,18413167 14,92305616
+20141 6,4115 2,9997 2,1374 29,26624324 25,59712225 32,65586363 12,48077089
+152 5,7003 2,9995 1,9004 45,54040282 5,571586571 27,91838319 20,96962742
+5718 6,6164 2,9994 2,2059 24,81469189 29,70606375 35,72997868 9,749265673
+18947 6,3310 2,9992 2,1109 30,77249002 29,11483703 26,21172022 13,90095273
+9587 6,4068 2,9991 2,1363 28,49637734 42,49681689 15,24085634 13,76594943
+14906 7,3315 2,9990 2,4446 9,562605164 49,69646596 40,73946507 0,001463815
+22613 7,0071 2,9990 2,3365 16,52198681 37,53673344 41,61206753 4,329212221
+23031 6,4958 2,9986 2,1663 27,36382011 28,71522667 32,46374228 11,45721094
+21298 6,3340 2,9983 2,1125 30,61341722 31,17558026 24,21577337 13,99522915
+18230 6,4368 2,9980 2,1470 28,29892784 34,45252564 24,5146484 12,73389812
+15101 6,0165 2,9979 2,0069 37,79626447 22,74161099 21,57906067 17,88306387
+20558 6,2894 2,9977 2,0981 31,83547319 25,8902065 28,03073278 14,24358753
+23705 6,4091 2,9976 2,1381 28,06096742 50,46170645 7,19726251 14,28006362
+12306 6,1496 2,9975 2,0516 34,33275252 34,7267103 14,06193215 16,87860503
+3391 5,5910 2,9975 1,8652 46,88388422 26,03724484 3,166286619 23,91258432
+7463 6,2044 2,9974 2,0699 34,31539475 12,99119923 38,18597643 14,5074296
+Simulações Retornos Desvio Médio Anual Sharpe Pesos da Carteira
+
+[página 16]

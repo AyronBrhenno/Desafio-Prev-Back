@@ -1,0 +1,4252 @@
+arquivo: documentos_originais/65082809/01_-_CONFORMIDADE_-_1º_TRIMESTRE_2022_1e977a9e.pdf
+
+[página 1]
+      Página 1 de 88 
+ 
+RELATÓRIO DE 
+CONFORMIDADE DE 
+PROCESSOS  
+ 
+ 
+REFERÊNCIA: 1º TRIMESTRE DE 2022  
+
+[página 2]
+      Página 2 de 88 
+ 
+UNIDADE DE CONFORMIDADE PREVIDENCIARIA 
+ 
+ Hérica Angela Preza da Costa Lemes 
+ 
+EQUIPE TÉCNICA UNIDADE DE CONFORMIDADE PREVIDENCIARIA 
+ 
+ Processos Diretoria de Previdência: Danielle Silva Castro  
+ Processos Diretoria de Receitas Previdenciárias:  Rilton Cassio de Almeida 
+ Processos Diretoria de Administração Sistêmica: Aline Mezzomo Vasconcelos  
+ Processos Assessoria Jurídica: Daniela Bissoli dos Santos 
+ 
+DIRETORIA DO MTPREV 
+ Diretoria de Previdência: Érico Pereira de Almeida 
+ Diretoria de Receitas Previdenciárias: Epaminondas Antônio de Castro 
+ Diretoria de Administração Sistêmica: Paola Correia Sanches 
+ 
+EQUIPE CONTROLE INTERNO: 
+ UNIDADE CONTROLE INTERNO SETORIAL: Marta Magali do Prado Ribeiro 
+ CONTROLADORIA GERAL DO ESTADO - Auditoria e Controle: 
+ 
+ Superintendente de Controle: Breno Camargo Santiago   
+ Superintendente de Atos e Auditoria de Pessoal: Gilmar Souza da Silva  
+ Superintendente de Desenvolvimento do Controle: Norton Glay Sales Santos  
+ Superintendente de Auditoria: Joelcio Caires da Silva Ormond  
+ Superintendente de Inteligência: Aprígio Guilherme Miranda de Freitas  
+ 
+COORDENAÇÃO / FORMATAÇÃO: 
+ NGER:  Rosana Leite de Almeida 
+SUPERVISÃO FINAL E VALIDAÇÃO: 
+ Presidência do MTPrev: Elliton Oliveira de Souza  
+
+[página 3]
+      Página 3 de 88 
+ 
+SUMÁRIO 
+ 
+1. CONSIDERAÇÕES INICIAIS ..........................................................................................4 
+2. PROCESSOS MAPEADOS ............................................................................................5 
+3. ÁREA DE BENEFÍCIOS E FOLHA DE PAGAMENTO ......................................................6 
+4. CONTROLE DAS ATIVIDADES DE ARRECADAÇÃO.....................................................48 
+5.CONTROLE DAS ATIVIDADES DE COMPENSAÇÃO PREVIDENCIÁRIA.........................52 
+6. CONTROLE DAS ATIVIDADES DE INVESTIMENTOS E ATUÁRIA.................................72 
+7. TECNOLOGIA DA INFORMAÇÃO ..............................................................................79 
+8. ANÁLISES JURÍDICAS.................................................................................................82 
+9. CONCLUSÃO..............................................................................................................88 
+ 
+
+[página 4]
+      Página 4 de 88 
+ 
+1. CONSIDERAÇÕES INICIAIS 
+ 
+Este Relatório tem a finalidade de prestar informações e análise dos processos 
+e atividades desenvolvidas do Mato Grosso Previdência - MTPrev, Autarquia de Natureza 
+Especial, dotada de autonomia administrativa, financeira e patrimonial, com sede e foro na 
+Cidade de Cuiabá - MT, instituída pela Lei Complementar  nº 560/2014, de 31/12/2014, 
+entidade Gestora Única do Regime Próprio de Previdência Social do Estado de Mato Grosso. 
+As análises refletem os acontecimentos do 1º (Primeiro) trimestre de 202 2 e abrangem as 
+áreas de Benefícios (Aposentadoria, Pensão e Revisões), Folha de Pagamento, Compensação 
+Previdenciária, Investimentos, Arrecadação, Atividades de Tecnologia da Informação e Análise 
+Jurídica.  
+Por meio deste instrumento objetiva-se garantir transparência e conformidade 
+dos processos mapeados e manualizados no que tange as informações pertinentes as áreas 
+de negócio desta Autarquia. 
+  
+
+[página 5]
+      Página 5 de 88 
+ 
+2. PROCESSOS MAPEADOS 
+Os processos que compõem a Cadeia de Valores do MTPrev, foram elaborados 
+em conformidade com as normativas Institucionais do Estado de Mato Grosso – estando os 
+processos mapeados e manualizados em conformidade com o rograma Pró -Gestão, e que 
+estão disponíveis no site (http://egprocessos.seplag.mt.gov.br/orgao/3): tais processos estão 
+em plena revisão pelos responsáveis setoriais, em virtude de melhorias implementadas, sendo 
+os fluxos já postados  atualizados no portal acima e disponíveis no s ítio do MTPrev - 
+http://www.mtprev.mt.gov.br/INSTITUCIONAL/GESTÃODEPROCESSOS . 
+Alguns fluxos-mapas ainda estão sendo revisados ou elaborados em razão de 
+mudança dos processos ocorridas no sentido de melhorar as entregas propostas. Toda a parte 
+documental de todos os processos (POPs, Instruções de Trabalho  - IT, checks list) está sendo 
+revista e/ou elaborada conforme o novo desenho estabelecido.  
+Eixo Processo Mapeados e Manualizados 
+2 - Gestão de Benefícios Previdenciários Concessão Aposentadorias Voluntárias Sim 
+Concessão Aposentadorias por Invalidez Sim 
+Concessão Aposentadorias Compulsórias Sim 
+Concessão de Pensões por Morte Sim 
+Concessão de Isenção de IR e Redução de Contribuição 
+Previdenciária 
+Sim 
+Revisão de Benefícios de Aposentadoria Sim 
+Revisão de Benefícios de Pensão Sim 
+Averbação de Tempo de Serviço Sim 
+Gestão da Folha de Pagamento Em andamento 
+Monitoramento dos Benefícios Sim 
+Gestão das informações Cadastrais Sim 
+Conformidade e Tramitação de Processos de Concessão de 
+Benefícios com Órgãos de Controle 
+Sim 
+Análise Jurídica e Cumprimento de Ordem Judicial Em andamento 
+3 - Gestão de Recursos 
+Previdenciários 
+Emissão de Certidão de Tempo de Serviço Sim 
+Compensação Previdenciária Sim 
+Arrecadação de Receitas Previdenciárias Sim 
+Controle de Licenciados Sim 
+Elaboração de Cálculo Atuarial Sim 
+Elaboração de Plano de Custeio Não 
+Gestão de Investimentos dos Recursos Previdenciários Sim 
+Projeção de Receitas e Despesas Previdenciárias Sim 
+Controle de Licenciados Sim 
+4 - 
+Ap
+oi
+o 
+Sis
+tê
+mi
+co 
+Aquisições e Contratos Não 
+
+[página 6]
+      Página 6 de 88 
+ 
+Contábil Não 
+Orçamentário e Financeiro Não 
+Gestão de Pessoas Não 
+Protocolo e Arquivo Não 
+Patrimônio e Serviços Não 
+Tecnologia da Informação Sim 
+Para fins de cumprimento dos requisitos mínimos do Pró-Gestão RPPS, nível III, 
+os fluxos e mapas e manuais foram contemplados nas revisões citadas acima, sendo que a 
+parte documental está em revisão específica das Instruções de Trabalho. 
+ 
+3. ÁREA DE BENEFÍCIOS E FOLHA DE PAGAMENTO 
+3.1 CONCESSÃO DE BENEFÍCIOS PREVIDENCIÁRIOS 
+ 
+A concessão de benefícios previdenciários engloba a aposentadoria voluntária 
+(incluindo especial), a aposentadoria compulsória, aposentadoria por incapacidade 
+permanente e a pensão por morte. 
+ 
+Devido à semelhança, a reserva remunerada (benefício concedido a militares) está 
+consolidada nos dados de aposentadoria voluntária e a reforma, juntamente com 
+incapacidade permanente. Para os próximos relatórios, a requisição  às unidades exigirá que 
+os dados estejam apartados. 
+ 
+A metodologia de amostragem, considerando a complexidade, quantidade e 
+criticidade de cada tipo de processo foi a seleção de, no mínimo, 2% (dois por cento) do 
+quantitativo de processos concluídos. 
+Esta seção foi subdividida nos seguintes temas:  
+ Aposentadoria voluntária; 
+ Aposentadoria compulsória; 
+ Aposentadoria por incapacidade permanente Pensão por morte; 
+ A confecção da Vida Funcional nas inativações; 
+ Análise das aposentadorias e pensões. 
+ 
+
+[página 7]
+      Página 7 de 88 
+ 
+ 
+3.1.1 Aposentadoria Voluntária 
+ 
+No primeiro trimestre de 2022 foram concluídos 2.123 (dois mil, cento e vinte e 
+três) processos relacionados à concessão de aposentadoria (tabelas em anexo) e, para a 
+obtenção desta métrica, foram considerados incluídos os processos que ainda estavam em  
+trâmite, inclusive aguardando registro pelo TCE, relativos a 2020 e 2021. Em que pese o  grande 
+quantitativo de processos concluídos, no primeiro trimestre foram concedidas 76 
+aposentadorias voluntárias (civis) e reserva remunerada a pedido (militares): 
+ 
+ 
+PROCESSOS DE APOSENTADORIA 
+VOLUNTÁRIA – JANEIRO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+2039/2022 234/2022 25/01/2022 
+(28.171) 
+GUARACI FAGUNDES 
+DA 
+SILVA 
+2042/2022 235/2022 25/01/2022 
+(28.171) 
+JOANA CARILHO 
+ROMERO 
+2045/2022 236/2022 25/01/2022 
+(28.171) 
+JACQUELINE 
+PEDRAZA SEJAS 
+ORMOND 
+2050/2022 237/2022 25/01/2022 
+(28.171) 
+MARCIA CRISTINA 
+BOLDRIN 
+FAEZA 
+2056/2022 238/2022 25/01/2022 
+(28.171) 
+MARGARIDA 
+RIBEIRO DE 
+MORAIS SILVA 
+2058/2022 239/2022 25/01/2022 
+(28.171) 
+PAULO BRIEKOWIEC 
+2067/2022 241/2022 25/01/2022 
+(28.171) 
+ESLY BORGES 
+MASSENA 
+2068/2022 242/2022 25/01/2022 
+(28.171) 
+JOSE MILTON 
+PEREIRA DO 
+VALE 
+2548/2022 288/2022 25/01/2022 
+(28.171) 
+GONCALINA MARIA 
+DE 
+FIGUEIREDO 
+2550/2022 290/2022 25/01/2022 
+(28.171) 
+IVONEI ANDRIONI 
+2731/2022 300/2022 25/01/2022 
+(28.171) 
+CACILDO CARVALHO 
+DE 
+OLIVEIRA 
+Total: 11 (onze) processos 
+ 
+ 
+PROCESSOS DE RESERVA REMUNERADA 
+A PEDIDO - JANEIRO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+2553/2022 (A pedido) 292/2022 28/01/2022 
+(28.174) 
+ROBERTO LEANDRO 
+BARBOSA DE 
+
+[página 8]
+      Página 8 de 88 
+ 
+ARAUJO 
+2744/2022 (A pedido) 303/2022 28/01/2022 
+(28.174) 
+JOAQUIM 
+MARCELINO DE 
+OLIVEIRA NETO 
+Total: 2 (dois) processos 
+ 
+ 
+ 
+ 
+PROCESSOS DE APOSENTADORIA 
+VOLUNTÁRIA - FEVEREIRO 
+Núme
+ro dos 
+autos 
+Ato 
+conces
+sório 
+Data do Diário Oficial Interessado(a) 
+3611/2022 442/2022 07/02/2022 (EDIÇÃO N. 
+28.180) 
+EULALIA LEITE PEREIRA 
+3635/2022 453/2022 07/02/2022 (EDIÇÃO N. 
+28.180) 
+SANDRA MARIA PERINAZZO 
+RAMBO 
+3614/2022 443/2022 07/02/2022 (EDIÇÃO N. 28.180) MARIZETE CAPISTRANO DE OLIVEIRA 
+3621/2022 444/2022 07/02/2022 (EDIÇÃO N. 
+28.180) 
+NIEDSON ROCHA FILHO  
+3643/2022 454/2022 07/02/2022 (EDIÇÃO N. 
+28.180) 
+ANTONIO MOURA FILHO 
+4365/2022 566/2022 11/02/2022 (EDIÇÃO N. 
+28.184) 
+MARISA SAEDT  
+4353/2022 561/2022 11/02/2022 (EDIÇÃO N. 
+28.184) 
+MOEMA COUTO SILVA BLATT 
+4356/2022 562/2022 11/02/2022 (EDIÇÃO N. 
+28.184) 
+ANA LUIZA ARTIAGA RODRIGUES 
+DA MOTTA 
+4360/2022 565/2022 11/02/2022 (EDIÇÃO N. 
+28.184) 
+EMILIANO MARQUES DE OLIVEIRA 
+5289/2022 669/2022 18/02/2022 (EDIÇÃO N. 
+28.189) 
+JOANICE BATISTA DO ESPÍRITO 
+SANTO FERREIRA 
+5297/2022 671/2022 18/02/2022 (EDIÇÃO N. 
+28.189) 
+ELIETE DOS ANCHIETA 
+5326/2022 676/2022 18/02/2022 (EDIÇÃO N. 
+28.189) 
+ELVIRA MARIA DO NASCIMENTO 
+5727/2022 701/2022 25/02/2022 (EDIÇÃO N. 
+28.194) 
+VITORIO PEREIRA DA SILVA FILHO 
+Total: 13 (treze) processos 
+ 
+ 
+ 
+PROCESSOS DE RESERVA REMUNERADA A PEDIDO - 
+FEVEREIRO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+5703/2022 (A PEDIDO) 699/2022 25/02/2022 
+(EDIÇÃO N. 
+28.194) 
+ABNILDO RIBEIRO DA 
+SILVA 
+5701/2022 (A PEDIDO) 696/2022 25/02/2022 
+(EDIÇÃO N. 
+ONEZIMO DELFINO 
+DA COSTA 
+
+[página 9]
+      Página 9 de 88 
+ 
+28.194) 
+Total: 2 (dois) processos 
+ 
+PROCESSOS DE APOSENTADORIA VOLUNTÁRIA - MARÇO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+6484/2022 794/2022 02/03/2022 
+(Edição n. 
+28.195) 
+PEDRINA MARIA 
+BEZERRA DA 
+SILVA 
+6494/2022 797/2022 02/03/2022 
+(Edição n. 
+28.195) 
+GLADEMIR JACO DA 
+ROCHA 
+6482/2022 793/2022 02/03/2022 
+(Edição n. 
+28.195) 
+LOURENCO 
+ALESSANDRO 
+ORTIZ 
+6459/2022 786/2022 02/03/2022 
+(Edição n. 
+28.195) 
+WELLINGTON JOAO 
+GERALDES 
+6466/2022 790/2022 02/03/2022 (Edição n. 
+28.195) 
+HUMBERTO ROSA DA SILVA 
+6458/2022 785/2022 02/03/2022 
+(Edição n. 
+28.195) 
+ERNIDA 
+RAUSCHKOLB 
+CUPERTINO 
+6464/2022 788/2022 02/03/2022 
+(Edição n. 
+28.195) 
+SYLVANY BUENO 
+DRAVETZ 
+6475/2022 792/2022 02/03/2022 
+(Edição n. 
+28.195) 
+JOSE EUCLIDES SILVA 
+6468/2022 791/2022 02/03/2022 
+(Edição n. 
+28.195) 
+ARTHUR AUGUSTO 
+NOGUEIRA BORGES 
+6946/2022 836/2022 04/03/2022 
+(Edição n. 
+28.197) 
+LUCIA MARIA DE 
+CAMPOS 
+PROVENZANO 
+6978/2022 838/2022 04/03/2022 
+(Edição n. 
+28.197) 
+LUZENIL TEREZINHA 
+DE 
+AZEVEDO 
+6949/2022 837/2022 04/03/2022 
+(Edição n. 
+28.197) 
+LIGIA CAPPI MANZINI 
+8425/2022 937/2022 11/03/2022 
+(Edição n. 
+28.202) 
+BENEDITA 
+BERTOLINA SILVA 
+TELLES 
+8432/2022 938/2022 11/03/2022 
+(Edição n. 
+28.202) 
+DONATA ROSA DIAS 
+SANTOS 
+8451/2022 940/2022 11/03/2022 
+(Edição n. 
+28.202) 
+ADELY SOARES DE 
+OLIVEIRA 
+TELOKEN 
+8460/2022 941/2022 11/03/2022 
+(Edição n. 
+28.202) 
+IDEJAIR MACENCIO 
+DA 
+CONCEICAO 
+9513/2022 1.103/2022 18/03/2022 
+(Edição n. 
+28.207) 
+MARIA DE LOURDES 
+DE 
+SOUZA 
+9531/2022 1.104/2022 18/03/2022 
+(Edição n. 
+28.207) 
+ROSANE LIANE 
+KREBS 
+
+[página 10]
+      Página 10 de 88 
+ 
+9508/2022 1.102/2022 18/03/2022 
+(Edição n. 
+28.207) 
+CELSO APARECIDO 
+LEITE 
+BARBOSA 
+9501/2022 1.101/2022 18/03/2022 
+(Edição n. 
+28.207) 
+EURIDES RIBEIRO 
+TAQUES 
+9493/2022 1.098/2022 18/03/2022 
+(Edição n. 
+28.207) 
+CARLOS ROBERTO 
+FERREIRA 
+COELHO 
+9495/2022 1.099/2022 18/03/2022 
+(Edição n. 
+28.207) 
+REGINA CASSIA DA 
+MATA 
+9492/2022 1.097/2022 18/03/2022 
+(Edição n. 
+28.207) 
+EDUARDO MARTINS 
+DE SANT 
+ANA 
+9491/2022 1.096/2022 18/03/2022 
+(Edição n. 
+28.207) 
+ADEIR APARECIDO 
+VENTUROSO SOUZA 
+9490/2022 1.095/2022 18/03/2022 
+(Edição n. 
+28.207) 
+CEZENIR CARLOS DE 
+SIQUEIRA 
+10625/2022 1.343/2022 25/03/2022 (Edição n. 
+28.212) 
+CARLOS OTAVIO BATISTA DE 
+CARVALHO 
+10623/2022 1.342/2022 25/03/2022 
+(Edição n. 
+28.212) 
+DEUSMIRA 
+RIBEIRO DUARTE 
+SOARES 
+10613/2022 1.335/2022 25/03/2022 
+(Edição n. 
+28.212) 
+LUIZ CARLOS CELIN 
+RODRIGUES 
+10617/2022 1.340/2022 25/03/2022 
+(Edição n. 
+28.212) 
+ELIZABETH MORAES 
+BOTELHO 
+ELMINO 
+10616/2022 1.338/2022 25/03/2022 
+(Edição n. 
+28.212) 
+JESUS DA SILVA 
+PAIXAO 
+10619/2022 1.341/2022 25/03/2022 
+(Edição n. 
+28.212) 
+BENEDITO ROSA 
+RIBEIRO 
+10612/2022 1.334/2022 25/03/2022 
+(Edição n. 
+28.212) 
+DANILO ANTONIO 
+LONDERO 
+10614/2022 1.336/2022 25/03/2022 
+(Edição n. 
+28.212) 
+LUCY RAMIRES 
+GUIMARAES 
+10615/2022 1.337/2022 25/03/2022 (Edição n. 
+28.212) 
+LOURDES NUNES LORENZ 
+10619/2022 1.341/2022 25/03/2022 
+(Edição n. 
+28.212) 
+BENEDITO ROSA 
+RIBEIRO 
+11092/2022 1.379/2022 29/03/2022 
+(Edição n. 
+28.214) 
+RAMIRO DA ROSA 
+RIBEIRO 
+11066/2022 1.374/2022 29/03/2022 
+(Edição n. 
+28.214) 
+ROSELI INES FRANCO 
+11067/2022 1.375/2022 29/03/2022 
+(Edição n. 
+28.214) 
+ROSIMEIRE 
+APARECIDA 
+SILVEIRA FERREIRA 
+11081/2022 1.377/2022 29/03/2022 
+(Edição n. 
+28.214) 
+ESTER DA SILVA FELIX 
+11089/2022 1.378/2022 29/03/2022 
+(Edição n. 
+VALMIRA TAVARES 
+XAVIER 
+
+[página 11]
+      Página 11 de 88 
+ 
+28.214) AYABE 
+11064/2022 1.373/2022 29/03/2022 
+(Edição n. 
+28.214) 
+MANOEL JOSE DE 
+MORAES 
+11072/2022 1.376/2022 29/03/2022 
+(Edição n. 
+28.214) 
+MARIA MARLENE 
+DA SILVA COSTA 
+11098/2022 1.380/2022 29/03/2022 
+(Edição n. 
+28.214) 
+SAMIRA MOTTA 
+CEBALHO 
+11100/2022 1.383/2022 29/03/2022 
+(Edição n. 
+28.214) 
+ANA MARIA TESSELE 
+DUTRA 
+Total: 44 (quarenta e quatro) processos 
+ 
+ 
+ 
+PROCESSOS DE RESERVA REMUNERADA A PEDIDO -MARÇO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+9499/2022 (A PEDIDO) 1.100/2022 18/03/2022 
+(Edição n. 
+28.207) 
+ADAO LUIZ VIEIRA 
+FILHO 
+11100/2022 (A PEDIDO) 1.381/2022 29/03/2022 
+(Edição n. 
+28.214) 
+MOACIR ROCHA DA 
+SILVA 
+Total: 2 (dois) processos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Houve crescimento gradativo de concessões de aposentadoria voluntária  no 
+exercício. O mês de janeiro foi o de menor número de concessões em virtude de  possuir 
+apenas uma semana disponível para inativação. Após, houve recrudescimento do quantitativo 
+15 
+
+[página 12]
+      Página 12 de 88 
+ 
+de c oncessões, finalizando em março/2022 com o maior número no  trimestre. Dentre os 
+processos selecionados na amostragem (Tabela 1, pág.18) todos  seguiram de forma correta o 
+fluxo do processo digital de concessão de aposentadoria. 
+ 
+3.1.2 Aposentadoria Compulsória 
+ 
+As aposentadorias compulsórias são inativações obrigatórias pelo alcance da idade 
+limite laborativa legal no serviço público. 
+O §1º do art. 4º do Decreto Estadual nº 1.201/2021 determina que compete  ao 
+órgão setorial de recursos humanos cientificar o servidor e realizar a instrução processual para 
+a inativação compulsória. Após, o processo é continuado no MTPrev. No período analisado, 
+foram concedidas 8 aposentadorias compulsórias. 
+ 
+ 
+PROCESSOS DE APOSENTADORIA 
+COMPULSÓRIA – JANEIRO 
+Número dos autos Ato concessório Data do Diário Oficial Interessado(a) 
+553/2022 76/2022 11/01/2022 
+(28.161) 
+GERALDO JOÃO 
+RIBEIRO 
+2073/2022 243/2022 25/01/2022 
+(28.171) 
+ELI CORDERO WEBER 
+2065/2022 240/2022 25/01/2022 
+(28.171) 
+JAIR PINTO DE 
+ANDRADE 
+Total: 3 (três) processos 
+ 
+ 
+PROCESSOS DE RESERVA 
+COMPULSÓRIA – JANEIRO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+2549/2022 
+(Compulsória) 
+289/2022 28/01/2022 
+(28.174) 
+JUSIVELTI DE 
+OLIVEIRA 
+2552/2022 
+(Compulsória) 
+291/2022 28/01/2022 
+(28.174) 
+NELSON DOMINGOS 
+TENÓRIO 
+Total: 2 (dois) processos 
+ 
+ 
+PROCESSOS DE RESERVA 
+COMPULSÓRIA - FEVEREIRO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+5700/2022 
+(COMPULSÓRIA) 
+695/2022 25/02/2022 
+(EDIÇÃO N. 
+28.194) 
+ALESSANDRO 
+MARIANO 
+RODRIGUES 
+
+[página 13]
+      Página 13 de 88 
+ 
+Total: 3 (três) processos 
+ 
+ 
+ 
+ 
+PROCESSOS DE APOSENTADORIA COMPULSÓRIA - MARÇO 
+Número dos autos Ato concessório Data do Diário Oficial Interessado(a) 
+11142/2022 1.384/2022 29/03/2022 
+(Edição n. 
+28.214) 
+JORNI GABRIEL DE 
+ARRUDA AXKAR 
+Total: 1 (um) processo  
+ 
+ 
+ 
+PROCESSOS DE RESERVA COMPULSÓRIA - MARÇO 
+Número dos 
+autos 
+Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+8436/2022 
+(COMPULSÓRIA) 
+947/2022 11/03/2022 
+(Edição n. 
+28.203) 
+AGNALDO PEREIRA 
+DE SOUZA 
+9539/2022 
+(COMPULSÓRIA) 
+1.105/2022 18/03/2022 
+(Edição n. 
+28.207) 
+MILTON PAULINO 
+DA SILVA 
+Total: 2 (dois) processos 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 14]
+      Página 14 de 88 
+ 
+3.1.3 Aposentadoria por Incapacidade Permanente e Reforma por Invalidez 
+ 
+Foram concedidas 11 (onze) aposentadorias por incapacidade permanente no 
+primeiro trimestre. Diferentemente dos meses anteriores, em março  não houve concessões 
+de aposentadoria por incapacidade permanente, conforme ilustrado na tabela a seguir: 
+ 
+ 
+PROCESSOS DE APOSENTADORIA POR 
+INVALIDEZ/INCAPACIDADE PERMANENTE - JANEIRO 
+Número dos autos Ato concessório Data do Diário Oficial Interessado(a) 
+2021.3.01516 78/2022 14/01/2022 
+(28.164) 
+SAMUEL LAUDELINO 
+DA 
+SILVA 
+2021.3.01508 04/2022 27/01/2022 
+(28.173) 
+NELSON DOMINGOS 
+TENÓRIO 
+2021.3.01573 02/2022 27/01/2022 
+(28.173) 
+ROBSON ISAC DE 
+ALMEIDA 
+2021.3.02625 05/2022 28/01/2022 
+(28.174) 
+CLEITON JOSE DA 
+SILVA 
+Total: 4 (quatro) processos 
+ 
+ 
+ 
+PROCESSOS DE REFORMA POR 
+INVALIDEZ - JANEIRO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+2021.3.03121 13/2022 07/01/2022 
+(28.159) 
+MANOEL FABIANO 
+LEITE 
+FILHO 
+2021.3.02886 12/2022 07/01/2022 
+(28.159) 
+DANIEL VINICIUS 
+SALUSTIANO DA SILVA 
+Total: 2 (dois) processos 
+ 
+ 
+ 
+ 
+PROCESSOS DE APOSENTADORIA POR INVALIDEZ/INCAPACIDADE 
+PERMANENTE - FEVEREIRO 
+ 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+2021.3.02830 579/2022 16/02/2022 
+(EDIÇÃO N. 
+28.187) 
+ELIDA KRISTEN 
+HOFFMANN 
+2021.12.01604 582/2022 16/02/2022 
+(EDIÇÃO N. 
+28.187) 
+ISABEL DE TOLEDO E 
+ALMEIDA 
+
+[página 15]
+      Página 15 de 88 
+ 
+2021.3.01854 581/2022 16/02/2022 
+(EDIÇÃO N. 
+28.187) 
+AURISTELA AMABILIS 
+PEREIRA 
+2021.3.01710 580/2022 16/02/2022 
+(EDIÇÃO N. 
+28.187) 
+MARIA DOLORES 
+FONSECA 
+BERGAMASCO 
+Total: 4 (quatro) processos 
+ 
+PROCESSOS DE REFORMA POR 
+INVALIDEZ - FEVEREIRO 
+Número dos autos Ato 
+concessório 
+Data do Diário 
+Oficial 
+Interessado(a) 
+2021.3.02998 359/2022 03/02/2022 
+(28.178) 
+THIAGO 
+GONÇALVES 
+MOREIRA 
+Total: 1 (um) processo 
+ 
+ 
+ 
+ 
+3.1.4 Pensão por Morte 
+Os processos de pensão por morte seguem um fluxo de prioridades e, para  que 
+passassem a ter mais celeridade, o fluxo foi alterado para que, após as publicações das 
+concessões, fossem imediatamente implantados em folha de pagamento. Assim, as minutas 
+de ato, hoje, são elaboradas antes da elaboração das  planilhas de cálculo para que, após o 
+cálculo, sej am imediatamente encaminhados  para assinaturas do Comandante Geral, 
+(militares) e pelo Presidente do MTPrev (Civis). 
+A mudança do fluxo foi para se evitar retrabalho na Gerência de Cálculo,  já que, 
+após elaboradas as planilhas de cálculos, o prosseguimento do feito não se cumpria em tempo 
+hábil de inclusão dentro da folha do mês em que foram calculados os retroativos. 
+
+
+[página 16]
+      Página 16 de 88 
+ 
+Saliente-se, ainda, que foram detectados equívocos na metodologia de  cálculo 
+indicada no Parecer da Procuradoria Geral do Estado1. Por esse motivo, houve necessidade de 
+retorno do processo à PGE para ajuste no Parecer. 
+No trimestre, foram concluídos 201 (duzentos e um) processos, considerando para 
+tanto a data do encaminhamento à Corte de Contas para registro,  ou, no caso de 
+indeferimento, os arquivados. 
+Ao fim do mês de março, foram publicadas 92 (noventa e duas) novas pensões no 
+ano de 2022. 
+ 
+ 
+PROCESSOS DE PENSÃO POR 
+MORTE - JANEIRO 
+Número dos 
+autos 
+Ato 
+concessório 
+Data do Diário 
+Oficial 
+Beneficiário(a)(s
+) 
+Instituidor(a) 
+2021.0.01851 726/2021 06/01/2022 
+(28.158) 
+MANOEL 
+BAZILIO DA 
+SILVA 
+EDITE 
+OLIVEIRA DA 
+SILVA (CIVIL) 
+2021.0.01442 735/2021 06/01/2022 
+(28.158) 
+LOIDE BARBOSA 
+DO 
+NASCIMENTO 
+SANTOS 
+JOSIAS DOS 
+SANTOS 
+(MILITAR) 
+154/2021-137 716/2021 10/01/2022 
+(28.160) 
+MARIA 
+ELIZABETH 
+RAMOS 
+EDSON LUIZ 
+RIBEIRO 
+DA SILVA (CIVIL) 
+2021.0.01531 03/2022 10/01/2022 
+(28.160) 
+HIANDRA 
+THAYNA 
+SABINO DE 
+SOUZA; CELSO 
+ANDRE 
+BREVES 
+PAULINO 
+HIZISLAINE 
+SABINO 
+CORREA 
+(CIVIL) 
+2021.0.02760 723/2021 10/01/2022 
+(28.160) ROSELENE 
+GOMES DA 
+SILVA AGUIAR 
+JOSÉ 
+SANTANA 
+DE SOUZA 
+AGUIAR 
+(MILITAR) 
+2021.0.02122 715/2021 10/01/2022 
+(28.160) 
+LILIAN MARIA 
+SILVA 
+FLORENCIO 
+ANIZIO 
+BATISTA DA 
+SILVA (CIVIL) 
+2021.0.02403 734/2021 10/01/2022 (28.160) MARIA CONCEIÇÃO DA 
+COSTA 
+WALBETH JOSE 
+BOTELHO (CIVIL) 
+115/2021-137 02/2022 12/01/2022 
+(28.162) 
+IARLEY 
+OLIVEIRA 
+WEHNER; 
+GABRIEL 
+SOLANGE 
+FERREIRA DE 
+OLIVEIRA 
+                                                           
+1 A cota do pensionista e o rateio entre os beneficiários do segurado estavam em desacordo com o previsto pela ECE 92/20. 
+
+[página 17]
+      Página 17 de 88 
+ 
+OLIVEIRA 
+FISTAROL 
+(CIVIL) 
+157/2021-137 23/2022 13/01/2022 
+(28.163) 
+BEATRIZ 
+MAGALHÃES 
+SERRA 
+JOSIAS SERRA 
+(MILITAR) 
+2021.0.00875 727/2021 14/01/2022 
+(28.164) 
+SANDRA 
+MARIA DIAS; 
+LUANA 
+GABRIELLA 
+ORMONDE 
+ALMEIDA; 
+YASMIM 
+GABRIELLY 
+ORMONDE ALMEIDA 
+LUIZ BISPO 
+DE 
+ALMEIDA 
+(CIVIL) 
+2021.0.03031 07/2022 18/01/2022 
+(28.166) ANTONIO DO 
+CARMO JESUS 
+GERTRUDES 
+SANTANA 
+JESUS 
+(CIVIL) 
+2021.0.00966 24/2022 18/01/2022 
+(28.166) 
+MIRIAM 
+PEREIRA 
+CHAVES 
+RODRIGUES 
+VALDIR 
+RODRIGUES 
+(MILITAR) 
+2021.0.02224 16/2022 18/01/2022 
+(28.166) 
+CRISTINA 
+ZANOTO 
+JESUINO 
+SERVATO 
+(CIVIL) 
+2021.0.03382 17/2022 18/01/2022 
+(28.166) 
+EPAMINONDAS 
+FERREIRA DA 
+SILVA 
+EDNALVA 
+VIEIRA DA 
+SILVA (CIVIL) 
+2021.0.02779 22/2022 20/01/2022 
+(28.168) 
+MÁRCIA MIRA 
+DOS 
+SANTOS 
+SÉRGIO DE 
+ANDRADE 
+GUIMARAES (CIVIL) 
+2021.0.01575 01/2022 20/01/2022 
+(28.168) 
+ANA LUIZA DE 
+LARA 
+ORTEGA 
+MANOEL 
+ACÁCIO 
+ORTEGA (CIVIL) 
+118/2021-137 11/2022 20/01/2022 
+(28.168) MARIA 
+HELENA 
+AVELINO 
+JOSE 
+TOMAZ 
+AVELINO 
+FILHO 
+(CIVIL) 
+2021.0.03480 31/2022 20/01/2022 
+(28.168) MARTA DOS 
+SANTOS 
+DOMINGOS 
+SAMILTO 
+RODRIGUES 
+VIEIRA 
+(MILITAR) 
+2021.0.01261 10/2022 26/01/2022 
+(28.172) 
+SINDY LORENNI 
+DA 
+SILVA LEMES 
+JESUINO 
+MOREIRA 
+LEMES (CIVIL) 
+2021.0.02405 27/2022 26/01/2022 
+(28.172) 
+LOURINTON 
+PEREIRA 
+DE ALMEIDA 
+DINALVA 
+MESQUITA 
+DE ALMEIDA (CIVIL) 
+2021.0.02455 15/2022 26/01/2022 
+(28.172) EDSON JANUARIO 
+GONCALVES 
+MEIRE 
+CARMEN 
+GONÇALV
+
+[página 18]
+      Página 18 de 88 
+ 
+DE QUEIROZ; 
+SAMUEL 
+TIAGO 
+GONÇALVES 
+DE 
+QUEIROZ 
+ES DE  
+ARRUDA 
+(CIVIL) 
+2021.0.03096 12/2022 26/01/2022 
+(28.172) 
+ELIANE SOUZA 
+CAVALCANTE 
+CLARO 
+PEREIRA DA 
+SILVA (CIVIL) 
+2021.0.01817 33/2022 26/01/2022 
+(28.172) 
+ZORAIDE ALVES 
+DOS 
+SANTOS 
+JOSÉ SANTANA 
+DA 
+SILVA (CIVIL) 
+2021.0.03225 34/2022 
+DECORR
+ENTE DE 
+ORDEM 
+JUDICIAL. 
+26/01/2022 
+(28.172) IDALIA 
+ALCÂNTARA 
+DOS SANTOS 
+JACINTO 
+FERREIRA 
+DOS 
+SANTOS 
+(MILITAR) 
+2021.0.01647 21/2022 26/01/2022 
+(28.172) MARIZA 
+CAVALCANTE 
+FORTES 
+WALMIRE 
+FERNANDO 
+FORTES 
+(CIVIL) 
+Total: 25 (vinte e cinco) processos  
+ 
+ 
+PROCESSOS DE PENSÃO POR 
+MORTE - FEVEREIRO 
+Número dos 
+autos 
+Ato concessório Data do Diário 
+Oficial 
+Beneficiário(a)(s
+) 
+Instituidor(a) 
+2022.0.00475 035/2022 03/02/2022 LINDOMAR 
+ALBINO DE 
+EVAIR 
+VICÊNCIA 
+  (28.178) ALMEIDA PROENÇA DE 
+    ALMEIDA (CIVIL) 
+2021.0.02625 38/2022 03/02/2022 LOIDE BARBOSA 
+DO 
+RITA PEREIRA 
+  (28.178) NASCIMENTO SANTOS PADILHA (CIVIL) 
+2021.0.03577 46/2022 09/03/2022 FRANCISCO 
+CAMPOS 
+FERREIRA 
+ALICE DA 
+SILVA 
+FERREIRA (CIVIL) 
+2022.0.00681 30/2022 14/02/2022 
+(EDIÇÃO N. 28.185) 
+INOCENCIA 
+MARIA DE 
+AMORIM SCHUTZ 
+HAROLDO 
+JOSE 
+SCHUTZ (CIVIL) 
+2021.0.01020 55/2022 14/02/2022 
+(EDIÇÃO N. 28.185) 
+TIAGO LEITE ALVES ARNALDO BORGES 
+FILHO (CIVIL) 
+2021.0.02122 17/2022-137 14/02/2022 
+(EDIÇÃO N. 28.185) 
+RITA DE CASSIA 
+BRITO 
+LISBOA 
+ANDRE GIL 
+FALCAO 
+LISBOA (CIVIL) 
+2021.0.03295 56/2022 15/02/2022 
+(EDIÇÃO N. 28.186) 
+WALTER 
+GARCIA 
+PERRUPATO 
+JOACIRA 
+BULHÕES 
+PERRUPATO (CIVIL) 
+
+[página 19]
+      Página 19 de 88 
+ 
+2021.0.03274 57/2022 16/02/2022 
+(EDIÇÃO N. 28.187) 
+PAULA REGINA 
+DOS 
+SANTOS 
+QUINTINO 
+BRAGA 
+DE ALMEIDA (CIVIL) 
+2021.0.03588 58/2022 16/02/2022 
+(EDIÇÃO N. 
+28.187) 
+GICELA 
+TERESINHA 
+NICOLETTI 
+CLAUDIR 
+ZMUDA 
+(CIVIL) 
+2021.0.01132 62/2022 16/02/2022 
+(EDIÇÃO N. 
+28.187) 
+EUNICE DA 
+SILVA 
+COSTA 
+VALDEVINO 
+ESPIRITO 
+SANTO DA 
+COSTA (MILITAR) 
+2022.0.00699 61/2022 22/02/2022 
+(EDIÇÃO N. 
+28.191) 
+ROSANGELA 
+AUXILIADORA 
+DE CAMPOS 
+MAGALHÃES; 
+MARIA CLARA 
+CAMPOS DE 
+MAGALHÃES; 
+ROSANGELA 
+AUXILIADORA 
+DE CAMPOS 
+MAGALHÃES; 
+MARIA CLARA 
+CAMPOS DE 
+MAGALHÃES. 
+JORGE 
+LUIZ DE 
+MAGALHÃES 
+(MILITAR) 
+2021.0.02856 68/2022 22/02/2022 
+(EDIÇÃO N. 28.191) 
+ARACELES 
+MARTIN 
+CORRÊA DA SILVA 
+ADEVALDO 
+PEREIRA 
+DA SILVA (CIVIL) 
+2022.0.01140 60/2022 22/02/2022 
+(EDIÇÃO N. 
+28.191) 
+LUIS OTAVIO 
+RAMOS 
+TORRES 
+ROSAMARIA 
+MORAES 
+BRANDÃO 
+TORRES (CIVIL) 
+29/2022-137 69/2022 22/02/2022 
+(EDIÇÃO N. 28.191) 
+ALMIR SOUZA 
+GOMES 
+LEDY MACEDO 
+GOMES (CIVIL) 
+2022.0.00108 63/2022 22/02/2022 
+(EDIÇÃO N. 
+28.191) 
+JOSÉ ALVES 
+SERRÃO AMBROSINA 
+MESSIAS 
+RODRIGUES 
+SERRÃO 
+(CIVIL) 
+Total: 15 (quinze) processos  
+ 
+ 
+PROCESSOS DE PENSÃO POR MORTE - 
+MARÇO 
+Número dos 
+autos 
+Ato 
+concessório 
+Data do 
+Diário 
+Oficial 
+Beneficiário(a)(s
+) 
+Instituidor(a) 
+
+[página 20]
+      Página 20 de 88 
+ 
+2022.0.01408 80/2022 
+(Ordem 
+judicial) 
+Diário 
+Oficial: 
+08/03/2022 
+(Edição n. 
+28.199) 
+Ana Raquel 
+Claudino 
+Shinkai; 
+Maria 
+Eduarda 
+Shinkai 
+Santos; 
+Antonio 
+Henrique 
+Shinkai 
+Santos 
+Heliofabio da 
+Rocha Santos 
+(CIVIL) 
+2021.0.01147 72/2022 10/03/2022 
+(Edição 
+n. 28.201) 
+CELIA PEREIRA JAMES NEVES 
+DE 
+OLIVEIRA (MILITAR) 
+2022.0.00682 70/2022 10/03/2022 
+(Edição 
+n. 28.201) 
+MARIA DA 
+GLORIA DE 
+QUEIROZ 
+DELGADO 
+GONÇALO 
+GALDINO 
+DELGADO 
+(MILITAR) 
+2022.0.00815 85/2022 10/03/2022 
+(Edição 
+n. 28.201) 
+IBSON MESSIAS 
+DE 
+LIMA CLARO; VITORIA 
+ANTONIO 
+CLARO 
+(MILITAR) 
+   REGINA MORAES 
+CLARO 
+ 
+2021.0.02941 86/2022 11/03/2022 
+(Edição 
+n. 28.202) 
+Adilson 
+Sebastião de 
+Barros 
+Erotildes 
+Pinheiro da 
+Silva (CIVIL) 
+52/2022-137 66/2022 11/03/2022 
+(Edição 
+n. 28.202) 
+Tereza Lucia 
+Sena da 
+Silva 
+Damião Avelino 
+da 
+Silva (CIVIL) 
+46/2022-137 67/2022 11/03/2022 
+(Edição 
+n. 28.202) 
+Mario Porfirio 
+de Melo 
+Gildete Passos 
+Nunes 
+de Melo (CIVIL) 
+2021.0.03633 71/2022 11/03/2022 
+(Edição 
+n. 28.202) 
+Francisco Andre 
+de 
+Campos 
+Lucia Maria 
+Rodrigues 
+de Campos (CIVIL) 
+42/2022-137 76/2022 11/03/2022 
+(Edição 
+n. 28.202) 
+Elias Muniz Orlanda Mazoni 
+Muniz 
+(CIVIL) 
+20/2022-137 77/2022 11/03/2022 
+(Edição 
+n. 28.202) 
+Luiz Estavas Olinda Casalli 
+Estavas 
+(CIVIL) 
+2021.0.02016 91/2022 16/03/2022 
+(Edição 
+n. 28.205) 
+Ana Lucia 
+Andruchak 
+João Bosco 
+Diniz 
+Junqueira 
+(CIVIL) 
+2021.0.02016 92/2022 
+ 
+(Em 
+virtude de 
+2 vínculos 
+do 
+instituidor) 
+16/03/2022 
+(Edição n. 
+28.205) 
+Ana Lucia 
+Andruchak João Bosco Diniz 
+Junqueira 
+(CIVIL) 
+2022.0.01139 89/2022 17/03/2022 
+(Edição 
+Geraldo 
+Cassimiro 
+Jandira Souza 
+Cassimiro (Civil) 
+
+[página 21]
+      Página 21 de 88 
+ 
+n. 28.206) 
+50/2022-137 90/2022 17/03/2022 
+(Edição 
+n. 28.206) 
+Rosangela Alves 
+Nerges 
+Antônio 
+Roberto 
+Nerges (Civil) 
+49/2022-137 78/2022 17/03/2022 
+(Edição 
+n. 28.206) 
+Maria do 
+Socorro 
+Maciel de Carvalho 
+Luis Carlos de 
+Carvalho (CIVIL) 
+37/2022-137 104/2022 21/03/2022 
+(Edição n. 
+28.208) 
+THAIS 
+RAMIRES 
+BARBOSA 
+TENÓRIO DE 
+ALBUQUERQU
+E 
+CARLOS 
+ALBERTO 
+BARBOSA 
+TENÓRIO DE 
+ALBUQUERQU
+E 
+(MILITAR) 
+2021.0.03443 79/2022 21/03/2022 
+(Edição n. 
+28.208) 
+MARIA 
+PEREIRA DE 
+CARVALHO 
+ANTONIO 
+HENRIQUES DE 
+CARVALHO 
+(MILITAR) 
+47/2022-137 110/2022 21/03/2022 
+(Edição n. 
+28.208) 
+ANUNCIA 
+SOTO 
+EVANGELI
+STA 
+FRANCIS
+CO 
+EVANGEL
+ISTA 
+(MILITAR) 
+18/2022-137 94/2022 21/03/2022 
+(Edição 
+n. 28.208) 
+Jucivaldo de 
+Souza 
+Teixeira 
+Neuza 
+Cerqueira 
+Teixeira (CIVIL) 
+23/2022-137 87/2022 21/03/2022 
+(Edição 
+n. 28.208) 
+Cleusa Severino 
+Franco 
+Adjunio Paimel 
+Franco 
+(CIVIL) 
+2021.0.03265 88/2022 22/03/2022 
+(Edição 
+n. 28.209) 
+Vicente de 
+Souza 
+Lecyr Fonseca 
+de 
+Souza (CIVIL) 
+2021.0.01594 98/2022 22/03/2022 
+(Edição 
+n. 28.209) 
+Maria Clara 
+Machado 
+Rodrigo 
+Mendes 
+Machado (CIVIL) 
+2022.0.00997 96/2022 22/03/2022 
+(Edição 
+n. 28.209) 
+Osvaldo 
+Ferreira da 
+Silva 
+Ana Maria 
+Costa 
+Barros Silva (CIVIL) 
+225/2021-137 101/2022 22/03/2022 
+(Edição 
+n. 28.209) 
+Jovino Ângelo 
+de 
+Souza 
+Tereza Maria 
+De 
+Moraes Souza (CIVIL) 
+2022.0.00853 111/2022 22/03/2022 
+(Edição 
+n. 28.209) 
+MARIA 
+CRISTINA 
+RODRIGUES 
+VITALINO FILHO 
+DE 
+ARAUJO (MILITAR) 
+214/2021-137 93/2022 22/03/2022 
+(Edição n. 
+28.209) 
+Grazielle da 
+Silva Rezende; 
+Gabrielle da 
+Silva Rezende 
+Elias da Silva 
+Rezende 
+(CIVIL) 
+2021.0.03445 74/2022 24/03/2022 
+(Edição 
+n. 28.211) 
+Andrea Cristina 
+Ribeiro 
+de Souza 
+Lidioliria 
+Santana 
+(CIVIL) 
+197/2021-137 107/2022 24/03/2022 (Edição 
+n. 28.211) 
+Marcio Barbosa de 
+Andrade 
+Solange Aparecida 
+Perez Andrade 
+
+[página 22]
+      Página 22 de 88 
+ 
+(CIVIL) 
+41/2022-137 105/2022 24/03/2022 
+(Edição 
+n. 28.211) 
+Zelia Aparecida 
+Alves 
+Edivaldo Neres 
+Novais 
+(CIVIL) 
+3/2022-137 97/2022 24/03/2022 
+(Edição 
+n. 28.211) 
+Argemira 
+Martins da 
+Rocha Santos 
+Almir Caboclo 
+dos 
+Santos (CIVIL) 
+2022.0.01059 73/2022 24/03/2022 (Edição 
+n. 28.211) 
+Vera Zamar Taques João José Ribeiro 
+Taques (CIVIL) 
+2021.0.01579 112/2022 28/03/2022 
+(Edição 
+n. 28.213) 
+Maria Sant’Ana 
+Almeida de Souza 
+Ernesto 
+Francisco da 
+Silva (CIVIL) 
+2021.0.01302 100/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Maria Inil 
+Rodrigues de 
+Assis 
+Pedro 
+Fernandes 
+Barreto (CIVIL) 
+2022.0.02079 121/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Eleandro 
+Claudio da 
+Silva 
+Claudia Maria 
+da Silva 
+(CIVIL) 
+60/2022-137 115/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Wivaldo 
+Moreira da 
+Silva 
+Izabel da Luz 
+Moreira 
+(CIVIL) 
+53/2022-137 117/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Artur Leite De 
+Oliveira 
+Ana Siqueira 
+Leite 
+(CIVIL) 
+228/2021-137 116/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Geraldo Luciano 
+da 
+Costa 
+Alice Freiria 
+Salvador 
+(CIVIL) 
+2021.0.02605 108/2022 30/03/2022 
+(Edição n. 
+28.215) 
+Remicio 
+Mancuello de 
+Souza 
+Maria Helena 
+Novais Santos 
+Marques 
+(CIVIL) 
+2021.0.01125 102/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Sebastião 
+Carrara Filho 
+Regina 
+Aparecida Dias 
+Rocha (CIVIL) 
+2022.0.01961 119/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Sebastião 
+Carrara Filho 
+Regina 
+Aparecida Dias 
+Rocha (CIVIL) 
+2022.0.01961 119/2022 30/03/2022 (Edição 
+n. 28.215) 
+Francisco Antunes 
+Ferraz 
+Zelcy Queiroz Ferraz 
+(CIVIL) 
+1/2022-137 123/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Edna Antunes 
+Ferreira 
+OLAIR 
+ANTONIO 
+FERREIRA (MILITAR) 
+2022.0.01961 119/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Francisco 
+Antunes 
+Ferraz 
+Zelcy Queiroz 
+Ferraz 
+(CIVIL) 
+2021.0.01125 102/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Sebastião 
+Carrara Filho 
+Regina 
+Aparecida Dias 
+Rocha (CIVIL) 
+65/2022-137 125/2022 30/03/2022 
+(Edição 
+n. 28.215) 
+Assis Xavier de 
+Oliveira 
+Maria José 
+Ferreira de 
+Oliveira (CIVIL) 
+2022.0.0069 121/2022 31/03/2022 (Edição 
+n. 28.216) 
+Marinilza de Brito Guia Nazario da Silva Guia 
+(CIVIL) 
+2022.0.01963 124/2022 31/03/2022 
+(Edição 
+n. 28.216) 
+Ozecleria da 
+Silva 
+Lino Dias Vieira 
+(CIVIL) 
+
+[página 23]
+      Página 23 de 88 
+ 
+19/2022-137 122/2022 31/03/2022 
+(Edição n. 
+28.216) 
+ROZANA 
+SILVA DE 
+SOUZA 
+SANTOS; 
+RAYANI 
+SOUZA 
+SANTOS 
+RAULLISON 
+FERREIRA DOS 
+SANTOS 
+(MILITAR) 
+2021.0.03222 75/2022 31/03/2022 
+(Edição 
+n. 28.216) 
+Suely da Costa 
+Correa 
+Silva 
+Melquiades 
+José da 
+Silva (CIVIL) 
+62/2022-137 130/2022 31/03/2022 
+(Edição 
+n. 28.216) 
+ROSANGELA DE 
+ARRUDA E 
+SILVA 
+EDSON 
+AUXILIADOR 
+DA SILVA (MILITAR) 
+2021.0.03489 109/2022 31/03/2022 
+(Edição n. 
+28.216) 
+Carlos Alberto 
+Sonego 
+Simonetti 
+Maria José 
+Dantas 
+Bernardino 
+Simonetti 
+(MILITAR) 
+2022.0.02106 131/2022 31/03/2022 
+(Edição 
+n. 28.216) 
+Manoel Neto da 
+Silva 
+Izabel Bandeira 
+da 
+Silva (MILITAR) 
+Total: 52 (cinquenta e dois) processos 
+ 
+ 
+ 
+ 
+ 
+ 
+Para fins de amostragem, foram selecionados 5% (cinco por cento) do total de 
+processos concluídos no trimestre (210), escolhidos randomicamente. O prazo  médio de 
+duração entre o protocolo do pedido e a publicação do ato 78 (setenta e oito)  dias e o prazo 
+principal contado da entrega total da documentação (saída da Gerência de Aposentados e 
+
+
+[página 24]
+      Página 24 de 88 
+ 
+Pensionistas) até a publicação do ato totalizou 36 (trinta e seis)  dias. O prazo de remessa ao 
+TCE foi cumprido em todos os processos analisados. Vejamos o quadro abaixo: 
+ 
+*DURAÇÃO DA ANÁLISE: DO PROTOCOLO À PUBLICAÇÃO DO ATO DE CONCESSÃO (EM DIAS) 
+*DURAÇÃO TOTAL DO PROCESSO : DA TRAMITAÇÃO DO  PROCESSO 
+PELA GERÊNCIA DE APOSENTADOS E PENSIONISTAS,  DEVIDAMENTO 
+INSTRUÍDO, À PUBLICAÇÃO DO ATO DE CONCESSÃO (EM DIAS). 
+*REMESSA AO TCE: CUMPRIMENTO DE PRAZO REGULAMENTAR (60 dias contados da data da 
+publicação do ato concessório) 
+ 
+ 
+ 
+ 
+TABELA 1 
+ Ordem 
+Nº PROCESSO 
+(ESCOLHA 
+ALEATÓRIA) 
+PROTOCOLO DO 
+PEDIDO 
+DATA INSTRUÇÃO 
+E REMESSA PARA 
+ANÁLISE 
+JURÍDICA 
+PUBLICAÇÃO DO 
+ATO DE 
+CONCESSÃO 
+DURAÇÃO TOTAL 
+DO PROCESSO EM 
+DIAS 
+DURAÇÃO DE 
+ANÁLISE EM DIAS 
+REMESSA AO TCE 
+1 2021.0.02122 14/10/2021 17/11/2021 10/01/2022 84 53 08/03/2022 
+2 2021.0.02455 15/10/2021 17/12/2021 26/01/2022 110 39 14/03/2022 
+3 2021.0.03382 07/12/2021 06/01/2022 18/01/2022 41 12 08/03/2022 
+4 2022.0.00681 21/01/2022 04/02/2022 14/02/2022 23 10 31/03/2022 
+5 2021.0.01132 22/11/2021 24/11/2021 22/02/2022 90 88 05/04/2022 
+6 2022.0.00699 24/01/2022 14/02/2022 22/02/202
+2 
+28 8 07/04/2022 
+7 2022.0.01408 
+(ORDEM 
+JUDICIAL) 
+22/02/2022 23/02/2022 08/03/202
+2 
+15 14 AGUARDANDO 
+REMESSA TCE 
+8 2021.0.01125 30/06/2021 18/02/2022 30/03/202
+2 
+27
+0 
+42 AGUARDANDO 
+REMESSA TCE 
+9 2022.0.01963 15/03/2022 18/03/2022 31/03/202
+2 
+18 3 AGUARDANDO 
+REMESSA TCE 
+10 2021.0.03489 20/12/2021 21/12/2021 31/03/202
+2 
+10
+1 
+10
+0 
+AGUARDANDO 
+REMESSA AO 
+TCE 
+ 
+
+[página 25]
+      Página 25 de 88 
+ 
+A publicação da Lei Complementar 721/2022 simplificou a metodologia do  cálculo 
+das pensões, o que tende a reduzir o tempo de duração do processo na  Gerência de Cálculo. 
+Por outro lado, há margem para melhoria, principalmente no prazo médio de análise. Porém, 
+há que se considerar que, fatores externos2 e fora da alçada da Diretoria de Previdência podem 
+prejudicar a celeridade processual. 
+Para os processos selecionados, o fluxo mapeado foi cumprido em sua  inteireza. 
+Todavia, após instruídos os processos com a documentação especificada no    checklist constante 
+da Instrução de Serviço nº 01/2021/DIPREV/MTPREV, foram  verificadas devoluções de 
+processos à gerência responsável, para complementação  com novos documentos solicitados 
+pela PGE.  
+Dessa forma, faz-se necessária a revisão da citada instrução com urgência, 
+inclusive passando pelo crivo da PGE, de forma que não sejam os pretensos pensionistas 
+colhidos de forma inopinada com solicitação de juntada de documentos que não  estejam 
+previstos no rol da IN nº 01/2021/DIPREV/MTPREV. Tal situação traz morosidade ao trâmite 
+processual e, consequentemente, inviabiliza o objetivo final que é a concessão do benefício 
+àqueles que já estão sofrendo com a perda de um ente querido e, muitas vezes, tem na pensão 
+deixada pelo gerador do benefício, sua única fonte de renda. 
+Por fim, todos os 10 (dez) processos acima, constantes da amostragem,  foram 
+implantados corretamente em folha e, seguindo o fluxo, encaminhados para conferência. 
+ 
+3.1.5 Confecção da Vida Funcional na concessão de benefícios 
+ 
+A concessão de benefícios previdenciários tem como etapa prévia à  análise a 
+confecção da vida funcional. No caso da aposentadoria voluntária, a solicitação de 
+agendamento é realizada pelo Portal de Servidor e, ato contínuo, o processo é 
+encaminhado ao órgão de origem 3 do servidor para confecção da vida  funcional. 
+Posteriormente, o processo segue para o MTPREV para continuidade. 
+Para as concessões de pensão, visando a prioridade da Diretoria na  celeridade de 
+tais processos, foi estabelecido que as vidas funcionais serão confeccionadas no Mato Grosso 
+Previdência. 
+                                                           
+2 Tempo de análise do Parecer pela PGE; falhas no Sistema; Mora na confecção da vida funcional pelo órgão de origem (principalmente 
+Polícia Militar/ Bombeiro Militar); elevação na quantidade de ordens judiciais/Relatório Técnicos TCE no período; etc. 
+ 
+3 Mais de 80% das solicitações de agendamento possuem a Vida Funcional confeccionada pelo órgão de origem. Por conveniência 
+administrativa, o MTPrev elabora a Vida Funcional das secretarias que possuem poucos servidores. Secretarias/Órgãos que elabora a vida 
+funcional: Secretaria de Saúde, Secretaria de Fazenda, Secretaria de Segurança Pública, Secretaria de Educação e Secretaria de 
+Administração e Planejamento. Para o Sistema de Proteção Social, elaboram as vidas funcionais o Corpo de Bombeiros Militar e a Polícia 
+Militar. 
+
+[página 26]
+      Página 26 de 88 
+ 
+No primeiro trimestre foram analisados 2.121 processos de agendamentos de 
+aposentadorias (relatório em anexo). Destes, 139 foram arquivados na etapa da triagem e 862 
+foram analisados pela Gerência de Vida Funcional e devolvidos ao órgão de origem ou setorial. 
+Os processos foram arquivados (139) ou paralisados (862) devido aos  seguintes 
+principais motivos: o requerente possuía saldo de férias 4; não preenchia os requisitos para se 
+aposentar; pendência de correção nos apostilamentos funcionais.  
+O tempo médio de análise do processo na Gerência de Vida funcional é  de no 
+máximo 9 (nove) dias por analista: 
+Figura 1 – Relatório de Produtividade – Gerência de Vida Funcional, extraído do Sistema de 
+Gestão Previdenciária 
+ 
+Após a confecção da Vida Funcional, o processo segue para a Gerência de 
+Concessão do Poder Executivo para análise e continuidade do pedido. 
+ 
+3.1.6 Análise das concessões de benefícios 
+ 
+A maioria das concessões de aposentadorias é proveniente dos quadros  da 
+Secretaria Estadual de Educação -SEDUC e na Secretaria Estadual de Saúde – SES. Essa 
+informação corrobora outro dado aferido a partir da análise do número de  vidas funcionais 
+devolvidas pelo MTPrev aos órgãos de origem para correção e/ou  complementação, pois o 
+maior atraso no fluxo da concessão de aposentadoria está  ocorrendo na confecção da vida 
+funcional do Servidor pelo órgão de origem. 
+                                                           
+4 Conforme Decreto nº 656 de 28 de setembro de 2020, é obrigatório para aposentar, gozar de todos os períodos de férias concedidos. 
+
+
+[página 27]
+      Página 27 de 88 
+ 
+ 
+ 
+ 
+A média de duração do processo é distorcida pois, em alguns casos, a conclusão 
+do processo é propositalmente postergada a fim de aguardar a conclusão  das férias pelo 
+servidor ou o dia em que este preenche os requisitos da inativação. Entretanto, dos 
+processos analisados na amostragem, verifica-se que o tempo médio de análise pelo MTPrev 
+continua sendo de 30 (trinta) dias e o prazo médio do protocolo (agendamento) à publicação 
+do ato são 174 (cento e setenta e quatro) dias, pelos motivos acima narrados, relacionados ao 
+atraso na confecção das  vidas funcionais pelos órgãos de origem, conforme evidenciado na 
+tabela abaixo: 
+ 
+ REQUERIMENTO – DATA AGENDAMENTO APOSENTADORIA 
+ VIDA FUNCIONAL – DATA DA REMESSA DA VIDA FUNCIONAL CONFECCIONADA À GERÊNCIA 
+DE CONCESSÃO DE BENEFÍCIOS PARA SIMULAÇÃO 
+ ATO – DATA DA PUBLICAÇÃO DO ATO DE CONCESSÃO NO DIÁRIO OFICIAL 
+ PRAZO MÉDIO: DO PROTOCOLO À PUBLICAÇÃO DO ATO DE CONCESSÃO 
+ ATRASO VF: ATRASO NA CONFECÇÃO DA VIDA FUNCIONAL PELO ÓRGÃO DE ORIGEM 
+ 
+
+
+[página 28]
+      Página 28 de 88 
+ 
+TABELA 2 
+ 
+Nº PROCESSO 
+(Escolha 
+aleatória) 
+REQUERIMENTO 
+(Agendamento) 
+TIPO 
+APOSENTADORIA 
+VIDA FUNCIONAL 
+ATO D.O. 
+REMESSA AO TCE 
+1 2067/2022 13/08/2021 VOLUNTÁRIA 24/11/2021 24/01/2022 16/03/2022 
+2 2731/2022 30/08/2021 VOLUNTÁRIA 23/12/2021 28/01/2022 16/03/2022 
+3 2021.3.02625 23/09/2021 
+INCAPACIDADE 
+PERMANENTE 
+09/11/2021 28/01/2022 25/03/2022 
+4 2021.3.03121 04/10/2021 
+REFORMA POR 
+INVALIDEZ 01/10/2021 05/01/2022 25/03/2022 
+5 2045/2022 08/01/2021 VOLUNTÁRIA 13/12/2021 25/01/2022 17/03/2022 
+6 3611/2022 18/01/2021 VOLUNTÁRIA 14/01/2022 07/02/2022 30/03/2022 
+7 5289/2022 05/01/2022 VOLUNTÁRIA 31/01/2022 18/02/2022 31/03/2022 
+8 2021.3.01710 12/11/2021 
+INCAPACIDADE 
+PERMANENTE 21/02/2020 14/02/2022 Em processo de envio ref. Mês  04/2022 
+9 5703/2022 05/05/2021 
+RESERVA 
+REMUNERADA 05/01/2022 25/02/2022 05/04/2022 
+10 2021.3.02830 21/10/2021 
+INCAPACIDADE 
+PERMANENTE 
+09/11/2021 16/02/2022 07/04/2022 
+11 6466/2022 26/01/2021 VOLUNTÁRIA 06/02/2022 02/03/2022 Em processo de envio ref. Mês 05/2022 
+12 8425/2022 05/10/2021 VOLUNTÁRIA 24/02/2022 11/03/2022 Em processo de envio ref. Mês 05/2022 
+13 11142/2022 28/03/2022 COMPULSÓRIA 28/03/2022 29/03/2022 Em processo de envio ref. Mês 05/2022 
+14 6946/2022 10/08/2021 VOLUNTÁRIA 17/02/2022 04/03/2
+022 
+Em processo 
+de envio ref. 
+Mês 05/2022 
+15 6484/2022 03/05/2021 VOLUNTÁRIA 09/02/2022 02/03/2
+022 Em processo de envio ref.Mês 
+05/2022 
+ 
+Todos os processos foram encaminhados ao TCE dentro do prazo regulamentar, 
+qual seja, último dia do segundo mês subsequente à publicação do ato concessório. 
+
+[página 29]
+      Página 29 de 88 
+ 
+Além disso, para os processos digitais acima analisados, o fluxo mapeado foi 
+cumprido em sua inteireza, sobretudo porque as etapas são transpostas automaticamente à 
+medida que são finalizadas 5, o que inviabiliza a possibilidade de  burla ao sistema, reduz as 
+chances de erros, promovendo, assim, a aderência aos  procedimentos operacionais 
+manualizados. 
+ 
+ 
+3.2 REVISÃO DE BENEFÍCIOS PREVIDENCIÁRIOS 
+ 
+Neste tópico serão informados os processos referentes à revisão de benefício de 
+pensão e aposentadoria que, conforme relatório em anexo, registraram  concluídos 2.116 
+processos e, para a obtenção desta métrica, foram considerados  incluídos os processos que 
+ainda estavam em trâmite, inclusive aguardando registro pelo TCE, relativos a 2020 e 2021. 
+No primeiro trimestre de 2022 foram analisados 798 processos, com prazo médio 
+de 206 dias, considerando-se concluídos, aqueles que finalizaram todo o trâmite na Autarquia. 
+Todavia, mister salientar que o prazo médio de duração do processo  para conclusão na 
+Gerência competente, após distribuição, é de 14 (quatorze) dias. 
+Dentre os motivos que aumentam o tempo de conclusão do processo estão a 
+aberturas de ordem de serviço em que é necessário a notificação por correspondência, fatos 
+novos que precisam de alinhamento jurídico com Procuradoria Geral do Estado, instrução 
+processual com documentos que estão no arquivo público, tempo de averiguação por outros 
+órgãos (PM, BM, SEDUC, CGE, PGE, etc). 
+ 
+                                                           
+5 Para os processos de aposentadoria voluntária. 
+ 
+
+[página 30]
+      Página 30 de 88 
+ 
+ 
+ 
+ 
+Há, ainda, um estoque de 149 processos há mais de 30 (trinta) dias na 
+gerência, bem como 101 processos paralisados, conforme tabela abaixo: 
+ 
+ 
+PROCESSOS DE PAGAMENTO DE RETROATIVOS ACIMA 
+DE 80 MIL 
+Orde
+m 
+Nº Processo Interessado Situação 
+1 2021.7.00386 NEUZA PEREIRA DA SILVA PARALISADO 
+2 2021.12.00388 ALCINDO ROMAO DAS NEVES PARALISADO 
+3 2021.7.00385 SOLANGE DA SILVA MARTINS PARALISADO 
+4 2021.7.00384 GENEZIA JULIA DE SOUZA PARALISADO 
+5 2021.7.00394 ELCY DA SILVA FERNANDES PARALISADO 
+6 2021.7.00396 NELIA MOREIRA BICUDO PARALISADO 
+7 2021.7.00397 ZILMA FELIX DA SILVA PARALISADO 
+8 2021.7.00390 GUIOMAR NUNES DE ARRUDA PARALISADO 
+9 2021.7.00393 VALDIR ALVES CASTELHANO PARALISADO 
+10 2021.7.00392 ZELMA CARDOSO DOS SANTOS PARALISADO 
+11 2021.7.00423 NEIDE GEREGUINHA PARALISADO 
+12 2021.7.00422 EUNICE SOARES DA SILVA PARALISADO 
+13 2021.7.00421 NILSO DUARTE AMORIM PARALISADO 
+14 2021.7.00426 RONALDO DOS SANTOS PEREIRA PARALISADO 
+
+
+[página 31]
+      Página 31 de 88 
+ 
+15 2021.7.00424 GLORIA MERCEDES RAMIREZ PORTELA PARALISADO 
+16 2021.7.00425 MARIA APARECIDA BARBOSA GUELARDI PARALISADO 
+17 2021.7.00428 JOESIL DE MIRANDA MUNIZ PARALISADO 
+18 2021.7.00413 MARIA DE LOURDES FREITAS BORGES PARALISADO 
+19 2021.7.00415 OSAIR DE MORAES PARALISADO 
+20 2021.7.00412 LAZARA ALVES NOGUEIRA PARALISADO 
+21 2021.7.00420 MARIA AMELIA BELTRAO DE AZEVEDO 
+ALENCAR 
+PARALISADO 
+22 2021.7.00418 ANGELINA CORREA DE OLIVEIRA PARALISADO 
+23 2021.7.00416 LUZIA DIAS DA SILVA PARALISADO 
+24 2021.7.00417 ANA RIBEIRO DE OLIVEIRA PARALISADO 
+25 2021.7.00453 LUCIANA RIBEIRO DA SILVA PARALISADO 
+26 2021.7.00452 LUZIA FERREIRA MARTINS PARALISADO 
+27 2021.7.00451 CATHARINA DE SOUZA PARALISADO 
+28 2021.7.00454 ALCY CORREA NOGUEIRA PARALISADO 
+29 2021.7.00455 ILCA DA COSTA GALVAO PARALISADO 
+30 2021.7.00457 LUCIRDA ALVES DO COUTO MOURA PARALISADO 
+31 2021.7.00441 GERDA ISOLDE GRUEN KLAUCK PARALISADO 
+32 2021.7.00440 SIMONE DE CARVALHO PARALISADO 
+33 2021.7.00449 LUCINDA MARTINS XIMENES PARALISADO 
+34 2021.7.00446 AURICELIA MATOS DE SOUZA PARALISADO 
+35 2021.7.00447 MARIA DA GLORIA AMORIM PARALISADO 
+36 2021.7.00486 MARIA CELINA DA SILVA PARALISADO 
+37 2021.7.00487 ELENICE PIRES DE PINHO PARALISADO 
+38 2021.7.00485 SERGIO DE MELO PARALISADO 
+39 2021.7.00484 PRYSCILLA CORREIA DO VALLE PARALISADO 
+40 2021.7.00506 ELOISA MARIA DA SILVA FIGUEIREDO PARALISADO 
+41 2021.7.00505 MARGARETH DA CONCEICAO COSTA 
+GODOY 
+PARALISADO 
+42 2021.7.00504 BENILDE RODRIGUES FRANCA PARALISADO 
+43 2021.7.00512 FRANCISCA JULIA DE ALMEIDA 
+CARVALHO 
+PARALISADO 
+44 2021.7.00507 PEDRO ALVES FERREIRA PARALISADO 
+45 2021.7.00511 LUCINDA MARTINS XIMENES PARALISADO 
+46 2021.7.00515 CLEMENTE FERREIRA DA COSTA PARALISADO 
+47 2021.7.00495 IDAIR VALERIANA DA CRUZ PARALISADO 
+48 2021.7.00494 AGOSTINHA GALHARDO VITIRITTI PARALISADO 
+49 2021.7.00503 ELIZABETH RAMOS PEREIRA PARALISADO 
+50 2021.7.00501 SAIDE CANDIDA DA SILVA PARALISADO 
+51 2021.7.00496 GERALDA CORREA DA COSTA PARALISADO 
+52 2021.7.00500 THEODORO SALUSTIANO SILVA 
+TORQUATO 
+PARALISADO 
+53 2021.53.00526 TAINA DOS SANTOS CARNEIRO PARALISADO 
+54 2021.53.00552 ARILENE DE LURDES MARINHO PARALISADO 
+55 2021.53.00553 ANTONIA SOARES DE SOUZA PARALISADO 
+56 2021.53.00554 SONIA LUZIA BERNARDO AGUIAR PARALISADO 
+57 2021.53.00551 SONIA APARECIDA DA SILVA MARQUES PARALISADO 
+58 2021.53.00550 MAURO MACEDO JUNQUEIRA PARALISADO 
+59 2021.53.00549 IRENE DIAS DAS CHAGAS PARALISADO 
+60 2021.53.00559 MARCIA BUDTKE PARALISADO 
+61 2021.53.00561 JOSE AUGUSTO DA SILVA MENDES PARALISADO 
+62 2021.53.00555 AFONSA CORTES DE QUEIROZ PARALISADO 
+
+[página 32]
+      Página 32 de 88 
+ 
+63 2021.53.00556 HEITOR DOS SANTOS MALVÃO PARALISADO 
+64 2021.53.00558 DONATA RODRIGUES DA SILVA PARALISADO 
+65 2021.53.00557 FRANCISCO GOMES LIMA PARALISADO 
+66 2021.53.00563 LUIZA ALVES DOURADO PARALISADO 
+67 2021.53.00538 ISABEL LUIZA DE ABREU LEITE PARALISADO 
+68 2021.53.00539 DANIELA ENORE TAQUE PARALISADO 
+69 2021.53.00540 JUSSELIA DA SILVA PARALISADO 
+70 2021.53.00534 HILDETE GARCIA LOBATO LOPES PARALISADO 
+71 2021.53.00536 GABRIEL ABES DOMENIS 
+DOLCIMASCULO 
+PARALISADO 
+72 2021.53.00535 TAMAR COENE PARALISADO 
+73 2021.53.00548 EVAIR BENEDITA DE MORAIS GOMES PARALISADO 
+74 2021.53.00546 MARIA ELIZABETH DE PINHO HERANI 
+FIGUEIREDO 
+PARALISADO 
+75 2021.53.00547 IDIA FALCAO MARDINE PARALISADO 
+76 2021.53.00541 IVONE FRANÇA CORREA DA COSTA PARALISADO 
+77 2021.53.00542 ODENIR APARECIDO DE OLIVEIRA 
+JUNIOR 
+PARALISADO 
+78 2021.53.00544 OLIVA EROTIDES DOS REIS PARALISADO 
+79 2021.53.00543 OLINDA AMORIM PINTO PARALISADO 
+80 2021.53.00623 ROSA DE ALMEIDA DO NASCIMENTO PARALISADO 
+81 2021.53.00624 ZILDA MARIA DA SILVA ALMEIDA PARALISADO 
+82 2021.53.00618 CECILIA GOMES DO PRADO DA SILVA PARALISADO 
+83 2021.53.00609 ELIZENA MARIA VELASCO DE BARROS PARALISADO 
+84 2021.53.00668 RHUANY DO ESPÍRITO SANTO GOMES PARALISADO 
+85 2021.53.00666 CENEIDE VIANA PRESTES PARALISADO 
+86 2021.53.00670 OSVALDO MARTINS CORREA PARALISADO 
+87 2021.53.00676 AURIBELINA DE MIRANDA LEITE PARALISADO 
+88 2021.53.00653 GERTRUDES MARIA DOS SANTOS PARALISADO 
+89 2021.53.00663 MARIA DE FATIMA BORGES CARVALHO PARALISADO 
+90 2021.53.00655 GERDA ISOLDE GRUEN KLAUCK PARALISADO 
+91 2021.53.00658 JOAO MARANHAO JUNIOR PARALISADO 
+92 2021.53.00777 AYSLAN OLIVEIRA CARVALHO PARALISADO 
+93 2021.12.01303 MARISE AUXILIADORA ALMEIDA DE 
+ARRUDA 
+PARALISADO 
+94 2021.12.02013 MARIA LINA VIEIRA PARALISADO 
+95 2021.53.02159 JOAO JORGE ALVES ARAUJO PARALISADO 
+96 2021.53.02366 GLAUCIA CRISTINA DE OLIVEIRA SILVA PARALISADO 
+97 2021.53.02705 BENEDITO FERREIRA GOMES PARALISADO 
+98 2021.53.02238 ARILENE DE LURDES MARINHO PARALISADO 
+99 2021.12.02180 ONOFRE DUARTE DE OLIVEIRA PARALISADO 
+100 2021.12.01203 ONOFRE DUARTE DE OLIVEIRA PARALISADO 
+101 2021.53.03325 BENEDITA PAES DE BARROS SILVA PARALISADO 
+102 2022.12.01588 MARGARETH DA CONCEICAO COSTA 
+GODOY 
+PARALISADO 
+103 2022.53.02023 MARIA NEUTA DE FREITAS MOREIRA PARALISADO 
+ 
+Como teste de aderência, foi realizada seleção dos aspectos formais de 
+2% de cada tipo de processo, escolhidos randomicamente, conforme tabela abaixo: 
+ 
+
+[página 33]
+      Página 33 de 88 
+ 
+TABELA 3 
+ 
+Nº PROCESSO 
+TIPO 
+PROTOCOLO DO 
+PEDIDO 
+DATA 
+INSTRUÇÃO E 
+REMESSA PARA 
+ANÁLISE 
+JURÍDICA 
+PUBLICAÇÃO DO 
+ATO DE REVISÃO/ 
+NOTIFICAÇÃO 
+DURAÇÃO TOTAL 
+DO PROCESSO 
+PRAZO PRINCIPAL 
+EM DIAS 
+DATA 
+ARQUIVAMENTO 
+OU SITUAÇÃO 
+ATUAL 
+2021.53.01837 REV.PENSÃO 08/10/2021 23/12/2021 20/01/2022 104 27 04/03/2022 
+2021.53.02745 REV.PENSÃO 22/11/2021 10/12/2021 07/04/2022 136 116 08/04/2022 
+2021.12.01082 REV.PENSÃO 23/06/2021 24/09/2021 11/04/2022 291 197 12/04/2022 
+2021.53.00962 REV.PENSÃO 03/11/2021 17/11/2021 03/02/2022 92 75 04/02/2022 
+2021.53.00977 REV.PENSÃO 29/11/2021 29/11/2021 29/03/2022 120 120 30/03/2022 
+2022.53.01432 REV.PENSÃO 23/02/2022 25/02/2022 12/04/2022 48 15 13/04/2022 
+2022.53.00804 REV.PENSÃO 26/01/2022 03/02/2022 07/04/2022 71 64 08/04/2022 
+2021.53.02765 REV.PENSÃO 23/09/2021 09/02/2022 --------------- ----- ------- EM 
+ANDAMENTO 
+2021.12.03289 REV. APOS. 17/12/2021 17/12/2021 09/03/2022 82 82 EM 
+ANDAMENTO 
+2021.12.00460 REV. APOS. 12/05/2021 14/12/2021 09/03/2022 300 85 15/03/2022 
+2021.12.01082 REV. APOS. 23/06/2021 13/10/2021 11/04/2022 291 178 12/04/2022 
+2022.12.00804 REV. APOS. 27/01/2022 04/02/2022 --------------- ----- -------
+--- 
+EM 
+ANDAMENTO 
+2021.12.01201 REV. APOS. 11/11/2021 27/11/2021 11/04/2022 151 104 12/04/2022 
+2022.12.01680 REV. APOS. 04/03/2022 15/03/2022 20/04/2022 47 35 21/04/2022 
+2022.12.01013 REV. APOS. 04/02/2022 07/02/2022 13/04/2022 68 66 14/04/2022 
+2021.12.02676 REV. APOS. 25/08/2021 22/09/2021 11/04/2022 229 201 12/04/2022 
+ 
+DURAÇÃO TOTAL DO PROCESSO - Prazo médio do protocolo à  publicação do ato ou  
+notificação de indeferimento; 
+PRAZO PRINCIPAL EM DIAS (DURAÇÃO DA ANÁLISE) - Prazo principal da entrega total da 
+documentação (instruído pela GAP) até a publicação do ato ou notificação do indeferimento. 
+ 
+
+[página 34]
+      Página 34 de 88 
+ 
+A obediência ao fluxo foi observada nos processos analisados, todavia, sugerimos 
+a disponibilização para a Gerência de Aposentados e Pensionistas, responsável pela instrução 
+dos processos, do WhatsApp web ou outra  ferramenta que  facilite o contato com os 
+aposentados e pensionistas, quando necessária a complementação documental dos feitos 
+administrativos, bem como para fins de notificação do resultado do processo e a prestação 
+de informações sobre andamentos. Os processos 2022.53.01432 e 2021.12.01082, a exemplo 
+de outros do  quadro acima, na etapa “USUÁRIO ARQUIVO”, a data de saída se apresente 
+menor que a data da entrada, situação que deve ser corrigida no sistema Turmalina Prev,  
+como mostra o exemplo abaixo, processo nº 2022.53.01432: 
+Dos processos de revisão analisados acima, que foram deferidos, a implantação 
+em folha de pagamento se deu de forma correta, em consonância com o parecer anexado aos 
+autos e a planilha de proventos/retroativos. Abaixo, segue tel a exemplificativa, relacionada 
+ao processo 2022.12.03289: 
+ 
+Exemplo 1 
+a) Planilha de proventos/retroativos: 
+ 
+
+
+[página 35]
+      Página 35 de 88 
+ 
+ 
+ 
+b) Despacho de conferência dos valores implantados em folha: acerca do documento 
+subsequente, sugerimos à Gerência de Folha de Pagamento que o campo “descrição” não 
+sirva apenas para inserção de mero despacho de encaminhamento, pois sua função 
+primária é evidenciar a efetiva conferência pós-implantação. Portanto, é importante que 
+o/a conferencista  deixe claro que analisou a implantação do  benefício e detalhe a sua 
+conformidade ou não com o parecer e a planilha de proventos/retroativos. 
+Exemplo 2: Processo nº 2022.12.00804 
+ 
+a) Tela de tramitação geral: 
+
+
+[página 36]
+      Página 36 de 88 
+ 
+ 
+ 
+ 
+b) Tela do espelho de implantação: 
+ 
+ 
+ 
+ 
+c) Tela de despacho para a Gerência de Cálculo:
+
+
+[página 37]
+      Página 37 de 88 
+ 
+  
+ 
+d) Tela do POP- Procedimento Operacional Padrão: Há previsão no item 3 da      conferência da 
+implantação ou registro. 
+ 
+ 
+e) Tela do Fluxo da Revisão de Benefícios: O fluxo está em desacordo com o POP - 
+Procedimento Operacional Padrão, à medida que não há previsão de conferência após 
+a implantação. 
+ 
+
+
+[página 38]
+      Página 38 de 88 
+ 
+ 
+ 
+Por fim, dos processos selecionados e analisados na tabela de amostragem, à 
+exceção daqueles em andamento pendentes de conclusão, todos foram encaminhados ao TCE 
+no prazo regulamentar. 
+ 
+3.3 CONCESSÃO DE BENEFÍCIOS FISCAIS 
+3.3.1 ISENÇÃO DE IMPOSTO DE RENDA E CONTRIBUIÇÃO PREVIDENCIÁRIA 
+A isenção do Imposto sobre a Renda da Pessoa Física (IRPF) e a isenção da  
+Contribuição Previdenciária são benefícios previstos, respectivamente, na Lei nº 7.713/88 e na 
+Lei Complementar nº 700/2021. 
+As pessoas portadoras de doenças graves têm direito à isenção do Imposto sobre    
+a    Renda    da    Pessoa    Física    (IRPF)     desde     que     se enquadrem cumulativamente 
+nas seguintes situações: 
+1) Os rendimentos sejam relativos a aposentadoria, pensão ou reforma; e, 
+ 
+2) Possuam alguma das seguintes doenças: a) AIDS (Síndrome da Imunodeficiência Adquirida), 
+b) Alienação Mental, c) Cardiopatia Grave, d) Cegueira, e) Contaminação por Radiação, f) 
+Doença de Paget em estados  avançados (Osteíte Deformante), g) Doença  de Parkinson, h) 
+Esclerose Múltipla, i) Espondiloartrose Anquilosante, j) Fibrose Cística (Mucoviscidose), k) 
+Hanseníase, l) Nefropatia Grave, m) Hepatopatia Grave, n) Neoplasia Maligna, o) Paralisia 
+Irreversível e Incapacitante, p) Tuberculose Ativa. 
+ 
+Também são isentos os proventos de aposentadoria ou reforma motivada por  
+acidente em serviço e os percebidos pelos portadores de moléstia profissional; 
+
+
+[página 39]
+      Página 39 de 88 
+ 
+Não gozam de isenção os rendimentos decorrentes da atividade, ou  seja, se o  
+contribuinte for portador de uma moléstia, mas ainda não se aposentou, bem como os 
+rendimentos decorrentes da atividade, recebidos concomitantemente com os de 
+aposentadoria, reforma ou pensão. 
+Caso o laudo pericial indique data retroativa em que a moléstia foi contraída e, 
+após essa data, tenha havido retenção de imposto de renda na fonte e/ou pagamento  de 
+Imposto de Renda apurado na declaração de ajuste anual, o servidor deverá procurar a Receita 
+Federal para restituição, munido de cópia do Laudo Médico emitido pela Perícia Médica do 
+órgão pagador, neste caso a Perícia Médica do Estado de Mato Grosso. 
+No que tange à isenção da Contribuição Previdenciária  estabelece que a a  sua 
+incidência será apenas sobre as parcelas de proventos de aposentadoria e de  pensão que 
+superem o teto do RGPS, quando o beneficiário, na forma da lei, for  portador de doença 
+incapacitante, considerando-se para tanto, aquelas constantes do art. 6º, inciso XIV da Lei 
+Federal nº 7.713, de 22 de dezembro de 1988 e as que impeçam totalmente o desempenho 
+de qualquer atividade laborativa, devidamente  reconhecidas pela Perícia  Médica Oficial do 
+Estado de Mato Grosso. 
+No 1º trimestre de 2020 foram concluídos 2109 processos e, para a obtenção  
+desta métrica, foram consider ados incluídos os processos que ainda estavam em  trâmite, 
+inclusive aguardando registro pelo TCE, relativos a 2020 e 2021. Ademais 413 processos foram 
+analisados nesse mesmo período e o tempo médio de análise foi de 58 dias, considerando o 
+intervalo de 80% (retirando os 10% de processos mais  demorados e 10% dos processos mais 
+rápidos). 
+O processo inicia-se na SEPLAG com laudo médico e é encaminhado ao 
+MTPREV para análise e emissão de parecer jurídico  pela Gerência de Concessão do Poder 
+Executivo. Após, se deferido o pedido, o processo é encaminhado à Gerência de Folha de 
+Pagamento para implantação. Caso contrário, o interessado será comunicado do 
+indeferimento do pleito pela Gerência de Aposentados e Pensionistas. 
+Amostragem: Verificação dos aspectos formais de 2% de cada tipo de processo, 
+escolhidos randomicamente, conforme tabela abaixo: 
+Prazo médio - Prazo médio do protocolo à implantação do benefício ou 
+notificação do indeferimento do pedido. 
+ 
+ 
+Nº 
+PROCESSO 
+TIPO DE 
+ISENÇÃO 
+ 
+PROTOCOLO DO 
+PEDIDO 
+DATA DA 
+IMPLANTAÇÃO 
+OU 
+CIENTIFICAÇÃO 
+DO 
+INDEFERIMENTO 
+TEMPO MÉDIO 
+1 2021.0.03536  I.R.P.F.  21/12/2021 20/01/2021  
+2 2022.0.00710 I.R.P.F.  24/01/2022 10/02/2022  
+
+[página 40]
+      Página 40 de 88 
+ 
+3 2022.0.01580 I.R.P.F.  02/03/2022 08/03/2022  
+4 2021.0.01517 I.R.P.F.  02/09/2021 12/01/2022  
+5 2021.0.03536  I.R.P.F.  21/12/2021 10/01/2022  
+6 2021.0.01758 C.PREVIDENCIÁRIA  08/09/2021 10/01/2022  
+7 2021.0.02753 I.R.P.F.  23/09/2021 18/01/2022  
+8 2021.0.03546 I.R.P.F.  22/12/2021 07/02/2022  
+9 2022.0.01541 I.R.P.F.  02/03/2022 18/03/2022  
+10 2021.0.02391 I.R.P.F.  15/10/2021 25/02/2022  
+11 2022.0.01575 I.R.P.F.  02/03/2022 08/03/2022  
+12 2021.0.03120 C.PREVIDENCIÁRIA  01/10/2021 11/02/2022  
+13 2022.0.01538 C.PREVIDENCIÁRIA  02/03/2022 10/03/2022  
+14 2021.0.00948 C.PREVIDENCIÁRIA  17/12/2021 18/01/2022  
+15 2021.0.00944  C.PREVIDENCIÁRIA  17/12/2021 18/01/2022  
+16 2021.0.03474 C.PREVIDENCIÁRIA  15/12/2021 04/02/2022  
+17 2022.0.01594 C.PREVIDENCIÁRIA  02/03/2022 10/03/2022  
+18 2022.0.01759 C.PREVIDENCIÁRIA  07/03/2022 09/03/2022  
+19 2021.0.02753 C.PREVIDENCIÁRIA  23/09/2021 18/01/2022  
+20 2021.0.02665 C.PREVIDENCIÁRIA  25/08/2021 12/01/2022  
+      58.5 
+ 
+Dos processos acima analisados, todos foram implantados e conferidos, 
+seguiram o fluxo mapeado, bem como o checklist e documentos. 
+ 
+3.3.2 AVERBAÇÃO DE TEMPO DE CONTRIBUIÇÃO 
+A Gerência de Vida Funcional, responsável pela realização de registro de  todas as 
+informações relacionadas a eventos que compreendem a vida do servidor, também responde 
+pelo produto Averbação de Tempo de Contribuição, que é o registro na vida funcional do 
+servidor, do tempo de contribuição decorrente de vínculo de trabalho prestado a outras 
+instituições, públicas ou privadas, desde que este período  não tenha sido aproveitado para 
+outro qualquer benefício de natureza previdenciária, em qualquer outra entidade, pública ou 
+privada. 
+Durante o período compreendido entre 01/01/2022 e 31/03/2022 foram  
+analisados 245 processos de Averbação Digital, sendo, 91 deferidos, 45 indeferidos e 9 
+arquivados, conforme relatório em anexo. 
+Ademais, cumpre salientar que a Gerência de Vida Funcional possuía um  passivo 
+de processos físicos de Averbação, dos quais foram concluídos 352 (relatório em  anexo). 
+ 
+3.3.3 ATENDIMENTO 
+
+[página 41]
+      Página 41 de 88 
+ 
+A partir do dia 01/02/2022 novos procedimentos passaram a ser adotados  na 
+Coordenadoria de Atendimento, com o intuito de melhorar o serviço prestado aos usuários e 
+imprimir celeridade às demandas. 
+ 
+3.3.3.1 Atendimento Presencial 
+ 
+A) Mapeamento do Fluxo do Atendimento Presencial 
+Foi realizado o mapeamento do Fluxo de Atendimento Presencial, conforme se 
+segue e, incluído neste a adoção do serviço de Triagem e emissão de senhas. A triagem passou 
+a ser realizada por um servidor que recebe o cliente,  identifica a demanda, confere 
+documentos, emite um a senha e o orienta a aguardar a  chamada para o  atendimento nos 
+guichês. 
+ 
+B) Melhorias - Implantação do Sistema de Gerenciamento de Senhas 
+Para dar mais agilidade, transparência e organização ao atendimento, foi adotado 
+o sistema Novo SGA de emissão de senhas. Este sistema classificou os  atendimentos por 
+temas, permitindo a Gestão efetiva dos processos, contribuindo para que Coordenação 
+pudesse tomar medidas mais eficazes com relação aos serviços mais demandados. 
+O sistema também permitiu um melhor controle do tempo de espera do cliente, 
+além de fornecer a quantidade de atendimento por operador, viabilizando a análise quanto 
+à suficiência do número de operadores, visando atendimentos de  qualidade. 
+
+
+[página 42]
+      Página 42 de 88 
+ 
+Abaixo, seguem dados relativos ao período compreendido entre 30/03/2022 
+(data da implantação) a 07/04/2022. 
+ 
+C) Atendimento Telefônico 
+Mapeamento do Atendimento Telefônico 
+
+
+[página 43]
+      Página 43 de 88 
+ 
+Igualmente, foi realizado o mapeamento do atendimento telefônico, conforme 
+se segue: 
+ 
+ 
+ 
+
+
+[página 44]
+      Página 44 de 88 
+ 
+ 
+D) Monitoramento 
+A Coordenadoria de Atendimento, adotou o formulário do Google Forms como 
+ferramenta de controle da quantidade de chamadas recebidas pela Central de  Atendimento. 
+Todavia, o ideal seria a aquisição de um sistema próprio para monitoramento dos dados, pois 
+este tipo de controle não reflete 100% (cem por cento) da demanda, podendo conter falhas. 
+Por outro lado, ajuda, momentaneamente, na tomada de decisões. 
+Dessa forma, para este canal de atendimento a Coordenadoria de  Atendimento 
+em conjunto com a TI, está  analisando propostas de sistemas que  possam dar mais 
+transparência aos dados monitorados, tais como: quantidade de  ligações recebidas, tempo 
+médio de atendimento, tempo médio de espera, quantidade de ligações perdidas, etc), para 
+que o atendimento telefônico aos clientes da Autarquia seja realizado com mais eficiência. Com 
+base nessas propostas, a Coordenadoria  deve encaminhar no 2º Trimestre o Termo de 
+Referência à Diretoria Sistêmica, para  que possa ser iniciado o  processo licitatório de  
+contratação do sistema. 
+Segue levantamento do quantitativo de ligações recebidas, todavia é  importante 
+ressaltar que no mês de fevereiro/2022 a nova gestão da Coordenadoria  estava em fase de 
+implantação das mudanças, o que interferiu significativamente nos números levantados. 
+ 
+
+[página 45]
+      Página 45 de 88 
+ 
+ 
+E) Atendimento MKTzap 
+E1) Mapeamento do Atendimento via WhatsApp 
+Como nos demais produtos foi realizado o mapeamento do Atendimento via 
+MKTzap, conforme se segue: 
+45
+0 
+40
+0 
+35
+0 
+QUANTIDADE DE ATENDIMENTO POR 
+ASSUNTO 
+FEVEREIRO E MARÇO 
+13
+9 
+ 
+ 
+283 
+9
+0 
+9
+7 
+ 538
+6 
+4
+5 
+66 
+4390 
+19 
+5
+14 
+1
+9 
+ 5 
+ 4 
+ 4 
+3 
+ 2 
+ 7 
+ 4 
+Quantidade de Ligações Recebidas 
+1500 
+ 
+1310 
+500 
+ 560 
+0 
+Fevereiro 
+ Março 
+
+[página 46]
+      Página 46 de 88 
+ 
+
+
+[página 47]
+      Página 47 de 88 
+ 
+E2) Monitoramento 
+O sistema atualmente utilizado para atendimento de clientes via WhatsApp fornece 
+uma gama significativa de relatórios que garantem o controle e a eficiência dos atendimentos 
+realizados, conforme planilha e gráfico abaixo: 
+Atendimentos realizados de Janeiro a Março/2022 
+ 
+ 
+ 
+ 
+E3) Melhorias 
+No 1º Trimestre a Coordenadora bem como os operadores realizaram o  
+Treinamento online do Sistema MKTzap, pois apesar de o sistema estar em operação desde o 
+ano de 2020, o treinamento ainda não havia sido realizado. 
+Ainda, os operadores começaram a utilizar o sistema de Tags, caracterizado por 
+perguntas e respostas pré -definidas que ajudam na padronização e  rapidez do atendimento. 
+Essas Tags foram elaboradoras com base no banco de dados de atendimentos realizados desde 
+a implantação do sistema, bem como a partir da  coleta de informações  com os operadores 
+que executam os atendimentos. 
+
+
+[página 48]
+      Página 48 de 88 
+  
+ 
+3.3.4 Capacitação Equipe de Atendimento Previdenciário 
+Com intuito de capacitar a equipe foi implantado o Ciclo de Capacitação de  
+Atendimento Previdenciário, que tem como objetivo principal habilitá-la para atender os mais 
+diversos assuntos, contribuindo, dessa forma, com a produtividade dos demais setores que, por 
+sua vez, diminuirão significativamente a necessidade de auxílio diário ao atendimento 
+previdenciário. O ciclo de capacitação foi formulado no 1º trimestre e  teve seu primeiro 
+módulo executado no 2º trimestre, como mostra o cronograma: 
+ 
+CRONONOGRAMA DE CAPACITAÇÃO 
+ATENDIMENTO PREVIDENCIÁRIO 
+ 
+LOCAL 
+DATA 
+TURMA 01 
+DATA 
+TURMA 02 
+ 
+HORÁRIO 
+ 
+PRODUTO 
+ 07/04/2022 08/04/2022 8h às 8h45 Conhecendo o MTPrev  9h às 10h 
+ 14/04/2022 14/04/2022 8h às 8h45 Gerencia de Cadastro  9h às 10h 
+ 28/04/2022 29/04/2022 8 às 10h Gerencia de Folha de  Pagamento 
+Refeitório  
+05/05/2022 
+ 
+05/05/2022 
+ 
+14 às 17h 
+Coord. Receitas 
+Previdenciárias (CTC e 
+    Arrecadação) 
+ 06/05/2022 06/05/022 8 às 10h Vida Funcional e  Averbação 
+ 12/05/2022 13/05/2022 8 às 10h Perícia Médica 
+ 19/05/2022 20/05/2022 8 às 10h Aposentadoria e Pensão 
+ 
+ 
+3.4) RECOMENDAÇÕES 
+Além da análise de aderência dos processos internos às normas, foram 
+identificadas as seguintes oportunidades de melhoria para os processos de competência da  
+Diretoria de Previdência: 
+ 
+a) Obtenção de ferramenta que possibilite o contato ativo  via WhatsApp, visando facilitar a 
+interação com aposentados e pensionista (Obs.: O processo de aquisição, conforme Diretoria 
+Sistêmica, está em análise pela PGE/MT); 
+ 
+b) Realização de treinamento com as setoriais a fim de  melhorar a confecção das vidas 
+funcionais e evitar o atraso; 
+ 
+
+[página 49]
+      Página 49 de 88 
+  
+ 
+c) A administração deve procurar meios de se reduzir a  rotatividade de servidores 
+terceirizados e estagiários; 
+ 
+d) Elaborar, conjuntamente com núcleo previdenciário da  PGE, rol de documentos a serem 
+apresentados nos processos de pensão por morte, a fim de evitar que estes retornem à GAP 
+para instrução com documentos que não estejam previstos no  rol, evitando, assim, a 
+demora na concessão do benefício. 
+ 
+ 
+CONFORMIDADE DOS PROCESSOS  
+ 
+Foram examinados os processos da Diretoria de Previdência, que  compreendem a 
+concessão/revisão de benefícios previdenciários, concessão de  benefícios fiscais, averbação 
+de tempo de contribuição, atendimento ao cliente, representando as atividades realizadas no 
+primeiro trimestre do ano de 2022. 
+A opinião desta examinadora é de que os processos administrativos da  Diretoria de 
+Previdência apresentam adequada aderência à legislação e manuais  estabelecidos, com 
+ressalvas. 
+A análise de conformidade foi conduzida com base na Portaria 47/2022/MTPrev, de 09 
+de fevereiro de 2022 e nas demais legislações, normas infralegais e manuais vigentes à época. 
+Os dados examinados foram extraídos do  Sistema de Gestão Previdenciária (e -Turmalina), 
+Sistema Estadual de Administração  de Pessoas (SEAP), Sistema de Protocolo, Sistema de 
+Atendimento Digital (MKTZap)  e Diário Oficial do Estado. Demais papéis de trabalho foram 
+obtidos mediante  requisição às unidades, nos termos  do §1o do art. 2o da Portaria 
+47/2022/MTPrev. 
+Os processos administrativos de competência da Diretoria de Previdência,  tomados 
+em conjunto, estão livres de inconsistências, independentemente se  causadas por erro ou 
+dolo, e emitir relatório contendo opinião. Segurança razoável não é garantia de que qualquer 
+erro, ou até mesmo eventual distorção procedimental  relevante, seja detectado. Neste 
+sentido, o relatório teve por escopo os processos que agregam maior valor finalístico à 
+instituição.  
+Foi comunicado ao Diretor de Previdência, entre outros aspectos, do alcance  
+pretendido, da época da análise e das constatações significativas, inclusive as  eventuais 
+deficiências nos procedimentos internos que foram identificadas durante os trabalhos. 
+ 
+ 
+ 
+ 
+
+[página 50]
+      Página 50 de 88 
+  
+ 
+ 
+ 
+ 
+4. CONTROLE DAS ATIVIDADES DE ARRECADAÇÃO 
+Este relatório tem por objetivo demonstrar os procedimentos executados pela 
+Gerência de Arrecadação, visando garantir a efetiva arrecadação da contribuição 
+previdenciária e seu controle.  
+ 
+A contribuição previdenciária  é originária de servidores ativos, (e) inativos 
+(aposentados e pensionistas), assim sendo, a Gerência apura os valores a serem pagos, 
+informa as respectivas Unidades Orçamentárias – UOs, monitora e concilia os valores 
+apurados /pagos. 
+ 
+ 
+4.1 Arrecadação 
+ 
+Cálculo, cobrança e controle dos valores das contribuições previdenciárias dos servidores do 
+Poder Executivo do Estado de Mato Grosso, retidos na folha de pagamento. 
+ 
+ Servidores Cedidos:  
+O servidor poderá ser colocado à disposição de qualquer órgão da União, Estado 
+e Município, administração direta e indireta, com ou sem ônus para o órgão cedente. 
+ 
+Durante a cessão os servidores podem manter o vínculo com o MTPREV, desde 
+que mantida a contribuição previdenciária mensal. 
+ 
+Atualmente os servidores cedidos não impactam na arrecadação previdenciária.  
+ 
+ Servidores em Mandatos Eletivos: 
+O servidor que estiver em mandato eletivo tem a obrigação de continuar 
+contribuindo com o Regime Próprio de Previdência Social do Estado de Mato Grosso, o órgão 
+cessionário faz o repasse ao MTPREV dos 42 % (14 % do servidor e 28% do patronal). 
+ 
+Nos meses de janeiro a março, 22 (vinte e dois) servidores estavam em mandatos 
+eletivos, dos quais 17 fizeram o repasse previdenciário ao MTPREV, totalizando o montante 
+no trimestre de R$ 222.065,75 (duzentos e vinte e dois mil, sessenta e cinco reais e setenta e 
+cinco centavos), e 04 (quatro) estão inadimplentes, sendo que para estes foram efetuadas 
+cobranças administrativas via AR. 
+ 
+ Servidores Licenciados: 
+
+[página 51]
+      Página 51 de 88 
+  
+ 
+O servidor que sair de licença de interesse particular, mantém a qualidade de 
+segurado, porém, sua contribuição ficará suspensa durante o período, salvo se optar por 
+continuar contribuindo, dessa maneira deverá pagar 42% do seu salário base, sendo 14% que 
+é a alíquota mensal para o segurado, acrescida de 28% da cota patronal. 
+ 
+Nos meses de janeiro a março, há apenas 1 (um) servidor em licença de interesse 
+particular fazendo a contribuição para o Fundo de Previdência do Estado de Mato Grosso – 
+FUNPREV/MT.  
+  
+ 
+4.2 Cobrança e controle dos processos dos óbitos (aposentados e pensionistas 
+falecidos) 
+São valores recebidos após o falecimento e sacado indevidamente por terceiros, 
+dessa forma, a Gerência inicia o processo de ressarcimento junto a Instituição Financeira, não 
+havendo saldo, faz -se cobrança administrativa, não obtendo sucesso, será formalizado 
+processo e encaminhado a Procuradoria Geral do Estado para cobrança judicial e a devida 
+inscrição em Dívida Ativa, conforme a Lei Complementar 659 de abril de 2020. 
+ 
+No trimestre, de janeiro a março, foram ressarcidos junto ao Banco do Brasil e via 
+cobranças administrativas o valor de  R$ 236,574,41 (duzentos e trinta e seis mil, quinhentos 
+e setenta e quatro reais e quarenta e um centavos). 
+ 
+4.3Demonstrativo de Informações Previdenciárias e Repasses – DIPR 
+Demonstrativo que consolida os repasses de receitas previdenciárias, contendo 
+informações das contribuições de ativos e inativos, ressarcimento dos óbitos, COMPREV, 
+indenizações e outras receitas previdenciárias. 
+ 
+Os dados são lançados bimestralmente no sistema CADPREV 
+https://cadprev.previdencia.gov.br/Cadprev/pages/index.xhtml , da Secretaria de 
+Previdência, até o último dia do mês seguinte ao encerramento de cada bimestre do ano civil, 
+conforme tela abaixo: 
+
+[página 52]
+      Página 52 de 88 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.4 Gestão de Resultados 
+ 
+São elaborados relatórios com informações referente ao realizado no mês e 
+enviado à Coordenadoria de Receitas Previdenciárias, contendo informações de: 
+ressarcimento de óbitos, contribuição previdenciária dos servidores cedidos/mandato 
+eletivo/licenciados. 
+ 
+As informações de receitas e despesas oriundas de contribuição dos segurados e 
+inativos, são publicadas mensalmente no site do MTPREV 
+(http://www.mtprev.mt.gov.br/receitas-e-despesas), conforme recorte do site MTPrev 
+abaixo: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 53]
+      Página 53 de 88 
+  
+ 
+Demonstrativo dos valores arrecadados no 1º trimestre de 2022 
+ 
+ 
+ 
+ 
+ 
+CONFORMIDADE DE PROCESSOS 
+Em análise aos procedimentos da Gerência de Arrecadação verificamos, 
+primeiramente, que consta no Manual de Arrecadação, item 1.1, a descrição operacional do 
+setor sendo elas: 
+a. Apuração, cobrança e controle do recebimento das contribuições 
+previdenciárias dos servidores do Poder Executivo do Estado de Mato Grosso, retido em folha 
+de pagamento. 
+b. Monitoramento do recebimento das contribuições previdenciárias da parte 
+Patronal devida pelas Unidades Orçamentárias ao MTPrev, assim como as parcelas do RATEIO, 
+para cobrir o déficit financeiro previdenciário. 
+c. Prestação de Informações 
+d. Controle e cobrança da contribuição previdenciária dos servidores cedidos e 
+licenciados  
+e. Conferência, controle e elaboração de ofícios dos processos de Óbitos. 
+Com o intuito de verificar a conformidade das atividades com o referido manual, 
+solicitamos algumas evidências: 
+ Relatório de informações retiradas do SEAP; 
+ Print da planilha após lançamento mensal; 
+ E-mail do envio de informações para as UOs e para o Tesouro; 
+ Print da planilha de recebimento de receitas;  
+
+
+[página 54]
+      Página 54 de 88 
+  
+ 
+ Planilha de controle de licenciados; e 
+ Notificações aos inadimplentes. 
+  
+A Unidade de Conformidade ainda constatou que o envio do DIPR do 1º bimestre 
+(janeiro e fevereiro) aconteceu dentro do prazo de terminado que é de 30 dias após o 
+fechamento do bimestre, conforme consulta realizada no link do site do Cadprev 
+. 
+ 
+Figura 1 Consulta envio DIPR 
+ 
+Após análise de informações e evidências, esta Unidade de Conformidade conclui 
+que os procedimentos operacionais da Gerência de Arrecadação se encontram dentro dos 
+critérios definidos no Mapeamento e Manualização do MTPrev, bem como atendem as 
+legislações vigentes sobre o assunto. 
+ 
+5. CONTROLE DAS ATIVIDADES DE COMPENSAÇÃO PREVIDENCIARIA 
+ 
+O Objetivo deste é avaliar os procedimentos que estão sendo adotados para o 
+levantamento de dados e apuração da Compensação Previdenciária entre os Regimes de 
+Previdência, sendo respectivamente: Requerimentos de Compensação; Análise de 
+Requerimentos do RGPS; Ajuste de Contas. 
+ 
+Requerimentos de Compensação 
+É o meio pelo qual o Regime Próprio de Previdência (RPPS) requer ao Regime Geral 
+de Previdência Social (RGPS) a compensação previdenciária de um benefício de aposentadoria 
+
+
+[página 55]
+      Página 55 de 88 
+  
+ 
+concedida com cômputo de tempo de contribuição ao RGPS e as pensões por morte que deles 
+decorrerem. 
+ 
+Requerimento de Aposentadoria 
+Para o requerimento de compensação de aposentadoria foram realizadas 
+triagem dos processos de concessão do benefício do período entre 05/10/1988 (data da 
+Constituição Federal) a 1996 no sistema Gdprev, onde foram identificadas as averbações com 
+Certidão de Tempo de Contribuição (CTC) emitida pelo RGPS e pelos demais RPPS e se o 
+benefício foi homologado pelo Tribunal de Contas do Estado de Mato Grosso (TCE/MT). Em 
+caso positivo, verifica-se no sistema Comprev se o requerimento já foi realizado e informa o 
+status na planilha de controle. Caso ainda não esteja solicitado, cria -se uma pasta contendo 
+os documentos que deverão ser postados juntamente com o requerimento, são eles:  
+ CTC averbada;  
+ Ato de aposentadoria publicado e  
+ Homologação do Tribunal de Contas publicada. 
+Em situações em que o servidor teve vínculo no Estado de Mato Grosso com 
+contribuições ao RGPS e que foi aproveitado na aposentadoria com averbação automática, é 
+necessário salvar também um documento que comprove a vinculação com o RGPS para 
+atestar a CTC do Ente. 
+Na fase de análise, acessa -se o espelho e a Vida Funcional no processo de 
+concessão de aposentadoria para elaborar o Mapa da Compensação onde são descritos todos 
+os períodos e contagem do tempo utilizado no benefício, bem como, o tempo de contribuição 
+ao Regime de Origem que será solicitado na compensação, nessa fase elabora -se também a 
+CTC do Ente, quando for o caso. 
+Feito isso, o Mapa e CTC  do Ente elaborados são encaminhados aos 
+conferentes, que fazem a conferência na íntegra da triagem e análise realizada. Se 
+confirmarem a análise, encaminha-se o mapa e CTC do Ente para assinatura do Gerente e do 
+Coordenador que depois retornam ao analista para postagem no sistema Comprev. 
+No primeiro trimestre de 2022 (janeiro, fevereiro e março) foram requeridos 
+370 requerimentos de compensação de aposentadoria, sendo: 279 destinados ao RGPS e 91 
+destinados a outros RPPS. A relação é apresentada no quadro a seguir: 
+Matrícula Nome do Beneficiário Data da Situação 
+8432 ADIJALMA GOMES DOS REIS 04/01/2022 
+9453 LUCIO ESTEVAO DA SILVA 04/01/2022 
+18834 ARGENTINO SOUZA DE OLIVEIRA 05/01/2022 
+80495 LEONICE DE SOUZA LOTUFO 05/01/2022 
+
+[página 56]
+      Página 56 de 88 
+  
+ 
+85042 LUIS GOBIS DE JESUS 05/01/2022 
+58654 MARIA LUCIA ANDRADE GASPAR 05/01/2022 
+80537 RENATO DAVI MORAES 05/01/2022 
+39888 ROSIMEIRE GONZAGA FIALHO 05/01/2022 
+122657 SUELY APARECIDA DE OLIVEIRA SOUZA 05/01/2022 
+68451 EDINETH DA CONCEICAO JORTEZ 05/01/2022 
+105363 ELIANE PILONI 05/01/2022 
+38666 ADILSON FERREIRA 12/01/2022 
+33607 ALFREDO TOMOO OJIMA 12/01/2022 
+46307 ALTAIR DE MORAES BRUNO 12/01/2022 
+24883 EDY MELO GOMES 12/01/2022 
+58579 ELIANE JORGE DO PRADO STOCCO 12/01/2022 
+94559 ELIANE MOREIRA HOLLAND PEDROZA 12/01/2022 
+44672 
+ELISABETH DOS SANTOS REZENDE DE 
+ALMEIDA 12/01/2022 
+48765 HELIO CIRINO DA SILVA 12/01/2022 
+63738 ANI MARIA LAUXEN DA SILVA 13/01/2022 
+54636 CARMELITA LUCIA URNAU 14/01/2022 
+80033 SUELY TOCANTINS 14/01/2022 
+80580 MARIA AUXILIADORA DA COSTA NEVES 17/01/2022 
+3821 MARINO FERREIRA 18/01/2022 
+26244 
+MARIA AUXILIADORA VIEIRA DA SILVA 
+MAIOLINO 18/01/2022 
+82330 CESAR ENRIQUE DE MELO 19/01/2022 
+82218 EUFRASIO PERON SIMAS DA SILVA 19/01/2022 
+44026 DJAIR AMORIM DE JESUS 19/01/2022 
+82385 
+IVONETE MOURA DO NASCIMENTO 
+CAMPOS 19/01/2022 
+79520 
+SUZANA CATARINA OLIVEIRA DA ROSA 
+FONSECA 19/01/2022 
+102325 MARIA MADALENA DIAS VIEIRA 20/01/2022 
+79889 ADEMIR BARROS DOS SANTOS 21/01/2022 
+200441 EDGAR DIAS CORREA 21/01/2022 
+42090 ELENIR TEREZINHA COMPARIN 21/01/2022 
+94848 ELIZABETE MARTA POLETTO MEZZOMO 21/01/2022 
+81204 FELIX DE ARRUDA BOTELHO 21/01/2022 
+79631 
+FRANCISCO CARLOS MONTEIRO DA SILVA 
+ZAQUE 21/01/2022 
+8962 FRANCISCO ELSON DUARTE DE ARRUDA 21/01/2022 
+
+[página 57]
+      Página 57 de 88 
+  
+ 
+41875 GENTIL PAGOTTO 21/01/2022 
+81465 JOAQUIM DA SILVA 24/01/2022 
+42032 JOSUE NUNES DA SILVEIRA 24/01/2022 
+13299 MARLENE APARECIDA DE MELLO BENIN 24/01/2022 
+79844 OSVEL MACIEL ALVES 24/01/2022 
+16741 PAULO ROBERTO WIEDTHEUPER 24/01/2022 
+17263 RAINILDE PERIM COSTA 24/01/2022 
+15079 ROSA MARIA NUNES PEREIRA MORAIS 24/01/2022 
+100103 SUELY MARTA DE SOUZA 24/01/2022 
+26705 GENOZIRA SANTOS PADUA COSTA 24/01/2022 
+43079 GILCE MAYNARD BUOGO 24/01/2022 
+81273 GLORIA MARCIA FANAIA DA SILVA ABREU 24/01/2022 
+84422 HELIO MARTINS DE LIMA 24/01/2022 
+80770 IRINEU DE ARAUJO 24/01/2022 
+95156 IZAIAS NEVES ORMOND 24/01/2022 
+34813 JAIR DE FATIMA MICHELAN 24/01/2022 
+42410 JAMES KING CARR DE MUZIO 24/01/2022 
+82090 JOAO DE ALMEIDA BRITO 24/01/2022 
+21139 JOAO PAES DE BARROS NETO 24/01/2022 
+12700 
+BENEDITO MAURICIO PINTO DE 
+FIGUEIREDO 24/01/2022 
+8946 BENTO GONCALVES DE CAMPOS 24/01/2022 
+712 JORCY CARDOSO 25/01/2022 
+80955 JOSE CANDIDO DIAS 25/01/2022 
+25278 JOSE MAR ARMIGLIATTO 25/01/2022 
+81969 JOSE PEDRO PIRES 25/01/2022 
+33774 JOSE ROBERTO DA SILVA REGO 25/01/2022 
+37224 LUIS ARNALDO FARIA DE MELLO 25/01/2022 
+96532 MARCELO PEDROSO DA SILVA 25/01/2022 
+41829 MARGARIDA HELENA PEDROSO 25/01/2022 
+42948 MARIA LUIZA DA SILVA 25/01/2022 
+82765 MARLENE DOS SANTOS 25/01/2022 
+52713 MARLENE REZER 25/01/2022 
+27300 
+MATILDE BERNARDINO DE SOUZA 
+CARVALHO 25/01/2022 
+37915 MONICA BUZELLE 25/01/2022 
+81766 RAIMUNDO BISPO DE SOUZA 25/01/2022 
+7120 SONIA MARIA ATTILIO COELHO 25/01/2022 
+86276 NELSI MARIA MOESCH 26/01/2022 
+
+[página 58]
+      Página 58 de 88 
+  
+ 
+42888 DELMIRA FERREIRA RODRIGUES 28/01/2022 
+57919 ODETE CAETANO BALBINO DA CRUZ 30/01/2022 
+40787 ROMANA ANDRADE CAMILO 30/01/2022 
+49985 ROSALINA ROCHA DE ARAUJO 30/01/2022 
+87692 VALDERINO OLIVEIRA PASSINATO 30/01/2022 
+71627 HENRIQUE DE FREITAS MENEGUELO 31/01/2022 
+45143 ALADIR LEITE ALBUQUERQUE 31/01/2022 
+44097 MARIA EUDES CARVALHO VENTURIN 31/01/2022 
+90318 MARIA MACEDO TEIXEIRA 31/01/2022 
+87686 MARLI PROLO 31/01/2022 
+21171 JUDITH MITSUE NAKANO 31/01/2022 
+97483 MARI ROSANI RODRIGUES 31/01/2022 
+56342 MARIA AMELIA FERNANDES 31/01/2022 
+63996 JOAQUINA TEIXEIRA DA COSTA 31/01/2022 
+8102 GABRIEL BATISTA DA CRUZ 31/01/2022 
+43027 GERALDO CANTARINO VILLELA FILHO 31/01/2022 
+16164 REINALDO BENEDITO DA SILVA 31/01/2022 
+23556 LEONICIO DE LIMA RODRIGUES 01/02/2022 
+26186 ANGELO DONISETI RADO 01/02/2022 
+81590 JULIO FRANCISCO DA SILVA 01/02/2022 
+20187 CARLOS MARIA DE ARRUDA 01/02/2022 
+37695 IOLANDA MOREIRA VIEGA CURADO 01/02/2022 
+36806 IVELINA ORLANDI FALCHETTI 01/02/2022 
+83214 MARCOS FIGUEIREDO 01/02/2022 
+80362 NEISI LEONOR DE PINHO DIAS 01/02/2022 
+80828 ANTONIO GOMES SIMAO 02/02/2022 
+39598 
+ANA PAULA SOARES PRADO CARDOSO 
+TONHA 02/02/2022 
+79839 ZULEICA SIGARINI BASTOS 02/02/2022 
+82143 SIMAO FERREIRA MENDES 03/02/2022 
+79833 IRACEMA DA COSTA PINHEIRO 03/02/2022 
+79903 JOSENIL LEITE 03/02/2022 
+33794 PAULO SERGIO DE SOUZA 03/02/2022 
+17430 ANTONIO PINTO SOBRINHO 03/02/2022 
+7003 ENEIDE MARIA DE CAMPOS 03/02/2022 
+12709 DIANA GLORIA RODRIGUES DA SILVA 03/02/2022 
+641 SEMIANA DA SILVA NASCIMENTO 03/02/2022 
+32988 MARIA IZABEL PEGAIANI 03/02/2022 
+74829 ALDA DE LOURDES LINO 04/02/2022 
+
+[página 59]
+      Página 59 de 88 
+  
+ 
+79496 DEBORA ADELINA SILVA 04/02/2022 
+82204 ANANIAS SOUZA BRITO 04/02/2022 
+95455 DENICLEI SANTOS NASCIMENTO 04/02/2022 
+44611 MARINALVA ALVES SOARES 07/02/2022 
+36954 ELIANA CARDOSO MATOS 07/02/2022 
+52704 EDIBERTO MARQUES LEMES PINTO 07/02/2022 
+82086 JOAO ARAUJO GOMES 07/02/2022 
+44175 EDSON TELES DO COUTO 07/02/2022 
+40257 MARIA DO CARMO MENDES DA SILVA 08/02/2022 
+22776 NILZA CAETANO FONSECA 08/02/2022 
+34580 MARISA GERALDINA DE SOUZA GASQUES 08/02/2022 
+38121 ILSON IDIONI DALL AGNOL 08/02/2022 
+9045 JOSE ALVES DOS SANTOS 09/02/2022 
+82271 CASSEMIRO FERREIRA MENDES 09/02/2022 
+80988 JOSE LINO BARBOZA 09/02/2022 
+79870 MARGARIDA MARIA DE SOUZA 09/02/2022 
+83434 DEJANIL FIRMO COELHO DE SOUZA 09/02/2022 
+15268 VALDIR SEVERO ALVES 09/02/2022 
+11672 IVANIL ANA DE OLIVEIRA 09/02/2022 
+66490014 MARIA RODRIGUES BENTO 10/02/2022 
+43330 BENEDITO MARIO CORREA DA COSTA 10/02/2022 
+32723 ROBSON PEREIRA LIMA 10/02/2022 
+23798 ANTONIO OSORIO WASCONCELOS COSTA 10/02/2022 
+24587 ANTONIO EULICE DA SILVA 10/02/2022 
+82085 LUIZ GONZAGA THOMMEN BAICERE 10/02/2022 
+33529 DIONISIO HEIDMANN 10/02/2022 
+73926 
+MARIA AUXILIADORA DE AZEVEDO 
+COUTINHO E CASTRO 10/02/2022 
+53972 ISOLINA SOLANGE DIAS 10/02/2022 
+23667 ANTONIO REINALDO TEIXEIRA 10/02/2022 
+14298 SINVAL ESTEVES RODRIGUES 10/02/2022 
+82073 JOAO RODRIGUES PINTO 10/02/2022 
+28703 DOMINGOS JARI VARGAS 10/02/2022 
+8038 EDUARDO MONTEIRO DA SILVA 11/02/2022 
+80009 JOAO RAIGNIERI 11/02/2022 
+79828 DORACI PEREIRA DE CAMPOS 11/02/2022 
+33773 ISABEL SANTANA SALIONI 11/02/2022 
+127320016 MARIA ANTERA DE SANTANA 16/02/2022 
+40098 VALDIR DE SOUZA LEAL 16/02/2022 
+
+[página 60]
+      Página 60 de 88 
+  
+ 
+36238 ROSMERI TEREZINHA BATIROLA DA SILVA 16/02/2022 
+63246 LINDAMARE SANTANA NASCIMENTO 17/02/2022 
+23930 DENIS DEI FONSECA FREITAS 18/02/2022 
+70723 JOSE MONTEIRO DOS SANTOS 18/02/2022 
+23205 JOAMIL RONALDO DE AMORIM 18/02/2022 
+32724 JOSE VITOR DE LIMA PEREIRA 18/02/2022 
+21292 WAGNER RODRIGUES ALVES 18/02/2022 
+25143 ANTONIO GOSNIMAR TEIXEIRA 18/02/2022 
+35756 RICARDO DE SOUZA PESSOA 18/02/2022 
+23436 SIMAO FERREIRA DE SOUZA NETO 18/02/2022 
+15578 BENEDITA THEREZINHA DE ALBUQUERQUE 23/02/2022 
+81389 ELIAS MARTINS DE OLIVEIRA 23/02/2022 
+81426 MARIA DO CARMO RODRIGUES 03/03/2022 
+42660 LINEIDE BENEVIDES DE FIGUEIREDO 04/03/2022 
+82003 JOAO BATISTA PEREIRA DE REZENDE 08/03/2022 
+39060 JOAO RODRIGUES DA COSTA 08/03/2022 
+30796 JOSENIA FATIMA KUHN 08/03/2022 
+76270 VALERIA DE CASSIA GASQUES MORTARI 08/03/2022 
+1183 ERCILIA BALDUINO VIANA 09/03/2022 
+112706 VALDELICE APARECIDA MIRANDA 09/03/2022 
+114150 TANIA ELIZABETH DIAS CESAR 10/03/2022 
+21118 TERESINHA CESAR RESENDE WIMMER 10/03/2022 
+88773 SUELI RIBEIRO FAVA 10/03/2022 
+7484 SILVINO LUCA DOS SANTOS 10/03/2022 
+92210 SANDRA MARA DE CASTRO ALVES 10/03/2022 
+38461 SELMA OLIVEIRA DE JESUS 10/03/2022 
+97345 MARCIA ALVES DE SIQUEIRA 14/03/2022 
+24800 JOAO PAULO PEREIRA SILVA 14/03/2022 
+15518 MARIENE LEITE NASCIMENTO SOARES 14/03/2022 
+120776 ROSMERI DE OLIVEIRA DIAS 14/03/2022 
+100036 ADEMAR MONTEIRO DA SILVA 15/03/2022 
+60860014 MARIA LUIZA PARO NALON 16/03/2022 
+2086 GUSTAVO LIBANIO DUARTE 16/03/2022 
+17600 OSCAR DE OLIVEIRA 16/03/2022 
+42270 OCRESA PEREIRA VILAS BOAS 16/03/2022 
+33805 DANIEL ALVES FAGUNDES 16/03/2022 
+23435 JOAO DONIZETE CARDOSO 16/03/2022 
+21719 JOSE LUIZ CALHAO DE FIGUEIREDO 16/03/2022 
+42885 ANTONIO ROGERIO PANTAROTTO 16/03/2022 
+
+[página 61]
+      Página 61 de 88 
+  
+ 
+24995 ADIRSON SOARES DE JESUS 16/03/2022 
+14834 LOEZI SOARES BETTIN 17/03/2022 
+15510 ELZA DE OLIVEIRA NAZARIO 17/03/2022 
+81618 HILDA LOURENCO VIEIRA 17/03/2022 
+16330 JORGE SILVEIRA DE SOUZA 17/03/2022 
+24958 VIVALDO ADEVINO DE FRANCA 17/03/2022 
+81900 ALMIRA ROSA DA SILVA 21/03/2022 
+43033 KATIA GOMES DA SILVA 21/03/2022 
+81689 AMERICO FERREIRA DOS SANTOS 21/03/2022 
+82057 RENILDO PEREIRA DE SOUZA 21/03/2022 
+42506 NAIR QUESSADA DA COSTA 21/03/2022 
+25254 CELIA APARECIDA PERINI 22/03/2022 
+38687 ELPIDES SODRE DE OLIVEIRA 22/03/2022 
+80928 MARILENE DE SOUZA CORDEIRO 22/03/2022 
+32570 MARGARIDO SOARES 22/03/2022 
+12705 ALAMIR CESAR MACEDO 22/03/2022 
+15283 LUZINEY ANTONIO BORGES 22/03/2022 
+16620 JOSENILDO DE OLIVEIRA GOMES 22/03/2022 
+25782 CLECY BELATO 22/03/2022 
+83430016 ADOLFINO GUIMARAES ALVES 29/03/2022 
+133180018 MARIA HONORIA VARJAO 29/03/2022 
+133020010 CELESTINO MARTINS DE ARAUJO 29/03/2022 
+177340010 LEONOR DE CARVALHO DE BARROS 29/03/2022 
+90900014 ISABEL PASSOS LEAL 29/03/2022 
+91780012 FRANCISCA DA SILVA MORAES 29/03/2022 
+104280018 GUIOVANE ALVES DE OLIVEIRA 29/03/2022 
+6530010 MARIA JOSE DO ESPIRITO SANTO 29/03/2022 
+23568 MIRIAN MICHALIZSEN 29/03/2022 
+79723 BENEDITO JOSE DE ARAUJO 29/03/2022 
+80508 CARLA DE CASSIA DOS SANTOS CINTRA 29/03/2022 
+34406 CELIA ROCHA THEODORO PORTO 29/03/2022 
+38633 BENEDITO LIBANIO DA SILVA 29/03/2022 
+30596 ILIANE MARIA DA CONCEICAO E SILVA 29/03/2022 
+41855 ERASMO RODRIGUES DOS SANTOS 29/03/2022 
+62584 LUIZ AKERLEY 29/03/2022 
+17419 ANA MARIA BRANDAO 30/03/2022 
+15785 EREMITA DE MATOS 30/03/2022 
+87805 MARIA AMELIA GOMES 30/03/2022 
+32768 WILLIAM RANGEL DE MOURA 30/03/2022 
+
+[página 62]
+      Página 62 de 88 
+  
+ 
+87759 HOGUYNETH MENDES DE SOUZA PINHO 30/03/2022 
+82378 SILVIO ROBERTO MARTINELLI 30/03/2022 
+32717 AMERICO JOSE TREVISAN 31/03/2022 
+19212 JOSE LUIZ CAMPOS DA CRUZ 31/03/2022 
+17744 DOUGLAS CARNEIRO 31/03/2022 
+87164 ENI BUSS SCHERWINSKI 31/03/2022 
+23427 JOAO BATISTA POCAS GONCALVES 31/03/2022 
+18252 SEBASTIAO MARIO DE OLIVEIRA 31/03/2022 
+32455 SONIA MARIA LOPES GONCALVES 31/03/2022 
+41608 MARIA DE FATIMA SALES LEANDRO 31/03/2022 
+6561 MARIA ALVES DA SILVEIRA 18/01/2022 
+63298 MANOEL GERONIMO DE SOUZA 03/02/2022 
+14251 NANCI DAS DORES GOMES 17/01/2022 
+804 GUNDA BECKER KIRSCH 11/03/2022 
+35659 MARIA CONCEICAO CORREA 04/02/2022 
+3062 CLEDIA MARIA DE ASSIS CAMPOS 23/02/2022 
+13003 JOSÉ THEORGE MARINHO 03/02/2022 
+5887 ZENAIDE FARIAS PINTO 28/03/2022 
+22776 NILZA CAETANO FONSECA 08/02/2022 
+34279 SALETE MARIA POTRICH 04/01/2022 
+13067 MARIA DO ROSARIO SANDY 16/02/2022 
+6664 ELZA MELO GOMES MACHADO 24/02/2022 
+79126 LOURIVAL JOAQUIM MACHADO 03/02/2022 
+791262 LOURIVAL JOAQUIM MACHADO 04/02/2022 
+13302 CELESTINO MARTINS DE ARAUJO 28/03/2022 
+5605 ROSA DE LIMA BARROS E SILVA 28/03/2022 
+12562 ELZA DA COSTA FERNANDES 11/03/2022 
+1595 MARIA CONCEIÇÃO ARBUES DE BRITO 16/02/2022 
+1595 MARIA CONCEIÇÃO ARBUES DE BRITO 16/02/2022 
+1595 MARIA CONCEIÇÃO ARBUES DE BRITO 16/02/2022 
+12649 GONCALO CORREA DA COSTA 11/03/2022 
+3895 JURACI LAURENTI DA SILVA 10/02/2022 
+4906 MARIA LUZIA DA SILVA PAITER 18/01/2022 
+23333 MARIA FEIJO DE MAGALHAES 18/01/2022 
+4423 IRENE TEIXEIRA MACHADO MARINHO 28/03/2022 
+28807 ELIAS DE OLIVEIRA SOUZA 11/02/2022 
+14637 MARIA AMELIA DOS ANJOS ROCHA 05/01/2022 
+3326 MARINA GONCALVES SOARES 29/03/2022 
+13158 EDA LÚCIA SEBEN MARQUEZINI 05/01/2022 
+
+[página 63]
+      Página 63 de 88 
+  
+ 
+22164 TELMA LAURA BRITTO DE LIMA 24/03/2022 
+38657 GERALDO IDELFONSO PEREIRA 03/02/2022 
+53972 ISOLINA SOLANGE DIAS 10/02/2022 
+39060 MARIA APARECIDA DOS SANTOS 08/03/2022 
+25677 MARIA APARECIDA DOS SANTOS 05/01/2022 
+8748 CLARICE GUIMARÃES JORGE LIMA 04/01/2022 
+29134 MARTA TONOLLI 08/03/2022 
+83404 FABIANO PEREIRA DE FREITAS 08/02/2022 
+32516 ANGELA MARIA TOTI 04/01/2022 
+40347 ELIANA MARIA THEODORO DA SILVA 17/03/2022 
+82494 LUIS FELIPE SABOIA RIBEIRO FILHO 24/03/2022 
+13666 MARIA ELISA BUFULIN GONCALVES 28/03/2022 
+19353 MARIA DA GRAÇA BARBOSA CAMARGO 05/01/2022 
+3272 MARIA JOSEFINA GONÇALVES CORRÊIA 08/02/2022 
+4417 IRENI SANTOS OLIVEIRA 29/03/2022 
+1001 JOSEFA JABUR MALUF MORAIS 08/02/2022 
+3942 NELZA PARADA DO PRADO 09/03/2022 
+1594 MARIA DE LOURDES DIAS ROLDAO 24/01/2022 
+25602 ZILDA OSÓRIO DA GAMA 24/01/2022 
+876942 TEREZINHA ARAUJO IZIDORO 06/01/2022 
+87694 TEREZINHA ARAUJO IZIDORO 06/01/2022 
+2224 LUCY AGUIAR SANT ANNA 28/03/2022 
+36717 MARIA DE LOURDES SOUZA RODRIGUES 04/02/2022 
+7569 CATARINA MONTEIRO MAYER 29/03/2022 
+5888 GENIVA BEZERRA 09/03/2022 
+57103 NELSON MENDES TORRES 24/01/2022 
+8990 KLEIDE COELHO DE LIMA 08/02/2022 
+5748 MARIA PORTO DOS SANTOS 09/03/2022 
+3938 ADEMILDE XAVIER DE OLIVEIRA 23/02/2022 
+2435 MARIA DO ROSARIO GUIA 29/03/2022 
+25110 APARECIDA ELVIRA VESSONI 28/03/2022 
+34324 ANTONIA EMIDIO GUIMARAES 02/02/2022 
+79520 
+SUZANA CATARINA OLIVEIRA DA ROSA 
+FONSECA 19/01/2022 
+46034 ADELMA NAZARIO NOBRE 03/02/2022 
+87164 ENI BUSS SCHERWINSKI 31/03/2022 
+16232 IZABEL MODESTO DOS PASSOS MESSIAS 11/03/2022 
+100103 SUELY MARTA DE SOUZA 24/01/2022 
+7944 ELUIZA MARIA DE OLIVEIRA 29/03/2022 
+
+[página 64]
+      Página 64 de 88 
+  
+ 
+12007 LEOPOLDINA SOARES TAVEIRA 08/03/2022 
+97115 VERA LUCIA SILVA DE SENA 06/01/2022 
+23513 LUISA ALVES LEITE 08/03/2022 
+17190 MARIA TEREZINHA BLANCO VERNIANO 29/03/2022 
+1281 AMALIA DA ROSA OLIVEIRA 28/03/2022 
+6024 ANA TEREZINHA RIBEIRO ALVES 28/03/2022 
+15772 MARIA ARMIDE BARRUECO PEREZ 01/02/2022 
+1322 LENIR PRADO DE CAMPOS 28/03/2022 
+1322 LENIR PRADO DE CAMPOS 28/03/2022 
+1618 SEBASTIANA FERREIRA DE SOUZA 10/02/2022 
+11672 IVANIL ANA DE OLIVEIRA 09/02/2022 
+71627 HENRIQUE DE FREITAS MENEGUELO 31/01/2022 
+14395 HILDA ALVES DOS SANTOS 23/02/2022 
+701 RAIMUNDA LOPES DOS SANTOS DORAZIO 28/03/2022 
+4901 ZILDA PEREIRA LEITE DE CAMPOS 09/03/2022 
+1282 ENAURA DE ARRUDA MOURA 28/03/2022 
+15158 RITA ZENAIDE DELGADO DOS SANTOS 24/01/2022 
+1777 
+DILMA SHIRLEY VILAS BOAS SAMPAIO 
+RODRIGUES 28/03/2022 
+17772 
+DILMA SHIRLEY VILAS BOAS SAMPAIO 
+RODRIGUES 28/03/2022 
+13118 MARIA CONCEICAO MEZA PUERRO 11/03/2022 
+13621 MARIA HELENA APOLICENA DANTAS 06/01/2022 
+1852 NEUSA RAMOS ARANTES DE SOUZA 16/02/2022 
+6463 REGINA ARAUJO ALVES 11/03/2022 
+32791 LURDES MARCHIORETTO 10/02/2022 
+183342 MARIA CONCEIÇÃO ANTUNES DE OLIVEIRA 08/02/2022 
+18334 MARIA CONCEIÇÃO ANTUNES DE OLIVEIRA 08/02/2022 
+33401 IRENE GIRALDO 10/02/2022 
+1714 ENORIZES DOS SANTOS SILVA 11/03/2022 
+59250 ELIANE MARTINS MARQUES MALACARNE 05/01/2022 
+85422 GLEIRE SOARES COSTA 24/01/2022 
+23078 NILCE GOMES DE MIRANDA 09/03/2022 
+1245 LUZIA MARIA FERRARI MARTINS 28/03/2022 
+32987 MARLÚCIA VERÔNICA GUIMARÃES VIEIRA 06/01/2022 
+21415 MARILENE MOURA LEAO GARCIA PARRA 11/03/2022 
+23058 ISETE DE ALMEIDA PRADO ALENCAR 05/01/2022 
+112706 VALDELICE APARECIDA MIRANDA 09/03/2022 
+339 MARIA DOLORES ROCHA 05/01/2022 
+
+[página 65]
+      Página 65 de 88 
+  
+ 
+12484 LINDINALVA ARAUJO PEIXOTO 09/03/2022 
+35783 NEUSA MARIA TEIXEIRA SILVA 09/02/2022 
+4094 ALVANY LEOCÁDIO DE MORAES 28/03/2022 
+40942 ALVANY LEOCÁDIO DE MORAES 28/03/2022 
+7208 MARIA ENIR DA SILVA PEREIRA 08/03/2022 
+5512 MARIA CECILIA RAMOS PACE 09/02/2022 
+551 MARIA CECILIA RAMOS PACE 09/02/2022 
+35320 MARIA ALICE LOMBARDO DE LIMA 17/01/2022 
+2287 LUCILA ROSA DE SOUZA SANTOS 08/03/2022 
+13596 STELA MARIA ALVES VILELA 04/01/2022 
+13926 TEREZINHA ZAMBENEDETTI DOS SANTOS  04/01/2022 
+3735 ROSA MARIA DE LIMA 28/03/2022 
+80580 MARIA AUXILIADORA DA COSTA NEVES 17/01/2022 
+13500 MIRIAN MARQUES DOS SANTOS 11/03/2022 
+40824 MARIA HELENA DA SILVA RAMOS 08/02/2022 
+2184 MARINA LUIZA SARAVI ANDERSON 09/03/2022 
+94134 MARIA ROSA DE MELO E SILVA 21/03/2022 
+31683 GILZA OLIVEIRA DO NASCIMENTO 17/01/2022 
+82422 SARA MARADEI MOTTA 20/03/2022 
+40837 AUREA TERESINHA MURARO ROSOLEM 09/03/2022 
+5292 OFÉLIA CÂNDIDA BATISTA 28/03/2022 
+19000 VERA LUCIA DE MELO 09/02/2022 
+23548 GERENICE DOS SANTOS ALVES CARVALHO 07/02/2022 
+84388 
+SULAMIRTES LOURDES SILVA GALVAO E 
+SOUSA 10/03/2022 
+37661 SALETE MARIA BORRE PANSERA 10/03/2022 
+2178 MARIA JOSE DE SANTANA 16/02/2022 
+5520 ANA PEDROSA DA SILVA 24/02/2022 
+ 
+Cabe ressaltar que a triagem de 97 dos requerimentos de aposentadorias enviados 
+para análise do INSS nesse período, foram  feitas de forma diferente. Isso ocorreu de forma 
+excepcional, devido a Dataprev ter disponibilizado os requerimentos que foram indeferidos 
+no antigo sistema Comprev para reanálise do regime instituidor. Essa triagem ocorreu da 
+seguinte forma: 
+ Emissão do r elatório completo de Exigência/Indeferido no sistema BG Comprev para 
+elaboração de planilha de controle. 
+ A partir da planilha, os analistas extraem o número do CPF do segurado e verificam o 
+motivo do indeferimento pelo INSS no sistema Comprev e abrem o processo de concessão 
+
+[página 66]
+      Página 66 de 88 
+  
+ 
+do sistema Gdprev ou E-turmalina, para analisar se o benefício é passível de compensação 
+ou não. 
+ Se verificado que o benefício não dá direito a compensação financeira, o analista ratifica 
+o indeferimento no sistema Comprev, e este não será mais passível de nova solicitação. 
+ Se verificado que o benefício foi concedido com cômputo de tempo do  RGPS e que, 
+portanto, tem direito a compensação, segue -se todas as etapas de triagem, análise e 
+conferência do manual do Comprev. Já a etapa de postagem no sistema é realizada de 
+forma diferenciada considerando que este já estava no sistema Comprev, sendo  assim, o 
+analista irá apenas corrigir as informações incorretas e acrescentar os documentos que 
+faltam. 
+Com o trabalho de reanálise dos indeferidos houve, até o momento, 1.647 ratificações de 
+indeferimento. Os principais motivos foram: todo o tempo comput ado na aposentadoria 
+vinculados ao RPPS do estado; aposentadoria por invalidez cuja doença se enquadra no 
+art. 151 da Lei 8.213/1991; requerimento duplicado no sistema Comprev. 
+ 
+ 
+Requerimentos de Pensão 
+ 
+A triagem de Pensão por Morte é realizada a partir d as compensações de 
+aposentadoria no sistema Comprev. Se a compensação foi cessada por óbito e o benefício de 
+aposentadoria gerou uma pensão, terá direito a compensação previdenciária, essa 
+identificação é feita na fase de triagem. 
+Ainda na triagem é verificado se a pensão foi homologada pelo TCE/MT e em caso 
+positivo, salva-se a publicação do Acordão, publicação do ato de concessão, certidão de óbito 
+e certidão de casamento, nascimento ou de união estável. Se a homologação/acórdão ainda 
+não foi publicada, apenas identifica-se na planilha de controle. 
+Na análise de pensão não há necessidade de elaboração de documento 
+complementar, portanto a conferência consiste em confirmar o direito a compensação e os 
+documentos levantados. Após a conferência, efetiva-se o requerimento no sistema Comprev. 
+Nesse trimestre foram realizados 24 requerimentos de compensação 
+previdenciária de pensão por morte ao INSS, conforme relação abaixo: 
+Matrícula Nome Beneficiário 
+Data da 
+Situação 
+83724001 BENJAMIN AMARO LEITE 03/01/2022 
+25101 MANOEL SILVERIO DA SILVA 04/01/2022 
+316670014 PEDRO JESUS DA PURIFICACAO 04/01/2022 
+8769402 TEREZINHA ARAUJO IZIDORO 04/01/2022 
+8204001 RONEY LEITE MARTINS 05/01/2022 
+
+[página 67]
+      Página 67 de 88 
+  
+ 
+219760012 EUSTACIO FLORENCIO 05/01/2022 
+40198 LOURIVAL BENEDITO COENGA 05/01/2022 
+92420010 AMIR PEREIRA BUENO 05/01/2022 
+85600016 HENRIQUE JACOB PFANNEMULLER 07/01/2022 
+27086 EVANIL CASSIANO PINA 07/01/2022 
+21598 JERONIMO DELFINO DE OLIVEIRA 07/01/2022 
+83618001 ROMAO FERREIRA DE SOUZA 10/01/2022 
+93220014 FRANCISCO TENORIO CAVALCANTE 18/01/2022 
+8041 ANELCINO GONCALVES 18/01/2022 
+85050016 ADAO MOREIRA DE OLIVEIRA 14/03/2022 
+32766001 EDSON PACHECO DE REZENDE 22/03/2022 
+429900015 ELIANA AUXILIADORA DE SOUZA OLIVEIRA 22/03/2022 
+3641001 AMAURI DE SOUZA BRITO 22/03/2022 
+16333001 WALDEMAR CORREA DE MORAES 22/03/2022 
+22275001 ATANILIO CAMILO DE OLIVEIRA 23/03/2022 
+8164001 CALIXTO DE AMORIM 23/03/2022 
+23765 JOAO CORREIA DA SILVA 25/03/2022 
+123501 EDVALDO RODRIGUES PAIVA 28/03/2022 
+19953001 ACY NUNES DE SIQUEIRA 28/03/2022 
+ 
+Ainda não foram identificados benefícios de Pensão por Morte passíveis de 
+compensação com RPPS. 
+ 
+ 
+Análise de Requerimentos do RGPS 
+São as solicitações de compensação previdenciária feitas pelo INSS e demais RPPS, 
+cujo benefício tenha sido concedido por eles com tempo de contribuição e CTC emitida pelo 
+RPPS do Estado de Mato Grosso. 
+Para análise dos requerimentos o analista deve acessar o requerimento na ordem 
+cronológica em que aparece no sistema Comprev e fazer a conferência de todos as 
+informações e documentos apresentados, objetivando validar a compensação previdenciária 
+solicitada ou não. Caso alguma informação ou documento esteja em desacordo, abre -se 
+exigência para que o regime solicitante corrija a informação indicada, apenas se o analista 
+julgar que o requerimento apresentado não é passível de compensação, este é indeferido. 
+No primeiro trimestre de 2022 foram analisados 12 requerimentos emitidos pelo 
+INSS, sendo que: 03 foram aprovados,  01 indeferido e para os outros 08 foram abertas 
+exigências, conforme relação abaixo: 
+ 
+
+[página 68]
+      Página 68 de 88 
+  
+ 
+Nome Situação Após a Análise 
+UIRTON EUDOCIO DE CASTILHO APROVADO 
+LEILA MENDES DA SILVA APROVADO 
+ODENIL DE CAMPOS BOTELHO APROVADO 
+ISAURA DA COSTA E FARIA EXIGENCIA 
+MAMEDES PEDROSO DE ARRUDA EXIGENCIA 
+ALFREDO RODRIGUES DOS SANTOS EXIGENCIA 
+WALDIR FANAIA DIAS EXIGENCIA 
+NILZA BOTELHO LANNES EXIGENCIA 
+EDNE DE SIQUEIRA SILVA EXIGENCIA 
+JASON JOSE RODRIGUES EXIGENCIA 
+JOSE MAURICIO PINTO DE BARROS EXIGENCIA 
+WILTON DE OLIVEIRA INDEFERIDO 
+ 
+Quanto aos requerimentos realizados pelos RPPS, foram analisados 24, sendo que: 
+12 foram aprovados, para outros 12 foram abertas exigências e nenhum foi indeferido. Os 
+requerimentos que foram analisados no trimestre estão apresentados no quadro abaixo: 
+ 
+Nome RPPS Solicitante Situação Após A Análise 
+PAULA LUIZA SCHAFER KARPINSKI PARANÁ APROVADO 
+MARIA DE LOURDES FERREIRA DA SILVA NOVA CANAÃ APROVADO 
+IDA MARCOLAN SORRISO APROVADO 
+IVONE SALETE GAMLA OBEROSLER SORRISO APROVADO 
+MARTA COPATTI SORRISO APROVADO 
+GLEIDE AUXILIADORA FELISARDA SANTANA SORRISO APROVADO 
+MASIRA TREVISAN RODRIGUES SORRISO APROVADO 
+NILMA MARIA ROSA GOIÁS APROVADO 
+LUZENI DUARTE GONCALVES GOIÁS APROVADO 
+ELZA PEREIRA DE CARVALHO CAMPOS SORRISO APROVADO 
+NEIDI GOIS FILGUEIRA SORRISO APROVADO 
+INES ALVES DE SOUZA RAMBO SORRISO APROVADO 
+HELENA ALMEIDA DIAS DE CAMPOS 
+MINISTÉRIO DA 
+ECONOMIA EM EXIGÊNCIA 
+GIOVANA MONTEIRO DA SILVA 
+MINISTÉRIO DA 
+ECONOMIA EM EXIGÊNCIA 
+ADEVAIR BEATRIZ DA SILVA CUIABA EM EXIGÊNCIA 
+
+[página 69]
+      Página 69 de 88 
+  
+ 
+ELAINE KLEIN CAMPO VERDE EM EXIGÊNCIA 
+JOAO RODRIGUES CARDOSO CUIABA EM EXIGÊNCIA 
+APARECIDA DE LIMA NOVO MUNDO EM EXIGÊNCIA 
+DOLORES MARIA MATTANA 
+LUCAS DO RIO 
+VERDE EM EXIGÊNCIA 
+EGMAR FRANCISCA DE OLIVEIRA CAMPO VERDE EM EXIGÊNCIA 
+LIZETE MARIA DA COSTA 
+LUCAS DO RIO 
+VERDE EM EXIGÊNCIA 
+INES MARIA GABRIEL SORRISO EM EXIGÊNCIA 
+MARISTELA FATIMA ZANATTA SORRISO EM EXIGÊNCIA 
+ELISABETE TERESINHA ZANATTA SORRISO EM EXIGÊNCIA 
+ 
+ 
+Ajuste de Contas 
+Ao término de cada competência aguarda -se a liberação da prévia da folha de 
+pagamento no sistema Comprev conforme cronograma disponibilizado mensalmente pela 
+Secretaria de Previdência – SPREV, para  gerar o relatório de ajustes de contas da competência 
+onde são levantados os valores de receitas e despesas do RPPS do estado de Mato  Grosso 
+relativo a compensação com o RGPS e demais regimes de previdência, para controle e 
+elaboração de relatórios que são enviados mensalmente à Coordenadoria de Receitas 
+Previdenciárias. 
+Após, aguarda-se a consolidação da folha de pagamento do Comprev e  emite-se 
+Processos Administrativos via Sigadoc para a Coordenadoria Financeira e Contábil informando 
+sobre os valores que deverão ser pagos aos regimes de previdência credores até o quinto dia 
+útil do mês seguinte. Emite-se também Comunicação Interna para a Gerência de Arrecadação 
+informando sobre os valores que deverão ser creditados pelos regimes de previdência 
+devedores.  
+Em anexo são apresentados alguns exemplares desses documentos emitidos e 
+enviados no trimestre. 
+Após confirmação pela Gerência de Arr ecadação do valor creditado referente ao 
+saldo de compensação previdenciária em conta própria do Comprev, e confirmação da 
+Gerência Financeira de pagamento dos valores devidos, confere-se com o valor informado no 
+relatório do sistema Comprev para informar via Comunicação Interna - CI à ambas as áreas os 
+valores de receitas e despesas apuradas para a competência, bem como, o saldo líquido 
+creditado. Em anexo é apresentado um exemplar de CI emitida e enviado no trimestre. 
+ 
+CONFORMIDADE DE PROCESSOS 
+Na análise dos procedimentos para requerimento de compensação previdenciária 
+junto ao INSS e outros Regimes Próprios de Previdência, orientada pelo manual e o fluxo de 
+
+[página 70]
+      Página 70 de 88 
+  
+ 
+procedimentos da Gerência de Compensação Previdenciária, esta Unidade de Conformidade 
+constatou que os 370 (trezentos e setenta) requerimentos postados no 1º trimestre de 2022 
+estão conforme, haja vista o próprio sistema Comprev não inserir requerimentos na fila de 
+análise se eles não estiverem com toda a documentação exigida anexada, caso contrário essa 
+solicitação entrará na fila com status “em exigência”, o que não ocorreu nas postagens citadas.  
+Para essa constatação foram selecionados por amostragem, de forma aleatória, 13 
+requerimentos, os quais estão abaixo relacionados, e verificada as informações postadas bem 
+como se os documentos anexados no sistema Comprev são compatíveis com esses dados. 
+ 
+Amostragem de postagem de requerimentos de compensação ao RGPS e RPPS. 
+ 
+Matrícula Nome Beneficiário Data da Situação 
+122657 SUELY APARECIDA DE OLIVEIRA SOUZA 05/01/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+200441 EDGAR DIAS CORREA 21/01/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+100103 SUELY MARTA DE SOUZA 24/01/2022 
+ 
+Conferido no sistema COMPREV, 2 Requerimentos (1 
+RGPS e outro RPPS) com todas as informações 
+necessárias e documentos inseridos conforme legislação. 
+712 JORCY CARDOSO 25/01/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+27300 
+MATILDE BERNARDINO DE SOUZA 
+CARVALHO 25/01/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+49985 ROSALINA ROCHA DE ARAUJO 30/01/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+87692 VALDERINO OLIVEIRA PASSINATO 30/01/2022 
+
+[página 71]
+      Página 71 de 88 
+  
+ 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+82086 JOAO ARAUJO GOMES 07/02/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+44175 EDSON TELES DO COUTO 07/02/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+79828 DORACI PEREIRA DE CAMPOS 11/02/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+33773 ISABEL SANTANA SALIONI 11/02/2022 
+ 
+Conferido no sistema COMPREV, 2 Requerimentos (1 
+RGPS e outro RPPS) com todas as informações 
+necessárias e documentos inseridos conforme legislação. 
+15785 EREMITA DE MATOS 30/03/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+87805 MARIA AMELIA GOMES 30/03/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+ 
+ 
+Com relação aos requerimentos de pensão, eles seguem os critérios estabelecidos 
+pela legislação e pelo manual do Comprev. Como ocorre nas postagens do requerimento de 
+aposentadoria, quando se faz um requerimento no sistema, havendo alguma inconsistência 
+ou falta de documentação, ele aparecerá com status “em exigência”, o que não ocorreu nas 
+24 solicitações do trimestre.  
+ 
+Apontamento: No relatório de informações encaminhada pela Gerência de 
+Compensação Previdenciária a esta Unidade de Conformidade existe a informação que “Ainda 
+não foram identificados benefícios de Pensão por Morte passíveis de compensação com 
+
+[página 72]
+      Página 72 de 88 
+  
+ 
+RPPS”, porém dentre os 3 requerimentos selecionados na amostragem, relacionados abaixo, 
+percebemos que existe um destes requerendo a compensação da pensão por morte ao RGPS 
+e também consta no sistema 2 requerimentos de compensação de aposentadoria aos Regimes 
+Próprios do de São Paulo e de Minas Gerais. Por este motivo, fica a pendência para o próximo 
+trimestre de requerer a compensação de pensão por morte a esses RPPS. 
+ 
+ 
+Amostragem de postagem de requerimentos de pensão ao RGPS e RPPS. 
+Matrícula Nome Beneficiário Data da Situação 
+8769402 TEREZINHA ARAUJO IZIDORO 04/01/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+OBS.: Existe requerimento de aposentadoria aos RPPS 
+do Estado de SP e MG, sendo necessário requerer a 
+compensação para a pensão a esses regimes. 
+429900015 
+ELIANA AUXILIADORA DE SOUZA 
+OLIVEIRA 22/03/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+3641001 AMAURI DE SOUZA BRITO 22/03/2022 
+ 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos inseridos 
+conforme legislação. 
+ 
+ 
+ 
+Quanto às análises dos requerimentos de compensação recebidas do RGPS e RPPS, 
+totalizando 36 no trimestre, observa -se que as aprovações, as aberturas de exigências e os 
+indeferimentos seguiram os parâmetros estabelecidos pelo DECRETO Nº 10.188, de  20 de 
+dezembro de 2019 . Nos requerimentos em que foram abertas exigências, constatamos por 
+amostragem em consulta a esses requerimentos dentro do sistema COMPREV, que elas estão 
+em conformidade com as normas estabelecidas pelo decreto  supracitado e que um desses 
+requerimentos já teve a exigência cumprida e o mesmo encontra -se aprovado e em 
+compensação. Os requerimentos aprovados e os indeferidos consultados na amostragem 
+
+[página 73]
+      Página 73 de 88 
+  
+ 
+também estão conforme manuais, fluxo e legislações. Foram selecio nados 3 requerimentos 
+advindos do RGPS e outros 3 dos RPPS, conforme relação abaixo: 
+ 
+Amostragem de requerimentos analisados RGPS. 
+NOME SITUAÇÃO 
+ODENIL DE CAMPOS BOTELHO APROVADO 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos 
+inseridos conforme legislação. 
+WALDIR FANAIA DIAS EXIGÊNCIA 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos 
+inseridos conforme legislação. 
+Exigência em 06/01/2022 – Tempo total incorreto; 
+Cumprida exigência em 10/01/2022 
+Aprovado em 11/01/2022 
+Estado atual em compensação. 
+WILTON DE OLIVEIRA INDEFERIDO 
+Conferido no sistema COMPREV, Requerimento com 
+todas as informações necessárias e documentos 
+inseridos conforme legislação. 
+Obs.: Foi concedida a possibilidade de comprovação 
+de dados para compensação, porém os documentos 
+apresentados são incompatíveis com a exigência da 
+legislação. 
+ 
+Amostragem de requerimentos analisados RPPS. 
+Nome 
+REGIME DE 
+ORIGEM SITUAÇÃO 
+IVONE SALETE GAMLA 
+OBEROSLER SORRISO APROVADO 
+Conferido no sistema COMPREV, Requerimento com todas as 
+informações necessárias e documentos inseridos conforme 
+legislação. 
+ 
+NILMA MARIA ROSA GOIÁS APROVADO 
+
+[página 74]
+      Página 74 de 88 
+  
+ 
+Conferido no sistema COMPREV, Requerimento com todas as 
+informações necessárias e documentos inseridos conforme 
+legislação. 
+ 
+ADEVAIR BEATRIZ DA SILVA CUIABA EM EXIGÊNCIA 
+Conferido no sistema COMPREV, Requerimento inserido em estado 
+de exigência automaticamente pelo sistema por falta de upload de 
+documentos comprobatórios. 
+ 
+ 
+Após análise dos requerimentos no sistema Comprev e das evidências de envio de 
+dados financeiros à contabilidade, esta Unidade de Conformidade conclui que os 
+procedimentos operacionais da Gerência de Compensação Previdenciária e os prazo s legais 
+se encontram dentro dos critérios definidos no Mapeamento e Manualização do MTPrev, bem 
+como atendem as legislações vigentes sobre o assunto, ficando apenas uma pendência para o 
+próximo trimestre de produzir o requerimento de pensão da servidora f alecida, Terezinha 
+Araújo Izidoro, aos RPPS como informado acima. 
+ 
+6. CONTROLE DAS ATIVIDADES DE INVESTIMENTOS  E ATUÁRIA 
+Objetiva-se com esse relatório aferir o cumprimento do conjunto de atividades das 
+áreas de investimentos e atuária de maneira a possibilitar que as ações sejam desenvolvidas 
+dentro dos padrões de legalidade. 
+ 
+Gestão dos Investimentos 
+A política de investimentos 2022 foi elaborada pelo Comitê de Investimentos e 
+devidamente aprovada pelo Conselho de Previdência, encontra -se publicada no sítio do 
+MTPrev, http://www.mtprev.mt.gov.br/politica-anual-de-investimentos, bem como a 
+publicação do DPIN 2022 se encontra devidamente publicado no CADPREV, conforme se 
+observa na tela abaixo, ressalta -se que a meta atuarial para o ano de 2022 aprovada pelo 
+Conselho de Previdência foi de 5,00%.  
+ 
+3.1.1 Seguindo os padrões regulamentares e legais foi executado o 
+credenciamento do Banco do Brasil no prazo regulamentar, como o Banco do Brasil possui 
+contrato com o Estado de Mato Grosso de exclusividade para  a gestão do caixa estadual, é 
+feito ainda assim o levantamento dos indicadores de solvência do Banco do Brasil a fim de 
+permitir que os recursos previdenciários sejam alocados em uma instituição financeira 
+solvente, a documentação do credenciamento se encontra publicado no sítio do MTPrev                                                                                                                    
+
+[página 75]
+      Página 75 de 88 
+  
+ 
+(http://www.mtprev.mt.gov.br/credenciamento-das-instituicoes-financeiras), constatou -se 
+que o Banco do Brasil apresenta condições para recepcionar os recursos previdenciários do 
+Estado de Mato Grosso, a publicação no sítio foi feita dentro do prazo regulamentar, 30 de 
+junho de 2021. O próximo credenciamento será feito até 30/06/2022. 
+ 
+3.1.2 As autorizações de aplicações e resgates utilizadas para a 
+movimentação financeira do recursos previdenciárias foram devidamente elaboradas para 
+cada movimento de aplicação e resgate dos recursos previdenciários e encontra -se 
+devidamente registrada no Demonstrativo DAIR no Cadprev do Ministério da Previdência e 
+Trabalho além das publicações no sítio do MTPrev                                                                                   
+http://www.mtprev.mt.gov.br/apr . 
+ 
+3.1.3 Os ajustes para enquadramento das aplicações foram efetuados com 
+sucessos a fim de respeitar a legislação vigente sobre a matéria, a saber a Resolução do 
+Conselho Monetário Nacional 4963, prova disso é a aprovação sem ressalvas p elo Comitê de 
+Investimentos conforme atas publicadas no sítio do MTPrev: 
+http://www.mtprev.mt.gov.br/comite-de-investimentos, além da ausência de notificações do 
+CadPrev sobre possíveis desenquadramentos das aplicações. 
+ 
+ 
+ 
+3.1.4 O lançamento do Demonstrativos DAIR do MTPrev dos meses de janeiro 
+a março foram prorrogados até 31 de maio de 2022.  
+ 
+
+
+[página 76]
+      Página 76 de 88 
+  
+ 
+ 
+ 
+Observa-se que os padrões normativos e legais estão devidamente alcançados e 
+dessa maneira a seguir apresentaremos os resultados gerenciais da excelência de 
+atendimento normativo/legal das aplicações de recursos previdenciários do MTPrev, ainda 
+que sejam recursos de fluxo de caixa e as operações sejam de curtíssimo prazo não se 
+enquadrando sequer no conceito de investimentos, que pressupõe que os recursos ficam pelo 
+menos um ano aplicado/investido. 
+ 
+
+
+[página 77]
+      Página 77 de 88 
+  
+ 
+Resultados da Gestão de Investimentos  
+Consequência da minúcia da observância normativa e do foco em resultados, a seguir 
+apresentamos os resultados alcançados: 
+ 
+Alocações das Contas em seus respectivos Fundos de Investimentos 
+ 
+ 
+Observa-se que os recursos estão alocados em fundos do Banco do Brasil específicos 
+para atender carteiras previdenciárias e na conta benefícios foram alocados no primeiro 
+trimestre de 2022: R$ 82,2 milhões, na conta taxa administrativa R$ 23,3 milhões, na conta de 
+Comprev R$ 883 mil e por fim na conta específica dos militares o montante aplicado é de R$ 
+20,3 milhões, totalizando R$ 126,7 milhões.6 
+ 
+Enquadramento das Posições 
+ Os recursos estão alocados da seguinte forma: 66,16% em FI RFIRF -M1, o máximo 
+permitido é 100%, e 31,79% FI RF FLUXO, máximo permitido pela Resolução do CMN é 75%. 
+Dessa maneira se evidencia o enquadramento da carteira. 
+ 
+ 
+                                                           
+6 Posições consolidadas referentes ao fechamento do mês de março/ 2022. 
+
+
+[página 78]
+      Página 78 de 88 
+  
+ 
+ 
+ 
+Rentabilidade 
+No período de janeiro a março aferiu um montante de R$ 2,44 milhões de rendimento 
+líquido, observa-se um crescimento da rentabilidade em função do aumento da SELIC.  
+ 
+ 
+Comparativo de Rentabilidade 2021 versus 2020 
+  
+Observamos crescimento contínuo na rent abilidade ao longo do ano, superando 
+os resultados de 2021, este crescimento está diretamente relacionado com o perfil dos fundos 
+de investimentos onde os recursos estão aplicados, sendo fundos IRF -M1 e CDI, que se 
+beneficiaram das elevações na taxa SELIC meta ocorridas no final de 2021 e início de 2022. 
+ 
+
+
+[página 79]
+      Página 79 de 88 
+  
+ 
+ 
+Demonstrativo de Resultado de Avaliação Atuarial  
+O demonstrativo de resultado da avaliação atuarial de 2021 se encontra 
+devidamente publicado no Cadprev, conforme se observa no link: 
+https://cadprev.previdencia.gov.br/Cadprev/pages/modulos/draa/consultarDemonstrativos.
+xhtml .  
+ 
+ 
+ 
+Considerações Finais   
+O cenário projetado para 2022 não contempla expectativas otimistas: para este 
+ano é aguardado um crescimento do Produto Interno Bruto próximo de zero ou mesmo uma 
+retração resultante da modesta recuperação da atividade após o pior momento da pandemia, 
+associado à uma inflação anual acima dos 10,00% e taxa SELIC meta em 11,75%.  Soma -se a 
+estas expectativas o temor da situação fiscal do país, que piorou após sinalização do governo 
+que pretende aumentar a transferência de recursos por meio do Auxílio Brasil ( reformulação 
+do Bolsa Família) ultrapassando o teto de gastos do governo, piorando a visibilidade e 
+confiança do mercado externo quanto à estabilidade e ambiente de negócios do Brasil. Por 
+outro lado, as aplicações de curto prazo, principalmente atreladas ao CDI, podem se beneficiar 
+da alta da taxa SELIC, trazendo maior rentabilidade com menor risco, se comparadas com 
+investimentos de maior duration.  
+
+
+[página 80]
+      Página 80 de 88 
+  
+ 
+CONFORMIDADE DE PROCESSOS 
+Analisando as informações da Gestão de Investimentos e Atuária, esta Unidade de 
+Conformidade informa, como no trimestre anterior, que o credenciamento da instituição 
+financeira Banco do Brasil fora realizado anteriormente dentro do prazo anual não sendo 
+necessário um novo credenciamento para este trimestre. O documento comprobatório desse 
+procedimento encontra -se no link  http://www.mtprev.mt.gov.br/comite-de-investimentos 
+para consulta. 
+Identificamos que os Demonstrativos de Aplicações e Investimentos de Recursos 
+– DAIR de janeiro a março de 2022 tiveram prazo de envio prorrogado conforme a Portaria 
+MTP 1.055, de 31 de dezembro de 2021 constante neste relatório. O novo prazo para envio 
+do DAIR é 31/05/2022. 
+A alocação dos recursos esteve em conformidade com a política anual de 
+investimentos do MTPrev e com a Resolução 4963 do CMN – Conselho Monetário Nacional 
+sanando assim o desenquadramento ocorrido no mês de dezembro de 2021.  
+Há de se destacar ainda que, a rentabilidade dos recursos alocados está em uma 
+crescente mensal. Isso se dá devido à alta da Selic Meta durante o primeiro trimestre de 2022. 
+Enfim, concluímos que a Coordenadoria de Investimentos e Atuária, em seus 
+procedimentos operac ionais, vem cumprimento rigorosamente os critérios definidos no 
+Mapeamento e Manualização do MTPrev, bem como as legislações vigentes sobre o assunto. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 81]
+      Página 81 de 88 
+  
+ 
+7. TECNOLOGIA DA INFORMAÇÃO  
+ 
+Em análise sobre as  atividades relativas aos procedimentos de contingência para 
+realização de cópias e segurança dos sistemas informatizados e dos bancos de dados, controle de 
+acesso – físico e lógico da Coordenadoria de Tecnologia da informação, verifica -se a existência 
+regulamentos e fluxos divulgados no site da autarquia: 
+• Fluxo de cópia de segurança TI; 
+• Fluxo de Controle de acesso (físico e lógico); 
+• Política Corporativa de Segurança da Informação - PCSI 
+• Manual de Controle de Cópia de Segurança da Informação 
+• Plano de Contingência MTI 
+ 
+A fim de evidenciar se o setor vem cumprindo o estabelecido nos fluxos e normativas, 
+foram analisadas as informações abaixo relatadas  pelo Coordenador de Tecnologia da Informação, 
+referentes aos meses janeiro, fevereiro e março/2022 , bem como conversas com os setores 
+envolvidos.   
+ 
+SEGURANÇA FÍSICA 
+Atualmente o acesso físico do datacenter, onde se encontram ativos de informação que 
+podem ser alvo de ameaças, assim como outras salas que tenham equipamento tais como a 
+dispositivos de redes, roteadores, switches, hubs, servidores, é controlado pelo Coordenador de TI por 
+meio de chave/fechadura comum. Sendo assim, a entrada de pessoas é limitada apenas com sua 
+autorização para que se tenha o acesso restrito às instalações.  Visando a melhoria no controle de 
+acesso físico, está em fase de elaboração do Termo de Referência para a compra de equipamento 
+eletrônicos mais modernos de restrição de acesso, porém como é algo que necessita de tempo, haverá 
+morosidade na execução. Precisaremos aguardar. 
+ 
+SEGURANÇA LÓGICA 
+Atualmente os computadores presentes no MTPREV estão conectados ao servidor através 
+de um serviço de diretório conhecido como Active Directory. Esse serviço de diretório permite a gestão 
+centralizada e padronizado de usuários e computadores. O MTPREV segue por convenção a criação de 
+usuário utilizando a primeira letra do nome seguido do último sobrenome. A senhas seguem o padrão 
+de complexidade padrão do Active Directory. 
+A solicitação de acesso à rede, aos computadores e sistemas da Autarquia deve primeiro 
+ser enviada ao setor de Gestão de Pessoas para validação, pois é necessário saber a situação atual do 
+servidor, assim como qual a lotação que se encontra. Todas as solicitações são tratadas de acordo com 
+um procedimento formal que garanta que as verificações de segurança sejam realizadas e que a 
+autorização seja obtida antes da criação da conta de usuário. 
+
+[página 82]
+      Página 82 de 88 
+  
+ 
+ 
+Cada conta de usuário tem um nome de usuário exclusivo que não é compartilhado. 
+Contas de usuário genéricas, ou seja, contas usadas por um grupo de pessoas não são criadas, pois não 
+fornecem garantias suficiente de responsabilidade. É responsabilidade da chefia imediata solicitar a 
+admissão ou suspensão dos direitos de acesso. Uma senha inicial simples é criada na configuração da 
+conta e comunicada ao usuário por meio de formulário. O usuário é obrigado a alterar a senha padrão 
+no primeiro uso da conta. 
+Quando o servidor é desligado do MTPREV, em circunstâncias comuns, seu acesso aos 
+sistemas e dados é ser suspenso no úl timo dia de trabalho. Em circunstâncias excepcionais, em que 
+haja um risco do servidor tomar atitudes que possam prejudicar a MTPREV antes da rescisão, uma 
+solicitação para remover o acesso pode ser aprovada e executada antes do desligamento oficial. 
+As contas de usuário são inicialmente suspensas, e não excluídas. Os nomes das contas 
+de usuários não são ser reutilizados, evitando confusão no caso de uma investigação posterior. Cada 
+usuário tem o direito de acesso e permissões a sistemas de computador e dad os que sejam 
+compatíveis com as tarefas que deve executar. Em geral, isso será baseado na função, ou seja, uma 
+conta de usuário será adicionada de acordo com o preenchimento do Formulário de Perfil que contém 
+as permissões de acesso exigidas para função designado pelo chefe imediato. 
+Atualmente, os Gestores de Sistemas são obrigados a analisar quem tem acesso às suas 
+áreas de responsabilidade e o nível de autorização baseados no Formulário de Perfil. Identificando: 
+• Pessoas que não devem ter acesso (por exemplo, saiu da Autarquia); 
+• Contas de usuário com mais acesso do que o exigido pela função; 
+• Contas de usuário com alocações de função incorretas; 
+• Contas de usuário que não fornecem identificação adequada, por exemplo contas genéricas ou 
+compartilhadas; 
+Foram realizadas as seguintes manutenções nas permissões de acesso: 
+SISTEMAS PERFIL  MANUTENÇÃO 110 
+E-MAIL 24  DESLIGAMENTO 12 
+E-TURMALINA 26    
+GDPREV 4    
+GESTÃO DE VIAGEM 1    
+MKTZAP 0    
+PASTA DA REDE 36    
+PROTOCOLO 8    
+SEAP/QWS 9    
+SIGPAT 2    
+     
+ 
+Quanto ao controle de acesso lógico, constatou-se que foi iniciado em janeiro de 2022 um 
+novo procedimento com a utilização do Sistema Central de Chamados, tanto para conceder acessos 
+aos Sistemas quanto para encerrá -los, conforme estabelecido nos fluxos e ncaminhados pelo 
+Coordenador de T.I. (em anexo), e sua implementação está em fase de aprimoramento.  
+
+[página 83]
+      Página 83 de 88 
+  
+ 
+Vê-se que a utilização do referido sistema tornou mais prático e otimizado o 
+procedimento e a gestão do controle de acessos. 
+Observamos que o fluxo de Cont role de Acesso exibido no site do MTPREV ainda é o 
+antigo, não correspondendo ao procedimento adotado atualmente. Portanto, recomenda -se a 
+atualização para constar os novos fluxos, já elaborados pelo Coordenador de Tecnologia da 
+Informação.  
+ 
+RELATÓRIO DE ATENDIMENTO 
+Número de 
+chamados  
+Abertos 
+Número de 
+chamados 
+solucionados 
+Tempo médio 
+para solução 
+Observação 
+741 736 8 horas 36 
+minutos 
+Os 5 (cinco) chamados foram 
+solucionados posteriormente a data 
+de consulta do relatório 
+ 
+Verifica-se que o “tempo médio de solução” das demandas internas aumentou 
+consideravelmente em relação ao trimestre anterior, passando de 4:45h para 8:36h. Recomenda -se 
+analisar a causa e, se for o caso, possíveis soluções para a redução do tempo de espera.  
+ 
+PROCEDIMENTOS DE CONTINGÊNCIA 
+ 
+Com relação à atividade de cópia de segurança, foram evidenciados os relatórios dos 
+backups realizados no 1º trimestre de 2022, que demonstraram não ter havido intercorrências capazes 
+de comprometer a integridade das info rmações, bem como o cumprimento da periodicidade no 
+backup das informações. A informação provém do MTI, responsável pelo processamento, 
+armazenamento guarda das informações desta Autarquia. (anexo) 
+Observa-se pelos relatórios dos backups, que a periodicida de de realização dos mesmos 
+é bem mais espaçada do que aquela estabelecida no Manual de Controle de cópia de segurança da 
+informação, contudo, verifica -se também que, pelo fluxo de segurança TI, tais serviços são 
+inteiramente delegados à MTI. Desse modo, recomenda-se a notificação do MTI para o cumprimento 
+dos procedimentos e periodicidades estabelecidos no Manual.  
+Ressalvadas as considerações acima, que foram possíveis verificar com o material 
+analisado, pode-se afirmar que de maneira geral que os procedimentos do MTPREV, estão em acordo 
+com as normas internas estabelecidas para o setor de Tecnologia da Informação, mediante as 
+informações prestadas pela coordenadoria de TI do MTPREV para o período de análise. 
+ 
+ 
+ 
+ 
+ 
+
+[página 84]
+      Página 84 de 88 
+  
+ 
+8. ANÁLISES JURÍDICAS  
+ 
+Abaixo discorremos sobre os principais assuntos e demandas dos processos que 
+chegaram a Assessoria Jurídica no período do 1° trimestre 2022. 
+ ALÍQUOTA DE 14% - MILITARES 
+* Cumprimento de medida liminar ou sentença - redução da alíquota; 
+* Cumprimento de Sentença Improcedente, Revogação de Liminar - Retorno a Alíquota de 14% 
+ 
+ 11% - DOBRO DO TETO 
+* Cumprimento de liminar deferida - aplicação da contribuição mediante alíquota de 11% sobre o 
+dobro do teto do INSS 
+ 
+ CONTRIBUIÇÃO PREVIDENCIÁRIA SOBRE VERBAS INDENIZATÓRIAS 
+* Processo com decisão liminar deferida ou sentença procedente - enviados à SEPLAG/MT para 
+implantação 
+ 
+ ISENÇÃO DE IMPOSTO DE RENDA 
+* Prestar Informação à Procuradoria Geral do Estado - Liminar indeferida; 
+* Cumprimento/Implantação do benefício - Liminar ou sentença deferida/procedente 
+ PENSÃO POR MORTE 
+* Processo com decisão liminar deferida ou sentença procedente - enviados à DIPREV para 
+implantação do benefício; 
+*  Somente para prestar informação à Procuradoria Geral do Estado - Processo sem decisão liminar ou 
+sentença 
+ 
+ DESCONTO EM FOLHA DE PAGAMENTO (implantação, suspensão, restabelecimento 
+e comprovação) 
+*Implantação de desconto em folha de pagamento - Enviados a DIPREV para cumprimento 
+*Comprovação de desconto em folha - Enviados a DIPREV para cumprimento 
+*Suspensão de desconto em folha - Enviados a DIPREV para cumprimento 
+ 
+ 
+
+[página 85]
+      Página 85 de 88 
+  
+ 
+ DIVERSOS 
+* Aposentadoria por invalidez (informação a PGE ou cumprimento de liminar); 
+* Levantamento de valores em nome de ex servidores falecidos - Enviado a DIPREV para prestar 
+informação; 
+* retificação de ato de pensão ou de aposentadoria (informação a PGE ou cumprimento de ordem 
+judicial); 
+* Solicitação de dados de servidores, exemplo: endereço atualizado; 
+*Determinação de conclusão de processo administrativo 
+ 
+Assim, demonstramos o que foi apurado no terceiro trimestre: 
+ 
+ 
+142
+44
+7
+0
+50
+100
+150
+TOTAL DE PROCESSOS JUDICIAIS
+PROCESSOS JUDICIAIS  MOVIMENTADOS NO TRIMESTRE 
+(JAN/FEV/MAR) 2022   = 193 PROCESSOS
+ PGE PODER JUDIC. OUTROS ÓRGÃOS
+
+[página 86]
+      Página 86 de 88 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+51
+38
+0
+10
+20
+30
+40
+50
+60
+DECISÕES PROFERIDAS
+DECISÕES PROFERIDAS NO TRIMESTRE (JAN/FEV/MAR) 2022  = 106 
+PROCESSOS
+SENTENÇAS ACÓRDÃOS DEFERIDAS
+129
+159
+51
+23
+0
+20
+40
+60
+80
+100
+120
+140
+160
+180
+PROVIDÊNCIAS E ENCAMINHAMENTOS
+PROVIDÊNCIAS E ENCAMINHAMENTOS NO TRIMESTRE 
+(JAN/FEV/MAR) 2022  = 298 PROCESSOS
+P/ DIPREV P/ PGE P/ DIVERSOS P/ SEPLAG
+
+[página 87]
+      Página 87 de 88 
+  
+ 
+No Trimestre analisado foi verificado que foram devolvidos à Assessoria Jurídica 160 
+processos para diversos encaminhamentos e informações complementares.  
+ 
+ 
+ 
+No decorrer do primeiro trimestre de 2022, a Assessoria Jurídica do MTPREV recebeu, 
+analisou e encaminhou para providencias diversos processos judiciais, conforme demonstrados nos 
+gráficos abaixo.  
+Ressalta-se que, após a verificação do fluxo dos processos e procedimentos descritos, 
+verificou-se que seguiram os trâmites descritos no Mapeamento e Manualização competência da 
+Assessoria Jurídica. 
+No período analisado foram analisados 74 processos de requisições que envolvem 
+pequenos valores para pagamentos e / ou bloqueios judiciais que totalizaram o valor total de 
+R$743.304,41.  
+Diante do exposto acima a Unidade de conformidade atesta que o processo de 
+análise de processos judiciais seguiu o fluxo de mapeamento bem como a manualização deste 
+serviço de Assessoria Juridica. 
+ 
+ 
+ 
+ 
+ 
+ 
+159
+65
+145
+0
+20
+40
+60
+80
+100
+120
+140
+160
+180
+PROCESSOS DEVOLVIDOS
+PROCESSOS DEVOLVIDOS À ASSESSORIA JURÍDICA NO TRIMESTRE 
+(JAN/FEV/MAR) 2022  = 159 PROCESSOS
+DA DIPREV INFORMAÇÕES ENVIADAS À PGE C/ CUMPRIMENTO
+
+[página 88]
+      Página 88 de 88 
+  
+ 
+9. CONCLUSÃO 
+ 
+Diante das informações prestadas pelas áreas envolvidas, verificação dos fluxos 
+e mapeamento dos processos, com a finalidade de evidenciar a operacionalização dos 
+processos específicos de Benefícios de Aposentadoria e Pensão, de Revisões de Aposentadoria 
+e Pensões, da Arrecadação, da Compensação Previdenciária, Investimentos, da Folha de 
+Pagamento, dos Procedimentos de TI, e de Análise Jurídica dos Processos Judiciais, a Unidade 
+de Conformidade dos Processos do MTPrev, entende que os procedi mentos adotados estão 
+em conformidade com as legislações vigentes pertinentes a cada área e com o mapeamento 
+e manualização vigentes. 
+Estes processos estão passando por uma reavaliação e modelagem para 
+atender às melhorias que foram executadas ao longo do período avaliado, após a finalização 
+e validação serão publicados em portal próprio, bem como elaborados a parte documental e 
+os manuais técnicos de processos. 
+Salientamos a necessidade de averiguação dos apontamentos de oportunidade 
+de melhoria demonstrados neste relatório, no sentido de solucionar possíveis inconsistências 
+encontradas.   
+Sendo assim, apresentamos o relatório à Direção Superior, para deliberaçõe s 
+que se fizerem necessárias. 
+ 
+EQUIPE TÉCNICA UNIDADE DE CONFORMIDADE DE PROCESSOS 
+ Processos Diretoria de Previdência: Danielle Silva Castro  
+ Processos Diretoria de Receitas Previdenciárias:  Rilton Cassio de Almeida 
+ Processos Diretoria de Administração Sistêmica: Aline Mezzomo Vasconcelos  
+ Processos Assessoria Jurídica: Daniela Bissoli dos Santos 
+ 
+ 
+ 
+ 

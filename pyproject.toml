@@ -1,0 +1,67 @@
+[project]
+name = "mtprev-digital-backend"
+version = "1.0.0"
+description = "MTPrev Digital — API da Plataforma Inteligente de Atendimento Previdenciário (protótipo acadêmico não oficial)"
+requires-python = ">=3.12,<3.13"
+readme = "README.md"
+# Versões fixadas: consultadas no PyPI em 08/12/2026 e instaladas/testadas em Python 3.12.
+dependencies = [
+  "fastapi==0.165.2",
+  "uvicorn[standard]==0.56.0",
+  "pydantic==2.14.4",
+  "pydantic-settings==2.16.4",
+  "SQLAlchemy==2.1.10",
+  "alembic==1.20.1",
+  "psycopg[binary]==3.3.10",
+  "pgvector==0.5.1",
+  "argon2-cffi==25.1.0",
+  "PyJWT==2.15.1",
+  "celery==5.7.0",
+  "redis==8.2.0",
+  "python-multipart==0.0.34",
+  "pymupdf==2.2",
+  "pdfplumber==0.11.11",
+  "pillow==13.0.0",
+  "python-docx==1.2.0",
+  "pandas==3.1.2",
+  "openpyxl==3.1.5",
+  "filetype==1.2.0",
+  "agno==3.3.1",
+  "openai==3.66.0",
+  "httpx==0.29.0",
+  "reportlab==5.1.3",
+  "email-validator==2.4.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "pytest-cov==7.1.0", "ruff==0.17.6", "mypy==2.4.1"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+ignore = ["S101", "S311", "B008", "S105", "S106", "E501", "UP042", "UP046"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B"]
+"alembic/*" = ["E501"]
+# SQL montado apenas com fragmentos constantes; todos os valores entram como parâmetros vinculados.
+"app/services/dashboard.py" = ["S608"]
+"app/rag/recuperacao.py" = ["S608"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = false
+check_untyped_defs = false
+files = ["app/domain", "app/rules", "app/security", "app/core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["app"]
+omit = ["app/workers/*"]

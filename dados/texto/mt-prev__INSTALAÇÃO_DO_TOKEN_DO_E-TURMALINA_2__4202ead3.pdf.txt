@@ -1,0 +1,44 @@
+arquivo: documentos_originais/mt-prev/INSTALAÇÃO_DO_TOKEN_DO_E-TURMALINA_2__4202ead3.pdf
+
+[página 1]
+Instalação dos tokens
+eturmalina
+
+
+[página 2]
+Tipos de tokens:
+
+
+[página 3]
+PROCESSO DE INSTALAÇÃO:
+• 1 – INSTALAÇÃO DO DRIVER DO TOKEN 
+• 1.1 – Acesse o link/: (https://www.certisign.com.br/duvidas-
+suporte/downloads/tokens) 
+• 1.2 – Faça o download do driver de acordo com o tipo de Token e as 
+configurações do computador.
+
+
+[página 4]
+
+
+[página 5]
+• Caso for o Pendrive (StarSign) será necessário baixar o (driver) e o 
+arquivo (CSP) juntos.
+• Caso for o Pendrive (SafeNet) será necessário baixar somente o 
+arquivo (CSP).
+
+
+[página 6]
+Primeiro instale o driver do starsign
+Para instalar o starsign 
+Siga os mesmo passos para instalar o CSP
+
+
+[página 7]
+Logo depois instale a extensão da assinatura digital bry
+https://extension.bry.com.br/simple/
+
+
+[página 8]
+Agora você já estará pronto para utilizar a 
+assinatura digital no E-turmalina.

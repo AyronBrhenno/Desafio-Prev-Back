@@ -1,0 +1,22 @@
+---
+url: https://www.mtprev.mt.gov.br/comite-de-investimentos/-/document_library/DiNJ73q64eDm/view_file/18407479
+titulo: MT PREV
+---
+
+# MT PREV
+
+# Reunião Comitê de Investimentos 18112021.pdf
+
+- Detalhes
+
+- Versões
+
+[Baixar](https://www.mtprev.mt.gov.br/documents/5342163/69985720/Reuni%C3%A3o+Comit%C3%AA+de+Investimentos+18112021.pdf/c1bd3cf8-7e36-d8c0-8de3-e1b1abd8598c?t=1786370562142&download=true)
+
+[Leia mais.]({0})
+
+[2021](https://www.mtprev.mt.gov.br/comite-de-investimentos/-/document_library/DiNJ73q64eDm/view/69985720?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_DiNJ73q64eDm_redirect=https%3A%2F%2Fwww.mtprev.mt.gov.br%2Fcomite-de-investimentos%2F-%2Fdocument_library%2FDiNJ73q64eDm%2Fview_file%2F18407479)
+
+- Versão 1.0 Por Francisco Sotero Gardez Neto, em 18/11/21 10:47 Nenhum registro de alterações
+
+### Reunião Comitê de Investimentos 18112021.pdf

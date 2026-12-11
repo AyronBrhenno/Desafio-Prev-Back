@@ -1,0 +1,136 @@
+{
+  "versao_catalogo": "2.0.0",
+  "data_referencia": "2026-12-10",
+  "observacao": "Catálogo do protótipo acadêmico não oficial — MTPrev Inteligente. Escopo refatorado para 5 serviços (MTP01–MTP05) especializados em aposentadoria, conforme o prompt mestre do projeto final. O campo 'codigo_original' preserva a rastreabilidade com o catálogo oficial MTP01–MTP10 do documento MTPrev_situacao_problema.pdf (ver docs/08-mapeamento-servicos-mtp01-mtp05.md). Requisitos documentais extraídos exclusivamente de páginas e documentos públicos do portal mtprev.mt.gov.br coletados em dez/2026 (pasta dados/). Itens sem evidência documental foram omitidos e registrados como limitação.",
+  "tipos_documentais": {
+    "documento_identificacao": {"rotulo": "Documento de identificação oficial com foto (RG, CNH, CIN ou registro profissional)", "palavras": ["carteira de identidade", "registro geral", "cnh", "habilitação", "habilitacao", "identidade nacional", "rg n", "cédula de identidade", "cedula de identidade"]},
+    "cpf": {"rotulo": "CPF", "palavras": ["cadastro de pessoas físicas", "cadastro de pessoa física", "cpf"]},
+    "comprovante_endereco": {"rotulo": "Comprovante de endereço residencial ou declaração de residência", "palavras": ["comprovante de endereço", "comprovante de residência", "declaração de residência", "declaracao de residencia", "conta de energia", "fatura"]},
+    "termo_consentimento_dados": {"rotulo": "Termo de ciência e consentimento de uso de dados pessoais", "palavras": ["consentimento", "uso de dados pessoais"]},
+    "ctc": {"rotulo": "Certidão de Tempo de Contribuição (CTC) original", "palavras": ["certidão de tempo de contribuição", "certidao de tempo de contribuicao", "ctc"]},
+    "requerimento_averbacao": {"rotulo": "Requerimento para averbação de tempo de contribuição", "palavras": ["requerimento para averbação", "averbação de tempo", "averbacao de tempo"]},
+    "vida_funcional": {"rotulo": "Vida Funcional (emitida pelo órgão de origem)", "palavras": ["vida funcional"]},
+    "declaracao_ferias_licenca": {"rotulo": "Declaração Negativa de Férias e Licença-Prêmio (emitida pelo órgão de origem)", "palavras": ["declaração negativa", "licença prêmio", "licença-prêmio", "licenca premio"]},
+    "contracheque": {"rotulo": "Contracheque / demonstrativo de proventos", "palavras": ["contracheque", "holerite", "demonstrativo de pagamento", "proventos"]}
+  },
+  "servicos": [
+    {
+      "codigo": "MTP01", "codigo_original": "MTP01", "nome": "Aposentadoria", "categoria": "Benefícios",
+      "descricao": "Orientação sobre aposentadoria voluntária, compulsória e por incapacidade permanente, e instrução documental do pedido. A concessão é decidida exclusivamente pelo MTPrev; este protótipo apenas organiza a solicitação para revisão humana.",
+      "publico_alvo": ["Servidores públicos efetivos ativos"],
+      "campos": [
+        {"nome": "tipo_aposentadoria", "rotulo": "Tipo de aposentadoria pretendida", "tipo": "opcao", "obrigatorio": true, "opcoes": ["voluntaria", "compulsoria", "incapacidade_permanente", "pessoa_com_deficiencia", "nao_sei"]},
+        {"nome": "email_contato", "rotulo": "E-mail para contato", "tipo": "email", "obrigatorio": true},
+        {"nome": "telefone_contato", "rotulo": "Telefone para contato", "tipo": "telefone", "obrigatorio": true},
+        {"nome": "orgao_origem", "rotulo": "Órgão de origem (lotação)", "tipo": "texto", "obrigatorio": true}
+      ],
+      "documentos_exigidos": [
+        {"tipo": "vida_funcional", "obrigatorio": true, "responsavel": "orgao_origem", "fonte": "PAG-aposentadoria-voluntaria"},
+        {"tipo": "declaracao_ferias_licenca", "obrigatorio": true, "responsavel": "orgao_origem", "fonte": "PAG-aposentadoria-voluntaria"}
+      ],
+      "regras": [
+        {"codigo": "R01-CONTATO", "descricao": "O pedido digital de aposentadoria voluntária é formalizado com e-mail e telefone de contato.", "fonte": "PAG-aposentadoria-voluntaria"},
+        {"codigo": "R01-ORGAO", "descricao": "Vida Funcional e Declaração Negativa de Férias e Licença-Prêmio são elaboradas pelo setor de gestão de pessoas do órgão de origem.", "fonte": "PAG-aposentadoria-voluntaria"},
+        {"codigo": "R01-VINCULOS", "descricao": "Quem possui mais de um vínculo com o Estado precisa de agendamento específico para cada vínculo.", "fonte": "DOC-passo-a-passo-aposentadoria"}
+      ],
+      "fontes": [
+        {"id": "PAG-aposentadoria-voluntaria", "titulo": "Aposentadoria voluntária — portal MTPrev", "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria"},
+        {"id": "DOC-cartilha-regras-2026-02", "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)", "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-12-02-2026-pdf"},
+        {"id": "DOC-passo-a-passo-aposentadoria", "titulo": "Passo a passo — solicitação de aposentadoria", "url": "https://www.mtprev.mt.gov.br/documents/5342163/5342272/Passo+a+passo+solicita%C3%A7%C3%A3o+de+aposentadoria/63f2d0af-2937-f8db-3f06-b0a47d813508"}
+      ],
+      "palavras_chave": ["aposentadoria", "aposentar", "inatividade", "compulsória", "voluntária", "incapacidade permanente", "invalidez", "reserva"],
+      "limitacoes": "O pedido oficial é feito no Portal do Servidor (Sistema MT Prev). O protótipo não verifica requisitos funcionais reais (tempo de cargo, averbações) por não ter acesso ao SEAP/SISPREV.",
+      "versao": "2.0", "disponibilidade": "disponivel", "gera_protocolo": true
+    },
+    {
+      "codigo": "MTP02", "codigo_original": "MTP02", "nome": "Simulação previdenciária", "categoria": "Orientação",
+      "descricao": "Simulação orientativa e determinística das regras de aposentadoria voluntária descritas na Cartilha MTPrev (fev/2026). Não constitui reconhecimento ou concessão de direito.",
+      "publico_alvo": ["Servidores públicos efetivos ativos"],
+      "campos": [
+        {"nome": "sexo", "rotulo": "Sexo (conforme regras constitucionais)", "tipo": "opcao", "obrigatorio": true, "opcoes": ["feminino", "masculino"]},
+        {"nome": "data_nascimento", "rotulo": "Data de nascimento", "tipo": "data", "obrigatorio": true},
+        {"nome": "data_ingresso_servico_publico", "rotulo": "Data de ingresso no serviço público", "tipo": "data", "obrigatorio": true},
+        {"nome": "data_ingresso_cargo_efetivo", "rotulo": "Data de ingresso no cargo efetivo atual", "tipo": "data", "obrigatorio": false},
+        {"nome": "tempo_contribuicao_anos", "rotulo": "Tempo total de contribuição (anos)", "tipo": "numero", "obrigatorio": true},
+        {"nome": "tempo_servico_publico_anos", "rotulo": "Tempo de serviço público (anos)", "tipo": "numero", "obrigatorio": true},
+        {"nome": "tempo_cargo_anos", "rotulo": "Tempo no cargo efetivo atual (anos)", "tipo": "numero", "obrigatorio": true},
+        {"nome": "categoria_servidor", "rotulo": "Categoria", "tipo": "opcao", "obrigatorio": true, "opcoes": ["geral", "professor", "policial", "agentes_nocivos", "pessoa_com_deficiencia"]}
+      ],
+      "documentos_exigidos": [],
+      "regras": [
+        {"codigo": "R02-MOTOR", "descricao": "Regras implementadas em app/rules/aposentadoria.py com fonte, versão e vigência; categorias não implementadas retornam 'simulação não concluída'.", "fonte": "DOC-cartilha-regras-2026-02"}
+      ],
+      "fontes": [
+        {"id": "DOC-cartilha-regras-2026-02", "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)", "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-12-02-2026-pdf"}
+      ],
+      "palavras_chave": ["simulação", "simular", "simulador", "quando posso me aposentar", "idade", "tempo de contribuição", "pontos", "pedágio", "regra de transição"],
+      "limitacoes": "Implementadas: regra geral e transições por pontos (art. 4º EC 103/2019) e pedágio 100% (art. 20) para servidores em geral e professores. Policiais, agentes nocivos e pessoa com deficiência: não implementadas (encaminhar à análise humana). Cálculo de proventos não é realizado.",
+      "versao": "2.0", "disponibilidade": "disponivel", "gera_protocolo": true
+    },
+    {
+      "codigo": "MTP03", "codigo_original": "MTP04", "nome": "Averbação", "categoria": "Vida funcional",
+      "descricao": "Orientação e registro na vida funcional do servidor do tempo de contribuição prestado a outras instituições, desde que não aproveitado em outro benefício. A Certidão de Tempo de Contribuição (CTC) é tratada como documentação de apoio à averbação, e não como serviço independente.",
+      "publico_alvo": ["Servidores efetivos"],
+      "campos": [
+        {"nome": "regime_origem", "rotulo": "Regime/órgão emissor da CTC", "tipo": "texto", "obrigatorio": true},
+        {"nome": "periodo_inicio", "rotulo": "Início do período a averbar", "tipo": "data", "obrigatorio": true},
+        {"nome": "periodo_fim", "rotulo": "Fim do período a averbar", "tipo": "data", "obrigatorio": true},
+        {"nome": "funcao_magisterio", "rotulo": "O período inclui função de magistério?", "tipo": "booleano", "obrigatorio": false}
+      ],
+      "documentos_exigidos": [
+        {"tipo": "ctc", "obrigatorio": true, "responsavel": "requerente", "fonte": "PAG-averbacao"},
+        {"tipo": "requerimento_averbacao", "obrigatorio": true, "responsavel": "requerente", "fonte": "PAG-averbacao"},
+        {"tipo": "termo_consentimento_dados", "obrigatorio": true, "responsavel": "requerente", "fonte": "PAG-averbacao"}
+      ],
+      "regras": [
+        {"codigo": "R03-DESTINACAO", "descricao": "A CTC deve indicar destinação 'para Mato Grosso Previdência (MTPrev)' ou 'para o Estado de Mato Grosso'.", "fonte": "PAG-averbacao", "verificacao_texto": ["mato grosso previdência", "mtprev", "estado de mato grosso"]},
+        {"codigo": "R03-REMUNERACOES", "descricao": "A CTC deve conter a relação das remunerações a partir de julho de 1994.", "fonte": "PAG-averbacao", "verificacao_texto": ["remunera", "1994"]},
+        {"codigo": "R03-MAGISTERIO", "descricao": "Períodos de magistério devem estar expressos na CTC para contagem como aposentadoria especial de professor.", "fonte": "PAG-averbacao"},
+        {"codigo": "R03-PERIODO", "descricao": "O fim do período deve ser posterior ao início.", "fonte": "regra-de-consistencia"}
+      ],
+      "fontes": [
+        {"id": "PAG-averbacao", "titulo": "Averbação de Tempo de Contribuição — portal MTPrev", "url": "https://www.mtprev.mt.gov.br/-/5939380-averbacao-de-tempo-de-contribuicao"},
+        {"id": "DOC-passo-a-passo-averbacao", "titulo": "Passo a Passo — Averbação Tempo de Contribuição (atualizado 10/2023)", "url": "https://www.mtprev.mt.gov.br/documents/5342163/16397391/Atualizado+10.2023+-+Passo+a+Passo+-+Averba%C3%A7%C3%A3o+Tempo+de+Contribui%C3%A7%C3%A3o.pdf/7"}
+      ],
+      "palavras_chave": ["averbação", "averbacao", "averbar", "tempo de contribuição de outro", "inss", "ctc de outro regime", "certidão de tempo", "certidao de tempo", "ctc", "dtc"],
+      "limitacoes": "A verificação digital de autenticidade da CTC não é realizada pelo protótipo. A emissão da CTC pelo RPPS estadual (antigo serviço MTP05) permanece orientada como documentação de apoio, sem fluxo de protocolo próprio.",
+      "versao": "2.0", "disponibilidade": "disponivel", "gera_protocolo": true
+    },
+    {
+      "codigo": "MTP04", "codigo_original": "MTP09", "nome": "Análise documental", "categoria": "Orientação",
+      "descricao": "Recebe e processa os documentos enviados pelo cidadão (extração, OCR, transcrição e classificação) e os confere frente à lista oficial de documentos de um serviço de referência, indicando duplicidades, inconsistências e documentos faltantes, com checklist e relatório preliminar para revisão humana.",
+      "publico_alvo": ["Servidores", "Aposentados", "Pensionistas", "Dependentes", "Responsáveis legais"],
+      "campos": [
+        {"nome": "servico_referencia", "rotulo": "Para qual pedido deseja conferir a documentação?", "tipo": "opcao", "obrigatorio": true, "opcoes": ["MTP01", "MTP03"]}
+      ],
+      "documentos_exigidos": [],
+      "regras": [
+        {"codigo": "R04-REFERENCIA", "descricao": "Usa a lista de documentos exigidos do serviço de referência selecionado (MTP01 Aposentadoria ou MTP03 Averbação).", "fonte": "catalogo"},
+        {"codigo": "R04-IA-NAO-VALIDA", "descricao": "A análise da IA não declara documentos autênticos ou juridicamente válidos; apenas classifica, confere e aponta pendências para revisão humana.", "fonte": "regra-de-seguranca"}
+      ],
+      "fontes": [
+        {"id": "PAG-requerimentos", "titulo": "Requerimentos de protocolo — portal MTPrev", "url": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo"}
+      ],
+      "palavras_chave": ["documentos estão faltando", "documentos faltando", "quais documentos", "documentação", "documentacao", "falta documento", "checklist", "analisar documento", "conferir documento", "análise documental", "analise documental"],
+      "limitacoes": "Herda as limitações do serviço de referência. O protótipo não atesta autenticidade nem validade jurídica dos documentos.",
+      "versao": "2.0", "disponibilidade": "disponivel", "gera_protocolo": true
+    },
+    {
+      "codigo": "MTP05", "codigo_original": "MTP10", "nome": "Consulta de protocolo", "categoria": "Acompanhamento",
+      "descricao": "Consulta da situação, do histórico e da linha do tempo das suas solicitações registradas nesta plataforma, pelo número de protocolo, incluindo pendências e respostas aprovadas.",
+      "publico_alvo": ["Todos os usuários autenticados (somente os próprios protocolos)"],
+      "campos": [
+        {"nome": "protocolo", "rotulo": "Número do protocolo (MTP-AAAA-NNNNNN)", "tipo": "texto", "obrigatorio": true}
+      ],
+      "documentos_exigidos": [],
+      "regras": [
+        {"codigo": "R05-ISOLAMENTO", "descricao": "Somente o próprio solicitante (ou perfil interno autorizado) consulta o protocolo.", "fonte": "regra-de-seguranca"},
+        {"codigo": "R05-SEM-DECISAO-NAO-APROVADA", "descricao": "Decisões administrativas só são comunicadas após aprovação humana; situações e protocolos nunca são inventados.", "fonte": "regra-de-seguranca"}
+      ],
+      "fontes": [],
+      "palavras_chave": ["andamento", "situação do meu pedido", "situacao do meu pedido", "status", "protocolo", "acompanhar", "meu pedido", "consulta de protocolo", "linha do tempo"],
+      "limitacoes": "Consulta apenas protocolos desta plataforma acadêmica; não consulta o SISPREV nem o Portal de Consulta a Processos oficial.",
+      "versao": "2.0", "disponibilidade": "disponivel", "gera_protocolo": false
+    }
+  ]
+}

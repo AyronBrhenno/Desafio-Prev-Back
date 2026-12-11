@@ -1,0 +1,120 @@
+---
+url: https://www.mtprev.mt.gov.br/modalidade/dispensa/2026
+titulo: MT PREV
+---
+
+# MT PREV
+
+- Contas Anuais
+
+- Conselhos
+
+- Comitê de Investimentos
+
+- Relatórios
+
+- Posição da Carteira
+
+- Composição Detalhada
+
+- Credenciamento
+
+- Política Anual
+
+- ALM
+
+- DAIR
+
+- APR
+
+- ADRP
+
+- Gestão Atuarial
+
+- Certidões e Certificados
+
+- Comissão e Código de Ética
+
+- Educação Previdenciária e Financeira
+
+- Projetos Inovadores
+
+- Planejamento Estratégico MT Prev
+
+- Plano de Trabalho Anual - PTA
+
+- Plano Plurianual - PPA
+
+- Lei Orçamentária Anual - LOA
+
+- Lei de Diretrizes Orçamentárias - LDO
+
+- Relatório da Ação Governamental / Relatório Anual de Gestão - RAG
+
+- Plano de Integridade
+
+- Governança Corporativa
+
+- LGPD
+
+- Ouvidoria
+
+- Passivo Judicial
+
+- Eventos eSocial
+
+- Aquisições e Contratos
+
+- Bens Móveis
+
+- Bens Imoveis
+
+- Relatórios Contábeis
+
+- Receitas e Despesas
+
+- DIPR
+
+- Conformidade
+
+- UNISECI
+
+- Indicadores e Lotacionogramas
+
+- Servidores Aposentados
+
+- Pensionistas
+
+- Capacitação MTPrev
+
+- Calendário de Pagamento
+
+- Relatório RPC
+
+DISPENSA DE LICITAÇÃO Nº 12/2026/MTPREV
+
+DISPENSA DE LICITAÇÃO Nº 014/2026/MTPREV - CONTRATO ADMINISTRATIVO Nº 029/2026/MTPREV - DOMINGOS SÁVIO QUEIROZ PORTO
+
+DISPENSA DE LICITAÇÃO Nº 013/2026/MTPREV - CONTRATO ADMINISTRATIVO Nº 032/2026/MTPREV - GAH LICITA LTDA
+
+DISPENSA DE LICITAÇÃO Nº 008/2026/MTPREV - CONTRATO ADMINISTRATIVO Nº 028/2026/MTPREV - CCR SERVIÇOS DE INSTALAÇÕES E MANUTENÇÕES LTDA
+
+DISPENSA DE LICITAÇÃO Nº 009/2026/MTPREV - CONTRATO ADMINISTRATIVO Nº 027/2026/MTPREV - VIU MÍDIAS INDOOR LTDA
+
+DISPENSA DE LICITAÇÃO Nº 011/2026/MTPREV - CONTRATO ADMINISTRATIVO Nº 022/2026/MTPREV - CYAN PAPELARIA E MATERIAIS DE INFORMÁTICA LTDA
+
+DISPENSA DE LICITAÇÃO Nº 010/2026/MTPREV - CONTRATO ADMINISTRATIVO Nº 020/2026/MTPREV - HAER PROJETOS LTDA
+
+DISPENSA DE LICITAÇÃO Nº 007/2026 - CONTRATO Nº. 014/2026/MTPREV
+
+DISPENSA DE LICITAÇÃO Nº 006/2026/MTPREV - CONTRATO Nº 012/2026/MTPREV - M F DISTRIBUIDORA LTDA
+
+DISPENSA DE LICITAÇÃO Nº 005/2026/MTPREV - CONTRATO Nº 010/2026/MTPREV - ITALO HENRIQUE PEREIRA DIAS
+
+DISPENSA DE LICITAÇÃO Nº 004/2026/MTPREV - CONTRATO Nº 008/2026/MTPREV - MTPREV-PRO-2026/00557
+
+DISPENSA DE LICITAÇÃO Nº 003/2026/MTPREV - CONTRATO Nº 004/2026/MTPREV - ASSOCIAÇÃO DOS ANALISTAS E PROFISSIONAIS DE INVESTIMENTO DO MERCADO DE CAPITAIS DO BRASIL – APIMEC BRASIL
+
+DISPENSA DE LICITAÇÃO Nº 001/2026/MTPREV - B.L.O. RAMIRES; M F DISTRIBUIDORA LTDA; R.A COMÉRCIO E DISTRIBUIÇÃO; BERTHOLD COMÉRCIO LTDA
+
+DISPENSA DE LICITAÇÃO Nº 002/2026/MTPREV - CONTRATO Nº 002/2026/MTPREV - INSTITUTO DE PESQUISA ECONÔMICA E PREVIDÊNCIA - IPEP

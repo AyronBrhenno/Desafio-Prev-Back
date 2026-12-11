@@ -1,0 +1,236 @@
+{
+  "relatorio": {
+    "id": "49fabbce-3598-445a-a656-a1898ba6f94b",
+    "grupo_id": "f197846b-4202-4c91-b952-91ae222b4100",
+    "versao": 1,
+    "titulo": "Relatório gerencial de atendimento — exemplo",
+    "periodo_inicio": null,
+    "periodo_fim": null,
+    "filtros": {
+      "fim": null,
+      "inicio": null,
+      "situacao": null,
+      "categoria": null
+    },
+    "texto": "RESUMO EXECUTIVO\nNo período de início dos registros a data atual, foram registradas 4 solicitações. Estão respondidas 2, aguardando revisão 0, em processamento 0 e recebidas sem início de processamento 0.\nRevisores aprovaram 2 minuta(s), reprovaram 1 e solicitaram 0 correção(ões); taxa de aprovação de minutas: 66,7%.\nTempo médio de processamento: 0,00 h; tempo médio de revisão: 0,00 h.\n\nTENDÊNCIAS OBSERVÁVEIS\nSérie temporal com menos de dois pontos: não é possível descrever tendência.\nO serviço com maior volume foi Pensão por morte (MTP03), com 4 solicitação(ões).\n\nPENDÊNCIAS\n1 solicitação(ões) possuem pendência aberta (taxa de pendências: 25,0%).\n• Documento não identificado: Comprovante de endereço residencial ou declaração de residência. — 1 aberta(s) de 1.\n• Documento não identificado: Declaração de acúmulo/não acúmulo de cargos e benefícios. — 1 aberta(s) de 1.\n• Documento não identificado: Termo de ciência e consentimento de uso de dados pessoais. — 1 aberta(s) de 1.\n• Documento não identificado: Documento de identificação oficial com foto (RG, CNH, CIN ou registro profissional). — 1 aberta(s) de 1.\n• Documento não identificado: Requerimento para Auxílio Pensão por Morte. — 1 aberta(s) de 1.\n\nQUALIDADE DOS DADOS\nPossíveis duplicidades sinalizadas: 2. Anexos rejeitados na validação: 0. Minutas com evidência insuficiente: 0,0%.\n\nLIMITAÇÕES\nDados de demonstração fictícios de protótipo acadêmico. Indicadores refletem apenas registros desta plataforma no período e filtros indicados. Tendências descrevem variações observadas, sem inferência de causa. Aprovação de minuta não equivale à concessão de benefício.",
+    "indicadores_utilizados": [
+      "total_solicitacoes",
+      "recebidas",
+      "em_processamento",
+      "aguardando_revisao",
+      "com_pendencias",
+      "minutas_aprovadas",
+      "minutas_reprovadas",
+      "correcoes_solicitadas",
+      "respondidas",
+      "tempo_medio_processamento_h",
+      "taxa_aprovacao",
+      "taxa_pendencias",
+      "tempo_medio_revisao_h",
+      "taxa_evidencia_insuficiente",
+      "possiveis_duplicidades",
+      "documentos_rejeitados"
+    ],
+    "limitacoes": "Dados de demonstração fictícios de protótipo acadêmico. Indicadores refletem apenas registros desta plataforma no período e filtros indicados. Tendências descrevem variações observadas, sem inferência de causa. Aprovação de minuta não equivale à concessão de benefício.",
+    "situacao": "aguardando_revisao",
+    "modelo": "redacao-deterministica-v1",
+    "versao_prompt": "previa-prompts-v1.0",
+    "hash_conteudo": "8b3b89c9bc74edae9c5fefff5e6f53b92f310a3991aeda0c8cf7f7f8435363c0",
+    "solicitado_por_id": "1d7f4cf8-2308-442a-a57b-68500058ce73",
+    "editado_por_id": null,
+    "criado_em": "2026-12-10T15:09:43.064743Z",
+    "publicado_em": null,
+    "snapshot_id": "e154e3a0-fc7b-4203-8d62-0efedd15d35d"
+  },
+  "snapshot": {
+    "id": "e154e3a0-fc7b-4203-8d62-0efedd15d35d",
+    "hash": "0a6af8e33b4f3a0b18131a0c0cc71444835315fb6168287e520515db44db7029",
+    "versao_dados": "4:2026-12-10 15:09:42.442694+00",
+    "versao_formulas": "1.0",
+    "criado_em": "2026-12-10T15:09:43.064743+00:00",
+    "dados": {
+      "series": {
+        "evolucao_temporal": [
+          {
+            "data": "2026-12-10",
+            "recebidas": 4,
+            "respondidas": 2
+          }
+        ],
+        "tempo_medio_servico": [
+          {
+            "nome": "Pensão por morte",
+            "codigo": "MTP03",
+            "media_h": 0.0
+          }
+        ],
+        "distribuicao_servico": [
+          {
+            "nome": "Pensão por morte",
+            "valor": 4,
+            "codigo": "MTP03"
+          }
+        ],
+        "distribuicao_situacao": [
+          {
+            "nome": "Respondida",
+            "valor": 2,
+            "situacao": "RESPONDIDA"
+          },
+          {
+            "nome": "Reprovada pela revisão",
+            "valor": 1,
+            "situacao": "REPROVADA"
+          },
+          {
+            "nome": "Aguardando complementação",
+            "valor": 1,
+            "situacao": "AGUARDANDO_COMPLEMENTACAO"
+          }
+        ],
+        "aprovacoes_reprovacoes": [
+          {
+            "codigo": "MTP03",
+            "aprovadas": 2,
+            "correcoes": 0,
+            "reprovadas": 1
+          }
+        ]
+      },
+      "filtros": {
+        "fim": null,
+        "inicio": null,
+        "situacao": null,
+        "categoria": null
+      },
+      "tabelas": {
+        "por_servico": [
+          {
+            "codigo": "MTP03",
+            "servico": "Pensão por morte",
+            "percentual": 100.0,
+            "quantidade": 4
+          }
+        ],
+        "por_situacao": [
+          {
+            "rotulo": "Respondida",
+            "situacao": "RESPONDIDA",
+            "percentual": 50.0,
+            "quantidade": 2
+          },
+          {
+            "rotulo": "Reprovada pela revisão",
+            "situacao": "REPROVADA",
+            "percentual": 25.0,
+            "quantidade": 1
+          },
+          {
+            "rotulo": "Aguardando complementação",
+            "situacao": "AGUARDANDO_COMPLEMENTACAO",
+            "percentual": 25.0,
+            "quantidade": 1
+          }
+        ],
+        "tempos_por_categoria": [
+          {
+            "max_h": 0.0,
+            "min_h": 0.0,
+            "codigo": "MTP03",
+            "media_h": 0.0,
+            "servico": "Pensão por morte",
+            "concluidas": 4,
+            "media_ate_resposta_h": 0.0
+          }
+        ],
+        "aprovacoes_reprovacoes": [
+          {
+            "codigo": "MTP03",
+            "servico": "Pensão por morte",
+            "aprovadas": 2,
+            "correcoes": 0,
+            "reprovadas": 1,
+            "taxa_aprovacao": 0.6667
+          }
+        ],
+        "pendencias_documentais": [
+          {
+            "tipo": "documento_ausente",
+            "total": 1,
+            "abertas": 1,
+            "descricao": "Documento não identificado: Comprovante de endereço residencial ou declaração de residência."
+          },
+          {
+            "tipo": "documento_ausente",
+            "total": 1,
+            "abertas": 1,
+            "descricao": "Documento não identificado: Declaração de acúmulo/não acúmulo de cargos e benefícios."
+          },
+          {
+            "tipo": "documento_ausente",
+            "total": 1,
+            "abertas": 1,
+            "descricao": "Documento não identificado: Termo de ciência e consentimento de uso de dados pessoais."
+          },
+          {
+            "tipo": "documento_ausente",
+            "total": 1,
+            "abertas": 1,
+            "descricao": "Documento não identificado: Documento de identificação oficial com foto (RG, CNH, CIN ou registro profissional)."
+          },
+          {
+            "tipo": "documento_ausente",
+            "total": 1,
+            "abertas": 1,
+            "descricao": "Documento não identificado: Requerimento para Auxílio Pensão por Morte."
+          }
+        ]
+      },
+      "metadados": {
+        "formulas": {
+          "recebidas": "COUNT(situação = RECEBIDA)",
+          "respondidas": "COUNT(situação = RESPONDIDA)",
+          "com_pendencias": "COUNT(DISTINCT solicitação com ≥1 pendência aberta)",
+          "taxa_aprovacao": "minutas_aprovadas ÷ (aprovadas + reprovadas + correções solicitadas); nulo se denominador = 0",
+          "taxa_pendencias": "com_pendencias ÷ total_solicitacoes; nulo se total = 0",
+          "em_processamento": "COUNT(situação = EM_PROCESSAMENTO)",
+          "minutas_aprovadas": "COUNT(decisões 'aprovar' de revisores sobre minutas das solicitações do filtro)",
+          "aguardando_revisao": "COUNT(situação = AGUARDANDO_REVISAO)",
+          "minutas_reprovadas": "COUNT(decisões 'reprovar')",
+          "total_solicitacoes": "COUNT(solicitações no filtro)",
+          "correcoes_solicitadas": "COUNT(decisões 'solicitar_correcao')",
+          "documentos_rejeitados": "COUNT(anexos rejeitados na validação)",
+          "tempo_medio_revisao_h": "AVG(data da decisão − data de criação da minuta) em horas",
+          "possiveis_duplicidades": "COUNT(solicitações com possível duplicata sinalizada)",
+          "taxa_evidencia_insuficiente": "minutas com cobertura 'insuficiente' ÷ minutas geradas pelo agente",
+          "tempo_medio_processamento_h": "AVG(processamento_concluido_em − criado_em) em horas; exclui registros sem conclusão"
+        },
+        "observacao": "Aprovação de minuta pelo revisor não equivale à concessão de benefício.",
+        "calculado_em": "2026-12-10T11:09:43.115635-04:00",
+        "versao_dados": "4:2026-12-10 15:09:42.442694+00",
+        "versao_formulas": "1.0",
+        "registros_sem_conclusao_excluidos_do_tempo": 0
+      },
+      "indicadores": {
+        "recebidas": 0,
+        "respondidas": 2,
+        "com_pendencias": 1,
+        "taxa_aprovacao": 0.6667,
+        "taxa_pendencias": 0.25,
+        "em_processamento": 0,
+        "minutas_aprovadas": 2,
+        "aguardando_revisao": 0,
+        "minutas_reprovadas": 1,
+        "total_solicitacoes": 4,
+        "correcoes_solicitadas": 0,
+        "documentos_rejeitados": 0,
+        "tempo_medio_revisao_h": 0.0,
+        "possiveis_duplicidades": 2,
+        "taxa_evidencia_insuficiente": 0.0,
+        "tempo_medio_processamento_h": 0.0
+      }
+    }
+  },
+  "revisoes": [],
+  "numeros_fora_do_snapshot": []
+}

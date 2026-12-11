@@ -1,0 +1,124 @@
+---
+url: https://www.mtprev.mt.gov.br/modalidade/participante/2024
+titulo: MT PREV
+---
+
+# MT PREV
+
+- Contas Anuais
+
+- Conselhos
+
+- Comitê de Investimentos
+
+- Relatórios
+
+- Posição da Carteira
+
+- Composição Detalhada
+
+- Credenciamento
+
+- Política Anual
+
+- ALM
+
+- DAIR
+
+- APR
+
+- ADRP
+
+- Gestão Atuarial
+
+- Certidões e Certificados
+
+- Comissão e Código de Ética
+
+- Educação Previdenciária e Financeira
+
+- Projetos Inovadores
+
+- Planejamento Estratégico MT Prev
+
+- Plano de Trabalho Anual - PTA
+
+- Plano Plurianual - PPA
+
+- Lei Orçamentária Anual - LOA
+
+- Lei de Diretrizes Orçamentárias - LDO
+
+- Relatório da Ação Governamental / Relatório Anual de Gestão - RAG
+
+- Plano de Integridade
+
+- Governança Corporativa
+
+- LGPD
+
+- Ouvidoria
+
+- Passivo Judicial
+
+- Eventos eSocial
+
+- Aquisições e Contratos
+
+- Bens Móveis
+
+- Bens Imoveis
+
+- Relatórios Contábeis
+
+- Receitas e Despesas
+
+- DIPR
+
+- Conformidade
+
+- UNISECI
+
+- Indicadores e Lotacionogramas
+
+- Servidores Aposentados
+
+- Pensionistas
+
+- Capacitação MTPrev
+
+- Calendário de Pagamento
+
+- Relatório RPC
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 003/2024/SEPLAG - CONTRATO Nº. 027/2024/MTPREV - Z.S.A OLIVEIRA COMÉRCIO E SERVIÇOS LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 001/2024/SEPLAG - CONTRATO Nº. 029/2024/MTPREV - R. GONÇALVES DE CARVALHO LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 009/2024/SEPLAG - CONTRATO Nº. 026/2024/MTPREV - PIRES DE MIRANDA E CIA LTDA EPP
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 017/2023/SEPLAG - CONTRATO Nº. 023/2024/MTPREV - COMERCIAL LUAR LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 003/2023/SEPLAG - CONTRATO Nº. 019/2024/MTPREV - ERICA DE FATIMA GENTIL IORIS LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 006/2023/SEPLAG - CONTRATO Nº. 016/2024/MTPREV - GAZIN INDÚSTRIA E COMÉRCIO DE MÓVEIS E ELETRODOMÉSTICOS SA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 019/2023/SEPLAG - CONTRATO Nº. 018/2024/MTPREV - ERICA DE FATIMA GENTIL IORIS LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 019/2023/SEPLAG - CONTRATO Nº. 017/2024/MTPREV - DENTECK AR CONDICIONADO LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 023/2023/SEPLAG - CONTRATO Nº. 013/2024/MTPREV - OI S.A. - EM RECUPERAÇÃO JUDICIAL
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 017/2023/SEPLAG - CONTRATO Nº. 012/2024/MTPREV - NAKA EXPRESS GÊNEROS ALIMENTÍCIOS LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 010/2023/SEPLAG - CONTRATO Nº. 005/2025/MTPREV - MARIA ALICE DA SILVA LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 004/2023/SEPLAG - CONTRATO Nº. 002/2024/MTPREV - TIM S.A
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 012/2023/SEPLAG - CONTRATO Nº. 001/2024/MTPREV - UNIVERSIDADE PATATIVA DO ASSARÉ
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 015/2023/SEPLAG - CONTRATO Nº. 011/2024/MTPREV - NAKA EXPRESS GÊNEROS ALIMENTÍCIOS LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 009/2023/SEPLAG - CONTRATO Nº. 007/2024/MTPREV - LIDER NOTEBOOKS COMÉRCIO E SERVIÇOS LTDA
+
+ADESÃO ATA DE REGISTRO DE PREÇO Nº 009/2023/SEPLAG - CONTRATO Nº. 008/2024/MTPREV - POSITIVO TECNOLOGIA S/A

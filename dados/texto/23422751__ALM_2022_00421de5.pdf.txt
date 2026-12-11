@@ -1,0 +1,1480 @@
+arquivo: documentos_originais/23422751/ALM_2022_00421de5.pdf
+
+[página 1]
+ 
+ 
+    
+ 
+                                                                   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Estudo de ALM 
+Setembro de 2022 
+ 
+
+
+[página 2]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 1 de 35 
+ 
+Setembro/2022 
+ÍNDICE 
+ÍNDICE ................................ ................................ ................................ ................................ ................................ ......... 1 
+1. INTRODUÇÃO................................ ................................ ................................ ................................ ...............................  2 
+2. OBJETIVO ................................ ................................ ................................ ................................ ................................ ..... 2 
+3. METODOLOGIA ................................ ................................ ................................ ................................ ............................  3 
+4. ANÁLISE DA BASE CADASTRAL ................................ ................................ ................................ ................................ ...... 4 
+5. ANÁLISE DO FLUXO DE CAIXA ................................ ................................ ................................ ................................ ....... 6 
+6. ANÁLISE DO PORTFÓLIO DE ATIVOS ................................ ................................ ................................ ...........................  10 
+6.1. Ativos Financeiros ................................ ................................ ................................ ................................ ..............  10 
+7. SIMULAÇÕES DE LONGO PRAZO – PORTFÓLIO de ativos CARTEIRA BASE julho/2021 ................................ ..................  13 
+7.1. Hipótese 1: Carteira base julho/2022 com sensibilidade à taxa de retorno de 5,00% ao ano (meta atuarial) ....... 13 
+7.2 Hipótese 2: Carteira base julho/2022 com sensibilidade à taxa de retorno estimada para o Cenário Base ........... 14 
+7.3 Hipótese 3: Carteira base julho/2022 com sensibilidade à taxa de retorno estimada para o Cenário        
+Alternativo ................................ ................................ ................................ ................................ ................................ ..... 16 
+8. SIMULAÇÕES DE LONGO PRAZO – PORTFÓLIO DE ATIVOS CARTEIRA ÓTIMA ................................ ...............................  19 
+8.1 Teoria Moderna de Portfólio ou Carteira ................................ ................................ ................................ ............  19 
+8.2 Fronteira Eficiente de Markowitz ................................ ................................ ................................ .......................  19 
+8.2.1. Fronteira Eficiente e Carteira Ótima para Cenário Base: ................................ ................................ ....................  21 
+8.2.2. Fronteira Eficiente e Carteira Ótima para Cenário Alternativo: ................................ ................................ .......... 24 
+9. RENTABILIDADE REAL PROJETADA DOS INVESTIMENTOS (ANO A ANO) ................................ ................................ ...... 27 
+10. CONSIDERAÇÕES FINAIS ................................ ................................ ................................ ................................ .............  29 
+11. CASH FLOW MATCHING ................................ ................................ ................................ ................................ .............  32 
+Aviso Legal ................................ ................................ ................................ ................................ ................................ ......... 35 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 3]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 2 de 35 
+ 
+Setembro/2022 
+1. INTRODUÇÃO 
+Este relatório apresenta a síntese dos resultados obtidos para o Estudo de ALM realizado para 
+o Mato Grosso Previdência, sob a denominação MTPrev. 
+De acordo com a Lei Complementar nº 11.643 de 22/12/2021, foi instituída a segregação da 
+massa de segurados em dois grupos funcionais distintos, sendo: a) Plano Financeiro, o qual contempla todos os servidores 
+ativos que tenham sido admitidos até 31 de dezembro de 2013, bem como os inativos e seus respectivos dependentes, e 
+pelos pensionistas cujos benefícios tenham sido concedidos até 31 de dezembro de 2017; b) Plano Previdenciário, o qual 
+é composto pelos servidores ativos que tenham sido admitidos a  partir de 01 de janeiro de 2014,  assim como, pelos 
+inativos e seus respectivos dependentes, e pelos pensionistas cujos benefícios tenham sido concedidos a partir de 01 de 
+janeiro de 2018. 
+O Plano Financeiro é um grupo fechado a novas entradas e tenderá a extin ção, sendo que 
+toda a arrecadação tem a função principal de cobrir as despesas correntes, não havendo necessidade de se formar 
+reservas. Eventual insuficiência de recursos será custeada pelo ente federativo, admitindo -se a constituição de fundo 
+financeiro. 
+O Plano Previdenciário tem como objetivo principal o regime financeiro de capitalização, 
+onde a rentabilidade das reservas, somadas as contribuições, devem ser suficientes para cobrir as despesas 
+previdenciárias deste grupo. Como o MTPrev é o gestor financeiro somente em relação aos recursos da massa do Poder 
+Executivo do Estado, sendo os demais Poderes responsáveis pela gestão e aplicação dos seus próprios recursos, este 
+estudo será realizado somente em relação àquele grupo de servidores.  
+Dadas as características do Plano Financeiro, insolvente por natureza, não será realizado 
+estudo de ALM para esse grupo de segurados. 
+O presente estudo tem por objetivo, com base no Relatório de Avaliação Atuarial válido para 
+o exercício de 2022, e o relatório "Dados para ALM” referente à massa do Poder Executivo do Estado, elaborados sob a 
+responsabilidade técnica do FAC – Inovação Tecnológica em Gestão Atuarial, identificar a razão de solvabilidade do plano 
+de benefícios previdenciários (Fundo em Capitalização) referente ao Poder Executivo do Estado, considerando premissas 
+e hipóteses de simulação com base em fluxos de caixa atuarial, distribuição dos recursos investidos, otimização de carteira 
+através da Teoria Moderna de Portfólio, conjugado com os riscos de oscilação das taxas de juros praticadas no mercado 
+financeiro. 
+ 
+Os resultados projetados objetivam um melhor entendimento dos riscos inerentes à gestão 
+dos recursos do MTPrev, contemplando os riscos do descasamento futuro de ativos e passivos do plano de benefícios 
+previdenciários, identificando com a devida antecedência quais os possíveis riscos, e se apresentando como suporte à 
+tomada de decisão pelo gestor. 
+O presente trabalho contemplará a revisão das alocações estratégicas obtidas com base no 
+estudo atuarial válido para o exercício de 2022, refletindo neste as mudanças ocorridas nos cenários de mercado, preços 
+2. OBJETIVO 
+
+[página 4]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 3 de 35 
+ 
+Setembro/2022 
+dos ativos e na base cadastral de participantes, propondo composições de carteiras de investimentos que possam 
+suportar e alongar a sobrevida do plano de benefícios previdenciários. 
+ 
+No cumprimento da meta atuarial, o portfólio de ativos deve gerar um fluxo de caixa 
+suficiente para cumprir com o compromisso relacionado ao fluxo de pagamento de benefícios, dentro do conceito de 
+Asset Liability Management - ALM.  
+O fluxo de caixa é compo sto pelas receitas de contribuição (empregadores e empregados), 
+parcelas relativas a parcelamento de dívidas previdenciárias, quando houver, parcelas relativas ao plano de amortização 
+de déficit técnico, quando houver, receitas de compensação previdenciária, adicionado das receitas provenientes dos 
+rendimentos das aplicações financeiras efetuadas pelo MTPrev com origem nas reservas técnicas constituídas ao longo 
+da existência do Regime Próprio de Previdência Social – RPPS. 
+Do lado da despesa, o fluxo de caixa é composto pelas seguintes rubricas: 1 ) benefícios de 
+aposentadoria voluntária e compulsória, reversível aos dependentes na forma de pensão, financiados pelo regime CAP 
+(Capitalização), pelo método Idade de Entrada Normal – IEN; 2) benefícios de aposentadoria por invalidez, reversível aos 
+dependentes na forma de pensão e pensão por morte do servidor ativo, financiados pelo regime de Capital de Cobertura 
+(RCC). 
+Além disso, o fluxo de caixa esperado dos ativos que compõem o portfólio do MTPrev deve 
+gerar uma rentabilidade que seja compatível com a meta atuarial calculada pelo atuário, neste caso inflação + 5,00% ao 
+ano. 
+Em complemento é realizada uma análise do cenário prospectivo da economia e seus reflexos 
+na composição dos preços dos ativos financeiros negociados no mercado de capitais com objetivo de quantificar o risco 
+de descolamento das  taxas de remuneração que possa m comprometer o cumprimento da meta a tuarial e, 
+consequentemente, o pagamento dos benefícios futuros. 
+Como resultado dessa análise, são projetados 2 (dois) cenários macroeconômicos: 1) Cenário 
+Base; e, 2) Cenário Alternativo. Para ambos, são estimadas as mais diversas variáveis que possam influenciar o preço dos 
+ativos e seus impactos na rentabilidade destes. 
+Para a otimização de carteiras é utilizada a matriz de correlação dos ativos, construída a partir 
+dos dados históricos de um período de 10 (dez anos), a fim de mensurar os coeficientes de correlação entre esses ativos 
+utilizados no cálculo da volatilidade das carteiras. Para o retorno esperado desses ativos, são consideradas as projeções 
+dos dois cenários traçados . Dada a volatilidade e o retorno esperado dos ativos, obtém-se a  fronteira eficiente de 
+Markowitz para cada um dos cenários. 
+A partir dessas premissas, será possível identificar, com certo grau de probabilidade, se o 
+patrimônio acumulado ao longo de um determinado período será suficiente para saldar os compromissos assumidos com 
+os segurados. 
+3. METODOLOGIA 
+
+[página 5]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 4 de 35 
+ 
+Setembro/2022 
+A base de dados utilizada na Avaliação Atuarial, cuja data-base é dezembro de 2021 (Data 
+Focal), contém informações sobre os servidores ativos e aposentados beneficiários do  MTPrev, bem  como dos  
+dependentes dos servidores e, ainda, as informações cadastrais dos pensionistas. 
+As características relativas à população, tais como: tempo de contribuição anterior à  
+admissão n o serviço público , valor da remuneração, sexo, data de admissão, data  de posse no  cargo atual, função 
+desempenhada, estado civil e as idades do servidor, do seu cônjuge e dos seus dependentes legais, considerada em uma 
+análise atuarial, são variáveis que influenciam diretamente os resultados apresentados no estudo. 
+Dessa fo rma, a combinação entre as variáveis estatísticas da população  estudada e as 
+garantias constitucionais e legais deferidas aos servidores públicos impacta  na apuração do custo previdenciário, 
+sobretudo em virtude dos seguintes fatores: 
+a) quanto menor o tempo de contribuição maior será o custo previdenciário, uma vez que a forma de cálculo do benefício 
+já está determinada, independendo da reserva financeira acumulada; e, 
+ 
+b) quanto maior o número de vantagens pecuniárias incorporadas à remuneração do servidor em atividade, maior será 
+o crescimento real dos salários e consequentemente mais elevado será o custo previdenciário. Ressalta-se, ainda, que 
+quanto mais perto da aposentadoria forem concedidas estas incorporações, menor será o prazo para a formação de 
+reservas que possam garanti-las, resultando em um agravamento do custo previdenciário. 
+Conforme informações extraídas do Relatório de Avaliação Atuarial, a base de dados enviada 
+pelo MTPrev possuía amplitude e consistência necessárias e adequadas para a realização do cálculo atuarial, e as 
+inconsistências encontradas foram corrigidas/validadas. No entanto, no Anexo 10 do Relatório de Avaliação Atuarial, o 
+atuário enfatiza que é imprescindíve l para a próxima Avaliação Atuarial a validação e as correções das inconsistências 
+apuradas nesse relatório, de forma a garantir que o cálculo atuarial se distancie o mínimo possível do real perfil da massa 
+de segurados. Ainda, ressalta que a base cadastral recebida possui os mesmos vícios apresentados no exercício anterior.  
+Alertamos que a base cadastral é fator de máxima importância para as projeções atuariais e por conseguinte para estudos 
+de ALM.    
+Em relação ao tempo de serviço anterior no serviço público, na eventual falta de informação 
+relativa ao tempo anterior do servidor em algum sistema de previdência social, foi adotada uma estimativa de tempo 
+anterior pela diferença entre a data de ingresso no serviço público e a idade de 25 (vinte e cinco) anos, conforme dispõe 
+o § 1º do art. 28 da Portaria SPREV nº 464/2018 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4. ANÁLISE DA BASE CADASTRAL 
+
+[página 6]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 5 de 35 
+ 
+Setembro/2022 
+BASE CADASTRAL 
+(Massa do Poder Executivo do Estado) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Observação: dados obtidos da página 9 do DRAA2022. 
+Procedendo à análise das informações disponibilizadas relativas à base cadastral, identificam-
+se os principais fatores que agravam o cálculo atuarial do MTPrev- Poder Executivo do Estado: 
+a) 60,57% da população de “ativos” é composta por servidores do sexo feminino; 
+b) 38,36% da população de “ativos” é composta por servidores “professores”; 
+c) 70,92% dos servidores “professores” são do sexo feminino. 
+Ressalta-se que a variável “sexo” influencia diretamente a apuração do custo previdenciário 
+haja vista que, comprovadamente, a mulher possui um a expectativa de vida superior à  do homem, permanecendo em 
+gozo de benefício por um período maior de tempo. 
+
+[página 7]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 6 de 35 
+ 
+Setembro/2022 
+Neste trabalho foi utilizado o fluxo de caixa previdenciário (receitas e despesas 
+previdenciárias) do  MTPrev, extraído da planilha padrão CADPREV denominada 
+“2022_FLX_CIVIL_PREV_GA_03507415000144.csv” - referente à massa do Poder Executivo do Estado, enviada pelo órgão 
+gestor quando solicitada, elaborada pelo FAC – Inovação Tecnológica em Gestão Atuarial, sob a responsabilidade técnica 
+do atuário Leonardo Ferreira Stelmo, registrado no MIBA sob n.º 3.446. 
+O fluxo de caixa possui horizonte de 75 (setenta e cinco) anos, conforme exigência normativa, 
+e incorpora dentre suas principais premissas: 
+1. Tábua de Mortalidade Geral de Válidos e Inválidos: IBGE-2020 – Segregada por Sexo;  
+ 
+2. Tábua de Entrada em Invalidez: Álvaro Vindas; 
+ 
+3. Composição familiar: base cadastral, e na falta da i nformação, foi considerad o cônjuge do sexo oposto ao do 
+servidor; para servidor do sexo masculino, maridos 3 anos mais velhos que as esposas; para servidor do sexo 
+feminino, esposas 4 anos mais novas que os maridos; filhos 28 anos mais jovens que o pai e 24 anos mais jovem que 
+a mãe; 
+ 
+4. Crescimento Real dos Salários dos Servidores Ativos: 1,00% ao ano; 
+ 
+5. Crescimento Real dos Benefícios: 0,00% ao ano; 
+ 
+6. Rotatividade (Turn Over): 0,00% a.a.; 
+ 
+7. Massa de Segurados: Geração atual, sem reposição de servidores; 
+ 
+8. Taxa de Juros e Desconto Atuarial: 5,00% ao ano; 
+ 
+9. Compensação Previdenciária a Receber: Conforme informações extraídas do relatório de Avaliação Atuarial, no 
+cálculo do COMPREV foi utilizado o previsto na Portaria MF nº 464/2018, combinado com o disposto na IN SPRE nº 
+09/2018. A estimativa do COMPREV relativo aos benefícios concedidos foi calculada igual a zero, enquanto a 
+estimativa do COMPREV relativo aos benefícios a conceder foi calculado em R$ 306.378.219,16. 
+ 
+10. Contribuições Mensais dos Servidores Ativos: 14,00%, incidentes sobre a remuneração; 
+ 
+11. Contribuições Mensais dos Servidores Aposentados e Pensionistas: 1 4,00% incidentes sobre a parcela que supere 
+R$ 3.300,00 (três mil e trezentos reais) até R$ 9.000,00 (nove mil reais). Após R$ 9.000,00 incidirá sobre um salário-
+mínimo; 
+ 
+12. Contribuições Mensais dos Servidores Aposentados  e Pensionistas Portad ores de Doença Incapacitante: 14,00%, 
+incidentes sobre a parcela dos proventos que exceder o teto de benefícios do RGPS; 
+5. ANÁLISE DO FLUXO DE CAIXA 
+
+[página 8]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 7 de 35 
+ 
+Setembro/2022 
+ 
+13. Contribuições Mensais dos Órgãos Empregadores: 27,61% sobre a remuneração dos servidores ativos, a título de 
+custo normal, não incluída a alíquota de 0,39% destinada ao custeio administrativo; 
+ 
+14. Fluxo relativo às receitas da contribuição adicional relativo ao Plano de Amortização do déficit aprovado através da 
+Lei Estadual nº 11643 de 22 de dezembro de 2021 , no montante de R$ 1.479.009.870,15 (Valor Presente em 
+31.12.2021). Conforme destacado pelo atuário na pág. 37 do Relatório de Avaliação Atuarial de 2022, este plano 
+deverá ser revisto, já que o déficit encontrado no consolidado dos Planos Previdenciários é de R$ 1.992.348.680,59. 
+No caso do Plano Previdenciário do Poder Executivo do Estado, avaliado no presente Estudo, o déficit existente é de 
+R$ 2.244.351. 792,08 (informação arquivo “Dados para ALM”, enviado pelo atuário) . Conforme orientações d o 
+MTPrev, será considerado o fluxo de recebimento das amortizações  do déficit integralmente para este Plano de 
+Benefícios, o que implica ainda um déficit a ser coberto de R$ 765.341.921,93.  
+ 
+ 
+Ano Aporte (R$) 
+2022 299.904.728,07 
+2023 375.232.605,46 
+2024 378.984.931,52 
+2025 382.774.780,83 
+2026 268.973.904,89 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 9]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 8 de 35 
+ 
+Setembro/2022 
+ 
+A seguir, demonstra-se, na forma de gráfico, o fluxo de caixa previdenciário esperado para o 
+horizonte de 75 (setenta e cinco) anos: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Na coluna de despesa previdenciária observa-se uma inclinação acentuada até atingir o ápice 
+no ano 2054. Este desenho permite inferir que a massa atual de servidores ativos entra em gozo de aposentadoria de 
+forma acelerada durante os próximos anos. A partir desse ponto, a curva inicia um comportamento em declínio, devido 
+à extinção gradual dos benefícios de aposentadoria e pensão pela ocorrência do evento “morte” dos segurados. 
+Na coluna de receita previdenciária a tendência é decrescente, na medida em que a massa 
+atual dos servidores ativos entra em gozo de aposentadoria e deixa de contribuir para o regime de previdência. Destaca-
+se que este é um movimento típico de um fluxo de caixa construído sem a recomposição do quadro de servidores. 
+Na coluna de amortização do deficit, o movimento ocorre até o ano de 2026, ocasião em que 
+se extingue o plano de amortização do déficit vigente. 
+ 
+ 
+ 
+
+[página 10]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 9 de 35 
+ 
+Setembro/2022 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+No gráfico que representa o Fluxo Líquido Anual, observa -se que até o ano de 2032 ocorrerá 
+um ingresso líquido de recursos, proveniente de um total de receitas previdenciárias (receita normal órgãos empregadores 
+e servidores , Comprev e aporte de recursos para equacionamento do déficit) superior ao valor da s despesas com 
+pagamento de benefícios previdenciários. A partir de 2033, ocorre uma inversão das estimativas, sendo que as despesas 
+previdenciárias ultrapassam as receitas previdenciárias, situação que perdura até o final do fluxo. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+11 anos 
+
+[página 11]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 10 de 35 
+ 
+Setembro/2022 
+6. ANÁLISE DO PORTFÓLIO DE ATIVOS 
+ 
+6.1. Ativos Financeiros 
+ 
+A carteira de investimentos do MTPrev, na data-base 31/07/2022, estava assim distribuída: 
+ 
+ 
+ 
+ 
+  
+A carteira apresentava distribuição com baixa diversificação entre os segmentos permitidos 
+pela Resolução CMN nº 4.963/2021. Em termos de concentração, a carteira possuía investimentos em um único fundo, 
+cujo lastro é representado por títulos públicos de emissão do Tesouro Nacional ( 92,51%), títulos de emissão privada 
+(7,49%), ações negociadas na B3 (0,00%), investimentos em empresas estrangeiras ( 0,00%), e em ativos imobiliários 
+(0,00%). 
+O direcionamento dos investimentos, preponderantemente, para ativos de emissão do 
+Tesouro Nacional diminui a exposição da carteira ao risco de crédito. Por outro lado, a men or exposição em ativos de 
+crédito privado limita a possibilidade de uma melhor rentabilidade nos investimentos, na medida em que as margens de 
+prêmios são maiores nesta categoria de ativos. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 12]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 11 de 35 
+ 
+Setembro/2022 
+ 
+Em termos de liquidez, a carteira apresentava a seguinte distribuição: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A carteira apresentava alta concentração em fundos de investimentos com alta liquidez, sendo 
+que a totalidade dos investimentos (R$ 178,6 milhões) possuíam liquidez em até 30 dias (um mês).  
+Considerando que o fluxo de caixa previdenciário é positivo para os próximos 11 (onze) anos, 
+ou seja, o MTPrev receberá valores provenientes de contribuições previdenciárias em volume superior aos compromissos 
+previdenciários, observa-se que havia espaço para alongamento de parte dos investimentos, sem que comprometa o fluxo 
+de pagamento dos benefícios futuro. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 13]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 12 de 35 
+ 
+Setembro/2022 
+ 
+Em termos de distribuição por fator de risco, a carteira apresentava a seguinte composição: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A carteira apresentava alta concentração (100,00% do PL) em fundos lastreados em ativos de 
+baixa “duration”, enquanto os ativos com maior “duration”, não havia participação na carteira . Em relação à parcela 
+alocada no segmento de renda fixa, a carteira apresentava distribuição inadequada. No médio/longo prazos é possível 
+afirmar que a carteira não estava preparada para obter retornos consistentes com a meta atuarial. 
+Os ativos direcionados a capturar o potencial da recuperação da economia brasileira e 
+estrangeira (ativos de base real) não apresentavam participação na carteira de investimentos, nã o compatível ao 
+recomendado para uma carteira com perfil previdenciário, ou seja, com objetivo de acumular poupança previdenciária 
+de longo prazo. 
+ 
+ 
+ 
+Renda Fixa Economia real 
+
+[página 14]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 13 de 35 
+ 
+Setembro/2022 
+ 
+ 
+7.1. Hipótese 1: Carteira base julho/2022 com sensibilidade à taxa de retorno de 5,00% ao ano (meta atuarial) 
+Para simular esta hipótese, utiliza-se a distribuição atual do patrimônio do MTPrev entre os 
+diversos subsegmentos presentes na carteira de investimentos, conforme quadro abaixo: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Simula-se, para efeito de cálculo, o fluxo de caixa previdenciário extraído da planilha modelo 
+CADPREV denominada “2022_FLX_CIVIL_PREV_GA_27174168000170.csv” – referente à massa do plano previdenciário 
+do Poder Executivo do Estado, enviada pelo órgão gestor quando solicitada. Tal simulação tem o objetivo de identificar a 
+existência, ou não, de suficiência patrimonial do respectivo plano de benefícios previdenciários do MTPrev. 
+ 
+Utiliza-se a hipótese de que os investimentos retornar ão pelos próximos 75 anos, um 
+rendimento equivalente à rentabilidade real de 5,00% ao ano, mesma taxa utilizada pelo atuário na Avaliação Atuarial 
+válida para o exercício de 2022 (meta atuarial do plano). 
+ 
+ 
+7. SIMULAÇÕES DE LONGO PRAZO – PORTFÓLIO DE ATIVOS CARTEIRA BASE JULHO/2021  
+Carteira 
+Base: julho/2022 
+ 
+R$ 178.634.398,31 
+
+[página 15]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 14 de 35 
+ 
+Setembro/2022 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+O gráfico acima demonstra que os recursos financeiros serão insuficientes para cobertura dos 
+compromissos atuariais do plano previdenciário. O resultado aponta para um deficit patrimonial no Valor Presente R$ -
+731,6 milhões, valor este que converge ao apontado no arquivo “Dados para ALM” para o exercício de 2022 referente ao 
+Plano Previdenciário do Poder Executivo do Estado, no valor de R$ -765,6 milhões (R$ 2.244,6 (-) R$ 1.479,0). 
+ 
+7.2 Hipótese 2: Carteira base julho/2022 com sensibilidade à taxa de retorno estimada para o Cenário Base 
+Para simular esta hipótese, produz -se um cenário em que as taxas de remuneração dos 
+investimentos sejam sensivelmente influenciadas por uma melhora das variáveis macroeconômicas no médio  prazo. O 
+Banco Central obtém êxito na condução de uma política monetária restritiva, via aumento da taxa Selic, com objetivo de 
+conter a escalada da inflação. Este cenário persiste durante 2022 e parte de 2023. Gradualmente, o Governo Central 
+obtém o apoio necessário no Congresso Nacional para promover as reformas necessárias e reequilibrar o orçamento do 
+País, criando condições para uma redução dos índices inflacionários e do juro que onera a dívida mobiliária federal, 
+atraindo de volta a confiança dos investidores (interno e externo).  
+Os índices de confiança da indústria e do consumidor retornam aos números pré -crise. Neste 
+círculo virtuoso, o risco-país diminui drasticamente no longo prazo, fazendo com que as agências de classificação de riscos 
+melhorem a nota de crédito do Brasil, retornando para o “grau de investimento”.  
+No cenário internacional, as principais economias mundiais mantêm um crescimento 
+moderado das suas economias, após os bancos centrais dos principais países se utilizarem de políticas monetárias 
+restritivas com relativo sucesso, buscando reduzir a inflação em seus países. A inflação nos países desenvolvidos converge 
+para o centro das metas estabelecidas. 
+VP = R$ -731,6 milhões 
+milhões 
+
+[página 16]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 15 de 35 
+ 
+Setembro/2022 
+Nos gráficos abaixo estão demonstradas as rentabilidades projetadas ano a ano nos próximos 
+75 anos para os diversos subsegmentos dos segmentos de Renda fixa e Ativo Real: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 17]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 16 de 35 
+ 
+Setembro/2022 
+ 
+ 
+ 
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+O gráfico acima demonstra que os recursos financeiros serão insuficientes para cobertura dos 
+compromissos atuariais do plano previdenciário. O resultado aponta para uma insuficiência patrimonial, gerando um 
+resultado deficitário no longo prazo no Valor Presente (VP) de R$ -1.837,1 milhões. 
+ 
+7.3 Hipótese 3: Carteira base julho/2022 com sensibilidade à taxa de retorno estimada para o Cenário Alternativo 
+Para simular esta hipótese, produz -se um cenário em que a melhora do cenário 
+macroeconômico não acontecerá no curto prazo. Dificuldades enfrentadas pelo Governo Central em formar um bloco de 
+apoio no Congresso Nacional serão potencializadas, e as reformas necessárias para reequilibrar as contas públicas serão 
+minimizadas e/ou postergadas. Neste contexto, a inflação permanecerá em patamares elevados por mais tempo. O Banco 
+Central utilizará os instrumentos de política monetária de maneira restritiva, mantendo os juros elevados por um período 
+suficientemente prolongado. 
+O círculo vicioso permanece durante os próximos anos com lenta recuperação no médio 
+prazo. O risco-país permanece elevado, com recuo para patamar moderado por um período prolongado. 
+No cenário internacional, as principais economias mundiais mantêm um crescimento baixo 
+das suas economias, após os bancos centrais dos principais países se utilizarem de políticas monetárias restritivas visando 
+reduzir a inflação persistente, sem sucesso esperado no curto prazo. No médio prazo, a inflação nos países desenvolvidos 
+retorna a patamares abaixo das metas estabelecidas. 
+ 
+VP = R$ -1.837,1 milhões 
+X= 3,71 % 
+
+[página 18]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 17 de 35 
+ 
+Setembro/2022 
+Nos gráficos abaixo estão demonstradas as rentabilidades projetadas, ano a ano, para os 
+próximos 75 anos, para os diversos subsegmentos dos segmentos de Renda fixa e Ativo Real: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 19]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 18 de 35 
+ 
+Setembro/2022 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+O gráfico acima demonstra que os recursos financeiros serão insuficientes para cobertura dos 
+compromissos atuariais do plano de benefícios previdenciários. O resultado aponta para uma insuficiência patrimonial, 
+gerando um resultado deficitário no longo prazo no Valor Presente (VP) de R$ -1.304,0 milhões. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+X = 4,34% 
+VP = R$ -1.304,0 milhões 
+
+[página 20]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 19 de 35 
+ 
+Setembro/2022 
+8. SIMULAÇÕES DE LONGO PRAZO – PORTFÓLIO DE ATIVOS CARTEIRA ÓTIMA 
+A partir desta etapa, objetiva-se elucidar a seguinte questão: encontrar uma carteira de ativos 
+(portfólio) que proporcione o equilíbrio atuarial do plano, qual seja, retorno igual à taxa da meta atuarial do plano ou o 
+mais próximo dela, considerado o menor risco possível. 
+Para isso, utiliza-se uma metodologia estatística apresentada a seguir. 
+ 
+8.1 Teoria Moderna de Portfólio ou Carteira 
+A teoria moderna d e portfólio, ou simplesmente  teoria d e portfólio, explica como 
+investidores racionais irão usar o princípio da diversificação para otimizar as suas carteiras de investimentos. O trabalho 
+pioneiro na área de otimização de portfólio – publicado pela primeira vez em 1952 no Jornal of Finance - foi desenvolvido 
+por Harry Max Markowitz, onde o autor estudou os efeitos do risco, rentabilidade, correlação e diversificação de ativos 
+em uma provável rentabilidade de uma carteira de investimentos.  Um dos pontos chaves da Teoria Moderna d e 
+Portfólio é a importância da diversificação da carteira de investimento para a diminuição de riscos.  
+A Teoria de Carteira estabelece que decisões relacionadas à seleção de investimentos devam 
+ser tomadas com base na relação risco -retorno. É importante destacar que aqui estamos tratando do chamado risco 
+diversificável (não sistemático), já que o risco não diversificável (sistemático), é resultado de problemas estruturais, 
+crises financeiras, geopolíticas, dentre outros. 
+Markowitz apresentou ao mundo o conceito de que o risco de uma carteira não é dado 
+simplesmente pela média dos riscos dos ativos individuais, mas sim pela diversificação da carteira de investimento como 
+um todo, trazendo a conhecer a chamada Fronteira Eficiente de Markowitz.  
+ 
+8.2 Fronteira Eficiente de Markowitz 
+A fronteira eficiente é uma representação gráfica de um conjunto de carteiras que produzirá 
+o maior retorno possível dado um determinado nível de risco avaliado (carteira ótima), ou seja,  é uma curva onde é 
+possível visualizar todos os pontos de retorno máximo produzidos pelas combinações eficientes de ativos, para cada 
+nível de risco. 
+ 
+ 
+ 
+ 
+ 
+
+[página 21]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 20 de 35 
+ 
+Setembro/2022 
+SEGMENTO INDEXADORES
+Inflação Longa  70% IMA-B / 30% IMA-B 5+
+Inflação Média  IMA-B 5
+Inflação Curta / Selic / CDI / IRFM-1  SELIC
+Crédito Privado  IDA-Geral
+Fundos Multimercados Conservador e Moderado  IHFA
+Ações Passivo  IBOVESPA
+Ações Ativo/Setoriais/Livres  10% IFNC / 10% ICON / 40% IDIV / 30% SMLL / 10% IEE
+Fundos Imobiliários  IFIX
+Fundos em Participação  Cotas FIP's negociados na B3
+Exterior  20% BDRX / 40% MSCI World / 40% S&P 500
+Inflaçõo Longa Inflação Média Inflação Curta 
+/ SELIC / CDI
+Crédito Privado FIM Conserv. e 
+Moderado
+Ações Passivo Ações 
+Ativo/Set/Livres
+FII FIP Ações exterior
+Inflaçõo Longa 1,000000 0,843371 0,032723 0,870113 0,518034 0,507334 0,545272 0,365403 -0,005199 -0,065547
+Inflação Média 0,843371 1,000000 0,074405 0,868354 0,530736 0,418149 0,464603 0,380578 -0,000095 -0,052487
+Inflação Curta / SELIC / CDI 0,032723 0,074405 1,000000 0,128580 0,054003 0,023547 0,023372 0,056468 0,036207 0,018360
+Crédito Privado 0,870113 0,868354 0,128580 1,000000 0,475103 0,429833 0,477355 0,331454 -0,001248 -0,055763
+FIM Conserv. e Moderado 0,518034 0,530736 0,054003 0,475103 1,000000 0,623367 0,647060 0,414306 -0,002714 0,298398
+Ações Passivo 0,507334 0,418149 0,023547 0,429833 0,623367 1,000000 0,947400 0,411563 -0,008735 0,207866
+Ações Ativo/Set/Livres 0,545272 0,464603 0,023372 0,477355 0,647060 0,947400 1,000000 0,449707 -0,006693 0,148643
+FII 0,365403 0,380578 0,056468 0,331454 0,414306 0,411563 0,449707 1,000000 -0,001740 0,072962
+FIP -0,005199 -0,000095 0,036207 -0,001248 -0,002714 -0,008735 -0,006693 -0,001740 1,000000 -0,020759
+Ações exterior -0,065547 -0,052487 0,018360 -0,055763 0,298398 0,207866 0,148643 0,072962 -0,020759 1,000000
+Para obter-se a carteira ótima é necessári o calcular a matriz de correlação dos ativos de 
+mercado de um determinado período . Neste caso, foi utilizada  a base histórica (retornos diários do  período de 
+01/08/2012 a 29/07/2022) dos seguintes indexadores: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Matriz de correlação dos segmentos de ativos calculada com base nos indexadores do quadro acima: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 22]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 21 de 35 
+ 
+Setembro/2022 
+Indexadores / ativos limite Justificativa
+Crédito Privado até 10% máximo prudencial
+FII igual a 0% estratégia PI 2022
+FIP igual a 0% estratégia PI 2022
+Inflação Curta / Selic / CDI mínimo de 10% mínimo prudencial
+Parâmetros prudenciais para a construção das carteiras
+A partir d a matriz de correlação entre os diversos segmentos de ativos e considerados os 
+retornos projetados nos cenários macroeconômicos, é possível traçar a Fronteira Eficiente de Markowitz  - 
+representação gráfica das carteiras ótimas para os vários níveis de risco (desvio padrão) admitidos , para cada um dos 
+cenários. Ainda, é possível obter o risco da carteira atual do plano de benefícios diante dos cenários projetados e 
+compará-la com as carteiras da fronteira eficiente. 
+Na construção dessas carteiras, utilizam-se os parâmetros legais previstos na Resolução CMN 
+nº 4.963 de 25/11/2021 , acrescidos de parâmetros razoáveis para a boa gestão do caixa /volatilidade e condições 
+especiais, nos casos indicados: 
+ 
+ 
+ 
+ 
+ 
+8.2.1. Fronteira Eficiente e Carteira Ótima para Cenário Base: 
+Risco x retorno dos segmentos de ativos considerados para a formação do Portfólio. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 23]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 22 de 35 
+ 
+Setembro/2022 
+Fronteira eficiente – Cenário Base: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Portfólio das carteiras ótimas apresentadas na fronteira eficiente acima: 
+ 
+ 
+Analisando os resultados apresentados na fronteira eficiente , é possível observar que a 
+carteira atual do Plano de Benefícios  do Poder Executivo  do Estado (cor laranja) se situa muito próxima do ponto de 
+mínima volatilidade com retorno projetado semelhante ao retorno de investimentos para curto prazo , com retorno 
+projetado de 3,71% (bem abaixo da meta atuarial) e risco de 0,4% (desvio padrão). É possível verificar a existência de uma 
+carteira ótima (cor de rosa) que projeta retorno de 5,04% (cumprindo a meta atuarial de 2022) e risco de 9,5%, maior que 
+o da carteira atua l, dado o cenário macroeconômico projetado. Ressaltamos que, na Portaria MTP nº 1.837 /2022 (que 
+define a meta atuarial para 2023), a taxa atuarial para a duration do Passivo de 18,5 a 20 anos (a duration atual é de 19,68 
+
+
+[página 24]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 23 de 35 
+ 
+Setembro/2022 
+anos) fica na faixa de 4,74% a 4,76%, o que aponta a carteira ótima de nº 13 no quadro acima (cor verde) com retorno 
+projetado de 4,77% e risco de 7,0% como outra alternativa para a alocação dos recursos. 
+A partir daqui, utiliza -se a carteira ótima para projetar o resultado do Plano ao longo dos 
+próximos 75 anos, ciclo de vida analisado pelo atuário, e sua capacidade de solvência, considerando-se o cenário base. 
+ 
+Resultado do Plano com a Carteira Ótima com sensibilidade à taxa de retorno estimada para o Cenário Base 
+Esta simulação demonstra que uma gestão ativa, buscando a melhor relação risco x retorno 
+ao longo prazo, permite otimizar o resultado considerando intervenções na composição do portfólio do MTPrev, de forma 
+a reproduzir uma carteira eficiente, respeitando-se os limites máximos estabelecidos na legislação em vigor. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Os gráficos acima demonstram que os recursos financeiros serão insuficientes para cobertura 
+dos compromissos atuariais do plano de benefícios previdenciários. O resultado aponta para uma insuficiência 
+patrimonial, gerando um resultado deficitário ao longo prazo no Valor Presente (VP) de R$ -664,2 milhões para um retorno 
+de 5,00% a.a. e de R$ -865,0 milhões para um retorno de 4,77% a.a. Cabe salientar que a otimização de carteira adicionou 
+um ganho ao longo dos 75 anos de R$ 1.172,9 milhões e R$ 972,3 milhões, respectivamente, se confirmado o cenário.  
+Carteira Otimizada 
+X = 5,04% 
+VP = R$ -664,2 milhões 
+VP = R$ -865,0 milhões 
+X = 4,77% 
+
+[página 25]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 24 de 35 
+ 
+Setembro/2022 
+8.2.2. Fronteira Eficiente e Carteira Ótima para Cenário Alternativo: 
+Risco x retorno dos segmentos de ativos considerados para a formação do Portfólio. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 26]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 25 de 35 
+ 
+Setembro/2022 
+Fronteira eficiente – cenário alternativo: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Portfólio das carteiras ótimas apresentadas na fronteira eficiente acima: 
+ 
+ 
+Analisando os resultados apresentados na fronteira eficiente, é possível observar que a 
+carteira atual do Plano de Benefícios do Poder Executivo do  Estado (cor laranja) se situa muito próxima do ponto de 
+mínima volatilidade com retorno projetado semelhante ao retorno de investimentos para curto prazo , com retorno 
+projetado de 4,34% (abaixo da meta atuarial) e risco de 0,4% (desvio padrão) . É possível verificar a existência de uma  
+carteira ótima (cor de rosa) que projeta retorno de 5,00% (cumprindo a meta atuarial de 2022) e risco de 7,0%, maior que 
+o da carteira atual, dado o cenário macroeconômico projetado . Ressaltamos que, na Portaria MTP nº 1.837 de 
+30.junho.2022, (que define a meta atuarial para 2023) a taxa atuarial para a duration do Passivo de 18,5 a 20 anos (a 
+duration atual é de 19,68 anos) fica na faixa de 4,74% a 4,76%, o que aponta para a carteira ótima de nº 7 no quadro 
+acima (cor verde) com retorno projetado de 4,78% e risco de 4,0% como outra alternativa para a alocação dos recursos.  
+
+
+[página 27]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 26 de 35 
+ 
+Setembro/2022 
+A partir daqui, utiliza -se a carteira ótima escolhida para projetar o resultado do Plano ao 
+longo dos próximos 75 anos, ciclo de vida analisado pelo atuário, e sua capacidade de solvência, considerando-se o cenário 
+alternativo. 
+ 
+Resultado do Plano com a Carteira Ótima com sensibilidade à taxa de retorno estimada para o Cenário Alternativo  
+Esta simulação demonstra que uma gestão ativa, buscando a melhor relação risco x retorno 
+ao longo prazo, permite otimizar o resultado considerando intervenções na composição do portfólio do MTPrev, de forma 
+a reproduzir uma carteira eficiente, respeitando-se os limites máximos estabelecidos na legislação em vigor. 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+Os gráficos acima demonstram que os recursos financeiros serão insuficientes para cobertura 
+dos compromissos atuariais do plano de benefícios previdenciários. O resultado aponta para uma insuficiência 
+patrimonial, gerando um resultado deficitário ao longo prazo no Valor Presente (VP) de R$ -539,4 milhões para um retorno 
+de 5,00% a.a. e de R$ -791,4 milhões para um retorno de 4,78% a.a. Cabe salientar que a otimização de carteira adicionou 
+um ganho ao longo dos 75 anos de R$ 764,6 milhões e R$ 512,6 milhões em relação à posição atual, respectivamente, se 
+confirmado o cenário. 
+ 
+Carteira Otimizada 
+X = 5,00% 
+VP = R$ 791,4 milhões 
+VP = R$ -539,4 milhões 
+X = 4,78% 
+
+[página 28]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 27 de 35 
+ 
+Setembro/2022 
+9. RENTABILIDADE REAL PROJETADA DOS INVESTIMENTOS (ANO A ANO) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Otimizada 1 – para atender a meta atuarial de 5,00% 
+Otimizada 2 – para atender a meta atuarial de 2023. 
+ 
+ 
+
+[página 29]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 28 de 35 
+ 
+Setembro/2022 
+Rentabilidade Estimada no Cenário Base 
+ 
+ 
+ 
+  
+  
+  
+ 
+ 
+ 
+ 
+ 
+Rentabilidade Estimada no Cenário Alternativo 
+ 
+ 
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+X = 5,04% 
+X = 3,71% 
+X = 4,34% 
+X = 5,00% 
+X = 4,77% 
+X = 4,78% 
+
+[página 30]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 29 de 35 
+ 
+Setembro/2022 
+10. CONSIDERAÇÕES FINAIS 
+A Portaria MF nº 464/2018 estabelece, em seu artigo 26º, que a taxa de juros real anual a ser 
+utilizada como taxa de desconto para apuração do valor presente dos fluxos de benefícios e contribuições do RPPS deverá 
+ter, como limite máximo, o menor percentual dentre os seguintes: I - do valor esperado da rentabili dade futura dos 
+investimentos dos ativos garantidores do RPPS, conforme meta prevista na política anual de investimentos aprovada pelo 
+conselho deliberativo do regime; e II - da taxa de juros parâmetro cujo ponto da Estrutura a Termo de Taxa de Juros Média 
+seja o mais próximo à duração do passivo do RPPS. Para os próximos exercícios (a partir de 2023), conforme Portaria 
+1.467 de 02 de junho de 2022 , a taxa a ser utilizada como meta atuarial será a taxa de juros parâmetro cujo ponto da 
+Estrutura a Termo de Taxa de Juros Média seja o mais próximo à duração do passivo do RPPS , não mais permitindo a 
+utilização da meta prevista na política de investimentos. 
+Constatou-se que a taxa de juros adotada na avaliação atuarial válida para o exercício de 
+2022, de 5,00%, conforme informado na página 114 do relatório de Avaliação Atuarial válido para o exercício de 2022. 
+De acordo com o estudo realizado, tem -se como resultado projetado para as carteiras 
+simuladas do plano previdenciário do poder executivo do MTPrev:  
+ 
+ 
+ 
+ Otimização 1 – p/ atender taxa atual do plano Otimização 2 – p/ atender taxa prevista 2023 
+Hipótese 
+Taxa de Retorno 
+(ao ano) 
+     Superavit/(Deficit) 
+Taxa de Retorno 
+(ao ano) 
+     Superavit/(Deficit) 
+1) Carteira Atual com 
+taxa do plano 5,00%  (R$    731,6 milhões) 4,75%  (R$    953,4 milhões) 
+2) Carteira Atual com 
+Cenário Base  3,71%  (R$ 1.837,1 milhões) 3,71%  (R$ 1.837,1 milhões) 
+3) Carteira Ótima para 
+Cenário Base  5,04%  (R$    664,2 milhões) 4,77%  (R$    865,0 milhões) 
+4) Carteira Atual com 
+Cenário Alternativo 4,34%  (R$ 1.304,0 milhões) 4,34%  (R$ 1.304,0 milhões) 
+5) Carteira Ótima para 
+Cenário Alternativo 5,00%  (R$    539,4 milhões) 4,78%  (R$    791,4 milhões) 
+ 
+Preliminarmente, cabe salientar que  a hipótese de simulação  (1) teve como objetivo 
+identificar se o custeio do plano de benefícios previdenciários está adequado às obrigações do passivo. Registra-se que, 
+de fato, a simulação (1) apontou para um deficit atuarial projetado no valor de R$ -731,6 milhões, resultado convergente 
+àquele apontado no relatório “Dados para ALM” enviado pelo atuário e válido para o exercício de 2022, no valor de R$ -
+765,3 milhões, o que representa inferir que o plano de amortização atual não elimina o deficit do plano. 
+
+[página 31]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 30 de 35 
+ 
+Setembro/2022 
+Igualmente, cumpre destacar que o Cenário Alternativo foi construído como uma variante de 
+alguma probabilidade, razão pela qual as hipóteses de simulação ( 4) e ( 5) devem ser analisadas com as ressalvas 
+necessárias. Por seu turno, o Cenário Base tem um peso relevante, na medida em que possui uma maior probabilidade 
+de ocorrência. Isto posto, dar-se-á maior importância à análise e comparação entre as hipóteses (2) e (3). 
+A carteira atual do MTPrev, base  31/07/2022, apresenta a seguinte distribuição em 
+comparação com a sugestão das carteiras otimizadas para os cenários base e alternativo: 
+ 
+Distribuição Posição 31/07/2022 
+Otimização 1 para meta de 5,00% Otimização 2 para meta de 2023 
+Carteira Ótima 
+Cenário Base 
+Carteira Ótima  
+Cenário Alternativo 
+Carteira Ótima  
+Cenário Base 
+Carteira Ótima  
+Cenário Alternativo 
+Inflação Longa 0,0% 31,4% 72,0% 17,0% 24,6% 
+Inflação Média 0,0%  7,5% 0,0% 31,5% 45,4% 
+Inflação Curta / CDI / IRF-M 1 100,0% 10,0% 10,0% 10,0% 10,0% 
+Crédito Privado 0,0% 10,0% 10,0% 10,0% 10,0% 
+Multimercado Conservador / 
+Moderado 0,0% 0,0% 8,0% 0,0% 10,0% 
+FII 0,0% 0,0% 0,0% 0,0% 0,0% 
+FIP 0,0% 0,0% 0,0% 0,0% 0,0% 
+Ações IBOVESPA / IBRX 
+(Passivo) 0,0% 0,0% 0,0% 0,0% 0,0% 
+Ações Setoriais / Livres / 
+ Valor / Índice Ativo 
+0,0% 31,1% 0,0% 21,5% 0,0% 
+Ações Exterior 0,0% 10,0% 0,0% 10,0% 0,0% 
+ 
+Considerando a meta de rentabilidade definida como objetivo da gestão no Longo Prazo  e a 
+análise realizada através da relação risco x retorno demonstrada pela Fronteira Eficiente, é indicado realizar ajustes nas 
+alocações do portfólio, conforme o quadro acima, referente a Carteira Ótima – Cenário Base, de acordo com a capacidade 
+do fluxo de caixa das receitas e despesas previdenciárias. Ressalta-se que a Carteira de Ativos do Plano tem valor reduzido 
+em relação às obrigações a serem cumpridas no curto prazo  e, portanto, os ajustes devem ser feitos gradativamente, 
+sendo indicado novo Estudo de ALM quando da Reavaliação Atuarial para 2023. 
+Diante da peculiaridade da condição dos Planos de Benefícios do MTPrev quanto a gestão dos 
+recursos, do valor atual da Carteira de Ativos ser reduzido em relação às despesas previdenciárias , e do grande volume 
+de recursos a receber nos próximos 5 (cinco) anos, faz-se necessária a gestão do caixa, reservando o valor necessário para 
+
+[página 32]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 31 de 35 
+ 
+Setembro/2022 
+cobertura dos gastos de curto prazo, podendo ser alocado mensalmente esse valor para não realização de resgates d e 
+fundos de maior volatilidade. 
+Para as alterações de curto prazo, recomenda-se o estudo tático da carteira, onde deverá ser 
+avaliado o cenário macroeconômico de curto prazo, buscando realizar trocas de posições pontuais, se necessário , 
+vislumbrando sempre o objetivo de maximizar a rentabilidade esperada da carteira no longo prazo. 
+Em relação à liquidez da carteira, o risco atual é inexistente, considerando que 100,00% (R$ 
+178,6 milhões) dos recursos investidos no mercado financeiro estavam direcionados para fundos com liquidez em até 30 
+dias. Ainda, se considerarmos o fluxo das receitas previdenciárias, somente a partir de 2033 haverá necessidade de 
+resgate de recursos (saída líquida de recursos) para cumprimento dos compromissos atuariais, motivo pelo qual há espaço 
+para alongamento dos prazos de desinvestimento dos fundos, sem que comprometa o fluxo de pagamento dos benefícios 
+futuro. 
+Para o exercício de 2023, conforme já informado através da Portaria MTP nº 1.837 de 30 de 
+junho de 2022, a tabela publicada aponta para uma taxa de desconto atuarial entre 4,74% a.a. e 4,76% a.a. para duration 
+do Passivo entre 18,5 e 20,0 anos (a duration atual calculada pelo atuário é de 19,68 anos). Tendo em vista que a taxa da 
+meta atuarial é definida conforme regras estabelecidas na Instrução Normativa SPREV nº 02/2018,  que corresponde a 
+taxa de juros parâmetro cujo ponto da Estrutura a Termo de Taxa de Juros Média   seja o mais próximo à duração do 
+passivo do RPPS e, que a Estrutura a Termo de Taxa de Juros Média corresponde à média de 5 (cinco) anos das Estruturas 
+a Termo de Taxa de Juros diárias baseadas nos títulos públicos federais indexado s ao Índice de Preço ao Consumidor 
+Amplo – IPCA,  devido a elevação das taxas de juros no mercado financeiro no último ano e meio, podem ocorrer elevações 
+novamente das taxas da Estrutura a Termo, ocasionando elevação das metas atuarias futuras, ainda que a longo prazo a 
+tendência seja de taxas mais baixas . Há que se monitorar essas oscilações, que causam impactos nos estudos de longo 
+prazo para o plano de benefícios, incluindo o Estudo de ALM, um dos motivos da necessidade de avaliações periódicas. 
+Salienta-se a importância da diversificação dos investimentos nos diversos segmentos 
+permitidos pela legislação, diluindo os riscos, como forma de acumular reservas suficientes, objetivando desonerar o 
+custeio do plano no longo prazo, tanto aos segurados quanto ao ente federativo. 
+ 
+ 
+ 
+Ronaldo Borges da Fonseca 
+Economista – CORECON 1639 -1 – 19ª Região 
+CVM – Consultor de Valores Mobiliários 
+ronaldo@maisvaliaconsultoria.com.br 
+ 
+ 
+ 
+ 
+ 
+
+[página 33]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 32 de 35 
+ 
+Setembro/2022 
+META ATUARIAL 2022 até NTN-B 2027 até NTN-B 2055
+CENÁRIO BASE R$ 13,0 MILHÕES R$ 56,0 MILHÕES
+CENÁRIO ALTERNATIVO R$ 0,0 MILHÕES R$ 128,0 MILHÕES
+META ATUARIAL 2023 até NTN-B 2027 até NTN-B 2055
+CENÁRIO BASE R$ 56,0 MILHÕES R$ 30,0 MILHÕES
+CENÁRIO ALTERNATIVO R$ 81,0 MILHÕES R$  43,9 MILHÕES
+11. CASH FLOW MATCHING 
+O Cash Flow Matching é uma abordagem direcionada para a montagem de uma carteira de 
+investimentos voltada à geração de fluxo de caixa necessária para o pagamento de despesas no longo prazo, funcionando 
+como um “hedge” do passivo. Sendo assim, o ideal é que os ativos selecionados para essa estratégia sejam de renda fixa. 
+Esses produtos, afinal, oferecem uma maior previsibilidade sobre o fluxo de caixa. 
+Mesmo nos casos de instrumentos de renda fixa, utilizados para fornecer os fluxos de caixa 
+necessários, é improvável que haja títulos disponíveis para compra de todos os fluxos. Dadas as características 
+macroeconômicas do país, o mercado de capitais não dispõe de ativos de renda fixa em quantidade e prazos suficientes 
+para cobertura dos passivos. Em se  tratando de fluxos previdenciários, com características de longuíssimo prazo, há 
+disponibilidade somente para títulos de emissão do Tesouro Nacional que protegem o poder aquisitivo da moeda via 
+inflação, acrescido de uma taxa de juros correspondente ao risco do prazo. 
+A opção por esta abordagem tem como objetivo atender à intenção do MTPrev em direcionar 
+parte dos recursos garantidores das reservas técnicas aos investimentos em títulos de emissão do Tesouro Nacional de 
+prazos mais longos, remunerados pelo IPCA + ju ros, possibilitando o apreçamento dos ativos “na curva”, caso haja a 
+intenção de serem carregados até seus respectivos vencimentos. 
+Premissas utilizadas: 1) Cenário base, em que o fluxo de caixa previdenciário é descontado a 
+taxa média de 5,04% e 4,77% ao ano; 2) Cenário alternativo, em que o fluxo de caixa é descontado a taxa média de 5,00% 
+e 4,78% ao ano; 2) Montante dos recursos direcionados aos títulos públicos remunerados a IPCA + juros, com opção de 
+marcação “na curva”, limitado aos percentuais recome ndados nas carteiras otimizadas para os cenários base e 
+alternativo. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+RESULTADO DO CASH FLOW MATCHING 
+
+[página 34]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 33 de 35 
+ 
+Setembro/2022 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MEMÓRIA DO CÁLCULO 
+
+[página 35]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 34 de 35 
+ 
+Setembro/2022 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MEMÓRIA DO CÁLCULO 
+
+[página 36]
+ 
+              
+ 
+Mais Valia Consultoria Ltda EPP     CNPJ: 22.687.467/0001-94     Fone: (21) 99739-9777   
+ 
+www.maisvaliaconsultoria.com.br                                                                                                                                                           Página 35 de 35 
+ 
+Setembro/2022 
+Este Relatório foi elaborado baseado em premissas, cenários e informações fornecidas pelo 
+Mato Grosso Previdência, sob a denominação MTPrev. 
+A Mais Valia Consultoria & Educação, de nenhum modo, expressa opinião sobre as premissas, 
+cenários ou informações fornecidas pelo MTPrev, ou obtidas através de fontes públicas. 
+Para a realização do presente estudo, alguns cenários foram tratados por procedimento 
+estatístico de modo a adicionar-se volatilidade a estes sem, entretanto, alterar os seus valores esperados. 
+Há riscos atuariais, riscos legais, riscos operacionais, risco de créd ito (principalmente com 
+relação à falta de repasse do ente i nstituidor) e outros riscos que podem  afetar e comprometer substancialmente os 
+resultados e conclusões deste trabalho. 
+A Mais Valia Cons ultoria & Educação  não realizou qualquer ação  ou procedimento de 
+auditoria sobre os dados entregues, seja de natureza contábil, legal, ou qualquer outra. 
+Os resultados aqui expostos não são garantia de que os resultados apresentados venham a 
+ocorrer. A Mais Valia Consultoria & Educação  não assume qualquer responsabilidade por eventuais situações e 
+circunstâncias não previstas neste estudo que influenciem de qualquer maneira os resultados obtidos. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+AVISO LEGAL 

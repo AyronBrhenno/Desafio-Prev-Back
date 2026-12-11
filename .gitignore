@@ -1,0 +1,37 @@
+# Configuração local e segredos
+.env
+.env.*
+!.env.example
+
+# Python e ambientes virtuais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+/build/
+/dist/
+/requisitos.txt
+
+# Testes e ferramentas de análise
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Armazenamento e coleta local
+/storage/
+/documentos_originais/
+/dados/crawl.log
+/dados/extracao.log
+*.part
+*.tmp
+/tmp/
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

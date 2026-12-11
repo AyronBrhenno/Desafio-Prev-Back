@@ -1,0 +1,1237 @@
+{
+  "nome": "TchapIA Orchestrator",
+  "peas": {
+    "desempenho": [
+      "precisão da classificação",
+      "fundamentação (fontes válidas citadas)",
+      "cobertura de evidências",
+      "segurança (zero aprovação automática)",
+      "rastreabilidade",
+      "latência",
+      "taxa de falhas"
+    ],
+    "ambiente": [
+      "portal do cidadão",
+      "solicitações",
+      "documentos anexados",
+      "acervo institucional",
+      "PostgreSQL",
+      "responsáveis humanos (analista, revisor, gestor)"
+    ],
+    "atuadores": [
+      "classificar_solicitacao",
+      "extrair_documento",
+      "transcrever_audio",
+      "validar_dados",
+      "verificar_duplicidade",
+      "identificar_pendencias",
+      "buscar_acervo",
+      "consultar_protocolo",
+      "consultar_regras",
+      "simular_previdencia",
+      "calcular_indicadores",
+      "gerar_minuta_individual",
+      "gerar_minuta_gerencial",
+      "encaminhar_revisao"
+    ],
+    "sensores": [
+      "mensagens do cidadão",
+      "arquivos enviados",
+      "registros e estados no banco",
+      "resultados das ferramentas"
+    ]
+  },
+  "limites_autonomia": [
+    "Não aprova, reprova nem publica respostas (não há ferramenta para isso).",
+    "Só muda o estado para AGUARDANDO_REVISAO ou AGUARDANDO_COMPLEMENTACAO (ou ERRO_PROCESSAMENTO em falha).",
+    "Não executa SQL arbitrário: acessa dados apenas por ferramentas com parâmetros validados.",
+    "Consultas a protocolos respeitam o escopo do usuário autenticado.",
+    "Limite de chamadas, timeout e novas tentativas configuráveis (AGENTE_*)."
+  ],
+  "ferramentas": [
+    {
+      "nome": "classificar_solicitacao",
+      "descricao": "Classifica o texto do cidadão em um serviço do catálogo (MTP01–MTP10).",
+      "papeis": [
+        "chat",
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "texto": {
+            "maxLength": 5000,
+            "minLength": 3,
+            "title": "Texto",
+            "type": "string"
+          },
+          "servico_informado": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Servico Informado"
+          }
+        },
+        "required": [
+          "texto"
+        ],
+        "title": "ClassificarIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "servico_sugerido": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Servico Sugerido"
+          },
+          "ranking": {
+            "items": {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            "title": "Ranking",
+            "type": "array"
+          },
+          "consistente_com_informado": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Consistente Com Informado"
+          },
+          "metodo": {
+            "default": "palavras_chave_catalogo",
+            "title": "Metodo",
+            "type": "string"
+          }
+        },
+        "required": [
+          "servico_sugerido",
+          "ranking",
+          "consistente_com_informado"
+        ],
+        "title": "ClassificarOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "extrair_documento",
+      "descricao": "Extrai texto/tabelas/campos de um anexo (PDF, OCR, DOCX, JSON, CSV, XLSX).",
+      "papeis": [
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "documento_id": {
+            "format": "uuid",
+            "title": "Documento Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "documento_id"
+        ],
+        "title": "DocumentoIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "documento_id": {
+            "title": "Documento Id",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "metodo": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Metodo"
+          },
+          "trechos": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Trechos"
+          },
+          "tipo_documental": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tipo Documental"
+          },
+          "avisos": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Avisos",
+            "type": "array"
+          },
+          "erro": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Erro"
+          },
+          "reaproveitado": {
+            "default": false,
+            "title": "Reaproveitado",
+            "type": "boolean"
+          },
+          "suspeita_injecao": {
+            "default": false,
+            "title": "Suspeita Injecao",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "documento_id",
+          "status"
+        ],
+        "title": "DocumentoOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "transcrever_audio",
+      "descricao": "Transcreve um anexo de áudio com o provedor configurado.",
+      "papeis": [
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "documento_id": {
+            "format": "uuid",
+            "title": "Documento Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "documento_id"
+        ],
+        "title": "DocumentoIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "documento_id": {
+            "title": "Documento Id",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "metodo": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Metodo"
+          },
+          "trechos": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Trechos"
+          },
+          "tipo_documental": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tipo Documental"
+          },
+          "avisos": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Avisos",
+            "type": "array"
+          },
+          "erro": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Erro"
+          },
+          "reaproveitado": {
+            "default": false,
+            "title": "Reaproveitado",
+            "type": "boolean"
+          },
+          "suspeita_injecao": {
+            "default": false,
+            "title": "Suspeita Injecao",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "documento_id",
+          "status"
+        ],
+        "title": "DocumentoOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "validar_dados",
+      "descricao": "Valida campos da solicitação e regras de conteúdo documental; persiste verificações.",
+      "papeis": [
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "solicitacao_id": {
+            "format": "uuid",
+            "title": "Solicitacao Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "solicitacao_id"
+        ],
+        "title": "SolicitacaoIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "dados": {
+            "additionalProperties": true,
+            "title": "Dados",
+            "type": "object"
+          },
+          "verificacoes": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Verificacoes",
+            "type": "array"
+          },
+          "nao_conformes": {
+            "title": "Nao Conformes",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "dados",
+          "verificacoes",
+          "nao_conformes"
+        ],
+        "title": "ValidarOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "verificar_duplicidade",
+      "descricao": "Detecta documentos repetidos e solicitações abertas do mesmo serviço.",
+      "papeis": [
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "solicitacao_id": {
+            "format": "uuid",
+            "title": "Solicitacao Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "solicitacao_id"
+        ],
+        "title": "SolicitacaoIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "documentos_repetidos": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Documentos Repetidos",
+            "type": "array"
+          },
+          "solicitacoes_abertas_mesmo_servico": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Solicitacoes Abertas Mesmo Servico",
+            "type": "array"
+          }
+        },
+        "required": [
+          "documentos_repetidos",
+          "solicitacoes_abertas_mesmo_servico"
+        ],
+        "title": "DuplicidadeOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "identificar_pendencias",
+      "descricao": "Reconcilia pendências documentais e de dados (idempotente).",
+      "papeis": [
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "solicitacao_id": {
+            "format": "uuid",
+            "title": "Solicitacao Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "solicitacao_id"
+        ],
+        "title": "SolicitacaoIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "abertas": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Abertas",
+            "type": "array"
+          },
+          "bloqueantes": {
+            "title": "Bloqueantes",
+            "type": "integer"
+          },
+          "documentos_orgao_origem": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Documentos Orgao Origem",
+            "type": "array"
+          }
+        },
+        "required": [
+          "abertas",
+          "bloqueantes",
+          "documentos_orgao_origem"
+        ],
+        "title": "PendenciasOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "buscar_acervo",
+      "descricao": "Recupera trechos autorizados e vigentes do acervo institucional (RAG híbrido).",
+      "papeis": [
+        "chat",
+        "gerencial",
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "consulta": {
+            "maxLength": 1000,
+            "minLength": 3,
+            "title": "Consulta",
+            "type": "string"
+          },
+          "servico": {
+            "anyOf": [
+              {
+                "pattern": "^MTP(0[1-9]|10)$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Servico"
+          },
+          "historico": {
+            "default": false,
+            "title": "Historico",
+            "type": "boolean"
+          },
+          "k": {
+            "default": 6,
+            "maximum": 12,
+            "minimum": 1,
+            "title": "K",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "consulta"
+        ],
+        "title": "BuscarIn",
+        "type": "object"
+      },
+      "saida": {
+        "$defs": {
+          "EvidenciaOut": {
+            "properties": {
+              "documento_id": {
+                "title": "Documento Id",
+                "type": "string"
+              },
+              "identificador": {
+                "title": "Identificador",
+                "type": "string"
+              },
+              "titulo": {
+                "title": "Titulo",
+                "type": "string"
+              },
+              "url": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Url"
+              },
+              "pagina": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Pagina"
+              },
+              "trecho": {
+                "title": "Trecho",
+                "type": "string"
+              },
+              "situacao_vigencia": {
+                "title": "Situacao Vigencia",
+                "type": "string"
+              },
+              "pontuacao": {
+                "title": "Pontuacao",
+                "type": "number"
+              }
+            },
+            "required": [
+              "documento_id",
+              "identificador",
+              "titulo",
+              "url",
+              "pagina",
+              "trecho",
+              "situacao_vigencia",
+              "pontuacao"
+            ],
+            "title": "EvidenciaOut",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "evidencias": {
+            "items": {
+              "$ref": "#/$defs/EvidenciaOut"
+            },
+            "title": "Evidencias",
+            "type": "array"
+          },
+          "suficiente": {
+            "title": "Suficiente",
+            "type": "boolean"
+          },
+          "cobertura_termos": {
+            "title": "Cobertura Termos",
+            "type": "number"
+          },
+          "motivo": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Motivo"
+          },
+          "modelo_embeddings": {
+            "title": "Modelo Embeddings",
+            "type": "string"
+          }
+        },
+        "required": [
+          "evidencias",
+          "suficiente",
+          "cobertura_termos",
+          "motivo",
+          "modelo_embeddings"
+        ],
+        "title": "BuscarOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "consultar_protocolo",
+      "descricao": "Consulta situação de um protocolo do próprio usuário autenticado.",
+      "papeis": [
+        "chat"
+      ],
+      "entrada": {
+        "properties": {
+          "protocolo": {
+            "pattern": "^MTP-\\d{4}-\\d{6}$",
+            "title": "Protocolo",
+            "type": "string"
+          }
+        },
+        "required": [
+          "protocolo"
+        ],
+        "title": "ProtocoloIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "protocolo": {
+            "title": "Protocolo",
+            "type": "string"
+          },
+          "servico": {
+            "title": "Servico",
+            "type": "string"
+          },
+          "situacao": {
+            "title": "Situacao",
+            "type": "string"
+          },
+          "situacao_rotulo": {
+            "title": "Situacao Rotulo",
+            "type": "string"
+          },
+          "registrada_em": {
+            "title": "Registrada Em",
+            "type": "string"
+          },
+          "ultimas_etapas": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Ultimas Etapas",
+            "type": "array"
+          },
+          "pendencias_abertas": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Pendencias Abertas",
+            "type": "array"
+          },
+          "resposta_disponivel": {
+            "title": "Resposta Disponivel",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "protocolo",
+          "servico",
+          "situacao",
+          "situacao_rotulo",
+          "registrada_em",
+          "ultimas_etapas",
+          "pendencias_abertas",
+          "resposta_disponivel"
+        ],
+        "title": "ProtocoloOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "consultar_regras",
+      "descricao": "Retorna documentos exigidos, campos, regras e fontes de um serviço.",
+      "papeis": [
+        "chat",
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "servico": {
+            "pattern": "^MTP(0[1-9]|10)$",
+            "title": "Servico",
+            "type": "string"
+          },
+          "dados": {
+            "additionalProperties": true,
+            "title": "Dados",
+            "type": "object"
+          }
+        },
+        "required": [
+          "servico"
+        ],
+        "title": "RegrasIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "servico": {
+            "title": "Servico",
+            "type": "string"
+          },
+          "nome": {
+            "title": "Nome",
+            "type": "string"
+          },
+          "disponibilidade": {
+            "title": "Disponibilidade",
+            "type": "string"
+          },
+          "documentos_exigidos": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Documentos Exigidos",
+            "type": "array"
+          },
+          "campos": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Campos",
+            "type": "array"
+          },
+          "regras": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Regras",
+            "type": "array"
+          },
+          "fontes": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Fontes",
+            "type": "array"
+          },
+          "limitacoes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Limitacoes"
+          }
+        },
+        "required": [
+          "servico",
+          "nome",
+          "disponibilidade",
+          "documentos_exigidos",
+          "campos",
+          "regras",
+          "fontes",
+          "limitacoes"
+        ],
+        "title": "RegrasOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "simular_previdencia",
+      "descricao": "Executa o motor determinístico de simulação (Cartilha fev/2026).",
+      "papeis": [
+        "chat",
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "sexo": {
+            "enum": [
+              "feminino",
+              "masculino"
+            ],
+            "title": "Sexo",
+            "type": "string"
+          },
+          "data_nascimento": {
+            "format": "date",
+            "title": "Data Nascimento",
+            "type": "string"
+          },
+          "data_ingresso_servico_publico": {
+            "format": "date",
+            "title": "Data Ingresso Servico Publico",
+            "type": "string"
+          },
+          "tempo_contribuicao_anos": {
+            "maximum": 60,
+            "minimum": 0,
+            "title": "Tempo Contribuicao Anos",
+            "type": "number"
+          },
+          "tempo_servico_publico_anos": {
+            "maximum": 60,
+            "minimum": 0,
+            "title": "Tempo Servico Publico Anos",
+            "type": "number"
+          },
+          "tempo_cargo_anos": {
+            "maximum": 60,
+            "minimum": 0,
+            "title": "Tempo Cargo Anos",
+            "type": "number"
+          },
+          "categoria_servidor": {
+            "default": "geral",
+            "enum": [
+              "geral",
+              "professor",
+              "policial",
+              "agentes_nocivos",
+              "pessoa_com_deficiencia"
+            ],
+            "title": "Categoria Servidor",
+            "type": "string"
+          },
+          "tempo_contribuicao_em_21_08_2020_anos": {
+            "anyOf": [
+              {
+                "maximum": 60,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tempo Contribuicao Em 21 08 2020 Anos"
+          },
+          "data_referencia": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Data Referencia"
+          }
+        },
+        "required": [
+          "sexo",
+          "data_nascimento",
+          "data_ingresso_servico_publico",
+          "tempo_contribuicao_anos",
+          "tempo_servico_publico_anos",
+          "tempo_cargo_anos"
+        ],
+        "title": "EntradaSimulacao",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "resultado": {
+            "additionalProperties": true,
+            "title": "Resultado",
+            "type": "object"
+          }
+        },
+        "required": [
+          "resultado"
+        ],
+        "title": "SimularOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "calcular_indicadores",
+      "descricao": "Calcula indicadores agregados do dashboard por SQL.",
+      "papeis": [
+        "gerencial"
+      ],
+      "entrada": {
+        "properties": {
+          "inicio": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Inicio"
+          },
+          "fim": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Fim"
+          },
+          "categoria": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Categoria"
+          },
+          "situacao": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Situacao"
+          }
+        },
+        "title": "IndicadoresIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "dados": {
+            "additionalProperties": true,
+            "title": "Dados",
+            "type": "object"
+          }
+        },
+        "required": [
+          "dados"
+        ],
+        "title": "IndicadoresOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "gerar_minuta_individual",
+      "descricao": "Monta o dicionário RF10 e a minuta individual para revisão humana.",
+      "papeis": [
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "solicitacao_id": {
+            "format": "uuid",
+            "title": "Solicitacao Id",
+            "type": "string"
+          },
+          "simulacao": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Simulacao"
+          }
+        },
+        "required": [
+          "solicitacao_id"
+        ],
+        "title": "MinutaIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "minuta_id": {
+            "title": "Minuta Id",
+            "type": "string"
+          },
+          "versao": {
+            "title": "Versao",
+            "type": "integer"
+          },
+          "resultado_proposto": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Resultado Proposto"
+          },
+          "cobertura": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cobertura"
+          },
+          "fontes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Fontes"
+          },
+          "modo_geracao": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Modo Geracao"
+          },
+          "tokens_entrada": {
+            "default": 0,
+            "title": "Tokens Entrada",
+            "type": "integer"
+          },
+          "tokens_saida": {
+            "default": 0,
+            "title": "Tokens Saida",
+            "type": "integer"
+          },
+          "custo_estimado_usd": {
+            "default": 0.0,
+            "title": "Custo Estimado Usd",
+            "type": "number"
+          },
+          "reaproveitada": {
+            "default": false,
+            "title": "Reaproveitada",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "minuta_id",
+          "versao"
+        ],
+        "title": "MinutaOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "gerar_minuta_gerencial",
+      "descricao": "Redige a minuta gerencial a partir de um snapshot congelado.",
+      "papeis": [
+        "gerencial"
+      ],
+      "entrada": {
+        "properties": {
+          "snapshot_id": {
+            "format": "uuid",
+            "title": "Snapshot Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "snapshot_id"
+        ],
+        "title": "MinutaGerencialIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "texto": {
+            "title": "Texto",
+            "type": "string"
+          },
+          "indicadores_utilizados": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Indicadores Utilizados",
+            "type": "array"
+          },
+          "limitacoes": {
+            "title": "Limitacoes",
+            "type": "string"
+          },
+          "modelo": {
+            "title": "Modelo",
+            "type": "string"
+          }
+        },
+        "required": [
+          "texto",
+          "indicadores_utilizados",
+          "limitacoes",
+          "modelo"
+        ],
+        "title": "MinutaGerencialOut",
+        "type": "object"
+      }
+    },
+    {
+      "nome": "encaminhar_revisao",
+      "descricao": "Encaminha para revisão humana ou para complementação. Não aprova.",
+      "papeis": [
+        "orquestrador"
+      ],
+      "entrada": {
+        "properties": {
+          "solicitacao_id": {
+            "format": "uuid",
+            "title": "Solicitacao Id",
+            "type": "string"
+          },
+          "destino": {
+            "enum": [
+              "revisao",
+              "complementacao"
+            ],
+            "title": "Destino",
+            "type": "string"
+          },
+          "motivo": {
+            "maxLength": 500,
+            "minLength": 3,
+            "title": "Motivo",
+            "type": "string"
+          }
+        },
+        "required": [
+          "solicitacao_id",
+          "destino",
+          "motivo"
+        ],
+        "title": "EncaminharIn",
+        "type": "object"
+      },
+      "saida": {
+        "properties": {
+          "situacao": {
+            "title": "Situacao",
+            "type": "string"
+          }
+        },
+        "required": [
+          "situacao"
+        ],
+        "title": "EncaminharOut",
+        "type": "object"
+      }
+    }
+  ]
+}

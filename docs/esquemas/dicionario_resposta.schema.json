@@ -1,0 +1,507 @@
+{
+  "$defs": {
+    "DadoVerificado": {
+      "additionalProperties": false,
+      "properties": {
+        "valor": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Valor"
+        },
+        "origem": {
+          "enum": [
+            "formulario",
+            "documento",
+            "complementacao",
+            "correcao_gestor",
+            "correcao_analista",
+            "transcricao"
+          ],
+          "title": "Origem",
+          "type": "string"
+        },
+        "documento": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Documento"
+        },
+        "pagina": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pagina"
+        },
+        "linha": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Linha"
+        },
+        "trecho": {
+          "anyOf": [
+            {
+              "maxLength": 600,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Trecho"
+        }
+      },
+      "required": [
+        "valor",
+        "origem"
+      ],
+      "title": "DadoVerificado",
+      "type": "object"
+    },
+    "FonteItem": {
+      "additionalProperties": false,
+      "properties": {
+        "documento_id": {
+          "title": "Documento Id",
+          "type": "string"
+        },
+        "identificador": {
+          "title": "Identificador",
+          "type": "string"
+        },
+        "titulo": {
+          "title": "Titulo",
+          "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "pagina": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pagina"
+        },
+        "trecho": {
+          "maxLength": 1200,
+          "title": "Trecho",
+          "type": "string"
+        },
+        "situacao_vigencia": {
+          "title": "Situacao Vigencia",
+          "type": "string"
+        },
+        "pontuacao": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Pontuação de recuperação (RRF), não é probabilidade",
+          "title": "Pontuacao"
+        }
+      },
+      "required": [
+        "documento_id",
+        "identificador",
+        "titulo",
+        "trecho",
+        "situacao_vigencia"
+      ],
+      "title": "FonteItem",
+      "type": "object"
+    },
+    "PendenciaItem": {
+      "additionalProperties": false,
+      "properties": {
+        "tipo": {
+          "title": "Tipo",
+          "type": "string"
+        },
+        "descricao": {
+          "title": "Descricao",
+          "type": "string"
+        },
+        "fonte": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fonte"
+        },
+        "visivel_cidadao": {
+          "default": true,
+          "title": "Visivel Cidadao",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "tipo",
+        "descricao"
+      ],
+      "title": "PendenciaItem",
+      "type": "object"
+    },
+    "ResultadoProposto": {
+      "additionalProperties": false,
+      "properties": {
+        "tipo": {
+          "enum": [
+            "orientacao_fundamentada",
+            "documentacao_completa",
+            "pendencias_documentais",
+            "simulacao_orientativa",
+            "encaminhamento_analise_humana",
+            "informacao_andamento"
+          ],
+          "title": "Tipo",
+          "type": "string"
+        },
+        "resumo": {
+          "title": "Resumo",
+          "type": "string"
+        },
+        "cobertura_evidencias": {
+          "enum": [
+            "completa",
+            "parcial",
+            "insuficiente"
+          ],
+          "title": "Cobertura Evidencias",
+          "type": "string"
+        },
+        "detalhes": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Detalhes"
+        }
+      },
+      "required": [
+        "tipo",
+        "resumo",
+        "cobertura_evidencias"
+      ],
+      "title": "ResultadoProposto",
+      "type": "object"
+    },
+    "Revisao": {
+      "additionalProperties": false,
+      "properties": {
+        "decisao": {
+          "enum": [
+            "aprovar",
+            "reprovar",
+            "solicitar_correcao"
+          ],
+          "title": "Decisao",
+          "type": "string"
+        },
+        "revisor_id": {
+          "title": "Revisor Id",
+          "type": "string"
+        },
+        "data": {
+          "format": "date-time",
+          "title": "Data",
+          "type": "string"
+        },
+        "versao_aprovada": {
+          "title": "Versao Aprovada",
+          "type": "integer"
+        },
+        "justificativa": {
+          "title": "Justificativa",
+          "type": "string"
+        }
+      },
+      "required": [
+        "decisao",
+        "revisor_id",
+        "data",
+        "versao_aprovada",
+        "justificativa"
+      ],
+      "title": "Revisao",
+      "type": "object"
+    },
+    "VerificacaoItem": {
+      "additionalProperties": false,
+      "properties": {
+        "codigo": {
+          "title": "Codigo",
+          "type": "string"
+        },
+        "descricao": {
+          "title": "Descricao",
+          "type": "string"
+        },
+        "resultado": {
+          "enum": [
+            "conforme",
+            "nao_conforme",
+            "inconclusivo"
+          ],
+          "title": "Resultado",
+          "type": "string"
+        },
+        "detalhe": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Detalhe"
+        },
+        "fonte": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fonte"
+        }
+      },
+      "required": [
+        "codigo",
+        "descricao",
+        "resultado"
+      ],
+      "title": "VerificacaoItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "protocolo": {
+      "pattern": "^MTP-\\d{4}-\\d{6}$",
+      "title": "Protocolo",
+      "type": "string"
+    },
+    "categoria": {
+      "pattern": "^MTP(0[1-9]|10)$",
+      "title": "Categoria",
+      "type": "string"
+    },
+    "servico_nome": {
+      "title": "Servico Nome",
+      "type": "string"
+    },
+    "dados_extraidos": {
+      "additionalProperties": {
+        "$ref": "#/$defs/DadoVerificado"
+      },
+      "title": "Dados Extraidos",
+      "type": "object"
+    },
+    "verificacoes": {
+      "items": {
+        "$ref": "#/$defs/VerificacaoItem"
+      },
+      "title": "Verificacoes",
+      "type": "array"
+    },
+    "fontes": {
+      "items": {
+        "$ref": "#/$defs/FonteItem"
+      },
+      "title": "Fontes",
+      "type": "array"
+    },
+    "pendencias": {
+      "items": {
+        "$ref": "#/$defs/PendenciaItem"
+      },
+      "title": "Pendencias",
+      "type": "array"
+    },
+    "resultado_proposto": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ResultadoProposto"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "minuta_resposta": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Minuta Resposta"
+    },
+    "versao": {
+      "minimum": 1,
+      "title": "Versao",
+      "type": "integer"
+    },
+    "situacao": {
+      "default": "aguardando_revisao",
+      "enum": [
+        "aguardando_revisao",
+        "aprovada",
+        "reprovada",
+        "em_correcao"
+      ],
+      "title": "Situacao",
+      "type": "string"
+    },
+    "revisao": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Revisao"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "gerado_em": {
+      "format": "date-time",
+      "title": "Gerado Em",
+      "type": "string"
+    },
+    "gerado_por": {
+      "default": "agente",
+      "enum": [
+        "agente",
+        "gestor",
+        "analista",
+        "revisor"
+      ],
+      "title": "Gerado Por",
+      "type": "string"
+    },
+    "modelo": {
+      "title": "Modelo",
+      "type": "string"
+    },
+    "versao_prompt": {
+      "title": "Versao Prompt",
+      "type": "string"
+    },
+    "execucao_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Execucao Id"
+    },
+    "limitacoes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Limitacoes",
+      "type": "array"
+    },
+    "aviso": {
+      "default": "Resposta elaborada com apoio de inteligência artificial em protótipo acadêmico não oficial e liberada somente após revisão humana.",
+      "title": "Aviso",
+      "type": "string"
+    }
+  },
+  "required": [
+    "protocolo",
+    "categoria",
+    "servico_nome",
+    "versao",
+    "gerado_em",
+    "modelo",
+    "versao_prompt"
+  ],
+  "title": "DicionarioResposta",
+  "type": "object"
+}

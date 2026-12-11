@@ -1,0 +1,51 @@
+{
+  "name": "04 — Lembrete de pendências (cron)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "hours", "hoursInterval": 24 }] }
+      },
+      "id": "wf4-cron",
+      "name": "Diariamente",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "url": "={{ $env.MTPREV_API_BASE }}/integracoes/n8n/pendencias-vencidas",
+        "sendQuery": true,
+        "queryParameters": { "parameters": [{ "name": "dias", "value": "3" }] },
+        "sendHeaders": true,
+        "headerParameters": { "parameters": [{ "name": "X-MTPrev-Secret", "value": "={{ $env.MTPREV_SECRET }}" }] },
+        "options": {}
+      },
+      "id": "wf4-http",
+      "name": "Consultar pendências vencidas",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "itens",
+        "options": {}
+      },
+      "id": "wf4-split",
+      "name": "Uma linha por protocolo",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [760, 300]
+    }
+  ],
+  "connections": {
+    "Diariamente": {
+      "main": [[{ "node": "Consultar pendências vencidas", "type": "main", "index": 0 }]]
+    },
+    "Consultar pendências vencidas": {
+      "main": [[{ "node": "Uma linha por protocolo", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

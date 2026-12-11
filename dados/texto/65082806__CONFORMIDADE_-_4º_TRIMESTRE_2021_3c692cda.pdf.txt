@@ -1,0 +1,1887 @@
+arquivo: documentos_originais/65082806/CONFORMIDADE_-_4º_TRIMESTRE_2021_3c692cda.pdf
+
+[página 1]
+ 
+RELATÓRIO DE 
+CONFORMIDADE DE 
+PROCESSOS  
+ 
+ 
+REFERÊNCIA: 4º TRIMESTRE DE 2021  
+
+[página 2]
+EQUIPE TÉCNICA DE PRODUÇÃO: 
+ 
+EQUIPE TÉCNICA UNIDADE DE CONFORMIDADE DE PROCESSOS 
+➢ Processos Diretoria de Previdência: Hérica Angela Preza da Costa 
+➢ Processos Diretoria de Receitas Previdenciárias:  Rilton Cassio de Almeida 
+➢ Processos Diretoria de Administração Sistêmica: Aline Mezzomo Vasconcelos  
+➢ Processos Assessoria Jurídica: Daniela Bissoli dos Santos 
+ 
+ 
+DIRETORIA DO MTPREV 
+➢ Diretoria de Previdência: Érico Pereira de Almeida 
+➢ Diretoria de Receitas Previdenciárias: Epaminondas Antônio de Castro 
+➢ Diretoria de Administração Sistêmica: Paola Correia Sanches 
+ 
+EQUIPE CONTROLE INTERNO: 
+➢ UNIDADE CONTROLE INTERNO SETORIAL: Marta Magali do Prado Ribeiro 
+➢ CONTROLADORIA GERAL DO ESTADO - Auditoria e Controle: 
+ 
+• Superintendente de Controle: Breno Camargo Santiago   
+• Superintendente de Atos e Auditoria de Pessoal: Gilmar Souza da Silva  
+• Superintendente de Desenvolvimento do Controle: Norton Glay Sales Santos  
+• Superintendente de Auditoria: Joelcio Caires da Silva Ormond  
+• Superintendente de Inteligência: Aprígio Guilherme Miranda de Freitas  
+ 
+COORDENAÇÃO / FORMATAÇÃO: 
+ 
+➢ NGER:  Guelfo Luis Munhoz Rodrigues 
+Rosana Leite de Almeida 
+ 
+SUPERVISÃO FINAL E VALIDAÇÃO: 
+➢ Presidência do MTPrev: Elliton Oliveira de Souza  
+
+[página 3]
+ 
+ 
+ 
+ 
+SUMÁRIO 
+ 
+1. CONSIDERAÇÕES INICIAIS.................................................................................................. 4 
+2. PROCESSOS MAPEADOS...................................................................................................... 5 
+3. ÁREA DE BENEFÍCIOS E FOLHA DE PAGAMENTO ........................................................... 6 
+4. CENSO PREVIDENCIÁRIO ................................................................................................. 22 
+5. CONTROLE DAS ATIVIDADES DE ARRECADAÇÃO ......................................................... 24 
+6. CONTROLE DAS ATIVIDADES DE COMPENSAÇÃO PREVIDENCIÁRIA ......................... 29 
+7. CONTROLE DAS ATIVIDADES DE INVESTIMENTOS ...................................................... 38 
+8. TECNOLOGIA DA INFORMAÇÃO ...................................................................................... 45 
+9. ANÁLISES JURÍDICAS ........................................................................................................ 49 
+10. CONCLUSÃO ..................................................................................................................... 53 
+ 
+ 
+
+[página 4]
+Página 4 de 53 
+ 
+1. CONSIDERAÇÕES INICIAIS 
+ 
+Este Relatório tem a finalidade de prestar informações e análise dos 
+processos e atividades desenvolvidas do Mato Grosso Previdência - MTPrev, Autarquia 
+de Natureza Especial, dotada de autonomia administrativa, financeira e patrimonial, 
+com sede e foro na Cidade de Cuiabá - MT, instituída pela Lei Complementar nº 
+560/2014, de 31/12/2014, entidade Gestora Única do Regime Próprio de Previdência 
+Social do Estado de Mato Grosso. As análises refletem os acontecimentos do 4º (Quarto) 
+trimestre de 2021  e abrangem as áreas de Benefícios (Aposentadoria, Pensão e 
+Revisões), Folha de Pagamento, Compensação Previdenciária, Investimentos, 
+Arrecadação, Atividades de Tecnologia da Informação e Análise Jurídica.  
+Por meio deste instrumento  objetiva-se garantir t ransparência e 
+conformidade dos processos mapeados e manualizados no que tange as informações 
+pertinentes as áreas de negócio desta Autarquia. 
+  
+
+[página 5]
+      Página 5 de 53 
+  
+2. PROCESSOS MAPEADOS 
+Os processos que compõem a Cadeia de Valores do MTPrev,  foram 
+elaborados em conformidade com as normativas Institucionais do Estado de Mato 
+Grosso – estando os processos  mapeados e  manualizados em conformidade com o 
+programa Pró -Gestão, e que estão disponíveis no site 
+(http://egprocessos.seplag.mt.gov.br/orgao/3): tais processos estão em plena revisão 
+pelos responsáveis setoriais, em virtude de melhorias implementadas, sendo os fluxos 
+já postados  atualizados no po rtal acima e disponíveis no s ítio do MTPrev - 
+http://www.mtprev.mt.gov.br/INSTITUCIONAL/GESTÃODEPROCESSOS . 
+Alguns fluxos-mapas ainda estão sendo revisados ou elaborados em razão 
+de mudança dos processos ocorridas no sentido de melhorar as entregas propostas. 
+Toda a parte documental de todos os processos (POPs, Instruções de Trabalho  - IT, 
+checks list) está sendo revista e/ou elaborada conforme o novo desenho estabelecido.  
+Eixo Processo Mapeados e Manualizados 
+2 - Gestão de Benefícios Previdenciários Concessão Aposentadorias Voluntárias Sim 
+Concessão Aposentadorias por Invalidez Sim 
+Concessão Aposentadorias Compulsórias Sim 
+Concessão de Pensões por Morte Sim 
+Concessão de Isenção de IR e Redução de Contribuição 
+Previdenciária 
+Sim 
+Revisão de Benefícios de Aposentadoria Sim 
+Revisão de Benefícios de Pensão Sim 
+Averbação de Tempo de Serviço Não 
+Gestão da Folha de Pagamento Em andamento 
+Monitoramento dos Benefícios Não 
+Gestão das informações Cadastrais Não 
+Conformidade e Tramitação de Processos de Concessão de 
+Benefícios com Órgãos de Controle 
+Não 
+Análise Jurídica e Cumprimento de Ordem Judicial Em andamento 
+3 - Gestão de Recursos 
+Previdenciários 
+Emissão de Certidão de Tempo de Serviço Sim 
+Compensação Previdenciária Sim 
+Arrecadação de Receitas Previdenciárias Sim 
+Controle de Licenciados Sim 
+Elaboração de Cálculo Atuarial Sim 
+Elaboração de Plano de Custeio Não 
+Gestão de Investimentos dos Recursos Previdenciários Sim 
+Projeção de Receitas e Despesas Previdenciárias Não 
+Controle de Licenciados Sim 
+4 - 
+Ap
+oi
+o 
+Sis
+tê
+mi
+co Aquisições e Contratos Não 
+
+[página 6]
+Página 6 de 53 
+ 
+Contábil Não 
+Orçamentário e Financeiro Não 
+Gestão de Pessoas Não 
+Protocolo e Arquivo Não 
+Patrimônio e Serviços Não 
+Tecnologia da Informação Em andamento 
+Para fins de cumprimento dos requisitos mínimos do Pró-Gestão RPPS, 
+nível III, os fluxos e mapas e manuais foram contemplados nas revisões citadas acima, 
+sendo que a parte documental está em revisão específica das Instruções de Trabalho. 
+ 
+3. ÁREA DE BENEFÍCIOS E FOLHA DE PAGAMENTO 
+3.1. Benefícios – Concessão e Revisão 
+No 2° (Segundo)  trimestre de 2021 , ocorreram 126 Inativações e 136 
+Concessões de Pensão, sendo realizadas 64 Revisões de benefícios. 
+2º Trimestre/2021 Quantidade 
+Inativações 126 
+Concessões de Pensão 136 
+Revisões de Benefícios 64 
+      Fontes: SEAP / E-TURMALINA. 
+ 
+No 3° (Terceiro) trimestre de 2021 , ocorreram 191 Inativações e 209 
+Concessões de Pensão, sendo realizadas 78 Revisões de benefícios. 
+3º Trimestre/2021 Quantidade 
+Inativações 191 
+Concessões de Pensão 209 
+Revisões de Benefícios 78 
+    Fontes: SEAP / E-TURMALINA. 
+ 
+APOSENTADORIAS JULHO/AGOSTO/SETEMBRO 
+CARREIRA NÚM. INATIVAÇÕES PORCENTAGEM 
+MILITAR 72 37,69% 
+PROF. EDUC. BÁSICA 53 27,74% 
+PROF. DO SUS 12 6,28% 
+POLÍCIA CIVIL 11 5,75% 
+
+[página 7]
+      Página 7 de 53 
+  
+PROF. S. PENITENCIAR 10 5,23% 
+PROF DESENV ECO SOCI 7 3,66% 
+POLÍCIA TECNICA 6 3,14% 
+GRUPO TAF 5 2,61% 
+PROF. INDEA 3 1,57% 
+PROF. SIST. NAC.TRAN 3 1,57% 
+PROF. SIST. SOC. EDUC. 2 1,04% 
+PROFES EDUC SUPERIOR 2 1,04% 
+AG. ADM. FAZENDARIA 1 0,52% 
+PROF. CEPROTEC 1 0,52% 
+PROF TECNIC EDUC SUP 1 0,52% 
+PROF.DA AREA MEIO 1 0,52% 
+SERVIDORES PCCS/92 1 0,52% 
+                           Fontes: SEAP / E-TURMALINA. 
+No 4° (Quarto)  trimestre de 2021 , ocorreram  127 I nativações e 298 
+Concessões de Pensão, sendo realizadas 74 Revisões de benefícios.  
+ 
+4º Trimestre/2021 Quantidade 
+Inativações 127 
+Concessões de Pensão 298 
+Revisões de Benefícios 74 
+ 
+ 
+APOSENTADORIAS OUTUBRO/NOVEMBRO/DEZEMBRO-2021 
+CARREIRA NÚM. INATIVAÇÕES PORCENTAGEM 
+MILITAR 29 22,83% 
+POLÍCIA CIVIL 6 4,72% 
+POLÍCIA TECNICA 3 2,36% 
+PROF. DESENV ECO. SOCIAL 1 0,78% 
+PROF. DO SUS 17 13,38% 
+PROF. EDUC. BÁSICA 62 48,81% 
+PROF. SEMA 1 0,78% 
+PROF. SIST. PENITENCIARIO 2 1,57% 
+PROF. SIST. SOCIOEDUCATIVO 2 1,57% 
+TABELIÃ 2 1,57% 
+AGENTE DO SERVIÇO DE TRÂNSITO 2 1,57% 
+Total Geral 127   
+
+[página 8]
+Página 8 de 53 
+ 
+Analisando os dados informados, nota-se que houve um aumento de 42% 
+no número de pensões concedidas e diminuição de 33,5% das Inativações, do 3° para o 
+4° trimestre. Isso se deve respectivamente à sazonalidade do ano , onde inativações 
+historicamente têm uma menor procura, e ao índice maior de mortalidade ocasionada 
+pela pandemia de corona vírus que resultou em um número percentual maior de pedido 
+de pensões em torno de 35%.  
+ Entre as carreiras a que tiveram maior adesão em aposentadoria tivemos 
+a Carreira Militar.   
+O fluxo da concessão de aposentadoria inicia -se com a solicitação de 
+agendamento realizada diretamente no Portal do Servidor/SEPLA G, esse pedido é 
+direcionado, via sistema, para a Secretaria de origem do servidor confeccionar o 
+relatório de Vida Funcional. Posteriormente o processo é encaminhado para o MTPrev 
+que confere o relatório de vida funcional, e  informa o servidor, preliminar mente, as 
+regras de inativação disponíveis e o dia agendado para a concessão da aposentadoria.  
+ 
+O servidor, no dia da concessão de aposentadoria, pode assinar 
+remotamente ou de forma presencial no MTPrev.  
+ 
+A Procuradoria Geral do Estado confecciona o parecer e o sistema gera o 
+ato de aposentadoria. 
+Fontes: SEAP / E-TURMALINA. 
+Segue a relação de todas as concessões de aposentadoria no 4° trimestre 
+de 2021: 
+NOME CARREIRA TIPO DE APOSENTADORIA 
+ADRIANO DA CRUZ MAGALHAES 1° SARGENTO RESERVA REMUN PROPOR A PEDIDO 
+ALCIONE FERREIRA DA SILVA PROF. EDUC. BÁSICA RT PONT.INTEG ART4§4EC103 PROF 
+ALIBER DONATO DA SILVA 1° SARGENTO RESERV REM INTG A PEDIDO 
+ALMAXILENE RODRIGUES DOS 
+SANTOS PROF. EDUC. BÁSICA RT-EC 41 ART 6-PROF 
+ALZIRA MARIA MADALENA 
+ALMEIDA SALDANHA 
+PROF. TEC. NIV. SUPERIOR SERV. 
+SAÚDE SUS 
+RT - PEDAGIO INT ART2O 
+EC103 
+ANA CLEMENTINA DE ALCANTARA 
+COSTA 
+PROF. TEC. NIV. MEDIO SERV. 
+SAÚDE SUS 
+RT - PEDAGIO INT ART2O 
+EC103 
+ANA LUCIA BARBOSA DOS SANTOS INVESTIGADOR DE POLÍCIA RT - EC 47 
+
+[página 9]
+      Página 9 de 53 
+  
+ANDRE HERMENEGILDO MARQUES 
+MACIEL ESCRIVÃO DE POLÍCIA RT PEDAGIO POL.CIVIL ART 7 
+ANTONIO GREGORIO DA SILVA APOIO ADM. EDUC. PROFISSIONALIZADO RP - EC 41 IDADE 
+AQUILINO CEZA DE ALMEIDA FILHO TÉC. DESENV. ECONOMICO SOCIAL RT - EC 47 
+AUGUSTO CESAR GARCIA RIBEIRO 2° SARGENTO RESERV REM INTG A PEDIDO 
+BERNADETE DA SILVA MORENO PROF. TEC. NIV. MEDIO SERV. SAÚDE SUS RT PONTUACAO INTEG ART4 EC103 
+CARLOS ALBERTO RODRIGUES DE 
+MELO AUDITOR DO ESTADO AGE 
+RT - PEDAGIO INT ART2O 
+EC103 
+CELSA APARECIDA DOS SANTOS 
+SILVA 
+APOIO ADM. EDUC. 
+PROFISSIONALIZADO 
+RT - PEDAGIO INT ART2O 
+EC103 
+CELSO DOS REIS PEREIRA SUB-TENENTE RESERVA REMUN PROPOR A PEDIDO 
+CLAUDIA CRISTINA COSTA PEREIRA PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+CLAUDIO LUIS BUENO DA ROSA SUB-TENENTE RESER COMPUL ÚLTIMO POSTO/GRAD 
+CLAUDIUS MASIERO PROF. EDUC. BÁSICA RT PEDAGIO MEDIA A20EC103 PROF 
+DELMIRO AZEVEDO BRAGA INVESTIGADOR DE POLÍCIA RT PEDAGIO POL.CIVIL ART 7 
+EDEVANIL MANOEL CORREA 1° SARGENTO RES.REM PEDIDO TRANS ART 24-G 
+EDILSON BELLAO PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+EDSON RAMAO GONCALVES 
+DEBESA 2° TENENTE 
+RESERVA COMPUL 
+PROMOÇAO REQUER 
+ELIANE DE ALCANTARA COELHO PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+ELISETE AMADOR PEREIRA PROF. EDUC. BÁSICA RP - EC 41 IDADE 
+ELIZABETE FURINI VASCONCELOS PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+ELIZETH DE MATOS PROF. TEC. NIV. MEDIO SERV. SAÚDE SUS INVAL PERM EC70 INTE 
+ELZAMIRA CLAUDIO DIAS PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+ENOQUE DUARTE APOIO DESENV. ECO. SOCIAL RT - PEDAGIO INT ART2O EC103 
+ERALDO ORACIO DE LIMA PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+EUDES MATOS DE MOURA PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+EVA CRISTIANE DE ASSIS SAMPAIO PROF. EDUC. BÁSICA INVAL PERM EC70 INTE 
+FLAVIA MARIA DE FRANCA 
+MANGUEIRA 
+PROF. TEC. NIV. SUPERIOR SERV. 
+SAÚDE SUS 
+RT - PEDAGIO INT ART2O 
+EC103 
+FRANCISCA OLIVEIRA DOS SANTOS TEC. ADM. EDUC. PROFISSIONALIZADO RT - EC 47 
+GILMAR ANTONIO FRYDRISZEWSKI PROF. EDUC. BÁSICA RT-EC 41 ART 6-PROF 
+GISLENE BASTOS PEREIRA PROF. EDUC. BÁSICA RT - PEDAGIO INT ART2O EC103 
+GONCALO CASSIANO DA CUNHA APOIO ADM. EDUC. PROFISSIONALIZADO RT - EC 47 
+
+[página 10]
+Página 10 de 53 
+ 
+HEITOR PEROLA 3° SARGENTO REFORMA EX-OF INTEGR 
+HELAINE GUIMARAES DE ARRUDA PROF. TEC. NIV. MEDIO SERV. SAÚDE SUS RT PONTUACAO INTEG ART4 EC103 
+HELOISA DE ARRUDA SANTOS 2° SARGENTO RESERV REM INTG A PEDIDO 
+HILDEBRANDO FERMIANO DA SILVA AGENTE DO SERVIÇO DE TRÂNSITO RT - EC 41 ART 6 
+IARA AUXILIADORA LUIZA DA 
+COSTA RODRIGUES PROF. EDUC. BÁSICA 
+RT PEDAGIO INT ART20EC103 
+PROF 
+IZABEL CRISTINA VICTOR COELHO 
+JAJAH NOGUEIRA TABELIÃ RT - EC 41 ART 6 
+IZABEL SILVEIRA DIAS PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+IZILDA DE LOURDES E SILVA TEC. ADM. EDUC. PROFISSIONALIZADO RT - EC 47 
+IZOLDA MARIA MARQUES PROF. EDUC. BÁSICA RT - EC 47 
+JAIR SARTORI GONZALES PROF. TEC. NIV. SUPERIOR SERV. SAÚDE SUS RT - PEDAGIO INT ART2O EC103 
+JEFFERSON DA SILVA AMARANTE CORONEL RESERVA COMPUL PROMOÇAO REQUER 
+JOANA OLIVEIRA DOS SANTOS PROF. EDUC. BÁSICA RP - EC 41 IDADE 
+JOAO ALEXANDRE DA SILVA APOIO DESENV. ECO. SOCIAL RT - EC 47 
+JOAO MAUES COSTA RIBEIRO PERITO OFICIAL MÉDICO LEGISTA RT POLITEC ART8 ECE 92/20 
+JORCENITA MARIA DE OLIVEIRA TEC. ADM. EDUC. PROFISSIONALIZADO RT - EC 47 
+JORGE MAURICIO DE ANDRADE AGENTE UNIVERSITARIO RT PEDAGIO MEDIA ART20 EC103 
+JOSE APARECIDO VENANCIO DE 
+OLIVEIRA PROF. EDUC. BÁSICA 
+RT PEDAGIO INT ART20EC103 
+PROF 
+JOSE CORDEIRO DE LACERDA TEC. ADM. EDUC. PROFISSIONALIZADO RT - EC 47 
+JOSE MARCOS SANTOS DA SILVA PROF. TEC. NIV. SUPERIOR SERV. SAÚDE SUS RT - PEDAGIO INT ART2O EC103 
+JOSE NUNES DOS SANTOS AGENTE DE SEGURANÇA SOCIOEDUCATIVO RT - PEDAGIO INT ART2O EC103 
+JUAREZ GOMES DA SILVA 2° SARGENTO RES REM COMP PROPOR DIPLOMAÇÃO 
+JUCILEIDE ALVES FEITOZA PROF. EDUC. BÁSICA RT-EC 41 ART 6-PROF 
+LEANI EVANGELISTA DE BOM JESUS TEC. ADM. EDUC. PROFISSIONALIZADO RT - EC 47 
+LEISA MARA BARONAS PROF. EDUC. BÁSICA RT - EC 41 ART 6 
+LIDIANE DA SILVA PAULA 1° SARGENTO RESERVA REMUN PROPOR A PEDIDO 
+LORISVALDO MARTINS DOS SANTOS 2° SARGENTO RESERVA COMPUL PROMOÇAO REQUER 
+LOURDES ARVANI MACEDO TEC. ADM. EDUC. PROFISSIONALIZADO RT - PEDAGIO INT ART2O EC103 
+LOURDES CANDELARIA AGNELO 
+RIBEIRO APOIO DESENV. ECO. SOCIAL 
+RT - PEDAGIO INT ART2O 
+EC103 
+LOURDES MORAES OLIVEIRA PROF. EDUC. BÁSICA RT - PEDAGIO INT ART2O EC103 
+LOUZENIL NICACIO DE ARRUDA 1° SARGENTO RESERV REM INTG A PEDIDO 
+
+[página 11]
+      Página 11 de 53 
+  
+LUCIA SANDRA NUNES AKERLEY ANALISTA MEIO AMBIENTE RT PONTUACAO INTEG ART4 EC103 
+LUCIENE DE OLIVEIRA ANALISTA DO SIST. SOCIOEDUCATIVO INVALIDEZ PERM INTEG 
+LUIZ ANTONIO PREZA DA COSTA 2° SARGENTO RESERV REM INTG A PEDIDO 
+LUIZ CARLOS DE SOUZA TEC. ADM. EDUC. PROFISSIONALIZADO RT - PEDAGIO INT ART2O EC103 
+LUIZ CARLOS LEANDRO DE SOUSA PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+LUIZ CARLOS MARCAL DE JESUS APOIO ADM. EDUC. PROFISSIONALIZADO RT - PEDAGIO INT ART2O EC103 
+LUIZ CARLOS TROVO PROF. EDUC. BÁSICA RT - PEDAGIO INT ART2O EC103 
+LUIZ FORNAZIERI PROF. EDUC. BÁSICA RP - EC 41 IDADE 
+LUIZ GERALDO MENDES PROF. EDUC. BÁSICA INVALIDEZ PERM INTEG 
+MARCIO PAULO DA SILVA CORONEL RESERVA COMPUL PROMOÇAO REQUER 
+MARCOS ANTONIO OLIVEIRA DOS 
+SANTOS 3° SARGENTO 
+RES REM COMP PROPOR 
+DIPLOMAÇÃO 
+MARCOS VIEIRA DOS SANTOS 3° SARGENTO RES REM COMP PROPOR DIPLOMAÇÃO 
+MARGARETH VERGILIA SANT ANA ESCRIVÃO DE POLÍCIA RT PEDAGIO POL.CIVIL ART 7 
+MARIA APARECIDA FRUTUOSO 
+GOMES 
+APOIO ADM. EDUC. 
+PROFISSIONALIZADO RP - EC 41 IDADE 
+MARIA AUXILIADORA DA COSTA PROF. EDUC. BÁSICA RT - EC 47 
+MARIA BERNADETE DE LIMA 
+ROCHA 
+APOIO ADM. EDUC. 
+PROFISSIONALIZADO 
+RT PONTUACAO INTEG ART4 
+EC103 
+MARIA DAS GRACAS MORAIS DE 
+MESQUITA 
+PROF. TEC. NIV. MEDIO SERV. 
+SAÚDE SUS 
+RT - PEDAGIO INT ART2O 
+EC103 
+MARIA DO CARMO NASCIMENTO 
+STABILITO 
+TEC. ADM. EDUC. 
+PROFISSIONALIZADO 
+RT - PEDAGIO INT ART2O 
+EC103 
+MARIA INES GUADAGNIN PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+MARIA LUCIA TORRES APOIO ADM. EDUC. PROFISSIONALIZADO RT - PEDAGIO INT ART2O EC103 
+MARIA SUESIA COELHO SELAU AGENTE SISTEMA PENITENCIARIO RT PEDAGIO PEN/SOCI ART7ECMT92 
+MARIA TEREZA DE ALBUQUERQUE PROF. EDUC. BÁSICA RT - PEDAGIO INT ART2O EC103 
+MARILCE DIVINA PINHEIRO DE 
+OLIVEIRA 
+PROF. TEC. NIV. MEDIO SERV. 
+SAÚDE SUS 
+RT PONTUACAO INTEG ART4 
+EC103 
+MARIZA BARRETO ALBERT PROF. TEC. NIV. SUPERIOR SERV. SAÚDE SUS RT - PEDAGIO INT ART2O EC103 
+MARLIZE PEREIRA DE SENA PROF. TEC. NIV. MEDIO SERV. SAÚDE SUS RT - PEDAGIO INT ART2O EC103 
+NAIR BARBOSA DIAS PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+NELI TERESINHA SAWARIS PROF. TEC. NIV. MEDIO SERV. SAÚDE SUS RT - PEDAGIO INT ART2O EC103 
+NILTON DE SOUZA ARANTES PROFESSOR UNEMAT RT - EC 47 
+NILZA NOBRE MALHEIROS HAYASHI PROF.TEC. NIV. SUPERIOR SERV. SAÚDE SUS RT - PEDAGIO INT ART2O EC103 
+
+[página 12]
+Página 12 de 53 
+ 
+NOELISA VIEGAS AUERSWALD DO 
+AMARAL INVESTIGADOR DE POLÍCIA RT PEDAGIO POL.CIVIL ART 7 
+ODIL MIRANDA XAVIER 2° SARGENTO RESERVA REMUN PROPOR A PEDIDO 
+OLIDES MARIA ORLANDO PROF. EDUC. BÁSICA RT PEDAGIO MEDIA A20EC103 PROF 
+PAULO DE ALMEIDA 2° SARGENTO RESERVA REMUN PROPOR A PEDIDO 
+PAULO ROBERTO DA SILVA BASTOS PERITO OFICIAL CRIMINAL RT - EC 47 
+PEDRO BIRK AGENTE DO SERVIÇO DE TRÂNSITO RT - PEDAGIO INT ART2O EC103 
+PEDRO SOARES DE OLIVEIRA TEC. ADM. EDUC. PROFISSIONALIZADO RT - EC 47 
+RAFAEL RODRIGUES DE OLIVEIRA SUB-TENENTE RES.REM PEDIDO TRANS ART 24-G 
+RAIMUNDO NONATO DA SILVA 2° SARGENTO RES.REM PEDIDO TRANS ART 24-G 
+REGINO DIAS DOS SANTOS 2° SARGENTO RESERVA COMPUL PROMOÇAO REQUER 
+REMI KREUZ SCHNORR PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+REVANE FERREIRA APOIO ADM. EDUC. PROFISSIONALIZADO RT - EC 41 ART 6 
+RITA ELIETE BRANCO PROF. TEC. NIV. MEDIO SERV. SAÚDE SUS RT - PEDAGIO INT ART2O EC103 
+ROBERIO GUILHERME BATISTA 2° TENENTE RESERVA COMPUL PROMOÇAO REQUER 
+ROBERTO ANTONIO PEDROSO PAPILOSCOPISTA RT POLITEC ART8 ECE 92/20 
+ROBISON AUGUSTO GOMES 2° TENENTE RESERVA COMPUL PROMOÇAO REQUER 
+ROWAYNE SOARES RAMOS AGENTE SISTEMA PENITENCIARIO INVALIDEZ PROP-MEDIA 
+SALETE BERTOTI TEGNHER TEC. ADM. EDUC. PROFISSIONALIZADO RT - PEDAGIO INT ART2O EC103 
+SANDRA CONCEICAO AMORIM APOIO ADM. EDUC. PROFISSIONALIZADO RT PONTUACAO INTEG ART4 EC103 
+SIGUINEI SUCH FISCAL DE TRIBUTOS RT - PEDAGIO INT ART2O EC103 
+SOLANGE DIAS DA SILVA PROF. EDUC. BÁSICA RT-EC 41 ART 6-PROF 
+SUELENE MARCIA SILVA DE 
+OLIVEIRA RODRIGUES SUB-TENENTE 
+RESERVA COMPUL 
+PROMOÇAO REQUER 
+SUISE MIRANDA VILELA TEC. ADM. EDUC. PROFISSIONALIZADO RT - EC 47 
+TATANAEL PADILHA DA COSTA 2° SARGENTO RES.REM PEDIDO PRO.AR 24-A,I,b 
+VALERINDO MARTINS SAMPAIO 3° SARGENTO RES REM COMP PROPOR DIPLOMAÇÃO 
+VERA LUCIA VICTOR COELHO 
+AGUIAR TABELIÃ RT - EC 41 ART 6 
+VIRGULINO ALVES REGO PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+WALTER PEREIRA DA SILVA PROF. EDUC. BÁSICA RT PEDAGIO INT ART20EC103 PROF 
+
+[página 13]
+      Página 13 de 53 
+  
+WALTER RODRIGUES DE ABADIA 
+PROF. EDUC. BÁSICA 
+RT PEDAGIO INT ART20EC103 
+PROF 
+WASHINGTON LUIZ DOS SANTOS 2° TENENTE RESERVA COMPUL PROMOÇAO REQUER 
+WILTON SILVA PROF. APOIO SERV. SAÚDE SUS RT - PEDAGIO INT ART2O EC103 
+YOLANDA DE SOUZA RIBEIRO PROF. APOIO SERV. SAÚDE SUS RT PONTUACAO INTEG ART4 EC103 
+ 
+Deste modo atesto para fins de conformidade que todas as 
+aposentadorias seguiram todos os trâmites e já foram aportados através de envio via 
+Aplic, obedecendo os prazos estabelecidos, ao Tribunal de contas do Estado -TCE, para 
+confecção de Acordão. 
+ 
+3.1.1. Processos de Benefício pensão por morte:  
+Cabe informar que, os benefícios de pensão por morte seguem um fluxo 
+de prioridades do fluxo geral, para que todos os processos tenham a publicação em 
+tempo hábil para a implantação na folha de Pagamento da mesma competência do mês 
+corrente.  
+ Neste último trimestre, foi identificado inconsistências com relação a 
+Pareceres da PGE. De acordo com Gerência de cálculo, equívocos no sentido de estipular 
+a cota do pensionista e o rateio entre os beneficiários. Considerando que o cálculo deve 
+ser aplicado em caso de óbito do servidor na ativa pela legislação vigente, bem como o 
+percentual em que ele se enquadraria se estivesse aposentado proporcionalmente, por 
+invalidez, sobre o valor da base ou proporcional. E o entendimen to não foi o mesmo. 
+Contudo, em outra ocasião, não foi possível concluir o processo na primeira tramitação, 
+tendo em vista que não ficava claro a retroatividade do efeito financeiro, casos em que 
+se elabora consultas e retorna para que fosse aditivado o pa recer. Houve retornos de 
+processos para ajuste do parecer, quando algumas rubricas adicionais não ficavam 
+claras sobre o que se comporiam a base de cálculo, para a implantação do benefício.  
+Os processos de ressarcimento de óbito, ainda são feitos manualme nte. 
+Neste ano de 2021, foram um total de 1514 processos, sendo que 1069 processos, estão 
+em espera a serem analisados/calculados e 445 que já foram analisados, com as devidas 
+planilhas de cálculos. Uma premissa é que sejam feitas somente por servidores efetivos 
+e despacho para a contabilidade os registros contábeis do direito e acionar os herdeiros 
+para ressarcimento ao erário, caso houver. 
+Convém registrar que, por erros humano como falta de entendimento ou 
+interpretação dos números, os processos seguiram fluxo desnecessário e moroso. Pois, 
+tais dados envolvem não somente a análise e publicação na imprensa oficial dos 
+benefícios, mas também a efetiva implantação no Sistema SEAP. Neste sentido, sugiro 
+maior atenção na análise implantação de ferramentas de cálculo que atenda as 
+solicitações dos pareceres conforme regra mencionada.  
+
+[página 14]
+Página 14 de 53 
+ 
+3.1.2. Processos de aposentadoria compulsória e reserva remunerada 
+compulsória:  
+Para processos de aposentadoria compulsória, observou -se que não 
+houve nenhuma concessão. Contudo, a concessão por reserva remunerada 
+compulsória, foi de 17 (dezessete) neste último trimestre.  
+ 
+3.1.3. Processos de aposentadoria e reforma por incapacid ade 
+permanente (invalidez):  
+O que se refere ao mês de outubro, não houve concessões na modalidade 
+aposentadoria e incapacidade permanente (invalidez). Posteriormente, houve 
+concessões em novembro e dezembro d e incapacidade permanente (invalidez) 
+concedidos 06 (seis) no 4° trimestre. 
+Sobre quantitativo dos processos isenção de imposto de renda, e 
+contribuição previdenciária,  já foram solicitados à Coordenadoria de 
+Manutenção/MTPREV, cuja pesquisa está sendo feito junto ao Sistema SEAP. Assim que 
+restar concluída a apuração, serão enviados os dados em termo aditivo. 
+Considerando, o fluxo do 4º Trimestre acerca da análise dos processos no 
+que tange à produtividade, onde constam informações referente aos meses do 
+(OUT/NOV/DEZ), identificamos erros recorrentes, que precisam ser ajustados no início 
+do processo e no decorrer do fluxo da análise, para aportarem na Unidade de 
+Conformidade de Processos e envio ao TCE, sem recusa e no prazo.  
+ Considerando a necessidade de otimizar as ações da Unidade de 
+Conformidade de Processos,  no MTPREV com o objetivo de dar cumprimento ao 
+disposto no Decreto n° 1.195/2021 DOE 13/12/2021, Art.16 incisos VIII e IX, página 33:  
+“... 
+VIII - encaminhar os documentos e os processos aos órgãos de controle 
+interno (CGE) e externo (TCE) obedecendo aos prazos estabelecidos;  
+IX - Acompanhar e catalogar os acórdãos de homologação de benefícios 
+pela Corte de Contas. 
+...” 
+ 
+Destarte, fazer  retrabalho (ex.: abrir outro processo) e/ou fazer 
+investigações com inclusões ou substituição de documentos faltantes/falhos com má 
+visualização, para atender os requisitos exigidos para gerar ou não o XML no e -
+turmalina, exigência essa para envio ao TCE, sem atraso.  
+
+[página 15]
+      Página 15 de 53 
+  
+Não faz parte do escopo de trabalho desta Unidade de Conformidade de 
+Processos, competindo-lhe em suas funções: conferir e validar. 
+Os exemplos de erros que estão citados abaixo foram pontuais. 
+Inviabilizando a para quantificar. 
+ 
+➢ Erro ao instruir o processo no protocolo: 
+Inclusão de pensão com nome do falecido, e não do beneficiário; 
+2021.0.02709 SERAFIM MARQUES FERREIRA 
+Utilização do mesmo número do processo de aposentadoria para Revisão e Pensão  
+375241/2021 CLEUSA MARIA FARDIN 
+2021.12.00750 REGINA APARECIDA DA SILVA 
+2021.12.00680 MARIA DURAES DE ALMEIDA 
+➢ Erro quanto a instrução no fluxo 
+Processos faltando documentos. Ex.: Acórdão de aposentadoria 
+2021.0.02709 SERAFIM MARQUES FERREIRA 
+Publicações com números de processo errado, foram dois  atos o 5833/2021 
+(aposentadoria) e 5834/2021 (revisão da aposentadoria, mesmo número de processo 
+da aposentadoria), com o número de processo 2021.12.00651 que se refere ao servidor 
+Claudio José Paiva da Silva (Regina);   
+2021.12.00750 REGINA APARECIDA DA SILVA 
+Ato 5806/2021 (Revisão de aposentadoria, também com mesmo número do processo 
+da aposentadoria) 2021.12.00751 que se refere a servidora Maria Hon ória da Silva 
+Oliveira (Maria Durães):  
+2021.12.00680 MARIA DURAES DE ALMEIDA 
+➢ Falta de regra no e-turmalina 
+Neste caso, não existe uma regra no e-turmalina para envio destes casos como o da Vera 
+Lucia Victor Coelho Aguiar, servidora do sistema cartorário, somente Aposentadoria por 
+Invalidez; 
+ 
+
+[página 16]
+Página 16 de 53 
+ 
+ 
+ 
+➢ Erro na Sistêmica:  
+Este erro ocorreu e demorou pelo menos 01 semana para ser resolvido pela MTI. 
+Todos os processos aparecem com mesmo número de parecer.  
+ 
+ 
+Os exemplos citados de erros foram pontuais. Estes não podem ser 
+utilizados para quantificar e sim exemplificando os erros para correção. 
+Diante do exposto, decorrente da análise de  extração de dados pelo e-
+Turmalina, DOE, planilha de controle da Unidade de Conformidade  de Processos  e 
+manualização dos processos no dia a dia. Recomenda-se: 
+1. Inclusão do nome do dependente ao inserir um novo pro cesso quanto à 
+solicitação de benefício, seja digital ou manual; 
+2. Gerar um novo número de processo para solicitar pensão, revisão de benefícios 
+de pensão ou aposentadoria;  
+3. Reforçar ao publicador, ter mais atenção quanto ao número do processo 
+publicado, que seja realmente o que se refere ao servidor beneficiado. Pois, este 
+erro gera custos desnecessários ao erário e apontamento de erros na análise da 
+CGE e no envio ao TCE.  
+ 
+
+
+[página 17]
+      Página 17 de 53 
+  
+3.1.4. Vida funcional e averbação 
+São funções deste setor obter os dados de:  
+1. Contratos anteriores;  
+2. Admissão;  
+3. Estabilidade;  
+4. Progressão/Enquadramento;  
+5. Afastamento/Licença;  
+6. Averbação (tempo de contribuição de previdência referente ao 
+regime anterior). 
+A Gerência de Vida Funcional tem a  responsabilidade de analisar as 
+elaborações de processos de vida funcional feitas pelo órgão de origem, que tem como 
+base para verificação dos dados os Sistemas: QWS, SEAP, GDPREV, PROTOCOLO, IOMAT 
+(Diário Oficial do Estado de Mato Grosso).  Tendo como prioridade os processos de 
+Ordem Judicial e posteriormente os de Pensões por morte. No momento, este setor está 
+passando por melhorias  no processo , recentemente houve troca d o gerente, essa 
+transição pode ocasionar alguns erros que são corrigidos junto ao MTPrev e Ábaco.  
+Neste 4° trimestre de 2021 foram analisados 1149 de processos de Vida 
+Funcional, e 1465 de Averbação Digital. 
+Em análise as informações, orientamos r ealizar ou demandar 
+formalmente a realização dos aprimoramentos e adequações  necessárias, para o 
+atendimento das funcionalidades  correlacionadas a Gerência de Vida Funcional dos 
+casos de erros pontuais e dos recorrentes que estejam afetando o fluxo e finalização das 
+ações desta competência.  
+  
+ 
+ 
+3.2. Folha de Pagamento 
+ 
+Neste 4° trimestre de 2021 não houve intercorrência, e nem a 
+necessidade de uma suplementação orçamentária. Mesmo com o pagamento de 60% 
+do valor, referente ao restante do 13° salário. 
+ Estornos ou algum tipo de ressarcimento, de praxe, através de 
+conferências regulares, da Gerência de Folha de Pagamento é corrigido a tempo de ser 
+inserido no ciclo da folha do mês corrente.  
+
+[página 18]
+Página 18 de 53 
+ 
+Valor pago a maior ou indevidamente na maioria dos casos é corrigido no 
+próprio ciclo de folha, se for valor indevido a menor a diferença é ressarcida na próxima 
+folha. Se for valor indevido recebido é a maior desconta -se aplicando o Art. 66 da LC 
+04/90.  
+Se identificado a posteri or, é confeccionada ordem de serviço e 
+comunicação ao servidor.  
+Folhas complementares seguiram fluxo normal obedecendo o calendário 
+fornecido pela Superintendência de Gestão de Folha de Pagamento - SGFP da Secretaria 
+de Planejamento e Gestão do Estado. 
+ 
+ 
+ 
+ 
+3.2.1. Folha de Pagamento Aposentados / Pensionistas  
+Observando a tabela do 3° trimestre entre julho e setembro houve uma 
+queda de percentual quanto a concessão de benefícios de aposentadoria e pensão 
+sendo 0,44% e 6,10% respectivamente. Dos processo s de referente ao 4º trimestre, 
+ressaltamos que houve diminuição de processos concedidos, de modo gradativo, 
+considerando que no mês de dezembro/2021, redução da quantidade de dias de 
+agendamento, em decorrência de fechamento de folha de pagamentos, verificamos que 
+algumas pensões cessaram pelo fato do beneficiário já ter atingido a maioridade ou 
+sendo pensão temporária.  
+Quanto a aposentadorias deu-se mais por óbitos cerca de 35% por causa 
+da pandemia corona vírus COVID-19 e os outros 65 % por morte natural. 
+Em análise dos pagamentos referente aos servidores civis, no 4° 
+trimestre, constata -se que houve uma queda do quantitativo para pagamento de 
+aposentadorias e pensões concedidas foi de 29,84% e 10,77% respectivamente.  Esse 
+fato deu -se, ao validar os pro cessos, pelo índice de mortes causados pela pandemia 
+causada pelo Corona vírus COVID-19. 
+ 
+ 
+ 
+ABAIXO NA TABELAS DO 1° AO 4° TRIMESTRE 
+SERVIDORES CIVIL 
+ 
+
+[página 19]
+      Página 19 de 53 
+  
+FOLHA DE 
+PAGAMENTO 1º Trimestre 
+CIVIL JAN FEV MAR 
+  Quant R$ Quant R$ Quant R$ 
+Aposentados 24.776 198.078.441,87  24.760  197.966.832,32  24.722  198.157.592,35 
+Pensionistas 5.584 32.355.465,61  5.587  32.164.386,31  5.422  28.857.913,38 
+Total 30.360 230.433.807,48 30.347 230.728.218,63 30.144 227.015.505,73 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6 
+ 
+    
+FOLHA DE 
+PAGAMENTO 2º Trimestre 
+CIVIL ABR MAI JUN 
+  Quant R$ Quant R$ Quant R$ 
+Aposentados 24.622 197.981.650,83 24.548 201.502.393,89 24.539 201.582.741,37 
+Pensionistas 5.426 30.762.142,47 5.419 31.081.693,87 5.443 31.406.019,45 
+Total 30.048 228.743.793,30 29.967 232.584.087,76 30.994 232.988.760,82 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6 
+    
+FOLHA DE 
+PAGAMENTO 3º Trimestre 
+CIVIL JUL AGO SET 
+  Quant R$ Quant R$ Quant R$ 
+Aposentados 24.500 201.487.778,49 23.560 197.228.614,82 23.790 200.587.421,14 
+Pensionistas 5.440 31.021.650,65 5.464 31.129.704,80 4.830 26.725.031,31 
+Total  29.940 232.509.429,14 29.024 228.358.319,62 28.620 227.312.452,45 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6          
+FOLHA DE 
+PAGAMENTO 4º Trimestre 
+CIVIL OUT NOV DEZ 
+  Quant R$ Quant R$ Quant R$ 
+Aposentados 24.242 202.172.342,77 24.307 202.398.197,85 24.349 202.252.516,76 
+Pensionistas 5.386 31.452.684,02 5.517 31.808.085,89 5.564 31.666.760,30 
+Total 29.628 233.625.026,79 29.824 234.206.283,74 29.913 233.919.277,06 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 
+    
+
+[página 20]
+Página 20 de 53 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+FOLHA DE 
+PAGAMENTO 4º TRIMESTRE    
+CIVIL 13° DÉCIMO TERCEIRO  
+  JUNHO DEZEMBRO 
+  1º PARCELA  2º PARCELA  
+  Quant R$ Quant R$ 
+Aposentados 24.539 100.554.769,18 24.349 101.597.643,03 
+Pensionistas 5.443 15.109.606,85 5.564 16.316,535,67 
+Total 29.982 115.664.376,03 29.913 117.914.178,70 
+Fonte: relatório SEAP 
+1402,1406,1416 – FIPLAN – FIP 729 
+EXTRATO CONTA           
+
+[página 21]
+      Página 21 de 53 
+  
+ABAIXO NA TABELAS DO 1° AO 4° TRIMESTRE 
+SERVIDORES MILITARES 
+ 
+FOLHA DE 
+PAGAMENTO 1º Trimestre 
+MILITAR JAN FEV MAR 
+  Quant R$ Quant R$ Quant R$ 
+Aposentados 3.818 41.512.735,93  3.829  41.749.708,49  3.824 41.183.868,71  
+Pensionistas 1.160 8.756.529,31  1.164  8.734.955,46  1.343 12.126.849,29  
+Total 4.978 50.269.265,24 4.993 50.484.663,95 5.167 53.310.718,00 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6          
+FOLHA DE 
+PAGAMENTO 2º Trimestre 
+MILITAR ABR MAI JUN 
+  Quant R$ Quant R$ Quant R$ 
+Aposentados 3.822 40.981.608,14 3.811  41.662.072,44  3.812  41.743.048,18 
+Pensionistas 1.346 10.236.402,75 1.352  10.358.064,90  1.369  10.506.684,65 
+Total 5.168 51.218.010,89 5.163 52.020.137,34 5.181 52.249.732,83 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6   
+FOLHA DE 
+PAGAMENTO 3º Trimestre 
+MILITAR JUL AGO SET 
+  Quant R$ Quant R$ Quant R$ 
+Aposentados 3.815 41.827.874,13 3.740 41.605.220,65 3.798 42.675.693,73 
+Pensionistas 1377 10.467.988,21 1.372 10.433.766,40 1.293 9.446.487,68 
+Total 5.192 52.295.862,34 5.112 52.038.987,05 5.091 52.122.181,41 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6 
+    
+FOLHA DE 
+PAGAMENTO 4º Trimestre 
+
+[página 22]
+Página 22 de 53 
+ 
+MILITAR OUT NOV DEZ 
+  Quant R$ Quant R$ Quant R$ 
+Aposentados 3.851 42.788.308,76 3.868 43.008.832,74 3.881 43.204.923,29 
+Pensionistas 1.365 10.403.651,80 1.381 10.613.216,34 1.390 10.562.961,46 
+Total 5.216 53.191.960,56 5.249 53.622.049,08 5.271 53.767.884,75 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6   
+       
+              
+FOLHA DE 
+PAGAMENTO 4º TRIMESTRE  
+MILITAR  13ºDECIMO TERCEIRO 
+  JUNHO DEZ 
+  1º PARCELA  2º PARCELA  
+  Quant R$ Quant R$ 
+Aposentados 3.812 20.811.589,17 24.349 101.597.643,03 
+Pensionistas 1.369 4.983.302,26 5.564 16.316,535,67 
+Total 5.181 25.794.891,43 29.913 117.914.178,70 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6     
+ 
+ 
+ 
+4. CENSO PREVIDENCIÁRIO 
+Conclusão do censo 2022 - Relatório final. 
+Conforme previsão contratual foram realizadas as entregas mensais dos 
+relatórios e cargas de dados conforme a realização dos recadastramentos:  
+• Relatório Mês 01 Entregue Dia 04/01/21  
+• Relatório Mês 02 Entregue Dia 02/02/21  
+• Relatório Mês 03 Entregue Dia 02/03/21  
+• Relatório Mês 04 Entregue Dia 05/04/21  
+• Relatório Mês 05 Entregue Dia 04/05/21  
+• Relatório Mês 06 Entregue Dia 02/06/21  
+• Relatório Mês 07 Entregue Dia 01/07/21  
+• Relatório Mês 08 Entregue Dia 02/08/21  
+
+[página 23]
+      Página 23 de 53 
+  
+• Relatório Mês 09 Entregue Dia 03/09/21 
+• Relatório Final (este) Entregue dia 12/11/21 
+Com as informações constantes no presente documento que, previa 
+35.845 segurados, todavia a base de dados disponibilizada continha 38.624 segurados, 
+visto que durante a execução houve a adesão dos poderes do Tribunal de Justiça do 
+Estado do Mato Grosso e Tribunal de Contas do Estado. Alterações feitas com sucesso, 
+na base de execução. 
+Do total enviado para a base do censo, 32.719 segurados foram 
+recadastrados e auditados, sendo que dos 5.905 não que não foram totalmente 
+concluídos, 4.494 não se recadastraram por finalização do benefício, 638 ausentes e 773 
+foram identificadas pendências no processo de auditoria.  
+ 
+4.1.  Recomendações gerais para censos futuros 
+Conclui-se que com a finalidade de proteger o erário, as recomendações 
+são: 
+• Que seja realizada a imediata convocação dos servidores PENDENTES e 
+AUSENTES, para procederem com a atualização cadastral e funcional em prazo a ser 
+estipulado, regularizando, assim, a situação frente ao MTPrev. Em não comparecendo 
+dentro do prazo estipula do, que seja procedida a suspensão do pagamento dos não 
+recadastrados, com a finalidade de evitar ou mesmo reduzir os potenciais prejuízos; 
+• Conferência dos relatórios para validar a prestação dos serviços 
+realizados pela contratada; 
+•  Aplicação das sanções determinadas no Decreto para os ausentes; 
+•  Base de dados validada no sistema de Gestão Previdenciária da 
+contratante após a realização do Censo; 
+•  Publicidade dos resultados; 
+• Oficiar os poderes anexando as listas dos servidores que não 
+compareceram ao censo para as ações cabíveis; 
+•  Manter rotina de atualização constante da base de dados dos 
+servidores efetivos/ativos, inativos e pensionistas, para garantir a consistência das 
+informações nos anos seguintes; 
+• Dar continuidade na digitalizaç ão da documentação dos novos 
+servidores que ingressarem no serviço público para manter atualizado o sistema.  
+
+[página 24]
+Página 24 de 53 
+ 
+ 
+5. CONTROLE DAS ATIVIDADES DE ARRECADAÇÃO 
+Este relatório tem por objetivo demonstrar os procedimentos executados 
+pela Gerência de Arrecadação, visan do garantir a efetiva arrecadação da contribuição 
+previdenciária e seu controle.  
+A contribuição previdenciária é originária de servidores ativos  e inativos 
+(aposentados e pensionistas), assim sendo, a Gerência apura os valores a serem pagos, 
+informa as re spectivas Unidades Orçamentárias – UOs, monitora e concilia os valores 
+apurados/pagos. 
+ 
+5.1.  Arrecadação 
+ 
+➢ Cálculo, cobrança e controle dos valores das contribuições previdenciárias dos 
+servidores do Poder Executivo do Estado de Mato Grosso, retidos na folha de 
+pagamento. 
+ 
+➢ Servidores Cedidos:  
+O servidor poderá ser colocado à disposição de qualquer órgão da União, 
+Estado e Município, administração diretas e indiretas, com ou sem ônus para o órgão 
+cedente. 
+Durante a cessão os servidores podem manter o vín culo com o MTPrev, 
+desde que mantida a contribuição previdenciária mensal. 
+Atualmente os servidores cedidos não impactam na arrecadação 
+previdenciária.  
+ 
+➢ Servidores em Mandatos Eletivos: 
+O servidor que estiver em mandato eletivo tem a obrigação de continuar 
+contribuindo com o Regime Próprio de Previdência Social do Estado de Mato Grosso, o 
+órgão cessionário faz o repasse ao MTPrev dos 42 % (14 % do servidor e 28% do 
+patronal). 
+Nos meses de outubro a dezembro, 19 servidores estavam em mandatos 
+eletivos, dos quais 15 fizeram o repasse previdenciário ao MTPrev, totalizando o 
+montante no trimestre de R$ 220.030,19 (duzentos e vinte mil, trinta reais e dezenove 
+centavos), e 04 estão inadimplente s, sendo que para estes foram efetuadas cobranças 
+administrativas, via AR. 
+ 
+➢ Servidores Licenciados: 
+O servidor que sair de licença de interesse particular, mantém a qualidade 
+de segurado, porém a sua contribuição ficará suspensa durante o período, salvo se optar 
+
+[página 25]
+      Página 25 de 53 
+  
+por continuar contribuindo, dessa maneira deverá pagar 42% do seu salário base, sendo 
+14% que é a alíquota mensal para o segurado, acrescida de 28% da cota patronal. 
+Nos meses de outubro a  dezembro, não teve servidor em licença de 
+interesse particular.  
+  
+ 
+➢ Cobrança e controle dos processos dos óbitos (aposentados e pensionistas 
+falecidos) 
+São valores recebidos após o falecimento e sacado indevidamente por 
+terceiros, dessa forma a Gerência, inicia o processo de ressarcimento junto Instituição 
+Financeira, e abre processo administrativo, não tendo sucesso, o processo será 
+encaminhado a Procuradoria Geral do Estado para inscrição em Dívida Ativa, conforme 
+a Lei Complementar nº 659, de abril de 2020. 
+No trimestre, de outubro a dezembro, foram ressarcidos junto ao Banco 
+do Brasil e via cobranças administrativas o valor de R$ 265.111,42 (duzentos e sessenta 
+e cinco mil, cento e onze reais e quarenta e dois centavos). 
+      
+➢ Demonstrativo de Informações Previdenciárias e Repasses – DIPR 
+Esse d emonstrativo consolida os repasses de receitas previdenciárias, 
+contendo informações das contribuições de ativos e inativos, ressarcimento dos óbitos, 
+COMPREV, indenizações e outras receitas previdenciárias. 
+Os da dos são lançados bimestralmente no sistema CADPREV ,  
+https://cadprev.previdencia.gov.br/Cadprev/pages/index.xhtml, da Secretaria de 
+Previdência, até o último dia do mês seguinte ao encerramento de cada bimestre do ano 
+civil, conforme tela abaixo: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+➢ Gestão de Resultados 
+
+
+[página 26]
+Página 26 de 53 
+ 
+São elaborados relatórios com informações referente ao realizado no 
+mês e enviado à Coordenadoria de Receitas Previdenciárias, contendo informações de: 
+ressarcimento de óbitos, contribuição previdenciária dos servidores cedidos/mandato 
+eletivo/licenciados. 
+As informações de receitas e despesas oriundas de contribuição dos 
+segurados e inativos, são publicadas mensalmente no site do MTP rev 
+(http://www.mtprev.mt.gov.br/receitas-e-despesas), conforme recorte do s ítio do  
+MTPrev abaixo: 
+ 
+ 
+➢ Demonstrativo dos valores arrecadados no 4º trimestre de 2021 
+ 
+ 
+ 
+ 
+ 
+➢ Conformidade de processos 
+
+
+[página 27]
+      Página 27 de 53 
+  
+Em análise aos procedimentos da Gerência de Arrecadação observamos 
+que houve um aumento de 27% (vinte e sete por cento) na arrecadação em relação ao 
+trimestre anterior, isso se explica pelos seguintes motivos: entrada de mais um servidor 
+cedido, pagamento do 13º salário em dezembro e recebimento de alguns valores 
+atrasados. Com relação aos inadimplentes, comparado ao trimestre anterior, 
+permaneceu o número de 04 (quatro) servidores nessa situação conforme tabela abaixo. 
+Sobretudo, verificamos que a aplicação do fluxo de processos na parte de controle dos 
+licenciados está conforme o manual do MTPrev, sendo que para os inadimplentes os 
+seus respectivos órgãos foram notificados por meio de ofícios enviados via A.R, que se 
+encontram arquivados na Gerência, para regularização do débito. 
+Tabela 1 Relação de inadimplentes 
+FUNÇÃO ÓRGÃO VALOR REFERENTE AO TRIMESTRE (JUL A SET) 
+Vice-Prefeito Prefeitura de Jangada – MT R$ 4.919,26 
+Vereador  Câmara Munic. de Tabaporã - MT R$ 7.539,11 
+Vice-Prefeito Prefeitura de Cáceres – MT R$ 7.126,02 
+Vereador Câmara Munic. de Naviraí – MS R$ 5.590,04 
+ 
+ 
+ 
+ 
+ 
+Gráfico 1 - Arrecadação Mandato Eletivo 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3º Trimestre 4º Trimestre
+R$173.337,62 
+R$220.030,19 
+Servidores em Mandato Eletivo
+Crescimento 
+de 27% 
+
+[página 28]
+Página 28 de 53 
+ 
+ 
+ 
+Gráfico 2 - Inadimplentes Mandato Eletivo 
+ 
+ 
+ 
+Os processos de ressarcimento de óbitos foram executados conforme 
+manual de pagamento de óbitos, porém observamos que houve um decréscimo de 55% 
+(cinquenta e cinco por cento) na arrecadação decorrente do baixo número de processos 
+analisados no trimestre. Isso se deu porque durante os meses de outubro a dezembro a 
+entrada de novos processos na Gerência foi muito baixa, apenas 04 (quatro) em todo o 
+trimestre. 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4
+4
+3º Trimestre 4º Trimestre
+Inadimplentes
+R$595.055,52 
+R$265.111,42 
+3º Trimestre 4º Trimestre
+Ressarcimento de Óbitos
+Decréscimo de 
+55% 
+
+[página 29]
+      Página 29 de 53 
+  
+A Unidade de Conformidade de Processos ainda constatou que o envio 
+do DIPR dos bimestres de setembro /outubro e novembro /dezembro aconteceram 
+dentro do prazo determinado que é de 30 dias após o fechamento do bimestre, 
+conforme imagens abaixo. 
+Imagem 1 - Envio DIPR 
+ 
+ 
+Imagem 2 - Envio DIPR 
+ 
+ 
+Esta Unidade de Conformidade  de Processos  concluiu que os 
+procedimentos operacionais da Gerência de Arrecadação se encontram dentro dos 
+critérios definidos no Mapeamento e Manualização do MTPrev, bem como atendem às 
+legislações vigentes sobre o assunto. 
+ 
+6. CONTROLE DAS ATIVIDADES DE COMPENSAÇÃO  
+PREVIDENCIÁRIA 
+ 
+O objetivo deste é avaliar os procedimentos que estão sendo adotados 
+para o levantamento de dados e apuração da Compensação Previdenciária entre os 
+
+
+[página 30]
+Página 30 de 53 
+ 
+Regimes de Previdência, sendo respectivamente: Requerimentos de Compensação; 
+Análise de Requerimentos do RGPS; Ajuste de Contas. 
+ 
+6.1. Requerimentos de Compensação 
+É o meio pelo qual o Regime Próprio de Previdência (RPPS) requer ao 
+Regime Geral de Previdência Social (RGPS) a compensação previdenciária de um 
+benefício de aposentadoria concedida com cômputo de tempo de contribuição ao RGPS 
+e as pensões por morte que deles decorrerem. 
+ 
+6.2. Requerimento de Aposentadoria 
+Para o requerimento de compensação de aposentadoria é realizada uma 
+triagem dos processos de concessão do benefício, onde são identificadas as averbações 
+com Certidão de Tempo de Contribuição do RGPS e dos demais RPPS e se o benefício já 
+foi homologado pelo Tribunal de Contas do Estado de Mato Grosso (TCE/MT). Em caso 
+positivo, informa -se na planilha de controle e cria -se uma pasta contendo os 
+documentos que deverão ser postados no requerimento ao RGPS do sistema Comprev, 
+são eles: CTC averbada, ato de aposentadoria publicado e a homologação do Tribunal 
+de Contas publicado. 
+Em situações em que o servidor teve vínculo no Estado de Mato Grosso 
+com contribuições ao R GPS e que foi aproveitado na aposentadoria sem averbação de 
+CTC, é necessário salvar também um documento que comprove a vinculação com o 
+RGPS para atestar a CTC do Ente. 
+Na fase de análise, acessa-se o espelho e a Vida Funcional no processo de 
+concessão de aposentadoria para elaborar o Mapa da Compensação onde são descritos 
+todos os períodos e contagem do tempo utilizado no benefício, bem como, o tempo de 
+contribuição ao Regime de Origem que será solicitado na compensação, nessa fase 
+elabora-se também a CTC do Ente, quando for o caso. 
+Feito isso, os documentos salvos, Mapa e CTC do Ente elaborados são 
+encaminhados aos conferentes, que faz a conferência na íntegra da triagem e análise 
+realizada. Se confirmarem a análise, encaminha-se o mapa e CTC do Ente para assinatura 
+
+[página 31]
+      Página 31 de 53 
+  
+do gerente e coordenador que depois retornam ao analista para postagem no sistema 
+Comprev. 
+No quarto trimestre de 2021 (outubro , novembro e dezembro) foram 
+requeridas 214 compensações de aposentadoria ao INSS e identificados 293 benefícios 
+que deve aguardar a Homologação do TCE/MT para posterior requerimento. 
+Aos Regimes Próprios de Previdência foram solicitadas 54 compensações 
+e identificados mais 49 benefícios que devem aguardar a Homologação do TCE/MT para 
+posterior requerimento.  
+Com o lançamento do módulo de compensação entre RPPS foram 
+identificadas algumas travas no sistema Comprev que impediram a efetivação de vários 
+requerimentos para benefícios que irão gerar duas  compensações: uma com o RGPS e 
+outra com RPPS, sendo necessário que a Dataprev faça melhorias no sistema, criando 
+subperíodos. Devido a esse impedimento, ficaram 07 requerimentos prontos, para 
+serem efetivados assim que a melhoria for implantada no sistema. Ficaram também 02 
+requerimentos oriundos de benefícios de aposentadoria especial, para serem efetivados 
+ao RGPS, assim que novas melhorias forem implementadas.  
+Salientamos que todas essas dificuldades e necessidades de melhorias 
+identificadas no sistem a Comprev, são reportadas pela equipe à Dataprev, empresa 
+responsável pela manutenção do sistema, via chamado SDM no endereço 
+https://www.suporte.dataprev.gov.br.  
+Importante informar que nesse trimestre foram triados processos de 
+aposentadorias concedidas em 2020 para compensação entre RPPS e RGPS e processos 
+do período de 2011 a 2019  para compensação com RPPS, as triagens foram feitas 
+utilizando-se do sistema E-turmalina. 
+Ainda no trimestre, foram cumpri das 67 exigências para requerimentos 
+de aposentadoria realizados ao RGPS, geradas pelo sistema Comprev na migração de 
+dados do antigo sistema. Essas exigências só foram possíveis cumpri -las agora, dada a 
+necessidade de aguardar melhorias no sistema Comprev  para qualificação de números 
+de NIT e CPF.  
+ 
+
+[página 32]
+Página 32 de 53 
+ 
+6.3. Requerimentos de Pensão 
+A triagem de Pensão por Morte é realizada a partir das compensações de 
+aposentadoria no sistema Comprev. Se a compensação foi cessada por óbito e o 
+benefício de aposentadoria gerou uma p ensão, essa terá direito a compensação 
+previdenciária, essa identificação é feita na fase de triagem. 
+Ainda na triagem é verificado se a pensão foi homologada pelo TCE/MT e 
+em caso positivo, salva -se a publicação do Acordão, publicação do ato de concessão,  
+certidão de óbito, casamento, nascimento ou de união estável. Se a 
+homologação/acórdão ainda não foi publicada, apenas identifica -se na planilha de 
+controle. 
+Na análise de pensão não há necessidade de elaboração de documento 
+complementar, portanto a conferência consiste em confirmar o direito a compensação 
+e os documentos levantados. Após a conferência, efetiva-se o requerimento no sistema 
+Comprev. 
+Nesse trimestre foram realizados 17 requerimentos de compensação de 
+pensão ao INSS, que estão com status de a guardando compensação da aposentadoria 
+no sistema Comprev e identificado mais 16 pensões que devem ser aguardadas a 
+homologação do TCE/MT para posterior efetivação do requerimento. 
+ 
+ 
+6.4. Análise de Requerimentos do RGPS 
+São as solicitações de compensação previdenciária feitas pelo INSS ou 
+RPPS, cujo benefício tenha sido concedido com tempo de contribuição e CTC emitida 
+pelo RPPS do Estado de Mato Grosso. 
+Para análise dos requerimentos do INSS o analista acessa o requerimento 
+na ordem cronológica em que aparece no sistema Comprev e faz a conferência de todas 
+as informações e documentos apresentados, objetivando validar a compensação 
+previdenciária solicitada ou não. Caso alguma informação ou documento esteja em 
+desacordo, abre -se exigência para q ue o regime requerente corrija a informação 
+
+[página 33]
+      Página 33 de 53 
+  
+indicada, apenas se o analista julgar que o requerimento apresentado não é passível de 
+compensação, este será indeferido. 
+No quarto trimestre de 2021 foram analisados 66 requerimentos de 
+compensação emitidos pelo INSS, sendo que: 38 foram aprovados, nenhum fora 
+indeferido e para os outros 28 foram abertas exigências.  
+Quanto aos requerimentos realizados pelos RPPS, nenhum fora 
+analisado. 
+ 
+6.5. Ajuste de Contas 
+Ao término de ca da competência aguarda -se a liberação da prévia e 
+consolidação da folha de pagamento no sistema Comprev conforme cronograma 
+disponibilizado mensalmente pela Secretaria de Previdência – SPREV, gera-se o relatório 
+de ajustes de contas da competência onde são levantados os valores de receitas de pró 
+rata, passivo e glosa ao RPPS e também as despesas de pró rata, passivo e glosa devidos 
+ao RGPS para controle e elaboração de relatórios que são enviados mensalmente à 
+Coordenadoria de Receitas Previdenciárias. 
+Os resultados do quarto trimestre de 2021  com valores acumulados, 
+estão apresentados no quadro abaixo: 
+Produto MTPrev p/ RGPS RGPS p/ MTPrev MTPrev p/ RPPS RPPS p/ MTPrev 
+Estoque e Passivo R$ 18.746,39 R$ 579.889,37 R$ 3.760,29 R$ 0,00 
+Fluxo de Pro rata 
+Mensal R$ 7.128.594,45 R$ 1.023.426,62 R$ 1.199,08 R$ 4.322,68 
+Glosas R$ 2.156.331,33 R$ 36,25 R$ 0,00 R$ 0,00 
+Saldo Bruto R$ 7.147.377,09 R$ 3.759.647,32 R$ 4.959,37 R$ 4.322,68 
+Saldo líquido (a 
+receber) R$ 3.387.729,77 R$ 636,69 
+Tabela 1. Fonte: Relatório de pagamentos do Sistema Comprev. 
+Após confirmação pela Gerência de Arrecadação do valor creditado 
+referente ao saldo de compensação previdenciária em conta própria do Comprev 
+(ocorre no quinto dia útil do mês seguinte ao fechame nto da folha), confere -se com o 
+valor informado no relatório do sistema Comprev para informar via Comunicação 
+
+[página 34]
+Página 34 de 53 
+ 
+Interna - CI à Gerência Financeira. Nesse documento são informados os valores de 
+receita e despesas apuradas para a competência, bem como, o saldo líquido creditado. 
+Os valores acumulados no quarto trimestre de 2021, são apresentados 
+no quadro abaixo: 
+Valor da receita R$ 7.152.336,46 
+Valor da despesa R$ 3.763.970,00 
+Saldo Líquido recebido R$ 3.388.366,46 
+ 
+6.6. Conformidade de processos 
+Na análise dos procedimentos para requerimento de compensação 
+previdenciária junto ao INSS, orientada pelo manual e o fluxo de procedimentos da 
+Gerência de Compensação Previdenciária, esta Unidade de Conformidade de Processos 
+constatou que os 214 (duzentos e quatorze) requerimentos postados estavam 
+conforme, haja vista o próprio sistema Comprev não inserir requerimentos na fila de 
+análise se eles não estiverem com toda a documentação exigida anexada, caso contrário 
+essa solicitação entrará na fila com status “ em exigência”, o que não ocorreu nas 
+postagens citadas. Os benefícios que aguardam homologação por parte do TCE -MT, 
+estão na fila de processos a serem analisados naquele Tribunal , não havendo ações a 
+serem feitas antes dessa conclusão. Em comparação com o trimestre anterior 
+percebemos que houve uma redução no número de solicitações inseridas no sistema, 
+conforme gráfico abaixo. 
+
+[página 35]
+      Página 35 de 53 
+  
+ 
+Amostragem de postagem de requerimentos de compensação ao INSS. 
+  POSTAGEM NO SISTEMA COMPREV 
+CPF Nome  Dados do 
+Requer. 
+Mapa de 
+Tempo 
+C
+T
+C 
+Ato de 
+Aposentad
+oria 
+Homologação 
+do Tribunal 
+Prova de 
+Vínculo 
+RGPS 
+17790
+72716
+8 
+ESTEFANIA MIRANDA 
+FARIA AZEVEDO 
+OK OK OK OK OK OK 
+20751
+73710
+0 
+MARIA DE FATIMA 
+HOFFMANN 
+OK OK OK OK OK NÃO SE APLICA 
+25736
+35805 MARIA JULIA SORATTO OK OK OK OK OK NÃO SE APLICA 
+40508
+53892 
+MARLENE 
+AUXILIADORA RIBEIRO 
+TEIXEIRA 
+OK OK OK OK OK OK 
+62407
+03877 
+AMABILLE LEITE 
+COIMBRA OK OK OK OK OK NÃO SE APLICA 
+ 
+No módulo de compensação entre os Regimes Próprios de Previdência 
+foram solicitadas nesse trimestre de outubro a dezembro, foram inseridas 54 
+solicitações, sendo 32 a menos que no trimestre anterior, e todas também seguiram os 
+parâmetros do Manual do COMPREV conforme conferido por amostragem. 
+3º Trimestre 4º Trimestre
+309
+214
+REQUERIMENTOS AO INSS
+
+[página 36]
+Página 36 de 53 
+ 
+ 
+Amostragem de postagem de requerimentos de compensação aos RPPS. 
+  POSTAGEM NO SISTEMA COMPREV 
+CPF Nome  
+Dados do 
+Requeriment
+o 
+Mapa de 
+Tempo 
+C
+T
+C 
+Ato de 
+Aposentado
+ria 
+Homologação 
+do Tribunal 
+114864
+14249 ELZA GOMES COLOMBO OK OK 
+O
+K OK OK 
+157636
+68120 
+MARILIA MONTEIRO 
+SANTOS OK OK 
+O
+K OK OK 
+298705
+69153 
+NEUZETE MARIA DE 
+OLIVEIRA CAYRES 
+FERNANDES OK OK 
+O
+K OK OK 
+299615
+64120 
+NELMA SOUZA REZENDE 
+BONFIM OK OK 
+O
+K OK OK 
+317800
+75120 
+BENEDITO CESAR 
+NORONHA DE OLIVEIRA OK OK 
+O
+K OK OK 
+ 
+Com relação aos requerimentos de pensão, eles seguem os critérios 
+estabelecidos pela legislação e pelo manual do Comprev. Como ocorre nas postagens 
+do requerimento de aposentadoria, quando se faz um requerimento no sistema se 
+houver alguma inconsistência ou falta de documentação ele aparece com status “em 
+exigência”, o que não ocorreu nas 17 solicitações do trimestre. Também é possível notar 
+uma redução no número de requerimentos de pensão no gráfico abaixo. 
+3º Trimestre 4º Trimestre
+86
+54
+REQUERIMENTOS AOS RPPS
+
+[página 37]
+      Página 37 de 53 
+  
+ 
+Quanto às 66 anál ises dos requerimentos de compensação do INSS 
+realizadas, observa-se que as aprovações e os indeferimentos seguiram os parâmetros 
+estabelecidos pelo Decreto nº 10.188, de  20 de dezembro de 2019  bem como as 
+exigências abertas. Nos requerimentos em que foram abertas exigências, constatamos 
+por amostragem em consulta a 08 desses requerimentos dentro do sistema COMPREV, 
+que eles estão em conformidade com as normas estabelecidas pelo decreto supracitado 
+onde 03 desses necessitam de alteração no tempo de contribuição solicitado, outros 02 
+carecem de anexar o documento CONBAS e ainda em 03 requerimentos a data de 
+ingresso deve ser alterada para evitar a concomitância. 
+Amostragem de requerimentos analisados com abertura de exigência: 
+REQUERIMENTOS ANALISADOS 
+CPF NOME EXIGÊNCIA ABERTA 
+20598467149 ELENICE CURVO Corrigir tempo de contribuição 
+77134613968 SILVANA MARIA FERREIRA DE 
+OLIVEIRA 
+Corrigir tempo de contribuição 
+34576746120 NALVA SANTOS DE SOUZA Corrigir tempo de contribuição 
+14800659949 ADELINO TIBOLLA Anexar CONBAS 
+38461633172 SALETE IRENE SETTE FREITAS 
+DA ROSA 
+Anexar CONBAS 
+55103359120 MIRIAM IATCENCO PRADO 
+BERGAMIN 
+Alterar Data de Ingresso 
+3º Trimestre 4º Trimestre
+37
+17
+REQUERIMENTOS DE PENSÃO
+
+[página 38]
+Página 38 de 53 
+ 
+45870420130 ROZENIL GONCALVES DE 
+ARAUJO 
+Alterar Data de Ingresso 
+82563268168 MARIA INES ALVES DA SILVA Alterar Data de Ingresso 
+ 
+Esta Unidade de Conformidade conclui que os procedimentos 
+operacionais da Gerência de Compensação Previdenciária se encontram dentro dos 
+critérios definidos no Mapeamento e Manualização do MTPrev, bem como atendem as 
+legislações vigentes sobre o assunto. 
+ 
+7. CONTROLE DAS ATIVIDADES DE INVESTIMENTOS  
+Objetiva-se com esse relatório aferir o cumprimento do conjunto de 
+atividades das áreas de investimentos e atuária de maneira a possibilitar que as ações 
+sejam desenvolvidas dentro dos padrões de legalidade. 
+ 
+7.1. Gestão dos Investimentos 
+A Política Anual de Investimentos para o ano de 2022 do MTPrev será 
+reformulada e submetida novamente ao Conselho para aprovação, dadas mudanças  
+impostas pela Resolução do Conselho Monetário Nacional nº 4.963 de novem bro de 
+2021, que substituiu a Res. CMN 3.922/2010. As adequações passam por novos 
+enquadramentos e limites, além da possibilidade de realizar empréstimos consignados.  
+ 
+As autorizações de aplicações e resgates utilizadas para a movimentação 
+financeira dos recursos previdenciários foram devidamente elaboradas para cada 
+movimento de aplicação e resgate do recurso previdenciário e encontra-se devidamente 
+registrada no Demonstrativo DAIR no CADPREV do Ministério da Previdência e Trabalho 
+além das publicações no sítio do MTPrev (http://www.mtprev.mt.gov.br/apr). 
+ 
+Os Demonstrativos DAIR do MTPrev encontram -se devidamente 
+publicados no sítio do CADPREV e dessa maneira tem-se cumprido o envio mensal e no 
+
+[página 39]
+      Página 39 de 53 
+  
+prazo regulamentar dos demonstrativos DAIR, evidencia -se por meio da figura 
+apresentada a seguir: 
+ 
+Os envios dos demonstrativos mensais de dezembro/2021 a março/2022 
+e Demonstrativo da Política Anual de Investimentos 2022 tiveram prazo prorrogados, 
+em virtude das adequações necessárias que o CADPREV necessita para atender a nova 
+Resolução CMN 4.963/2021. O DPIN teve prazo estipulado para 31/03/2022 e os DAIR 
+31/05/2022. 
+ Observa-se qu e os padrões normativos e legais estão devidamente 
+alcançados e dessa maneira, a seguir apresentaremos os resultados gerenciais da 
+excelência de atendimento normativo/legal das aplicações de recursos previdenciários 
+do MTPrev, ainda que sejam recursos de f luxo de caixa e as operações sejam de 
+curtíssimo prazo. 
+ 
+7.2. Resultados da Gestão de Investimentos  
+ 
+Consequência da minúcia da observância normativa e do foco em 
+resultados, a seguir apresentamos os resultados alcançados: 
+ 
+
+
+[página 40]
+Página 40 de 53 
+ 
+• Alocações das Contas em seus respectivos Fundos de Investimentos 
+ 
+Os recursos estão alocados em fundos do Banco do Brasil específicos para 
+atender carteiras previdenciárias e na conta benefícios foram alocados no quarto 
+trimestre de 2021: R$ 240,1 milhões, na conta taxa administrativa R$ 83,28 milhões, na 
+conta de Compre v R$2,48 milhões e por fim na conta específica dos militares o 
+montante aplicado é de R$ 37,1 milhões, totalizando R$ 363,1 milhões1. 
+  
+• Enquadramento das Posições 
+Os recursos estão alocados da seguinte forma 2: 33,33% em FI RF IRF -M1 
+pertencente ao enquad ramento art.7º, I, “b”, onde permite -se 100% da aplicação de 
+recursos, e 66,67% aplicados em fundos do art. 7, III, “a”, máximo permitido pela 
+Resolução do CMN é 40%. Apesar do fechamento de dezembro/ 2021 apresentar 
+desenquadramento, não há prejuízos maio res, dado que são recursos alocados em 
+fundos conservadores que atendem as necessidades de fluxo de caixa do MTPrev.  
+ 
+ 
+1 Posições consolidadas referentes ao fechamento do mês de dezembro/ 2021. 
+2 Posições consolidadas referentes ao fechamento do mês de dezembro/ 2021. 
+
+
+[página 41]
+      Página 41 de 53 
+  
+ 
+ 
+• Rentabilidade 
+No período de outubro a dezembro aferiu um montante de R$ 
+2.037.243,89 de rendimento líquido, no acumulado do ano o rendimento foi de R$ 
+3.632.248,34 milhões, observa -se um crescimento da rentabilidade em função do 
+aumento da SELIC, que impacta diretamente nos retornos das aplicações de renda fixa.  
+ 
+• Comparativo de Rentabilidade 2021 versus 2020 
+Observamos crescimento contínuo na rentabilidade ao longo do ano, 
+superando os resultados de 2020 (exceto pelo primeiro trimestre, que teve impacto da 
+transferência de recursos do pré -sal, no ano anterior). Este crescimento está 
+diretamente relacionado com o perfil dos fundos de investimentos onde os recursos 
+
+
+[página 42]
+Página 42 de 53 
+ 
+estão aplicados, sendo fundos IRF-M1 e CDI, que se beneficiaram das elevações na taxa 
+SELIC meta ocorridas em 2021. 
+ 
+ 
+• Demonstrativo de Resultado de Avaliação Atuarial  
+O demonstrativo de resultado da avaliação atuarial de 2021 se encontra 
+devidamente publicado no CADPREV, conforme se observa no link 
+(https://cadprev.previdencia.gov.br/Cadprev/pages/modulos/draa/consultarDemonstr
+ativos.xhtml ), o prazo para publicação foi devidamente respeitado, 30 de abril de 2021. 
+É importante ressaltar que se encontra devidamente publicado, o Relatório de Gestão 
+Atuarial com os últimos três resultados das três últimas avaliações atuariais, no sítio do 
+MTPrev: http://www.mtprev.mt.gov.br/calculo-atuarial.  
+ 
+7.3. Considerações finais sobre investimentos  
+Apesar da elevação contínua de rentabilidade das aplicações, o cenário 
+macro encontrado ao final de 2021 comprovou as expectativas nem tanto otimistas para 
+o fim do exercício e que se desenha para 2022. A alta da SELIC meta, que beneficiou os 
+retornos da renda fixa, é reflexo da inflação muito acima do centro e teto da meta 
+R$ 147.860,67
+R$ 481.712,36
+R$ 965.431,42
+R$ 2.037.243,89
+R$ 1.483.227,68 
+R$ 378.090,48 
+R$ 200.075,46 
+R$ 613.502,42
+1º Tri 2º Tri 3º Tri 4º Tri2021 2020
+
+[página 43]
+      Página 43 de 53 
+  
+estipulados pelo Conselho Monetário Nacional. O IPCA acumulado em 2021 foi de 
+10,06% (a meta era de 3,75% com intervalos de 2,25% e 5,25%).  
+Em 2022, o ambiente de incertezas e desagrados ao mercado começa a 
+ganhar força em um ano de eleições em que a polarização tende a dominar novamente 
+o campo político-social. O governo aprovou recentemente o orçamento para o ano, com 
+cortes de grandes proporções em áreas como saúde, educação, meio ambiente e INSS 
+totalizando R$ 3,2 bilhões, porém com aprovação para o fundo eleitoral de R$ 4,9 
+bilhões.   
+Este ambiente de incertezas somado a um ano de eleições  presidenciais 
+pode gerar janelas de oportunidades tanto em renda fixa quanto principalmente em 
+renda variável dadas as volatilidades esperadas que são comuns a estes períodos e que 
+podem agregar à rentabilidade do MTPrev na busca do equilíbrio financeiro e atuarial. 
+ 
+7.4. Conformidade de Processos 
+Analisando as informações da Gestão de Investimentos, esta Unidade de 
+Conformidade de Processos informa, como no trimestre anterior, que o credenciamento 
+da instituição financeira Banco do Brasil fora realizado anteriormente dentro do prazo 
+anual não sendo necessário um novo credenciamento para este ano. O documento 
+comprobatório desse procedimento encontra-se no link  
+http://www.mtprev.mt.gov.br/comite-de-investimentos , para consulta. 
+Identificamos que os Demonstrativos de Aplicações e Investimentos de 
+Recursos – DAIR de outubro e novembro foram enviados dentro do prazo conforme 
+consulta ao site do CADPREV e imagem abaixo. Quanto ao mês de dezembro, a Gerência 
+de Investimentos informa que houve prorrogação do prazo, em virtude das adequações 
+necessárias que o CADPREV necessita para atender a nova Resolução CMN 4.963/2021. 
+O novo prazo para envio do DAIR é 31/05/2022. 
+A alocação dos recursos esteve em conformidade com a Política Anual de 
+Investimentos do MTPrev e com a Resolução n° 3922 do CMN – Conselho Monetário 
+Nacional, nos meses de outubro e novembro não ultrapassando os limites estabelecidos. 
+
+[página 44]
+Página 44 de 53 
+ 
+Já no mês de dezembro houve um desenquadramento nos recursos aplicados em fundos 
+do art. 7, IV, “a”, onde o máximo permitido pela Resolução do CMN é 40% e foram 
+alocados nesse mês 66,67%, se ndo 26,67% acima do permitido. Segundo a informação 
+da Gerência, esse equívoco não trará prejuízo à Autarquia haja vista os recursos estarem 
+em fundos conservadores. Mas, esta Unidade alerta para a correção nos próximos 
+meses. 
+Pontuamos ainda que, em compa ração com o trimestre anterior, houve 
+um crescimento significativo na rentabilidade dos recursos alocados. Os resultados 
+foram de 111% acima do alcançado no 3º trimestre deste ano. Isso foi possível devido à 
+alta constante da Selic Meta durante o ano de 2021. 
+ 
+ 
+ 
+Sendo assim, esta Unidade de Conformidade conclui que os 
+procedimentos operacionais da Coordenadoria de Atuária e Investimentos estão 
+conforme os parâmetros estabelecidos pelo Manual e Mapeamento do MTPrev, bem 
+como com as legislações vigentes sobre o assunto. 
+ 
+ 
+3º Trimestre 4º Trimestre
+R$965.431,42 
+R$2.037.243,89 
+Rentabilidade
+111%
+de crescimento
+
+[página 45]
+      Página 45 de 53 
+  
+8. TECNOLOGIA DA INFORMAÇÃO  
+ 
+Os procedimentos de contingência determin am a existência de cópias e 
+segurança dos sistemas informatizados e dos bancos de dados, controle de acesso – 
+físico e lógico. 
+Quanto às atividades relativas aos procedimentos de contingência para 
+realização de cópias e segurança dos sistemas informatizados e dos bancos de dados, 
+controle de acesso – físico e lógico da Coordenadoria de Tecnologia da informação, 
+verifica-se a existência de regulamentos e fluxos divulgados no sítio da autarquia: 
+• Fluxo de cópia de segurança TI; 
+• Fluxo de Controle de acesso (físico e lógico); 
+• Política Corporativa de Segurança da Informação – PCSI; 
+• Manual de Controle de Cópia de Segurança da Informação; 
+• Plano de Contingência MTI 
+A fim de evidenciar se o setor vem cumprindo o estabelecido nos fluxos 
+processuais, foram analisadas as informações abaixo relatadas pelo Coordenador de 
+Tecnologia da Informação, referentes aos meses outubro, novembro e dezembro/2021.  
+ 
+8.1. Segurança física 
+ 
+Atualmente o acesso físico do datacenter, onde se encontram ativos de 
+informação que podem ser alvo de ameaças, assim como outras salas que tenham 
+equipamento tais como a dispositivos de redes, roteadores, switches, hubs, servidores, 
+é controlado pelo Coor denador de TI por meio de chave/fechadura comum. Sendo 
+assim, a entrada de pessoas é limitada apenas com autorização dele, para que se tenha 
+o acesso restrito às instalações. 
+ 
+
+[página 46]
+Página 46 de 53 
+ 
+8.2. Segurança lógica 
+Atualmente os computadores presentes no MTPrev estão conectados ao 
+servidor através de um serviço de diretório conhecido como Active Directory . Esse 
+serviço de diretório permite a gestão centralizada e padronizado de usuários e 
+computadores.  O MTPrev segue por convenção a criação de usuário utilizando a 
+primeira letra do nome seguido do último sobrenome.  A s senhas seguem o padrão de 
+complexidade padrão do Active Directory. 
+A solicitação de acesso à rede, aos computadores e sistemas da Autarquia 
+deve primeiro ser enviada ao setor de Gestão de Pessoas para validação, p ois é 
+necessário saber a situação atual do servidor, assim como qual a lotação que se 
+encontra. Todas as solicitações são tratadas de acordo com um procedimento formal 
+que garanta que as verificações de segurança sejam realizadas e que a autorização seja 
+obtida antes da criação da conta de usuário.  
+Cada conta de usuário tem um nome de usuário exclusivo que não é 
+compartilhado. Contas de usuário genéricas, ou seja, contas usadas por um grupo de 
+pessoas não são criadas, pois não fornecem garantias suficiente de responsabilidade.  
+É responsabilidade da chefia imediata solicitar a admissão ou suspensão 
+dos direitos de acesso. Uma senha inicial simples é criada na configuração da conta e 
+comunicada ao usuário por meio de formulário. O usuário é obrigado a altera r a senha 
+padrão no primeiro uso da conta.  
+Quando o servidor é desligado do MTPrev, em circunstâncias comuns, seu 
+acesso aos sistemas e dados é suspenso no último dia de trabalho. Em circunstâncias 
+excepcionais, em que haja um risco do servidor tomar atitudes que possam prejudicar a 
+MTPrev antes da rescisão, uma solicitação para remover o acesso pode ser aprovada e 
+executada antes do desligamento oficial.  
+As contas de usuário são inicialmente suspensas, não excluídas. Os nomes 
+das contas de usuários não s ão reutilizados, evitando confusão no caso de uma 
+investigação posterior. Cada usuário tem o direito de acesso e permissões a sistemas de 
+computador e dados que sejam compatíveis com as tarefas que deve executar. Em geral, 
+
+[página 47]
+      Página 47 de 53 
+  
+isso será baseado na função, ou s eja, uma conta de usuário será adicionada de acordo 
+com o preenchimento do Formulário de Perfil , que contém as permissões de acesso 
+exigidas para função designado pelo chefe imediato. 
+Atualmente, os Gestores de Sistemas são obrigados a analisar quem tem 
+acesso às suas áreas de responsabilidade e o nível de autorização baseados no 
+Formulário de Perfil. Identificando:  
+• Pessoas que não devem ter acesso (por exemplo, saiu da empresa);  
+• Contas de usuário com mais acesso do que o exigido pela função;  
+• Contas de usuário com alocações de função incorretas;  
+• Contas de usuário que não fornecem identificação adequada, por 
+exemplo, contas genéricas ou compartilhadas. 
+ 
+8.3. Procedimentos de contingência  
+Com relação à atividade de cópia de segurança, foram evidenciados os 
+relatórios dos backups realizados no 4º semestre de 2021, que demonstraram não ter 
+havido intercorrências capazes de comprometer a integridade das informações, bem 
+como o cumprimento da periodicidade no backup das informações. A informação 
+provém do MTI, responsável pelo processamento, armazenamento guarda das 
+informações desta Autarquia. (anexo) 
+ 
+8.4. Relatório de atendimento 
+O relatório do Sistema GLPI demonstrada a quantidade  de chamados 
+realizados pelos servidores da autarquia no período da análise, num total de 622 
+(seiscentos e vinte e dois), todos atendidos no prazo previsto. 
+Número de chamados  
+Abertos 
+Número de chamados 
+solucionados 
+Tempo médio para solução 
+622 622 4 horas 45 minutos 
+ 
+
+[página 48]
+Página 48 de 53 
+ 
+8.5. Conformidade 
+Observa-se pelos relatórios dos backups, que a periodicidade de 
+realização é bastante espaçada, não cumprindo exatamente o estabelecido no Manual 
+de Controle de cópia de segurança da informação. Verifica -se também que, pelo fluxo 
+de segurança TI, tais serviços são inteiramente delegados à MTI.  
+Os atendimentos das demandas internas de chamados ocorreram dentro 
+do esperado. 
+Quanto ao controle de acesso lógico, em conversas com os servidores dos 
+setores verificou -se que o Fluxo de Controle de acesso vem sendo  cumprido como 
+estabelecido e as solicitações são feitas por meio de formulários (papel) para cada 
+Sistema. 
+A Coordenadoria de T.I. e a Gerência de Gestão de Pessoas estão 
+planejando a implementação do fluxo de acessos de forma digital, por meio de 
+parametrização do Sistema “SAC”, hoje utilizado pela CTI. Espera -se o funcionamento 
+do mesmo para o próximo trimestre.   
+Averiguaram-se alguns contratos com a devida assinatura do Termo de 
+Confidencialidade e de Conhecimento da Política das Normas de Segurança da  
+Informação conforme determina a Política Corporativa de Segurança da Informação do 
+Mato Grosso Previdência – MTPrev (PCSI).  
+Ressalvadas as considerações acima, pode -se afirmar que de maneira 
+geral os procedimentos do MTPrev estão de acordo com as normas internas 
+estabelecidas para o setor de Tecnologia da Informação, mediante as informações 
+prestadas pela Coordenadoria de T.I. do MTPrev e pela Gerência de Gestão de Pessoas 
+para o período de análise. 
+ 
+ 
+ 
+
+[página 49]
+      Página 49 de 53 
+  
+9. ANÁLISES JURÍDICAS 
+A Unidade de  Conformidade de Processos do MTPrev analisou que no 
+decorrer do Quarto trimestre de 2021, a Assessoria Jurídica do MTPrev recebeu, 
+analisou e encaminhou para providencias diversos processos judiciais conforme 
+demonstrados nos gráficos abaixo.  
+Ressalta-se que após a verificação do fluxo dos processos e 
+procedimentos descritos a Unidade de Conformidade de Processos verifica que estes 
+processos seguiram os trâmites descritos no Mapeamento e Manualização deste serviço 
+da Assessoria Jurídica. 
+ 
+Assim, demonstramos o que foi apurado no quarto trimestre: 
+ 
+ 
+ 
+138
+50
+8
+0
+50
+100
+150
+TOTAL DE PROCESSOS JUDICIAIS
+PROCESSOS JUDICIAIS  MOVIMENTADOS NO TRIMESTRE 
+(OUT/NOV/DEZ) 2021   = 196 PROCESSOS
+ PGE PODER JUDIC. OUTROS ÓRGÃOS
+
+[página 50]
+Página 50 de 53 
+ 
+ 
+ 
+ 
+ 
+Abaixo discorremos sobre os principais assuntos e demandas dos 
+processos que chegaram a Assessoria Jurídica neste Período. 
+➢ Alíquota de 14% - militares 
+• Cumprimento de medida liminar ou sentença - redução da alíquota; 
+• Cumprimento de Sentença Improcedente, Revogação de Liminar - 
+Retorno a Alíquota de 14% 
+46
+43
+17
+4
+0
+10
+20
+30
+40
+50
+DECISÕES PROFERIDAS
+DECISÕES PROFERIDAS NO TRIMESTRE (OUT/NOV/DEZ) 2021  = 110 
+PROCESSOS
+SENTENÇAS ACÓRDÃOS DEFERIDAS INDEFERIDAS
+128
+114
+50
+6
+0
+20
+40
+60
+80
+100
+120
+140
+PROVIDÊNCIAS E ENCAINHAMENTOS
+PROVIDÊNCIAS E ENCAMINHAMENTOS NO TRIMESTRE 
+(OUT/NOV/DEZ) 2021  = 298 PROCESSOS
+P/ DIPREV P/ PGE P/ DIVERSOS P/ SEPLAG
+
+[página 51]
+      Página 51 de 53 
+  
+ 
+➢ 11% - Dobro do teto 
+• Cumprimento de liminar deferida - aplicação da contribuição 
+mediante alíquota de 11% sobre o dobro do teto do INSS 
+ 
+➢ Contribuição previdenciária sobre verbas indenizatórias 
+• Processo com decisão liminar deferida ou sentença procedente - 
+enviados à SEPLAG/MT para implantação 
+ 
+➢ Isenção de imposto de renda 
+• Prestar Informação à Procuradoria Geral do Estado - Liminar 
+indeferida 
+• Cumprimento/Implantação do benefício - Liminar ou sentença 
+deferida/procedente 
+ 
+➢ Pensão por morte 
+• Processo com decisão liminar deferida ou sentença procedente - 
+enviados à DIPREV para implantação do benefício 
+• Somente para prestar informação à Procuradoria Geral do Estado - 
+Processo sem decisão liminar ou sentença 
+ 
+➢ Desconto em folha de pagamento (implantação, suspensão, restabelecimento 
+e comprovação) 
+• Implantação de desconto em folha de pagamento - Enviados a DIPREV 
+para cumprimento 
+• Comprovação de desconto em folha - Enviados a DIPREV para 
+cumprimento 
+• Suspensão de desconto em folha - Enviados a DIPREV para 
+cumprimento 
+ 
+➢ Diversos 
+• Aposentadoria por invalidez (informação a PGE ou cumprimento de 
+liminar) 
+• Levantamento de valores em nome de ex -servidores falecidos - 
+Enviado a DIPREV para prestar informação 
+
+[página 52]
+Página 52 de 53 
+ 
+• Retificação de ato de pensão ou de aposentadoria (informação a PGE 
+ou cumprimento de ordem judicial) 
+• Solicitação de dados de servidores, exemplo: endereço atualizado 
+• Determinação de conclusão de processo administrativo 
+ 
+No trimestre analisado, verificamos que foram devolvidos à Assessoria 
+Jurídica 160 processos para diversos encaminhamentos e informações complementares.  
+ 
+ 
+Nesse período foram analisados 133 processos de requisições , que 
+envolvem pequenos valores para pagamentos e/ou bloqueios  definidos para 
+encaminhamentos diversos, que totalizaram o valor total de R$1.033.117,69. 
+Diante do exposto acima , a Unidade de Conformidade de Processos  
+atesta que as atividades  de análise de p rocessos judiciais segui ram o fluxo de 
+mapeamento, bem como a manualização deste serviço. 
+ 
+ 
+ 
+ 
+ 
+77
+51
+32
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+PROCESSOS DEVOLVIDOS
+PROCESSOS DEVOLVIDOS À ASSESSORIA JURÍDICA NO TRIMESTRE 
+(OUT/NOV/DEZ) 2021  = 160 PROCESSOS
+DA DIPREV INFORMAÇÕES ENVIADAS À PGE C/ CUMPRIMENTO
+
+[página 53]
+      Página 53 de 53 
+  
+10. CONCLUSÃO 
+Diante das informações prestadas pelas áreas envolvidas, verificação dos 
+fluxos e mapeamento dos processos, com a finalidade de evidenciar a operacionalização 
+dos processos específicos de Benefícios de Aposentadoria  e Pensão, de Revisões de 
+Aposentadoria e Pensões, da Arrecadação, da Compensação Previdenciária, 
+Investimentos, da Folha de Pagamento, dos Procedimentos de TI, e de Análise Jurídica 
+dos Processos Judiciais, a Unidade de Conformidade dos Processos do MTPrev, entende 
+que os procedimentos adotados estão  em conformidade com as legislações vigente s 
+pertinentes a cada área e com o mapeamento e manualização vigentes. 
+Estes processos estão passando por uma reavaliação e modelagem para 
+atender às melhorias que foram executadas ao longo do período avaliado , após a 
+finalização e validação serão publicados em portal próprio, bem como elaborados a 
+parte documental e os manuais técnicos de processos. 
+Salientamos a necessidade de averiguação dos apontamentos de 
+oportunidade de melhoria demonstrados neste relatório, no sentido de solucionar 
+possíveis inconsistências encontradas.   
+Sendo assim, apresentamos o relatório à Direção Sup erior, para 
+deliberações que se fizerem necessárias. 
+ 
+ 
+EQUIPE TÉCNICA UNIDADE DE CONFORMIDADE DE PROCESSOS 
+• Processos Diretoria de Previdência: Hérica Angela Preza da Costa 
+• Processos Diretoria de Receitas Previdenciárias:  Rilton Cassio de Almeida 
+• Processos Diretoria de Administração Sistêmica: Aline Mezzomo Vasconcelos  
+• Processos Assessoria Jurídica: Daniela Bissoli dos Santos 
+ 
+Cuiabá – MT, 10 de Janeiro de 2022 
+ 

@@ -1,0 +1,322 @@
+arquivo: documentos_originais/81278810/PGCN_22097b41.pdf
+
+[página 1]
+MTI
+Empres Mato-grossense de
+Governo de Mato Grosso
+EMPRESA MATO-GROSSENSE DE TECNOLOGIA DA INFORMAÇÃO
+POLÍTICA DE GESTÃO DE CONTINUIDADE DE
+Governo de
+Mato
+Grosso
+CÓDIGO
+PRES/POL-004
+NEGÓCIOS (PGCN)
+DATA DE EFETIVAÇÃO
+28/11/2025
+CLASSIFICACÃO DO DOCUMENTO: PÚBLICo
+POLÍTICA DE GESTÃO DE
+CONTINUIDADE DE NEGÓCIOS
+DA MTI (PGCN/MTI)
+Cuiabá/2025
+REVISÃO N°: 001
+DATA: 28/11/2025
+| MOTIVO: Elaboração do documento
+PALAVRAS CHAVE: continuidade de negócios, gestão de riscos. processos críticos.
+ELABORADO POR UNICRS
+NOME
+RUBRICА
+Ana Beatriz Albuqucrque
+NOME
+DIREX
+APROVADO POR DIREX
+RUBRICA
+Assinado com senha por THAYNARA MARTINS SOUSA
+01/12/2025 às 16:16:35, AILTON SILVA MACHADO
+01/12/2025 às 18:32:26 +3 Pessoas - Para verificar todas as assinaturas consulte o link de autenticação
+Documento N°: 32604658-1348 - consulta à autenticidade em
+- ASSESSOR EXECUTIVO
+GERENTE OPERACIONAL
+/ GADP
+/ UGENP -
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=32604658-1348
+SIGA
+MTIDIC202514287A
+
+
+[página 2]
+Governo de Mato Grosso
+EMPRESA MATO-GROSSENSE DE TECNOLOGIA DA INFORMAÇÃO
+MTi
+Empresa Mato-grossense de
+Governo de
+Mato
+Grosso
+CÓDIGO
+PRES/POL-004
+POLÍTICA DE GESTÃO DE CONTINUIDADE DE
+NEGÓCIOS (PGCN)
+DATA DE EFETIVAÇÃO
+XX/XX/2025
+CLASSIFICACÃO DO DOCUMENTO: PÚBLICo
+SUMÁRIО
+DAS DISPOSIÇÕES GERAIS
+3
+DA ABRANGÊNCIA
+3
+DOS PRINCÍPIOS NORTEADORES
+3
+DAS DIRETRIZES ESTRATÉGICAS
+4
+DAS RESPONSABILIDADES
+4
+DO MONITORAMENTO, AVALIAÇÃO E MELHORIA CONTÍNUA
+5
+DAS DISPOSIÇÕES FINAIS
+5
+2
+Assinado com senha por THAYNARA MARTINS SOUSA
+-ASSESSOR EXECUTIVO
+/GADP
+/ UGENP -
+SIGA
+01/12/2025 às 16:16:35, AILTON SILVA MACHADO
+GERENTE OPERACIONAL
+01/12/2025 às 18:32:26 +3 Pessoas - Para verificar todas as assinaturas consulte o link de autenticação
+Documento N°: 32604658-1348 - consulta à autenticidade
+dade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=32604658-1348
+MTIDIC202514287A
+
+
+[página 3]
+MTI
+Empresa Mato-grossense de
+Governo de Mato Grosso
+EMPRESA MATO-GROSSENSE DE TECNOLOGIA DA INFORMAÇÃO
+POLÍTICA DE GESTÃO DE CONTINUIDADE DE
+NEGÓCIOS (PGCN)
+Governo de
+Mato
+Grosso
+CÓDIGO
+PRES/POL-004
+DATA DE EFETIVAÇÃO
+XX/XX/2025
+CLASSIFICACÃO DO DOCUMENTO: PÚBLICo
+CAPÍTULO I
+DAS DISPOSIÇÕES GERAIS
+Art. 1º. A presente Política de Gestão de Continuidade de Negócios (PGCN) tem por
+finalidade estabelecer princípios, diretrizes e responsabilidades para o Sistema de Gestão de
+Continuidade de Negócios (SGCN) da MTI, assegurando a resiliência organizacional e a
+continuidade dos serviços tecnológicos essenciais ao Estado de Mato Grosso, em
+conformidade com as normas e boas práticas de mercado.
+Art. 2°. São objetivos desta política:
+I. assegurar a continuidade das operações críticas da MTI diante de incidentes, crises ou
+desastres;
+II. minimizar o impacto de interrupções nos serviços prestados aos órgãos e entidades
+públicas;
+III. proteger o valor público entregue por meio da tecnologia da informação;
+IV. promover uma cultura institucional de prevenção, preparação e resposta;
+V. integrar a continuidade de negócios à governança corporativa, gestão de riscos e
+segurança da informação da MTI.
+Art. 3°. Esta Política aplica-se a:
+CAPÍTULO II
+DA ABRANGÊNCIA
+I. todos os processos classificados como críticos ou essenciais para a execução da missão
+institucional da MTI;
+Π. aos serviços e soluções tecnológicas fornecidos aos órgãos e entidades do Governo do
+Estado de Mato Grosso;
+III. a infraestrutura de data centers, redes, sistemas de informação, ambientes de produção,
+backup e contingência;
+IV. aos fornecedores, parceiros e contratos estratégicos que sustentem a operação tecnológica
+da MTI;
+V. a todos os colaboradores, prestadores de serviço e terceiros que desempenhem atividades
+sob a gestão da empresa.
+CAPÍTULO III
+DOS PRINCÍPIOS NORTEADORES
+Art. 4º. A PGCN da MTI pauta-se nos seguintes princípios:
+I. Resiliência organizacional: capacidade de adaptação e recuperação diante de eventos
+adversos;
+3
+Assinado com senha por THAYNARA MARTINS SOUSA
+01/12/2025 às 16:16:35, AILTON SILVA MACHADO
+-ASSESSOR EXECUTIVO
+-GERENTE OPERACIONAL
+/GADP
+/UGENP -
+SIGA
+01/12/2025 às 18:32:26 +3 Pessoas - Para verificar todas as assinaturas consulte o link de autenticação
+Documento N°: 32604658-1348 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=32604658-1348
+МTIDIC202
+202514287A
+
+
+[página 4]
+Governo de Mato Grosso
+EMPRESA MATO-GROSSENSE DE TECNOLOGIA DA INFORMAÇÃO
+MTi
+Empresa Mato-grossense de
+Governo de
+Mato
+Grosso
+CÓDIGO
+PRES/POL-004
+POLÍTICA DE GESTÃO DE CONTINUIDADE DE
+NEGÓCIOS (PGCN)
+DATA DE EFETIVAÇÃO
+XX/XX/2025
+CLASSIFICACÃO DO DOCUMENTO: PÚBLICo
+II. Prevenção e preparação: antecipação de riscos e planejamento estruturado de respostas;
+II. Responsabilidade compartilhada: continuidade de negócios é dever coletivo, sob
+coordenação estratégica;
+IV. Melhoria contínua: atualização sistemática dos planos, processos e capacidades;
+V. Transparência e comunicação efetiva: garantia de informações claras e tempestivas em
+situações críticas;
+VI. Conformidade e integridade: aderência às normas legais e regulatórias aplicáveis;
+VII. Proteção de dados e segurança da informação: observância à confidencialidade,
+integridade e disponibilidade das informações.
+Art. 5°. A MTI deverá:
+CAPÍTULO IV
+DAS DIRETRIZES ESTRATÉGICAS
+I. instituir, manter e aprimorar unı Sistema de Gestão de Continuidade de Negócios (SGCN);
+II. realizar Análise de Impacto nos Negócios (BIA) para identificar processos críticos,
+recursos dependentes e prazos máximos aceitáveis de interrupção;
+III. realizar avaliação de riscos considerando ameaças internas e externas, vulnerabilidades e
+controles existentes;
+IV. definir e documentar estratégias de continuidade e recuperação, contemplando
+infraestrutura, sistemas, pessoas, fornecedores e comunicação;
+V. elaborar e manter atualizado o Plano de Continuidade de Negócios (PCN);
+VI. realizar testes e simulações periódicas, no mínimo uma vez ao ano, com registro e análise
+dos resultados;
+VII. promover capacitação contínua dos colaboradores sobre continuidade de negócios,
+resposta a incidentes e cultura de resiliência;
+VIII. assegurar sinergia entre o SGCN e a gestão da segurança da informação, gestão de
+riscos e controles internos;
+IX. registrar todas as ações e manter documentação atualizada, auditável e rastreável.
+CAPÍTULO V
+DAS RESPONSABILIDADES
+Art. 6°. Compete à Diretoria Executiva da MTI:
+I. aprovar esta política e prover recursos financeiros, humanos e tecnológicos necessários;
+II. garantir o alinhamento do SGCN ao Planejamento Estratégico Corporativo;
+III. zelar pelo cumprimento das legislações e normas aplicáveis;
+IV. designar formalmente o Gestor de Segurança da Informação.
+4
+Assinado com senha por THAYNARA MARTINS SOUSA
+01/12/2025 às 16:16:35, AILTON SILVA MACHADO
+GERENTE OPERACIONAL
+01/12/2025 às 18:32:26 +3 Pessoas - Para verificar todas as assinaturas consulte o link de autenticação
+Documento N°: 32604658-1348 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=32604658-1348
+-ASSESSOR EXECUTIVO
+/GADP
+/ UGENP-
+SIGA
+MTIDIC202514287A
+
+
+[página 5]
+Governo de Mato Grosso
+EMPRESA MATO-GROSSENSE DE TECNOLOGIA DA INFORMAÇÃO
+MTi
+Empresa Mato-grossense de
+Governo de
+Mato
+Grosso
+CÓDIGO
+PRES/POL-004
+POLÍTICA DE GESTÃO DE CONTINUIDADE DE
+NEGÓCIOS (PGCN)
+DATA DE EFETIVAÇÃO
+XX/XX/2025
+CLASSIFICACÃO DO DOCUMENTO: PÚBLICo
+Art. 7°. Compete ao Comitê de Segurança da Informação e Riscos (CSIR)
+I. supervisionar a aplicação da PGCN e monitorar o desempenho do SGCN;
+II. analisar periodicamente os planos e relatórios de continuidade;
+III. recomendar medidas corretivas e de aprimoramento contínuo;
+IV. articular ações conjuntas com a área de Segurança da Informação e Infraestrutura.
+Art. 8°. Compete ao Gestor de Segurança da Informação:
+I. coordenar a implementação, manutenção e atualização do SGCN e dos planos de
+continuidade;
+II. conduzir testes, simulações e exercícios de crise;
+III. consolidar relatórios de desempenho e propor melhorias.
+Art. 9°. Compete aos Gestores das áreas:
+I. identificar processos críticos sob sua responsabilidade;
+II. assegurar o cumprimento das diretrizes do PCN e o reporte imediato de incidentes.
+Art. 10. Compete aos Colaboradores e Terceiros:
+I. conhecer e cumprir os procedimentos aplicáveis do PCN;
+II. participar de treinamentos e sinmulações;
+III. comunicar incidentes e situações de risco observadas em sua rotina de trabalho.
+CAPÍTULO VI
+DO MONITORAMENTO, AVALIAÇÃO E MELHORIA CONTÍNUA
+Art. 11. A eficácia do SGCN será avaliada por meio de:
+I. testes e simulações anuais documentadas;
+II. indicadores de desempenho e relatórios de incidentes;
+III. auditorias internas e externas, quando cabível;
+IV. revisões pós-incidente e planos de ação corretiva.
+Art. 12. O SGCN deverá ser continuamente aprimorado com base em:
+I. lições aprendidas em testes e crises reais;
+II. resultados de auditorias e avaliações de risco;
+III. mudanças tecnológicas, regulatórias ou organizacionais relevantes.
+Art. 13. Esta política será revisada e atualizada, periodicamente, a cada 04 (quatro) anos,
+desde que não ocorram eventos ou fatos relevantes que exijam uma revisão antecipada.
+5
+Assinado com senha por THAYNARA MARTINS SOUSA
+-ASSESSOR EXECUTIVO
+/GADP
+/ UGENP -
+SIGA
+01/12/2025 às 16:16:35, AILTON SILVA MACHADO
+- GERENTE OPERACIONAL
+01/12/2025 às 18:32:26 +3 Pessoas - Para verificar todas as assinaturas consulte o link de autenticação
+Documento N°: 32604658-1348 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=32604658-1348
+MTIDIC202514287A
+
+
+[página 6]
+Governo de Mato Grosso
+EMPRESA MATO-GROSSENSE DE TECNOLOGIA DA INFORMAÇÃO
+MTI
+Empresa Mato-grossense de
+Governo de
+Mato
+Grosso
+CÓDIGO
+PRES/POL-004
+POLÍTICA DE GESTÃO DE CONTINUIDADE DE
+NEGÓCIOS (PGCN)
+DATA DE EFETIVAÇÃO
+XX/XX/2025
+CLASSIFICACÃO DO DOCUMENTO: PÚBLICo
+Art.
+CAPÍTULO VII
+DAS DISPOSIÇÕES FINAIS
+14. Deverão ser estabelecidos, implantados e monitorados procedimentos que
+assegurem o pleno conhecimento desta política pelos administradores, gestores,
+empregados, colaboradores e terceiros.
+Art. 15. As demais políticas e documentos organizacionais devem observar, no que couber,
+as diretrizes desta política.
+Art. 16. Os casos não previstos nesta política serão discutidos e dirimidos pelo CSIR/MTI e,
+quando necessário, instâncias superiores poderão ser acionadas.
+Art. 17. A PGCN integrará os programas de treinamento e capacitação corporativos,
+incluindo:
+I. integração de novos colaboradores;
+II. campanhas de conscientização em segurança e continuidade;
+III. simulações e exercícios de crise.
+Art. 18. Esta Política entra em vigor na data de sua publicação, revogando disposições
+anteriores.
+6
+Assinado com senha por THAYNARA MARTINS SOUSA
+-ASSESSOR EXECUTIVO
+/GADP
+/UGENP-
+SIGA
+01/12/2025 às 16:16:35, AILTON SILVA MACHADO
+GERENTE OPERACIONAL
+01/12/2025 às 18:32:26 +3 Pessoas - Para verificar todas as assinaturas consulte o link de autenticação
+Documento N°: 32604658-1348 - consulta à autenticidade
+idade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=32604658-1348
+MTIDIC202514287A

@@ -1,0 +1,603 @@
+arquivo: documentos_originais/mt-prev/2024_-_Orientação_Técnica_0020_5513fb37.pdf
+
+[página 1]
+1 de 13
+Orientação Técnica 0020/2024
+UNIDADE ORÇAMENTÁRIA:
+Todas Unidades Orçamentárias
+INTERESSADO:
+- 
+AGENTES 
+E 
+COMITÊS 
+DE 
+INTEGRIDADE
+- UNIDADES SETORIAIS DE CONTROLE INTERNO
+ASSUNTO:
+INTEGRIDADE 
+- 
+PLANO 
+DE 
+INTEGRIDADE 
+-
+E-PREVENÇÃO - INTEGRAÇÃO - MONITORAMENTO
+ 
+Orientação 
+sobre 
+os 
+procedimentos 
+para
+elaboração do Plano de Integridade previsto no
+Decreto nº 376, de 25 de julho de 2023, com base
+nos requisitos previstos na ferramenta de
+autoavaliação “e-Prevenção” e sobre a utilização
+do Sistema Informatizado de Monitoramento -
+SisMonitora.
+Cuiabá - MT
+Novembro/2024
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 2]
+2 de 13
+SUMÁRIO
+1. INTRODUÇÃO
+2. ORIENTAÇÃO
+3. DA UTILIZAÇÃO DO E-PREVENÇÃO
+4. EXECUÇÃO DA AUTOAVALIAÇÃO
+5. ROTEIRO DE ATUAÇÃO E PROGRESSO
+6. PLANO DE AÇÃO
+7. DO PLANO DE INTEGRIDADE
+8. DO ESTABELECIMENTO DE AÇÕES
+9. DO MONITORAMENTO DAS AÇÕES
+10. DO FLUXO DE CADASTRAMENTO DO PRODUTO - SISMONITORA
+11. DO CADASTRAMENTO DAS PRÁTICAS COMO RECOMENDAÇÕES
+12. DO CADASTRAMENTO DAS AÇÕES
+13. DO ACOMPANHAMENTO
+14. DOS RELATÓRIOS PERIÓDICOS SOBRE O ANDAMENTO
+15. DISPOSIÇÕES GERAIS
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 3]
+3 de 13
+1 INTRODUÇÃO
+1. A presente Orientação Técnica (OT) foi elaborada em cuprimento à 
+ 
+Ordem de Serviço n.
+ , expedida pelo Secretário-Controlador Geral do Estado, considerando o papel
+134/2024
+institucional da Controladoria Geral do Estado de Mato Grosso (CGE/MT) em contribuir com
+a melhoria dos serviços públicos prestados pelo Poder Executivo do Estado de Mato Grosso,
+por meio do aperfeiçoamento dos sistemas integrados de controle interno, instituídos pelas
+normas vigentes, como a Lei Complementar nº 550 de 27 de novembro de 2014, a Lei
+Complementar nº 198, de 17 de novembro de 2004, e Lei Complementar nº 295, de 28 de
+dezembro de 2007.
+ 
+2. A Lei nº 10.691/2018, alterada pela Lei nº 11.187/2020, instituiu o Programa de
+Integridade no Poder Executivo Estadual, colocando a Controladoria Geral do Estado - CGE
+MT como órgão central de coordenação do Programa de Integridade. Posteriormente o
+Decreto nº 376, de 26 de julho de 2024, regulamentou a implementação do programa
+“Integridade MT”.
+ 
+3. O objetivo desta Orientação Técnica é direcionar os Agentes de Integridade para, por
+meio do “meu roteiro” do e-Prevenção, construir as ações do Plano de Integridade e também
+orientar as Unidades Setorias de Controle Interno - UNISECIs e Agentes Públicos de
+Controle - APC quanto a utilização do Sistema Informatizado de Monitoramento -
+SisMonitora no processo de monitoramento do Plano de Ação advindo do Plano de
+Integridade e do e-Prevenção.
+ 
+2 ORIENTAÇÃO
+4. Os Planos de Integridade a serem desenvolvidos no atendimento ao art. 3º da Lei nº
+10.691, de 05 de março de 2018, seguirão o disposto nesta Orientação.
+ 
+5. Os planos de integridade são instrumentos de planejamento de ações definidas a partir do
+mapeamento e gestão de riscos de integridade, considerando a metodologia sugerida no
+“Guia Simplificado de Gestão de Riscos” publicado pela CGE MT (link 
+ ).
+https://www.cge.mt.gov.br/publicações
+ 
+6. Alternativamente, na elaboração do Plano de Integridade da organização, as ações para
+mitigação de riscos serão representadas pelos instrumentos propostos para atendimento dos
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 4]
+4 de 13
+"mecanismos" e "componentes" constantes da ferramenta “e-Prevenção” proposta no
+Programa Nacional de Prevenção à Corrupção (PNPC - Estratégia de Integridade Pública)
+disponível no link 
+ .
+https://pnpc.tcu.gov.br/
+ 
+7. O e-Prevenção constitui ferramenta de autoavaliação da organização quanto a
+suscetibilidade à fraude e corrupção, indicando assim as vulnerabilidades institucionais
+quanto aos aspectos que envolvem ações e normas para prevenção, detecção, investigação,
+correção e monitoramento de suas atividades.
+ 
+8. A autoavaliação de suscetibilidade é realizada por meio de evidências identificadas como
+legislações, normas, fluxos e/ou boas práticas que atendam os requisitos previstos em cada
+uma das questões, observando os "componentes" e "mecanismos" previstos na ferramenta.
+9. Por fim, visando garantir a efetividade das ações propostas para o Plano de integridade e
+consequentemente do E-Prevenção se faz necessário o monitoramento e o
+acompanhamento das recomendações por parte da segunda linha com a atuação das  -
+Unidades Setoriais de Controle Interno - UNISECIs dos Órgãos e Entidades do Poder
+Executivo do Estado de Mato Grosso.
+3 DA UTILIZAÇÃO DO E-PREVENÇÃO
+10. A ferramenta e-Prevenção é acessível aos representantes cadastrados dos órgãos
+estaduais por meio do endereço eletrônico “ 
+ ”, botão “Acesse o
+https://pnpc.tcu.gov.br/
+e-Prevenção”, com o login e senha únicos para a organização.
+ 
+11. As entidades que ainda não têm acesso ao e-Prevenção podem solicitar o cadastro no
+site 
+ e clicar no Banner “Venha participar do PNPC”.
+https://www.rededecontrole.gov.br/
+Aparecendo formulário eletrônico click em “Iniciar Agora”, preencher os dados solicitados.
+Após o envio, órgãos da rede de controle ou o Tribubal de Contas da União - TCU
+cadastrarão a organização na plataforma. Será encaminhado um e-mail para o órgão iniciar
+a avaliação preenchendo as informações iniciais, como dados de quem irá fazer o login de
+acesso. Lembrando que a senha não é pessoal e sim da organização.
+ 
+12. As unidades que ainda não possuem cadastro podem começar seguindo os passos
+citados ou podem dar sequência na elaboração do Plano de Integridade, conforme roteiro
+próprio.
+ 
+13. As orientações para utilização da ferramenta estão contidas na página do PNPC, bem
+como disponíveis no “Guia Prático do e-Prevenção Operacional”, disponibilizado também no
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 5]
+5 de 13
+portal da CGE ( 
+ ) e no endereço de contato com os
+https://www.cge.mt.gov.br/publicações
+gestores da ferramenta, disponível no link “ 
+ ”. Há ainda
+https://pnpc.tcu.gov.br/fale-conosco/
+outras formas de interação na ferramenta.
+ 
+14. Ná página principal do e-Prevenção são visualizados os itens que direcionam os
+usuários para compreensão de sua utilização, indicando materiais escritos e vídeos, bem
+como tendo em seu menu principal (lateral esquerda) os “mecanismos” e “componentes”,
+com divisão em “questões”, com múltiplas respostas. Também são indicadas as evidências,
+esperadas para cada uma das questões.
+ 
+4 EXECUÇÃO DA AUTOAVALIAÇÃO
+15. Os mecanismos que integram a ferramenta (Prevenção, Detecção, Investigação,
+Correção e Monitoramento) apresentam, ao serem selecionados, uma página contendo:
+conceito, vídeo explicativo e acesso à relação de “documentos”, que direcionam à relação de
+evidências sugeridas:
+ 
+16. A execução da autoavaliação inicia-se acessando os “componentes”, listados abaixo de
+cada mecanismo, que apresentam um número variado de questões considerando a seleção
+de uma ou mais respostas (opções 1 a 5) de acordo com as evidências disponíveis. A cada
+resposta será exigida pelo menos uma evidência, conforme artigo anterior.
+ 
+17. Essa fase de autoavaliação poderá ser direcionada pelo menu (mecanismos) ou por
+botões que permitem o avanço para as etapas seguintes. A ferramenta indicará as ações
+pendentes de respostas para a conclusão.
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 6]
+6 de 13
+ 
+18. Também é fase necessária a atualização ou confirmação dos dados no item
+“Informações institucionais” (lado esquerdo).
+5 ROTEIRO DE ATUAÇÃO E PROGRESSO
+19. Respondidas as questões e concluídas as etapas indicadas na ferramenta, o
+e-Prevenção apresenta no menu “Roteiro de atuação”, duas opções de visualização dos
+resultados e das ações definidas (Meu roteiro e Relatório de Progresso).
+ 
+20. A opção “Meu roteiro” permite a visualização em tela de todas as questões respondidas
+e que permitem ações que visam a melhoria da suscetibilidade, indicando as sugestões “a
+implementar”, “em implementação”, “concluídas” e “não serão implementadas”:
+ 
+21. A opção “Relatório de progresso” apresenta os gráficos que sintetizam a opção anterior.
+ 
+22. Para identificar as sugestões da ferramenta, com base na autoavaliação, em relação as
+questões não respondidas ou parcialmente respondidas, poderão ser utilizadas as
+funcionalidades da tela, bem como, indicação de cursos.
+ 
+23. Na opção “Download” a ferramenta permite a extração das informações das questões a
+serem desenvolvidas em dois formatos (planilha ou pdf).
+ 
+24. A opção “Acesse o roteiro com todas as práticas” são apresentadas as questões
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 7]
+7 de 13
+pendentes, destacando o mecanismo, o componente e a questão, indicando as sugestões
+contidas na ferramenta.
+ 
+25. Nesta opção são apresentadas, por meio de “botão” representado por um ícone de
+calendário (canto inferior esquerdo) para cada questão com a descrição “Ir para atividade”.
+ 
+26. A opção “Ir para atividade” leva a uma funcionalidade da ferramenta que permite ao
+usuário acesso a sugestão de implementação da prática na Instituição, sugestões que
+demonstram a forma de execução e os exemplos institucionais de boas práticas.
+ 
+6 PLANO DE AÇÃO
+27. A ferramenta e-Prevenção, após realizada a autoavaliação, permite à organização 
+definir ações, utilizando-se a funcionalidade do roteiro de atuação (opção “Roteiro de
+atuação”  “Meu roteiro”).
+ 
+28. Ao selecionar a opção “Meu roteiro” a ferramenta apresenta os itens mencionadas no art.
+14 desta OT , que resume as questões não respondidas, que permitem:
+ 
+a - visualização dos itens pelo mecanismo/componente/questão/prática;
+b - sugestão da prática (norma, ação ou ferramenta) para atender um item específico da
+questão;
+c - opção “ir para atividade”, para identificar como a organização se planeja para
+atendimento do requisito.
+ 
+29. A partir do botão “Ir para atividade” (ícone de calendário, no canto inferior esquerdo de
+cada questão), é aberta a opção “Atividade para roteiro da atuação” que traz:
+ 
+a - Detalhe da questão não respondida;
+b - Sugestão para implementação da prática que atende ao requisito do programa;
+c - Anexação de arquivos como modelos, links de documentos e indicações que auxiliam no
+estabelecimento da prática (norma, fluxo, ação);
+d - Cadastramento de atividades planejadas para cumprir o requisito, com descrição, data de
+início e finalização, pessoa responsável com dados de contato; e
+e - Tratamento dado em relação à implementação da questão.
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 8]
+8 de 13
+ 
+30. As informações do artigo anterior determinam a condição do roteiro de ação, com a
+evolução da condição de “a implementar” para “em implementação” e/ou “concluídas”,
+integrando assim um plano de ação para tratamento das questões.
+ 
+31. As "Práticas" de questões do E-Prevenção que, em primeira análise, sejam avaliadas
+como responsabilidade de outros órgãos, devem ser assumidas pelo próprio órgão ou
+entidade, devendo ser anotadas como "estudo preliminar”, submetendo-as à SACIC/CGE.
+ 
+32. As ações previstas no e-Prevenção serão acompanhadas, de forma a atender aos
+requisitos internos da organização, pelo Sistema Informatizado de Monitoramento da CGE/
+MT (SISMONITORA), como também comporão o Plano de Integridade da organização, que
+serão tratados em capítulo específico.
+ 
+7 DO PLANO DE INTEGRIDADE
+33. O Plano de Integridade previsto no parágrafo 2º do art. 3º da Lei nº 10.691, de 05 de
+março de 2018, utilizará como base, na sua primeira edição, as ações que fazem frente aos
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 9]
+9 de 13
+riscos institucionais identificados pela ferramenta do “e-Prevenção”, considerando a
+autoavaliação realizada, o Plano de Ação acompanhado por Mecanismo e as medidas
+sugeridas.
+ 
+34. A estrutura do Plano de Integridade estabelece a seguinte composição:
+ 
+a - plano de trabalho: ações que permitem a execução da prática estabelecida, desde a
+proposta de planejamento, elaboração, aprovação e publicação;
+b - cronograma de execução das medidas: datas previstas para conclusão das ações;
+c - responsáveis pela implementação das ações: pessoa ou equipes responsáveis pelo
+resultado ou por cada uma das ações de cada prática proposta.
+d - meios de monitoramento contínuo: meios de comunicação e/ou acompanhamento entre
+os responsáveis pelas ações e pelo monitoramento do plano.
+ 
+35. Ao estabelecer as ações que contemplam a redução do impacto e/ou probabilidade da
+ocorrência dos riscos de integridade, faz-se necessária a validação das ações pela
+autoridade máxima do órgão ou entidade.
+ 
+36. Os órgãos e entidades que mapearam seus riscos ou estão em processo de
+mapeamento  poderão utilizá-los no Plano de Integridade, desde que sejam validados pela
+autoridade máxima do órgão ou entidade, juntamente com as respectivas ações de
+tratamento.
+ 
+8 DO ESTABELECIMENTO DE AÇÕES
+37. A utilização da ferramenta “e-Prevenção” permite ao responsável identificar as práticas a
+serem implementadas pela organização a partir do “Roteiro de atuação”, indicando as
+práticas e os instrumentos que representam sua materialização.
+ 
+38. Desta forma, ao utilizar o “meu roteiro” estabelecido na ferramenta, a elaboração formal
+do Plano de Integridade representará o planejamento das medidas classificadas nas
+condições “a implementar” e “em implementação”.
+ 
+39. A aprovação para inclusão no Plano de Integridade deverá ser formalizada à alta direção
+da organização (Secretário, Diretor, Presidente) para fins de atendimento do eixo
+relacionado ao comprometimento da alta direção, bem como para permitir o engajamento
+institucional dos responsáveis.
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 10]
+10 de 13
+ 
+40. A elaboração do plano de integridade com base no “meu roteiro” poderá contemplar as
+práticas previstas nas indicações da ferramenta, podendo utilizar-se de uma ou mais práticas
+que não se encontram atendidas, para cada questão/componente/mecanismo, sendo 
+exigida pelo menos uma prática para cada questão ainda não atendida após a
+autoavaliação.
+ 
+41. Além das sugestões da ferramenta, poderão ser observadas outras práticas previstas na
+opção “Documentos” disponíveis na área principal de cada mecanismo, na ferramenta
+“e-Prevenção”.
+ 
+42. Cumpridas as etapas de autoavaliação, estabelecimento de ações, prazos, respectivos
+responsáveis e aprovação pela alta direção, a organização poderá elaborar seu Plano de 
+Integridade, tendo como base as ações relativas às questões do E-prevenção que estejam
+na condição  “Em implementação” e/ou outras ações provenientes dos riscos mapeados,
+atendendo aos modelos previstos na página do Programa Integridade MT
+(https://www.cge.mt.gov.br/modelos1).
+ 
+ 
+ 
+9 DO MONITORAMENTO DAS AÇÕES
+43. O acompanhamento das ações relacionadas ao “e-Prevenção” e também as advindas do
+Plano de Integridade decorrente do tratamento dos riscos mapeados e validados pela
+autoridade máxima do órgão ou entidade serão realizados por meio do Sistema
+Informatizado de Monitoramento (SISMONITORA), sob responsabilidades da CGE/MT e
+das  Unidades Setoriais de Controle Interno (UNISECIs).
+10 DO FLUXO DE CADASTRAMENTO DO PRODUTO - SISMONITORA
+44. O envio do Plano de Integridade para a Controladoria Geral do Estado será por meio do
+sigadoc, como "Processo Administrativo", devendo também carregar uma versão em world
+ou arquivo equivalente em “arquivos auxiliares”.
+ 
+45. Orientamos que a criação do processo administrativo no sigadoc siga a seguinte
+instrução: Campo Descrição: xxxx (Sigla da UO). Plano de Integridade. 2024.
+ 
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 11]
+11 de 13
+46. Os Órgãos e Entidades do Poder Executivo Estadual que considerarem no seu Plano de
+Integridade as ações provenientes dos riscos mapeados e validados pelo órgão, deverão
+encaminhar à CGE/MT, via Sigadoc, a planilha dos riscos mapeados junto ao Plano de
+Integridade.
+ 
+47. O processo de cadastramento do Plano de Integridade do respectivo órgão/entidade no
+SISMONITORA será de responsabilidade da equipe da CGE/MT e das UNISECIs da
+respectiva Unidade Orçamentária.
+ 
+48. O Plano de Integridade (Plano de Ação) da organização será admitido como produto da
+área de controle para fins de cadastramento no Sistema de Monitoramento, sendo atribuido
+o código da Unidade Orçamentária no FIPLAN com acréscimo do numeral nove (9) no início
+do número/ano. Exemplo: CGE/MT (06101) para fins de cadastro o número do produto será:
+Plano de Integridade nº 906101/2024.
+ 
+ 
+11 DO CADASTRAMENTO DAS PRÁTICAS COMO RECOMENDAÇÕES
+49. As Questões/Práticas do E-prevenção consideradas no Plano de Integridade deverão
+constar em campo específico do Plano de Ação do órgão/entidade, conforme modelos
+disponibilizados no sítio eletrônico da CGE/MT.
+ 
+50. As recomendações baseadas nos riscos mapeados pelo órgão ou entidade terão como
+base a respectiva Planilha dos Riscos de Integridade encaminhada para CGE juntamente
+com o Plano de Integridade.
+ 
+51. No processo de cadastramento do Plano de Integridade, as "Questões/Práticas"
+advindas do e-Prevenção (Coluna Em Implementação) e/ou os Riscos de Integridade
+mapeados pelo órgão ou entidade serão considerados como "recomendações" no
+Sismonitora.
+ 
+52. Os Órgãos e Entidades avaliarão os casos em que exista (m) providencia (s) (ações)
+decorrentes de recomendações oriundas de outros produtos de auditoria no SISMONITORA
+que sejam coincidentes/similares com as ações do Plano de Integridade, para fins de
+compatibilidade das providências de mesma natureza, devendo, conforme o caso, incluir
+essa informação, fazendo referencia na ação no Plano de Providência a ser cadastrado no
+sistema, inserindo o número do produto de auditoria barra ano; o número da recomendação
+e o número (s) da (s) ação (ões) já existente.
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 12]
+12 de 13
+ 
+12 DO CADASTRAMENTO DAS AÇÕES
+53. Após o cadastramento das recomendações advindas do Plano de Integridade e/ou do
+e-Prevenção, o produto gerado retorna ao órgão, via SisMonitora, para a UNISECI realizar o
+cadastro das ações contidas no plano de ação que integra o Plano de Intergidade e/ou
+e-Prevenção encaminhado anteriormente à Controladoria Geral do Estado via Sigadoc.
+ 
+54. Na sequencia, após o retorno à CGE/MT, segue o tramite para fins do processo de
+"Admissibilidade", "Encerramento" e "Solicitação de Prorrogação" nos termos da IN CGE nº
+003/2017.
+13 DO ACOMPANHAMENTO
+55. O processo de monitoramento consiste no exercício de verificar periodicamente junto aos
+responsáveis o andamento das ações (providência) a fim de alcançar o êxito da conclusão
+da respectiva recomendação com as evidências inseridas no SISMONITORA dentro do
+prazo previamente estabelecido.
+ 
+56. O exercício de avaliação quanto ao processo de admissibilidade, encerramento e
+solicitação de prorrogação de prazo será realizado pela equipe da Superintendência de
+Avaliação e Consultoria de Integridade e Compliance nos termos da Instrução Normativa
+CGE nº 003/2017. 
+ 
+57. Após o encerramento (conclusão) da recomendação e correspondentes ações no
+SISMONITORA, o servidor designado deverá inserir as respectivas evidências no sistema
+E-Prevenção para atendimento das questões de integridade do PNPC.
+14 DOS RELATÓRIOS PERIÓDICOS SOBRE O ANDAMENTO
+58. Para fins de geração de acompanhamento das atividades relativas ao Plano de
+Integridade/e-Prevenção, fica estabelecida a periodicidade semestral (Junho e Dezembro)
+de emissão de relatórios via sistema de monitoramento.
+15 DISPOSIÇÕES GERAIS
+59. As capacitações necessárias para operacionalizar o Sistema Informatizado de
+Monitoramento serão realizadas pela Superintendência de Apoio ao Controle Interno e
+Externo da Controladoria Geral do Estado.
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 13]
+13 de 13
+ 
+60. Os casos omissos serão esclarecidos pela Superintendência de Avaliação e Consultoria
+de Integridade e Compliance - SACIC e pela Superintendencia de Apoio ao Controle Interno
+e Externo - SACIE da Controladoria Geral do Estado.
+ 
+À apreciação superior.
+Cuiabá, 5 de Novembro de 2024
+_______________________________
+Gilmar Souza da Silva
+Auditor do Estado
+_______________________________
+Norton Glay Sales Santos
+Superintendente de Apoio ao Controle Interno e Externo
+_______________________________
+Christian Pizzatto de Moura
+Superintendente de Avaliação e Consultoria em Integridade e Compliance
+CGESCI202401806A
+Assinado com senha por CHRISTIAN PIZZATTO DE MOURA - SUPERINTENDENTE / SACIC - 12/11/2024 às 15:37:04,
+NORTON GLAY SALES SANTOS - SUPERINTENDENTE / SACIE - 12/11/2024 às 15:38:47 +1 Pessoas - Para verificar todas as
+assinaturas consulte o link de autenticação.
+Documento Nº: 22375004-1590 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22375004-1590
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 14]
+1 de 1
+PAINT 2024
+Processo Nº: 
+Todas as unidades orçamentárias
+Interessado: 
+Programa de integridade
+Assunto: 
+DESPACHO
+1- Após analisar o processo supracitado, aprovo e recomendo a homologação do(a)
+Orientação Técnica nº. 0020/2024 , que trata de "Orientação sobre os procedimentos para
+elaboração do Plano de Integridade previsto no Decreto nº 376, de 25 de julho de 2023, com
+base nos requisitos previstos na ferramenta de autoavaliação “e-Prevenção” e sobre a
+utilização do Sistema Informatizado de Monitoramento SisMonitora" , elaborado pelos(as)
+auditores do Estado, Gilmar Souza da Silva, Norton Glay Sales Santos, validado pelo(a)
+Superintendente de Avaliação e Consultoria em Integridade e Compliance Christian Pizzatto
+de 
+Moura, 
+por 
+seus 
+próprios 
+fundamentos. 
+2- Encaminha-se ao Secretário Controlador Geral para os devidos fins.
+Cuiabá, 7 de Novembro de 2024
+_______________________________
+Joelcio Caires da Silva Ormond
+Secretário Adjunto de Auditoria e Controle
+CGESCI202401807A
+Assinado com senha por JOELCIO CAIRES DA SILVA ORMOND - SECRETARIO ADJUNTO / GSAAC - 12/11/2024 às 16:00:48.
+Documento Nº: 22374986-4988 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22374986-4988
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 15]
+1 de 1
+Todas as unidades orçamentárias
+Interessado: 
+Programa de integridade
+Assunto: 
+DESPACHO
+1- Homologo, por seus próprios fundamentos a Orientação Técnica nº 0020/2024, que trata
+de INTEGRIDADE - PLANO DE INTEGRIDADE - E-PREVENÇÃO - INTEGRAÇÃO -
+MONITORAMENTO, elaborado pelos auditores do Estado, Gilmar Souza da Silva, Norton
+Glay Sales Santos e Christian Pizzatto de Moura, validado pelo Superintendente de
+Avaliação e Consultoria em Integridade e Compliance, Christian Pizzatto de Moura, e
+aprovado pelo Secretário Adjunto de Auditoria e Controle, Joelcio Caires da Silva Ormond. 
+2- Encaminha-se a Todas as unidades orçamentárias para conhecimento e demais
+providencias cabíveis.
+Cuiabá, 12 de Novembro de 2024
+_______________________________
+Paulo Farias Nazareth Netto
+Secretário-Controlador Geral do Estado
+CGESCI202401808A
+Assinado com senha por PAULO FARIAS NAZARETH NETTO - SEC.CONTROLAD-GERAL / GSCGE - 12/11/2024 às 15:55:17.
+Documento Nº: 22374988-1426 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=22374988-1426
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO

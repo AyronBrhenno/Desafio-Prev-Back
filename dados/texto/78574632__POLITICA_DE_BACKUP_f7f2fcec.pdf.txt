@@ -1,0 +1,607 @@
+arquivo: documentos_originais/78574632/POLITICA_DE_BACKUP_f7f2fcec.pdf
+
+[página 1]
+POLÍTICA DE BACKUP E RESTAURAÇÃO
+CÓDIGO
+MTI/POL-002
+DATA DE EFETIVAÇÃO
+25/10/2024
+CLASSIFICAÇÃO DO DOCUMENTO: PÚBLICO
+SUMÁRIO
+1. INTRODUÇÃO
+3
+2. TERMOS E DEFINIÇÕES
+3
+2.1. ADMINISTRADOR DO AMBIENTE DE BACKUP
+3
+2.2. BACKUP
+3
+2.3. BACKUP FULL
+3
+2.4. BACKUP DIFERENCIAL
+3
+2.5. BACKUP INCREMENTAL
+3
+2.6. CLIENTE/RESPONSÁVEL
+4
+2.7. RESTAURAÇÃO
+4
+2.8. SERVIÇO
+4
+3. OBJETIVO
+4
+4. CARACTERIZAÇÃO DO SERVIÇO
+4
+5. METODOLOGIA DE BACKUP
+5
+6. PERIODICIDADE
+5
+6.1. ROTINA DE BACKUP DIÁRIO
+6
+6.2. ROTINA DE BACKUP SEMANAL
+6
+6.3. ROTINA DE BACKUP MENSAL
+6
+6.4. ROTINA DE BACKUP ANUAL
+6
+7. PERÍODO DE RETENÇÃO
+7
+7.1. MÍDIAS DIÁRIAS
+7
+7.2. MÍDIAS SEMANAIS
+7
+7.3. MÍDIAS MENSAIS E ANUAIS
+8
+8. RESTAURAÇÃO
+8
+8.1. TESTE DE RESTAURAÇÃO
+8
+9. SOFTWARE
+9
+10. MÍDIAS
+9
+10.1. PROCESSO DE IDENTIFICAÇÃO
+9
+10.2. GERENCIAMENTO DE MÍDIAS
+10
+10.3. GUARDA E BUSCA DAS MÍDIAS DE BACKUP OFFSITE
+10
+11. RECOMENDAÇÕES PARA EXECUÇÃO DO BACKUP/RESTORE
+11
+12. DAS RESPONSABILIDADES
+11
+12.1. OPERADORES
+11
+12.2. CLIENTE/RESPONSÁVEL
+11
+12.3. ADMINISTRADOR DO AMBIENTE
+11
+12.4. GERENTE UGITI
+12
+ANEXO I
+13
+ELABORADO PELA UNIDADE DE GESTÃO DE INFRAESTRUTURA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - UGITI
+Fernando Vieira Duarte
+Responsável Técnico
+RUBRICA
+APROVADO PELO DIRETOR-PRESIDENTE
+Clebeson Antônio Sávio Gomes
+Diretor Presidente
+RUBRICA
+1
+Assinado digitalmente por CLEBERSON ANTONIO SAVIO 
+GOMES:80180663100
+ND: C=BR, O=ICP-Brasil, OU=AC SOLUTI Multipla v5, OU=
+31420669000166, OU=Videoconferencia, OU=Certificado PF A1, 
+CN=CLEBERSON ANTONIO SAVIO GOMES:80180663100
+Razão: Eu sou o autor deste documento
+Localização: 
+Data: 2024.10.25 18:43:45-04'00'
+Foxit PDF Reader Versão: 2024.2.3
+CLEBERSON ANTONIO 
+SAVIO 
+GOMES:80180663100
+FERNANDO VIEIRA 
+DUARTE:00017501199
+Eu estou aprovando este documento
+2024.11.12 16:05:44-04'00'
+FERNANDO VIEIRA 
+DUARTE:0001750119
+9
+
+
+[página 2]
+1. INTRODUÇÃO
+Para todo serviço existente, conforme especificado no item 2 desta política (Termos e
+Definições), exige-se um planejamento detalhado para implementação de estratégias de segurança
+a fim de garantir a integridade e disponibilidade dos serviços.
+Faz-se necessário a definição e documentação dos procedimentos realizados, de forma clara
+e objetiva, para que possamos ter conhecimento das responsabilidades e obrigações das partes
+envolvidas.
+2. TERMOS E DEFINIÇÕES
+2.1.
+ADMINISTRADOR DO AMBIENTE DE BACKUP
+Unidade
+Gerencial
+responsável
+pela
+manutenção
+e
+gerenciamento
+do
+ambiente
+computacional de backup e restauração sendo este representado pelo conjunto de recursos que
+englobam todos os tipos de interações entre hardware/software e procedimentos relacionados a
+backup.
+2.2.
+BACKUP
+Cópia de dados de um dispositivo para outro com o objetivo de preservá-los para quando
+necessário recuperá-los.
+2.3.
+BACKUP FULL
+Cópia completa de todos os dados de um determinado serviço em um determinado
+momento. Quando um backup full é realizado, cada arquivo é marcado como tendo sido submetido
+a backup; ou seja, o atributo de arquivamento é desmarcado ou redefinido. Uma fita atualizada de
+backup full pode ser usada para restaurar um servidor por completo em um determinado momento.
+2.4.
+BACKUP DIFERENCIAL
+Um backup diferencial captura os dados que foram alterados desde o último backup full.
+Para executar um restore completo de um respectivo dia, será necessário carregar apenas a última
+fita de backup full e a fita diferencial mais recente. Ele não marca os arquivos como tendo sido
+submetidos a backup; ou seja, o atributo de arquivamento não é desmarcado.
+2.5.
+BACKUP INCREMENTAL
+Um backup incremental captura todos os dados que foram alterados desde o backup full ou
+incremental mais recente. No processo de recuperação é utilizada uma fita de backup full (não
+importa há quanto tempo ela tenha sido criada) e todos os conjuntos de backups incrementais
+subsequentes para restaurar um serviço. Um backup incremental marca todos os arquivos como
+tendo sido submetidos a backup; ou seja, o atributo de arquivamento é desmarcado ou redefinido.
+2
+
+
+[página 3]
+2.6.
+CLIENTE/RESPONSÁVEL
+Representa o órgão ou Unidade Gerencial da Empresa Mato-grossense de Tecnologia da
+Informação - MTI, que aloca seu ativo/serviço sob a responsabilidade de administração da MTI.
+2.7.
+RESTAURAÇÃO
+Define-se pelo ato de recuperar um determinado serviço quando necessário, a partir dos
+backups existentes e realizados conforme política de backup.
+2.8.
+SERVIÇO
+Sistema/Aplicação/Servidor hospedado sob a responsabilidade do MTI, mediante contrato
+de prestação de serviço, que estabeleça as responsabilidades entre as partes.
+3. OBJETIVO
+Este documento tem por objetivo definir a política de backup e restauração padrão para todos
+os serviços hospedados na MTI, observando-se a Portaria da Presidência da MTI número 067/2008
+de 07 de maio de 2008.
+4. CARACTERIZAÇÃO DO SERVIÇO
+Para todo serviço hospedado na MTI deve ser definida uma política de backup e restauração
+das informações, conforme contratação realizada, onde são detalhadas as informações, tais como
+método, periodicidade e janela disponível de backup, tipo e rotatividade de mídias, de forma a
+orientar a realização correta da operação de backup visando sempre à preservação dos dados,
+mediante a sua restauração quando necessária, com garantia de continuidade dos negócios e
+disponibilidade dos serviços do cliente.
+Convém que todas as especificações definidas nesse documento sejam implementadas nos
+serviços hospedados na MTI, a fim de garantir a disponibilidade dos mesmos.
+Caso haja a necessidade de definir uma política de backup específica para um determinado
+serviço, o responsável/cliente deverá definir no momento da abertura da Ordem de Serviço para a
+MTI.
+Quando não for definido pelo Cliente, uma política específica, automaticamente será
+adotada a política padrão da MTI.
+A definição dos dados para o backup deve ser uma atividade do responsável/cliente, durante
+a abertura da Ordem de Serviço para a MTI, e poderão ser alterados mediante procedimento junto à
+Central de atendimento solicitado pelo cliente/responsável.
+Todos os serviços de backup/restore solicitados deverão atender às exigências impostas pela
+Portaria nº 067/2008.
+3
+
+
+[página 4]
+5. METODOLOGIA DE BACKUP
+O método Grandfather-Father-Son (GFS) foi adotado como referência para o esquema de
+rotação das mídias de backup, por ser viável a qualquer hierarquia de backup e também por possuir
+uma implementação bastante simples.
+Esta estratégia utiliza três grupos de mídias: Diária, Semanal e Mensal, implementada para
+modelo de backup baseado em cinco dias.
+Onde o backup diário é denominado como Son (Filho), o semanal Father (Pai) e o mensal
+denominado como Grandfather (Avô).
+O método de backup padrão definido aborda as metodologias full e também diferencial,
+sendo intercalados de acordo com os dias da semana.
+Um backup diferencial captura todos os dados que foram alterados desde o último backup
+full realizado.
+No método full é realizada a cópia de todos os dados. Uma fita atualizada de backup full
+pode ser usada para restaurar um serviço por completo em um determinado momento.
+Para cada servidor existe um job de backup programado e cada mídia de destino pode
+armazenar dados de origem de um ou mais grupos de servidores definidos.
+Dependendo da taxa de compressão dos arquivos de backup, poderá existir uma mídia com
+vários grupos de servidores, bem como uma mídia de dados de backup com apenas um grupo de
+servidores.
+O agrupamento dos serviços de backup por mídia é dividido por órgão responsável, ou seja,
+todos os dados de backup realizados a partir de um determinado órgão serão armazenados numa
+mesma mídia de destino. A organização de grupos de servidores por mídias de backup facilita a
+organização e a recuperação dos backups realizados, bem como a prática de melhor aproveitamento
+das mídias.
+6. PERIODICIDADE
+O horário a ser definido para cada job de backup, independente deste ser Diferencial ou
+Full, deverá ser programado em horário que não gere impactos no tráfego de rede. Caso contrário,
+em situações especiais, o horário programado deverá ser definido de acordo com a política
+específica para o serviço definida durante a realização do termo de hospedagem do mesmo. Vide
+Anexo I.
+Se por algum motivo técnico, tais como: Migração de serviços, desligamento do servidor,
+ou qualquer interrupção técnica que exija a execução do serviço de backup antes ou depois do
+horário definido, o responsável pelo serviço deverá informar com antecedência ao Administrador
+do ambiente.
+4
+DOM
+SEG
+TER
+QUA
+QUI
+SEX
+SAB
+-
+Dif.
+Dif.
+Dif.
+Dif.
+Full
+-
+
+
+[página 5]
+6.1.
+ROTINA DE BACKUP DIÁRIO
+O método utilizado para execução desta rotina é o diferencial e terá início a partir de
+segunda-feira permanecendo ativa até quinta feira da mesma semana e o job de backup deverá ser
+executado diariamente (segunda à quinta) a partir das 18:00.
+As rotinas diárias programadas se dividem em:
+6.2.
+ROTINA DE BACKUP SEMANAL
+O método utilizado para realização desta rotina é o Full e será executado semanalmente,
+toda sexta feira a partir das 18:00 permanecendo ativa até domingo - o número de dias pode variar
+diante do número de dados a serem copiados.
+6.3.
+ROTINA DE BACKUP MENSAL
+A execução da rotina de backup Mensal será realizada através do método de backup Full
+executado no último dia do mês a partir das 18:00.
+6.4.
+ROTINA DE BACKUP ANUAL
+A execução da rotina de backup Anual também será realizada através do método de backup
+Full, executado no dia 31 do mês de dezembro a partir das 18:00.
+5
+ID
+ROTINA
+DIA DE EXECUÇÃO
+D1
+Rotina Diária 1
+Segunda-Feira
+D2
+Rotina Diária 2
+Terça-Feira
+D3
+Rotina Diária 3
+Quarta-Feira
+D4
+Rotina Diária 4
+Quinta-Feira
+ID
+ROTINA
+DIA DE EXECUÇÃO
+S1
+Rotina Semanal 1
+1ª Sexta feira
+S2
+Rotina Semanal 2
+2ª Sexta feira
+S3
+Rotina Semanal 3
+3ª Sexta feira
+S4
+Rotina Semanal 4
+4ª Sexta feira
+
+
+[página 6]
+7. PERÍODO DE RETENÇÃO
+O esquema de retenção/rotação das mídias de backup será explicado detalhadamente nos
+tópicos descritos a seguir:
+7.1.
+MÍDIAS DIÁRIAS
+Quanto ao período de retenção, cada cópia diferencial (mídia diária) gerada durante o
+intervalo de tempo definido – segunda à quinta - deverá ser realizada da seguinte forma:
+Por ex., considerando o conjunto de mídias utilizadas durante as rotinas diferenciais:
+●
+1ª semana dif. (02 à 05/09)
+●
+2ª semana dif. (09 à 12/09)
+●
+3ª semana dif. (16 à 19/09)
+●
+4ª semana dif. (23 à 26/09)
+●
+5ª semana dif. (30 à 03/10)
+Onde, para cada dia de execução de uma rotina dif. (4 dias) será utilizada 1 mídia por dia.
+Para essas mídias o período de retenção é semanal. Ou seja, as mídias que foram utilizadas
+na segunda feira da 1a semana (02/09) serão sobrescritas na segunda-feira da 2a semana (09/09) e
+assim sucessivamente para os demais dias.
+7.2.
+MÍDIAS SEMANAIS
+O período de retenção definido para as mídias de rotina Full (mídias semanais), segue o
+seguinte padrão:
+6
+
+
+[página 7]
+Considerando que a cada semana será utilizada 1 mídia, teremos 4 mídias de rotinas
+semanais Full por mês.
+●
+1ª semanal full (06/09)
+●
+2ª semanal full (13/09)
+●
+3ª semanal full (20/09)
+●
+4ª semanal full (27/09)
+Para essas mídias o período de retenção é de um mês. Por ex., a fita gravada no dia 06 (1a
+sexta full) será sobrescrita apenas na primeira sexta feira do mês de maio.
+7.3.
+MÍDIAS MENSAIS E ANUAIS
+O período de retenção para as mídias mensais será definido por um intervalo de um ano.
+Para as mídias anuais, o período de retenção definido será de 6 anos.
+8. RESTAURAÇÃO
+O processo de restauração poderá ser solicitado mediante a perca de dados ou ocorrência de
+falhas/inconsistência no sistema.
+A restauração pode ocorrer em situações que variam desde a restauração de todo o ambiente
+até a restauração de um simples componente de um sistema.
+A solicitação para atividades de restore deverá seguir as especificações descritas na Portaria
+no 067/2008.
+8.1.
+TESTE DE RESTAURAÇÃO
+Por uma série de motivos, às vezes, os backups executados são ilegíveis. O mais crítico é
+que muitas vezes isto só é percebido quando parte ou todo o sistema deve ser restaurado. Exemplos
+de motivos que podem inutilizar um processo de restore:
+7
+
+
+[página 8]
+●
+mudança no ambiente operacional;
+●
+falhas não verificadas no processamento do backup;
+●
+alterações no alinhamento do cabeçote do drive de fita;
+●
+software de backup mal-configurado;
+●
+erro do operador;
+●
+Seleção de backup inadequada;
+●
+outros
+A fim de validar os serviços ativos de backup, recomenda-se a realização periódica de testes
+de restore. Todos os testes devem ser realizados em ambiente segregado do ambiente de produção.
+Independente da causa, sem o teste periódico não há como garantir que os backups gerados
+poderão ser usados em restaurações futuras necessárias.
+O teste de restore deverá ser acompanhado pelo administrador do ambiente ou responsável
+pelo órgão, para melhor validação do restore efetuado.
+O teste de restore deverá ser agendado com o administrador do ambiente de backup, via
+abertura de ocorrência na central de Atendimento e será processado e analisado de acordo com os
+passos descritos na Planilha Teste de Restore.
+A periodicidade da realização dos testes de restore ficará a critério do Cliente, sendo
+necessário sua solicitação sob demanda.
+9. SOFTWARE
+O software utilizado para execução dos procedimentos de backup é o VEEAM, gerenciado
+através do servidor concentrador de backup, armazenamento inicial em Disco (Block Storage),
+retenção de médio prazo em Disco (Object Storage) e retenção de longo prazo em mídias
+especializadas através de Tape Libraries.
+10. MÍDIAS
+As mídias a serem utilizadas para gravação dos dados de backup serão fitas do tipo
+ULTRIUM LTO 6 ou superior, as quais são totalmente compatíveis com o dispositivo a ser
+utilizado.
+O número mínimo de mídia inicial estimado para a realização do job de backup diferencial e
+full será de 01 unidade para um ou mais grupos de servidores – ou seja, uma unidade para gravação
+da rotina diária e outra para rotina semanal, totalizando duas unidades para um ou mais grupos de
+servidores.
+10.1.
+PROCESSO DE IDENTIFICAÇÃO
+Antes de inserir a fita na Tape Library, esta deverá ser identificada com um label específico.
+Durante o processo de inventário, todos os labels externos são checados, associando-se cada mídia
+com seu respectivo label e slot de origem.
+8
+
+
+[página 9]
+Depois do processo de verificação, o software de backup atribui um índice no banco de
+dados para aquela mídia, que segue o mesmo padrão do label externo, que armazena todas as
+alterações realizadas.
+Caso seja necessário retirar alguma mídia da Tape Library, esta alteração deverá ser
+atualizada no sistema Fitoteca.
+O label externo da mídia deverá ser colocado como mostram as figuras a seguir:
+10.2.
+GERENCIAMENTO DE MÍDIAS
+Determina-se que os controles abaixo sejam considerados:
+●
+A substituição e adição de mídias, quando a demanda exigir, são de responsabilidade
+do cliente.
+●
+Considerando a vida útil das mídias, estas devem ser substituídas a cada 2 (dois)
+anos ou conforme as recomendações do fabricante.
+●
+Considerando a vida útil das mídias, estas devem ser substituídas a cada 2 (dois)
+anos ou conforme as recomendações do fabricante.
+●
+Quando não for mais necessário, convém que se apague o conteúdo de qualquer
+meio magnético reutilizável que venha a ser retirado da MTI, através do método de
+formatação da mídia a ser retirada.
+●
+Solicitação de autorização para remoção de qualquer mídia da organização.
+●
+Convém que toda mídia seja guardada em ambiente seguro, de acordo com as
+especificações do fabricante.
+10.3.
+GUARDA E BUSCA DAS MÍDIAS DE BACKUP OFFSITE
+Todas as mídias retiradas da Tape Library serão cadastradas no sistema Fitoteca e estarão
+disponíveis para acesso/consulta - apenas para os funcionários autorizados - no DataCenter.
+Armazenamento de dados Offsite é uma estratégia que se baseia no encaminhamento de
+cópias das mídias de serviços de backup para um local específico - diferente de onde estão
+9
+
+
+[página 10]
+preservados os dados de backup - como parte de um plano de segurança de recuperação de dados.
+As mídias retidas para armazenamento Offsite, serão as mídias semanais e mensais.
+A adoção desta estratégia ficará a cargo Diretoria Técnica da MTI.
+11. RECOMENDAÇÕES PARA EXECUÇÃO DO BACKUP/RESTORE
+Procedimentos prévios, se necessários, devem ser documentados pelo responsável pelo
+servidor e executados pelo responsável pela operação do backup e restauração; assim como os
+procedimentos posteriores à operação.
+Possíveis erros devem ser previstos e as ações corretivas devem ser documentadas e
+seguidas em caso de falhas.
+Eventos excepcionais que ocorram, tais como impossibilidade de execução de backups,
+erros, comportamentos anômalos, devem ser documentados e o responsável pelo servidor deve ser
+notificado.
+12. DAS RESPONSABILIDADES
+12.1.
+OPERADORES
+●
+Os dispositivos utilizados para backup devem ser mantidos, pelos responsáveis pela
+execução das operações de backup, limpos e em local adequado para o seu pleno
+funcionamento;
+●
+Quanto
+ao
+armazenamento,
+as
+mídias
+devem
+ser
+armazenadas
+em
+local
+apropriadamente estabelecido, pelo responsável pela realização do backup;
+●
+O controle da realização dos backups deverá ser mantido e registrado pelo
+responsável pela execução, que também tem o dever da rotulação adequada das
+mídias;
+●
+Qualquer ocorrência que impeça a operação do backup/restauração ou que não seja
+prevista deve ser documentada e o administrador responsável deve ser notificado.
+12.2.
+CLIENTE/RESPONSÁVEL
+●
+Considerando que para cada servidor deverão ser definidas seleções de dados
+distintos, é de responsabilidade do cliente/responsável, definir uma relação dos dados
+que serão
+incluídos na rotina de backup. Essa relação de dados deverá ser
+documentada, bem como deverá permanecer atualizada;
+●
+A seleção de dados para o backup deve ser definida de forma que evite a execução
+de rotinas de backup de dados desnecessários;
+●
+Conforme as restrições da portaria nº 067/2008, compete ao cliente/responsável
+10
+
+
+[página 11]
+solicitar através da Central de Atendimento a realização de qualquer atividade
+referente backup/restore.
+12.3.
+ADMINISTRADOR DO AMBIENTE
+●
+Elaborar, disseminar/orientar e manter procedimentos detalhados sobre a realização
+dos backups e restaurações dos servidores sob sua responsabilidade, seguindo as
+diretrizes desta política;
+●
+Fazer o planejamento anual dos recursos necessários para o backup dos servidores
+sob sua responsabilidade;
+●
+O Administrador do ambiente deverá implementar uma sistemática de testes
+periódicos de restauração das cópias de segurança, a fim de validar os backups
+realizados para garantir a sua fiel execução;
+●
+Convém que as mídias utilizadas para cópias sejam periodicamente testadas, quando
+possível, de modo a garantir sua confiabilidade, quando necessário.
+12.4.
+GERENTE UGITI
+●
+Prover orçamento para manter a eficácia dos backups e restauração;
+●
+Promover instalações físicas adequadas para o processamento e guarda das mídias de
+backup;
+●
+Prover ambiente tecnológico adequado para a realização dos backups e restaurações
+(softwares/hardware) ;
+●
+Promover treinamento adequado para os técnicos envolvidos;
+●
+É de responsabilidade da UGITI a execução desta política de backup, delegando para
+as gerências/técnicos as atividades específicas de backup.
+11
+FERNANDO VIEIRA 
+DUARTE:00017501199
+Eu estou aprovando 
+este documento
+2024.11.12 
+15:42:09
+-04'00'
+FERNAND
+O VIEIRA 
+DUARTE:00
+017501199
+
+
+[página 12]
+ANEXO I
+12
+
+
+[página 13]
+Documento aprovado pela Diretoria Executiva da MTI, em 25/10/2024.
+Cleberson Antônio Sávio Gomes
+Diretor-Presidente
+Robson Silva Dolores Dias
+João Paulo Araújo Rotini
+César Fernando Berriel Vidotto
+Diretor de Tecnologia da Informação
+Diretor de Relacionamento com
+Diretor Administrativo
+e Comunicação (em substituição -
+Cliente (em substituição -
+Portaria n° 200/2024/MTI)
+Portaria nº 204/2024/MTI
+13
+Assinado digitalmente por CLEBERSON 
+ANTONIO SAVIO GOMES:80180663100
+ND: C=BR, O=ICP-Brasil, OU=AC SOLUTI 
+Multipla v5, OU=31420669000166, OU=
+Videoconferencia, OU=Certificado PF A1, 
+CN=CLEBERSON ANTONIO SAVIO 
+GOMES:80180663100
+Razão: Eu sou o autor deste documento
+Localização: 
+Data: 2024.10.25 18:44:30-04'00'
+Foxit PDF Reader Versão: 2024.2.3
+CLEBERSON 
+ANTONIO SAVIO 
+GOMES:8018066
+3100
+JOAO PAULO 
+ARAUJO 
+ROTINI:82391530110
+Assinado de forma digital 
+por JOAO PAULO ARAUJO 
+ROTINI:82391530110 
+Dados: 2024.11.12 11:17:00 
+-04'00'
+CESAR FERNANDO 
+BERRIEL 
+VIDOTTO:0157899
+1870
+Assinado de forma digital 
+por CESAR FERNANDO 
+BERRIEL 
+VIDOTTO:01578991870 
+Dados: 2024.11.12 11:55:54 
+-04'00'

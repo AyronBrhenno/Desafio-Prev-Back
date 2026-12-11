@@ -1,0 +1,41 @@
+Refatoracao do atendimento: Cidadao e Gestor (painel).
+
+Backend:
+  ../.venv/Scripts/python.exe -m pytest --no-cov --basetemp=../tmp/pytest-refatoracao --tb=short -x
+  155 passed, 1 warning in 74.06s
+  Aviso existente: Alembic sem path_separator na configuracao.
+  PostgreSQL e pgvector reais, banco exclusivo mtprev_teste.
+
+Novos fluxos verificados:
+  Resumo do atendimento e busca pelo nome do cidadao.
+  Edicao de uma resposta reprovada e aprovacao da nova versao pelo mesmo gestor.
+  Correcao de dados exige reprocessamento antes de editar ou aprovar.
+  Retificacao de resposta publicada bloqueia a entrega ate nova aprovacao.
+  Autoria das novas versoes humanas registrada como gestor.
+
+Frontend:
+  npm test
+  Test Files 4 passed (4)
+  Tests 14 passed (14)
+  npm run build: aprovado, com aviso existente de tamanho do bundle.
+
+Novas verificacoes da interface:
+  Rotas /painel/solicitacoes/:id, /painel/fila/:id e /painel/revisao/:id abrem a mesma tela com aprovacao.
+  Decisao usa a versao e o hash atuais e bloqueia outros botoes enquanto esta sendo enviada.
+  Aprovacao atualiza a tela para mostrar a resposta publicada.
+  A central contem abas de solicitacoes e relatorios e aparece no menu do gestor.
+  Dados desatualizados mostram reprocessamento e bloqueiam edicao/aprovacao.
+  Relatorio em edicao exige salvar ou cancelar antes de aprovar.
+  Simulador removido da navegacao publica; URL antiga encaminha aos servicos.
+
+Qualidade:
+  ruff check app scripts tests alembic/versions/0005_autoria_gestor.py: aprovado.
+  mypy: Success: no issues found in 19 source files.
+  Esta execucao nao mediu cobertura.
+
+Conferencia do sistema local atualizado:
+  Migracao 0005 aplicada; perfis existentes: CIDADAO e GESTOR.
+  API e portal respondendo; novo resumo de atendimento acessivel ao gestor.
+  Gestor le as acoes disponiveis na analise; Cidadao recebe HTTP 403 nas rotas do painel.
+  Cadeia de auditoria integra depois da atualizacao.
+  Bundle publicado contem a central e o botao de aprovacao e nao contem a tela publica do simulador.

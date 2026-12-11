@@ -1,0 +1,28 @@
+---
+url: https://www.mtprev.mt.gov.br/comite-de-investimentos/-/document_library/DiNJ73q64eDm/view_file/65903919
+titulo: MT PREV
+---
+
+# MT PREV
+
+# 02 - Ata da Reunião Ordinária 02.2024
+
+02 - Ata da Reunião Ordinária 02.2024.pdf
+
+- Detalhes
+
+- Versões
+
+[Baixar](https://www.mtprev.mt.gov.br/documents/d/mt-prev/02-ata-da-reuniao-ordinaria-02-2024?download=true)
+
+[Leia mais.]({0})
+
+[2024](https://www.mtprev.mt.gov.br/comite-de-investimentos/-/document_library/DiNJ73q64eDm/view/69986175?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_DiNJ73q64eDm_redirect=https%3A%2F%2Fwww.mtprev.mt.gov.br%2Fcomite-de-investimentos%2F-%2Fdocument_library%2FDiNJ73q64eDm%2Fview_file%2F65903919)
+
+- pt-BR Padrão
+
+- Versão 1.1 Por Mariana Oliveira de Campos, em 26/08/24 14:51 Nenhum registro de alterações
+
+- Versão 1.0 Por Mariana Oliveira de Campos, em 01/07/24 09:31 Nenhum registro de alterações
+
+### 02 - Ata da Reunião Ordinária 02.2024

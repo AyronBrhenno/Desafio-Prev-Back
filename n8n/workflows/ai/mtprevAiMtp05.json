@@ -1,0 +1,125 @@
+{
+  "id": "mtprevAiMtp05",
+  "name": "MTPREV.AI — Consulta de protocolo",
+  "nodes": [
+    {
+      "id": "Entrada-autenticada",
+      "name": "Entrada autenticada",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "mtprev-ai-mtp05",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "webhookId": "mtprev-ai-mtp05"
+    },
+    {
+      "id": "Sub-workflow-autorizado",
+      "name": "Sub-workflow autorizado",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        180
+      ],
+      "parameters": {
+        "inputSource": "passthrough"
+      }
+    },
+    {
+      "id": "Validar-envelope",
+      "name": "Validar envelope",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const raw=$input.first().json; if(raw.headers && raw.headers['x-mtprev-secret']!==$env.MTPREV_SECRET) throw new Error('Integracao nao autorizada'); const x=raw.body??raw; return [{json:{job_id:x.job_id,capability:x.capability,orquestrador_n8n:x.orquestrador_n8n??null}}];"
+      }
+    },
+    {
+      "id": "Executar-backend-Python",
+      "name": "Executar backend Python",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.MTPREV_API_BASE + '/integracoes/n8n/ai/ferramentas/MTP05' }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-MTPrev-Secret",
+              "value": "={{ $env.MTPREV_SECRET }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({...$json,execucao_n8n:$execution.id}) }}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    }
+  ],
+  "connections": {
+    "Entrada autenticada": {
+      "main": [
+        [
+          {
+            "node": "Validar envelope",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sub-workflow autorizado": {
+      "main": [
+        [
+          {
+            "node": "Validar envelope",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validar envelope": {
+      "main": [
+        [
+          {
+            "node": "Executar backend Python",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "executionTimeout": 600,
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false
+  },
+  "pinData": {}
+}

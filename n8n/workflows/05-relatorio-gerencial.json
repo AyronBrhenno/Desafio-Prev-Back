@@ -1,0 +1,55 @@
+{
+  "name": "05 — Relatório gerencial (cron)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "weeks", "weeksInterval": 1, "triggerAtDay": [1], "triggerAtHour": 7 }] }
+      },
+      "id": "wf5-cron",
+      "name": "Semanalmente (seg 07h)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "url": "={{ $env.MTPREV_API_BASE }}/integracoes/n8n/relatorio-resumo",
+        "sendHeaders": true,
+        "headerParameters": { "parameters": [{ "name": "X-MTPrev-Secret", "value": "={{ $env.MTPREV_SECRET }}" }] },
+        "options": {}
+      },
+      "id": "wf5-http",
+      "name": "Obter resumo do dashboard",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "acao", "type": "string", "value": "Enviar resumo gerencial aos gestores" },
+            { "id": "a2", "name": "gerado_em", "type": "string", "value": "={{ $json.gerado_em }}" },
+            { "id": "a3", "name": "indicadores", "type": "object", "value": "={{ $json.indicadores }}" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "wf5-set",
+      "name": "Preparar envio",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [760, 300]
+    }
+  ],
+  "connections": {
+    "Semanalmente (seg 07h)": {
+      "main": [[{ "node": "Obter resumo do dashboard", "type": "main", "index": 0 }]]
+    },
+    "Obter resumo do dashboard": {
+      "main": [[{ "node": "Preparar envio", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

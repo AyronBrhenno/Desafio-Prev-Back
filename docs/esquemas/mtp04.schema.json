@@ -1,0 +1,291 @@
+{
+  "ferramenta": "MTP04",
+  "descricao": "Análise documental",
+  "entrada": {
+    "additionalProperties": false,
+    "properties": {
+      "solicitacao_id": {
+        "format": "uuid",
+        "title": "Solicitacao Id",
+        "type": "string"
+      },
+      "consulta": {
+        "default": "",
+        "maxLength": 5000,
+        "title": "Consulta",
+        "type": "string"
+      },
+      "protocolo": {
+        "anyOf": [
+          {
+            "pattern": "^MTP-\\d{4}-\\d{6}$",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Protocolo"
+      },
+      "dependencias": {
+        "items": {
+          "format": "uuid",
+          "type": "string"
+        },
+        "maxItems": 4,
+        "title": "Dependencias",
+        "type": "array"
+      }
+    },
+    "required": [
+      "solicitacao_id"
+    ],
+    "title": "EntradaMTP",
+    "type": "object"
+  },
+  "saida": {
+    "$defs": {
+      "ContradicaoMTP": {
+        "additionalProperties": false,
+        "properties": {
+          "codigo": {
+            "maxLength": 80,
+            "title": "Codigo",
+            "type": "string"
+          },
+          "campo": {
+            "anyOf": [
+              {
+                "maxLength": 80,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Campo"
+          },
+          "descricao": {
+            "maxLength": 300,
+            "title": "Descricao",
+            "type": "string"
+          }
+        },
+        "required": [
+          "codigo",
+          "descricao"
+        ],
+        "title": "ContradicaoMTP",
+        "type": "object"
+      },
+      "DependenciaMTP": {
+        "additionalProperties": false,
+        "properties": {
+          "ferramenta": {
+            "enum": [
+              "MTP01",
+              "MTP02",
+              "MTP03",
+              "MTP04",
+              "MTP05"
+            ],
+            "title": "Ferramenta",
+            "type": "string"
+          },
+          "estado": {
+            "enum": [
+              "analise_preliminar",
+              "complementacao",
+              "consulta"
+            ],
+            "title": "Estado",
+            "type": "string"
+          },
+          "job_id": {
+            "format": "uuid",
+            "title": "Job Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "ferramenta",
+          "estado",
+          "job_id"
+        ],
+        "title": "DependenciaMTP",
+        "type": "object"
+      },
+      "FonteMTP": {
+        "additionalProperties": false,
+        "properties": {
+          "documento_id": {
+            "title": "Documento Id",
+            "type": "string"
+          },
+          "identificador": {
+            "title": "Identificador",
+            "type": "string"
+          },
+          "titulo": {
+            "title": "Titulo",
+            "type": "string"
+          },
+          "pagina": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pagina"
+          },
+          "versao": {
+            "title": "Versao",
+            "type": "integer"
+          },
+          "versao_id": {
+            "title": "Versao Id",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Url"
+          }
+        },
+        "required": [
+          "documento_id",
+          "identificador",
+          "titulo",
+          "pagina",
+          "versao",
+          "versao_id",
+          "hash",
+          "url"
+        ],
+        "title": "FonteMTP",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "servico": {
+        "enum": [
+          "MTP01",
+          "MTP02",
+          "MTP03",
+          "MTP04",
+          "MTP05"
+        ],
+        "title": "Servico",
+        "type": "string"
+      },
+      "estado": {
+        "enum": [
+          "analise_preliminar",
+          "complementacao",
+          "consulta"
+        ],
+        "title": "Estado",
+        "type": "string"
+      },
+      "resumo": {
+        "title": "Resumo",
+        "type": "string"
+      },
+      "pendencias": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Pendencias",
+        "type": "array"
+      },
+      "fontes": {
+        "items": {
+          "$ref": "#/$defs/FonteMTP"
+        },
+        "title": "Fontes",
+        "type": "array"
+      },
+      "calculo": {
+        "anyOf": [
+          {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Calculo"
+      },
+      "protocolo": {
+        "anyOf": [
+          {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Protocolo"
+      },
+      "revisao_humana_obrigatoria": {
+        "const": true,
+        "default": true,
+        "title": "Revisao Humana Obrigatoria",
+        "type": "boolean"
+      },
+      "contradicoes": {
+        "items": {
+          "$ref": "#/$defs/ContradicaoMTP"
+        },
+        "title": "Contradicoes",
+        "type": "array"
+      },
+      "dependencias": {
+        "items": {
+          "$ref": "#/$defs/DependenciaMTP"
+        },
+        "title": "Dependencias",
+        "type": "array"
+      },
+      "interrompida": {
+        "default": false,
+        "title": "Interrompida",
+        "type": "boolean"
+      },
+      "suspeita_injecao": {
+        "default": false,
+        "title": "Suspeita Injecao",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "servico",
+      "estado",
+      "resumo"
+    ],
+    "title": "SaidaMTP",
+    "type": "object"
+  },
+  "autorizacao": "Backend: proprietário do pedido + capacidade assinada de curta duração para o workflow.",
+  "efeitos": "Análise preliminar somente. Não aprova, publica nem concede benefícios."
+}

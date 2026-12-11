@@ -1,0 +1,2003 @@
+arquivo: documentos_originais/65082806/CONFORMIDADE_-_2º_TRIMESTRE_2021_83961891.pdf
+
+[página 1]
+ 
+RELATÓRIO DE 
+CONFORMIDADE DE 
+PROCESSOS  
+ 
+ 
+REFERÊNCIA: 2º TRIMESTRE DE 2021  
+
+[página 2]
+ 
+EQUIPE TÉCNICA DE PRODUÇÃO: 
+ 
+EQUIPE TÉCNICA UNIDADE DE CONFORMIDADE DE PROCESSOS 
+• Processos Diretoria de Previdência: Herica Angela Preza da Costa 
+• Processos Diretoria de Receitas Previdenciárias:  Rilton Cassio de Almeida 
+• Processos Diretoria de Administração Sistêmica: Aline Mezzomo Vasconcelos  
+ 
+DIRETORIA DO MTPREV 
+• Diretoria de Previdência: ÉRICO PEREIRA DE ALMEIDA 
+• Diretoria de Receitas Previdenciárias: EPAMINONDAS ANTÔNIO DE CASTRO 
+• Diretoria de Administração Sistêmica: PAOLA CORREIA SANCHES 
+ 
+EQUIPE CONTROLE INTERNO: 
+➢ UNIDADE CONTROLE INTERNO SETORIAL: MARTA MAGALI DO PRADO RIBEIRO 
+➢ CONTROLADORIA GERAL DO ESTADO - AUDITORIA E CONTROLE: 
+ 
+• Superintendente de Controle: BRENO CAMARGO SANTIAGO   
+• Superintendente de Atos e Auditoria de Pessoal: GILMAR SOUZA DA SILVA  
+• Superintendente de Desenvolvimento do Controle: NORTON GLAY SALES 
+SANTOS  
+• Superintendente de Auditoria: JOELCIO CAIRES DA SILVA ORMOND  
+• Superintendente de Inteligência: APRÍGIO GUILHERME MIRANDA DE FREITAS  
+ 
+COORDENAÇÃO / FORMATAÇÃO: 
+ 
+• NGER:  GUELFO LUIS MUNHOZ RODRIGUES 
+ROSANA LEITE DE ALMEIDA 
+ 
+SUPERVISÃO FINAL E VALIDAÇÃO: 
+• Presidência do MTPREV: ELLITON OLIVEIRA DE SOUZA  
+ 
+
+[página 3]
+ 
+ 
+ 
+SUMÁRIO 
+ 
+1. CONSIDERAÇÕES INICIAIS ............................................................................................. 4 
+2. PROCESSOS MAPEADOS ................................................................................................. 5 
+3. ÁREA DE BENEFÍCIOS E FOLHA DE PAGAMENTO ....................................................... 6 
+3.1. Benefícios – Concessão e Revisão ............................................................................... 6 
+3.2. Folha de Pagamento .................................................................................................. 16 
+3.2.1. Folha de Pagamento Aposentados / Pensionistas .................................................... 17 
+3.2.2. Folha de Pagamento de Ativos do MTPREV .............................................................. 19 
+4. CENSO PREVIDENCIÁRIO ............................................................................................. 20 
+5. COMPENSAÇÃO PREVIDENCIÁRIA .............................................................................. 24 
+5.1. Requerimentos de Compensação Previdenciária ................................................... 24 
+5.1.1. Requerimento de Aposentadoria ............................................................................... 24 
+5.1.2. Requerimento de Pensão ............................................................................................ 26 
+5.2. Análise de Requerimentos do RGPS ......................................................................... 26 
+5.3. Ajuste de Contas ........................................................................................................ 27 
+6. INVESTIMENTOS ........................................................................................................... 29 
+6.1. Gestão dos Investimentos ......................................................................................... 29 
+6.2. Resultados da Gestão de Investimentos .................................................................. 31 
+7. ARRECADAÇÃO .............................................................................................................. 37 
+7.1. Arrecadação ............................................................................................................... 37 
+7.2. Cobrança e controle dos processos dos óbitos (aposentados e pensionistas 
+falecidos) ................................................................................................................................ 39 
+7.3. Demonstrativo de Informações Previdenciárias e Repasses – DIPR ..................... 39 
+7.4. Gestão de Resultados ................................................................................................. 40 
+8. TECNOLOGIA DA INFORMAÇÃO - Procedimentos de contingência que determinem 
+a existência de cópias e segurança dos sistemas informatizados e dos bancos de dados, 
+controle de acesso – físico e lógico. ...................................................................................... 43 
+9. ANÁLISES JURÍDICAS .................................................................................................... 46 
+10. CANAIS DE ATENDIMENTO ...................................................................................... 49 
+11. CONCLUSÃO ............................................................................................................... 51 
+ 
+ 
+
+[página 4]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 4 de 51 
+ 
+1. CONSIDERAÇÕES INICIAIS 
+ 
+Este Relatório tem a finalidade de prestar informações e análise dos 
+processos e atividades desenvolvidas do Mato Grosso Previdência - MTPREV, Autarquia 
+de Natureza Especial, dotada de autonomia administrativa, financeira e patrimonial, 
+com sede e foro na Cidade de Cuiabá - MT, instituída pela Lei Complementar nº 
+560/2014, de 31/12/2014, entidade Gestora Única do Regime Próprio de Previdência 
+Social do Estado de Mato Grosso.  As análises refletem os acontecimentos do segundo 
+trimestre de 2021  e abrangem as áreas de Benefícios (Aposentadoria, Pensão e 
+Revisões), Folha de Pagamento, Compensação Previdenciária, Investimentos, 
+Arrecadação, Atividades de Tecnologia da Informação e Análise Jurídica.  
+Por meio deste instrumento  objetiva-se garantir transparência e 
+conformidade dos processos mapeados e manualizados no que tange as informações 
+pertinentes as áreas de negócio desta Autarquia. 
+  
+
+[página 5]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 5 de 51 
+  
+2. PROCESSOS MAPEADOS 
+Abaixo listamos os processos que compõem a Cadeia de Valores do 
+MTPrev, identificando os que foram mapeados e manualizados em conformidade com 
+o programa Pró -Gestão, Nível I II, e que estão disponíveis no site 
+(http://egprocessos.seplag.mt.gov.br/orgao/3): 
+Eixo Processo Mapeados e Manualizados 
+2 - Gestão de Benefícios Previdenciários Concessão Aposentadorias Voluntárias Sim 
+Concessão Aposentadorias por Invalidez Sim 
+Concessão Aposentadorias Compulsórias Sim 
+Concessão de Pensões por Morte Sim 
+Concessão de Isenção de IR e Redução de Contribuição 
+Previdenciária 
+Sim 
+Revisão de Benefícios de Aposentadoria Sim 
+Revisão de Benefícios de Pensão Sim 
+Averbação de Tempo de Serviço Não 
+Gestão da Folha de Pagamento Em andamento 
+Monitoramento dos Benefícios Não 
+Gestão das informações Cadastrais Não 
+Conformidade e Tramitação de Processos de Concessão de 
+Benefícios com Órgãos de Controle 
+Não 
+Análise Jurídica e Cumprimento de Ordem Judicial Em andamento 
+3 - Gestão de Recursos 
+Previdenciários 
+Emissão de Certidão de Tempo de Serviço Sim 
+Compensação Previdenciária Sim 
+Arrecadação de Receitas Previdenciárias Sim 
+Controle de Licenciados Sim 
+Elaboração de Cálculo Atuarial Sim 
+Elaboração de Plano de Custeio Não 
+Gestão de Investimentos dos Recursos Previdenciários Sim 
+Projeção de Receitas e Despesas Previdenciárias Não 
+Controle de Licenciados Sim 
+4 - Apoio Sistêmico Aquisições e Contratos Não 
+Contábil Não 
+Orçamentário e Financeiro Não 
+Gestão de Pessoas Não 
+Protocolo e Arquivo Não 
+Patrimônio e Serviços Não 
+Tecnologia da Informação Em andamento 
+     
+
+[página 6]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 6 de 51 
+ 
+3. ÁREA DE BENEFÍCIOS E FOLHA DE PAGAMENTO 
+3.1. Benefícios – Concessão e Revisão 
+Por solicitação do Tribunal de Contas do Estado, todos os atos publicados 
+de concessão ou revisão de benefício são apreciados pela Controladoria Geral do Estado. 
+A medida está prevista na Resolução Normativa Nº 03/2015/TCE. 
+O fluxo compreende: análise jurídica, parecer pela Procuradoria Geral do 
+Estado, cálculo de benefício, publicação de Ato em diário of icial, implantação e análise 
+pela Controladoria Geral do Estado. 
+No segundo trimestre de 2021 , ocorreram 1 26 inativações e 136 
+concessões de pensão. Além disso, foram realizadas 64 revisões de benefícios.  
+2º Trimestre/2021 Quantidade 
+Inativações 126 
+Concessões de pensão 136 
+Revisões de benefícios 64 
+A seguir, as carreiras de origem dos servidores que foram aposentados: 
+ 
+CARREIRA MÉDIA DE IDADE NA APOSENTADORIA (ANOS) NÚM. INATIVAÇÕES 
+MILITAR 51,2 22 
+GRUPO TAF 64 07 
+POLÍCIA CIVIL 56,2 16 
+POLÍCIA TECNICA 59,7 08 
+PROF DESENV ECO SOCI 64,0 01 
+PROF TECNIC EDUC SUP 59,0 01 
+PROF. DO SUS 61,3 09 
+PROF. EDUC. BÁSICA 58,0 45 
+PROF. INDEA 54,0 01 
+PROF. M. AMBIENTE 66,0 01 
+PROF. S. PENITENCIAR 53,9 11 
+
+[página 7]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 7 de 51 
+  
+PROF. SIST. NAC.TRAN 72,0 01 
+PROF.DA AREA MEIO 68,0 01 
+PROFES EDUC SUPERIOR 65,0 01 
+SERVIDORES PCCS/92 68,0 01 
+Total Geral 61,3 126 
+ 
+Conforme se observa, as inativações com menor média de idade estão 
+nas carreiras militar, sistema penitenciário e polícia civil. A discrepância se refere às 
+particularidades da atividade que foram reconhecidas na legislação previdenciária, em 
+especial, na Emenda à Constituição Estadual nº 92/2020. 
+O fluxo da concessão de aposentadoria tem como início a solicitação de 
+agendamento diretamente no Portal do Servidor/SEPLAG. Após, o pedido é direcionado, 
+via sistema, para a Secretaria de origem do servidor confeccionar a Vida Funcional. Ato 
+seguinte, o processo é encaminhado para o MTPrev que confere a vida funcional e 
+informa, preliminarmente, as regras de inativação disponíveis para o servidor e o dia 
+agendado para a aposentadoria. No dia da aposentadoria, o servidor pode assinar 
+remotamente ou presencialmente no MTPrev. A Procuradoria Geral do Estado, então 
+confecciona o parecer e o sistema gera o ato de aposentadoria.  
+Caso seja aposentadoria de servidor civil, o ato é assinado pelo Presidente 
+do MTPrev e pelo Governador. Após, é publicado no Diário Oficial do Estado. Tudo de 
+forma digital.  
+Caso a inativação seja de Bombeiro Militar ou de Polícia Militar, o ato é 
+assinado pelo respectivo comandante e pelo Governador do Estado. 
+O Sistema de Folha de Paga mento (SEAP) e o Sistema de Gestão 
+Previdenciária (e -Turmalina) estão integrados, então a inclusão na folha de inativos 
+ocorre automaticamente. Após, o processo é encaminhado para Controladoria Geral do 
+Estado e, posteriormente, ao Tribunal de Contas do Estado. 
+Referente às pensões, os dependentes podem requerê-la de forma física 
+(protocolo tradicional) ou na modalidade digital (pelo site do MTPrev). Após o pedido, é 
+realizada a conferência documental pela Gerência de Aposentados e Pensionistas e, 
+posteriormente, o processo é tramitado à Gerência de Concessão para análise jurídica e 
+
+[página 8]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 8 de 51 
+ 
+confecção de minuta de Parecer. A Procuradoria Geral do Estado então se manifesta 
+sobre a pensão. No caso de deferimento, é confeccionado o ato de pensão e assinado 
+pelo Diretor-Presidente do MTPrev. Os requerentes deferidos são incluídos 
+manualmente pela Gerência de Folha de Pagamento. Neste caso, a alteração/inclusão a 
+operação é realizada por dois servidores: um inclui, o outro confere. Caso o pedido seja 
+indeferido, o requeren te é notificado e o processo é arquivado. Após, o processo é 
+encaminhado para Controladoria Geral do Estado e, posteriormente, ao Tribunal de 
+Contas do Estado. 
+O fluxo das revisões de aposentadorias e pensões ocorrem a pedido do 
+interessado ou de ofício pe la Administração e, após instrução complementar do 
+processo pela Gerência de Aposentados e Pensionistas, os autos são encaminhados para 
+Gerência de Análise se manifestar juridicamente. A depender do caso, é necessário 
+Parecer da Procuradoria Geral do Estad o e a retificação do ato de pensão ou 
+aposentadoria. Eventual pagamento ou alteração de valores de proventos/pensão são 
+realizados pela Gerência de Folha de Pagamento manualmente. Neste caso de alteração 
+ou inclusão, a operação é realizada por dois servido res: um altera ou inclui, o outro 
+confere.  
+Segue a relação das concessões realizadas: 
+NOME CARGO DO APOSENTADO/ GERADOR DA PENSÃO TIPO DE BENEFÍCIO 
+DAVID DE BARROS LIMA AGENTE DE TRIBUTOS EST/LC363 APOSENTADORIA 
+JOAO BATISTA FIGUEIREDO ALMEIDA AGENTE DE TRIBUTOS EST/LC363 APOSENTADORIA 
+JOAO PAULO PEREIRA SILVA AGENTE DE TRIBUTOS EST/LC363 APOSENTADORIA 
+NELSON FONTANEZ AGENTE DE TRIBUTOS EST/LC363 APOSENTADORIA 
+ORIVALDO DIAS DE SOUZA AGENTE DE TRIBUTOS EST/LC363 APOSENTADORIA 
+RENATO FIDELIS SIMON AGENTE DE TRIBUTOS EST/LC363 APOSENTADORIA 
+SEBASTIAO DE ARRUDA AGENTE ESCOLAR (EM EXTINCAO) APOSENTADORIA 
+VALDETE DE OLIVEIRA SILVA AGENTE FISCAL EST DEF AGRO FLOR II L9070 APOSENTADORIA 
+ALVAIR MARIA BARBOSA FERREIRA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+EDILNARA DE SOUZA SANTOS RIBEIRO AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+GLEIRE SOARES COSTA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+HELINA SOARES DE SOUZA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+
+[página 9]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 9 de 51 
+  
+JOSE PAULO PEREIRA DA SILVA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+JUCILEY DE MORAES LARA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+MARA ILZA CAVALCANTE PORTELA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+MARIA DA GLORIA CLAUDIANO COSTA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+SUELY APARECIDA DE OLIVEIRA SOUZA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA 
+RENATO DAVI MORAES AGENTE UNIVERSITARIO LC 321 APOSENTADORIA 
+JOAO BALDUINO DE OLIVEIRA ANALISTA DE MEIO AMBIENTE L 10083/2014 APOSENTADORIA 
+LEONICE DE SOUZA LOTUFO ANALISTA DE MEIO AMBIENTE L 10083/2014 APOSENTADORIA 
+BENEDITO LIBANIO DA SILVA APOIO ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+HILDA DE LIMA APOIO ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+IVA PEREIRA CADIDE APOIO ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+LUIS GOBIS DE JESUS APOIO ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+MIRACY DE ALMEIDA CAMPOS APOIO ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+SEBASTIANA MARTA DE CAMPOS APOIO ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+SOLANGE LOPES DA SILVA E SOUSA APOIO ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+ENI MARIA MARTINS APOIO ADMINISTRATIVO L 10052 APOSENTADORIA 
+MIGUEL DA PENHA CORREA APOIO DESENV ECO SOC L 10177/14 APOSENTADORIA 
+WANDERLEY JOSE MARTINS APOIO DESENV ECO SOC L 10177/14 APOSENTADORIA 
+WILMA RAMOS GUEDES DE CARVALHO ASSIST. SIST. PENITENCIÁRIO APOSENTADORIA 
+ELISA DE JESUS AUXILIAR DO SERVICO DE TRÂNSITO LC 505/13 APOSENTADORIA 
+SILVIO BERNARDES DOS SANTOS CORONEL LC 541/2014 APOSENTADORIA 
+VAITE EUGENIO DE OLIVEIRA DELEGADO DE POLÍCIA APOSENTADORIA 
+ANTONIO JOSE ESPERANDIO DELEGADO DE POLÍCIA APOSENTADORIA 
+CINARA CAMPOS DE MORAES MARCOLINO ESCRIVAO DE POLÍCIA/LC318/407 APOSENTADORIA 
+JUSSARA CASTRO DE OLIVEIRA ESCRIVAO DE POLÍCIA/LC318/407 APOSENTADORIA 
+NILMA AUXILIADORA DA SILVA ESCRIVAO DE POLÍCIA/LC318/407 APOSENTADORIA 
+ROSIMEIRE ELIANA MADEIRA PEREIRA ESCRIVAO DE POLÍCIA/LC318/407 APOSENTADORIA 
+SANDRA MARA DE CASTRO ALVES ESCRIVAO DE POLÍCIA/LC318/407 APOSENTADORIA 
+SILVANA SIMONE RAMOS BARROS 
+RODRIGUES ESCRIVAO DE POLÍCIA/LC318/407 APOSENTADORIA 
+ZENAIDE FERREIRA SANTOS DE MEDEIROS ESCRIVAO DE POLÍCIA/LC318/407 APOSENTADORIA 
+CARLOS AUGUSTO LIMA INVESTIGADOR DE POLÍCIA/LC344/407 APOSENTADORIA 
+ELIZABETH DOS SANTOS MANCIOLLI INVESTIGADOR DE POLÍCIA/LC344/407 APOSENTADORIA 
+JANETT ROJAS INVESTIGADOR DE POLÍCIA/LC344/407 APOSENTADORIA 
+PAULO ROGERIO CELINDO INVESTIGADOR DE POLÍCIA/LC344/407 APOSENTADORIA 
+MARCIA ALVES DE SIQUEIRA INVESTIGADOR DE POLÍCIA/LC344/407 APOSENTADORIA 
+ANTONIO CARLOS DOS SANTOS PAPILOSCOPISTA APOSENTADORIA 
+
+[página 10]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 10 de 51 
+ 
+BENEDITO ROBERTO ANTUNES PAES PAPILOSCOPISTA APOSENTADORIA 
+BERLINO ISRAEL LEMES PAPILOSCOPISTA APOSENTADORIA 
+LEONEL TEODORO DE MELO PAPILOSCOPISTA APOSENTADORIA 
+CILIO CESAR DA SILVA PERITO OFICIAL MÉDICO LEGISTA APOSENTADORIA 
+MAURICIO ALVES PEREIRA PERITO OFICIAL MÉDICO LEGISTA APOSENTADORIA 
+WALMIR ZACAS PERITO OFICIAL MÉDICO LEGISTA APOSENTADORIA 
+YUSSEF ALLI AHMAD PERITO OFICIAL MÉDICO LEGISTA APOSENTADORIA 
+JOCIMAR CARLOS DA COSTA PRIMEIRO SARGENTO LC 541/2014 APOSENTADORIA 
+LUILSON BENEDITO OLIVEIRA SILVEIRA PRIMEIRO SARGENTO LC 541/2014 APOSENTADORIA 
+ELIAS BARBOSA TEIXEIRA JUNIOR PRIMEIRO TENENTE LC 541/2014 APOSENTADORIA 
+ADALGIZA DA SILVA CARDOSO PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+ALBIMARCIA DAS NEVES ESPINDOLA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+ALCEU TRENTIN PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+AMOREZIO COELHO DE SOUZA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+ANGELA MARIA POSSOBON BESSANI PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+BERENICI VIEIRA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+CECILIA APARECIDA PEREIRA DUARTE PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+CLEUSA MOREIRA DOS ANJOS BARCELOS PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+EDILENE TEREZA PONTES BORIN PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+EDSON PIGOZZI BIUDES PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+ELENI BAZZANO DE OLIVEIRA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+ERIZANE NUNES MOTA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+EUDES DA CRUZ MONTEIRO PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+FATIMA FUZARO DE OLIVEIRA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+IOLANDA ALVES DOS SANTOS BEZERRA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+IRACEMA PARIZOTTO SEGAT PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+JACY GUIMARAES OLIVEIRA SOUZA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+JANE BELLOTE PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+JUCINEIDE ABADIA FERNANDES SOUSA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+KATIA SILENI VENTURI RUTZ PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+MANOEL DA SILVA MACHADO PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+MARIA DE FATIMA VALEIRO PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+MARIA JOSE DA SILVA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+MARILIA QUEIROZ LATORRACA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+MIRIAM WARMLING WALKER PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+RITA DE CASSIA BATISTA DOS SANTOS PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+SUSANE SILVA SARTORI PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+VALDIR LUIZ ANTONIO PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+
+[página 11]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 11 de 51 
+  
+VALENTIM AREDE CREMA PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+VILMA BENTO MARIANO PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+ZENEIDE PEREIRA BITTENCOURT PROFESSOR EDUC. BÁSICA APOSENTADORIA 
+IRENE SEVERINA REZENDE PROFESSOR UNEMAT LC 534/2014 APOSENTADORIA 
+JOSEFINA APARECIDA DOS REIS GUIMARAES PROFIS APOIO SERV SAUDE SUS APOSENTADORIA 
+DENICLEI SANTOS NASCIMENTO PROFIS TEC NIV MEDIO SERV SAUDE SUS APOSENTADORIA 
+IVONE SLUSARSKI PROFIS TEC NIV MEDIO SERV SAUDE SUS APOSENTADORIA 
+MARIA DE FATIMA DE JESUS SOUZA PROFIS TEC NIV MEDIO SERV SAUDE SUS APOSENTADORIA 
+SEBASTIANA SANTOS DE SOUSA LIMA PROFIS TEC NIV MEDIO SERV SAUDE SUS APOSENTADORIA 
+CHRISTINA MYRIAM DA SILVA FREIRE 
+ALVARENGA 
+PROFIS TEC NIV SUPERIOR SERV SAUDE 
+SUS APOSENTADORIA 
+IDALINA PEREIRA CABRAL CORREA PROFIS TEC NIV SUPERIOR SERV SAUDE SUS APOSENTADORIA 
+MARISE AUXILIADORA ALMEIDA DE ARRUDA PROFIS TEC NIV SUPERIOR SERV SAUDE SUS APOSENTADORIA 
+VERA LUCIA HONORIO DOS ANJOS PROFIS TEC NIV SUPERIOR SERV SAUDE SUS APOSENTADORIA 
+JOSE PAULINO DA SILVA SEGUNDO SARGENTO LC 541/2014 APOSENTADORIA 
+LOLICO BENUNES MARTINS GOMES SEGUNDO SARGENTO LC 541/2014 APOSENTADORIA 
+NILTON CEZAR DA SILVA SEGUNDO SARGENTO LC 541/2014 APOSENTADORIA 
+RAFAEL DIAS DE CARVALHO SEGUNDO SARGENTO LC 541/2014 APOSENTADORIA 
+FRANCISMAR FRANCISCO NASCIMENTO SEGUNDO TENENTE LC 541/2014 APOSENTADORIA 
+NARDEL ALVES DO NASCIMENTO SUB-TENENTE LC 541/2014 APOSENTADORIA 
+ALCY ANGELO DA SILVA TEC ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+ATAIDE DA CONCEICAO DE ARRUDA TEC ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+BENEDITO ANTUNES DE SIQUEIRA TEC ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+JOAQUINA LEITE DE PAULA CAMPOS TEC ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+LUIZA REGINA GUERRISE TEC ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+MARCOS ANTONIO ARAUJO SANTOS TEC ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+ZILDA GARCEZ CASAVECCHIA TEC ADM EDUC PROFISSIONALIZADO-30 APOSENTADORIA 
+GALDINO VIEIRA DE SOUZA TENENTE CORONEL LC 541/2014 APOSENTADORIA 
+MAURICIO FERREIRA DA CRUZ TENENTE CORONEL LC 541/2014 APOSENTADORIA 
+JANIO SOUSA DA PURIFICACAO TERCEIRO SARGENTO LC 541/2014 APOSENTADORIA 
+JOSE CLODOALDO DE ARAUJO TERCEIRO SARGENTO LC 541/2014 APOSENTADORIA 
+JOSIEL DA SILVA ROCHA TERCEIRO SARGENTO LC 541/2014 APOSENTADORIA 
+RICARDO BARBOSA DOS SANTOS TERCEIRO SARGENTO LC 541/2014 APOSENTADORIA 
+DULCINEIA FRANCISCA DE ARRUDA AGENTE SISTEMA PENITENC LC 423 APOSENTADORIA - DECISÃO JUDICIAL 
+ROSICLEIA DA SILVA WATHIER AGENTE FISCAL EST DEF AGRO FLOR II L9070 APOSENTADORIA POR INVALIDEZ 
+
+[página 12]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 12 de 51 
+ 
+IZONETE MARTINS DE SOUZA ASSISTENTE DO SUS APOSENTADORIA POR INVALIDEZ 
+CLARA PINTO CALDEIRA FRATIN PROFESSOR EDUC. BÁSICA APOSENTADORIA POR INVALIDEZ 
+JOANA ALMEIDA BATISTA AG.FISC.ARREC.DE TRIB.ESTAD.-AFATE PENSÃO 
+CELINA COUTO CARVALHO DE ARAUJO AGENTE DE TRIBUTOS EST/LC363 PENSÃO 
+CILBENE MARIA DA SILVA FRANCA AGENTE DE TRIBUTOS EST/LC363 PENSÃO 
+JANETE NASCIMENTO ALMEIDA 
+BORTONCELLO AGENTE DE TRIBUTOS EST/LC363 PENSÃO 
+SILVIA MARIA MASSON GONCALVES AGENTE DE TRIBUTOS EST/LC363 PENSÃO 
+VALDEMIRA DOS SANTOS SILVA AGENTE DE TRIBUTOS EST/LC363 PENSÃO 
+ALMIRA MARIA MAXIMA FERREIRA AGENTE DESENV ECON SOCIAL PENSÃO 
+ANTONIO BRUNO FERREIRA AGENTE DESENV ECON SOCIAL PENSÃO 
+RITA DE CASSIA DE FIGUEIREDO BORGES AGENTE DESENV ECON SOCIAL PENSÃO 
+MARIA GERALDA FERREIRA DE AMORIM AGENTE FISCAL EST DEF AGRO FLOR II L9070 PENSÃO 
+MARLI TIEME FREIRE DE FIGUEIREDO AGENTE FISCAL EST DEF AGRO FLOR II L9070 PENSÃO 
+MARIA HELENA DE JESUS EHRET AGENTE FUNDIARIO AGRARIO L 10042 PENSÃO 
+GEOVANA LARISSA BRIZOLA PEREIRA AGENTE SISTEMA PENITENC LC 423 PENSÃO 
+MARCUS GABRIEL DE ALMEIDA CAMPOS AGENTE SISTEMA PENITENC LC 423 PENSÃO 
+PABLO RIQUELLME DE OLIVEIRA PEREIRA AGENTE SISTEMA PENITENC LC 423 PENSÃO 
+PATRICIA ERICA LEITE RODES BARBOSA AGENTE SISTEMA PENITENC LC 423 PENSÃO 
+MARIA NEUZA PROVEZANO DE CERQUEIRA ANALISTA DESENV ECON SOCIAL L 10050 PENSÃO 
+ALVINO PEREIRA DE SOUZA APOIO ADM EDUC PROFISSIONALIZADO-30 PENSÃO 
+CRISTOVAN FERREIRA DE SA APOIO ADM EDUC PROFISSIONALIZADO-30 PENSÃO 
+HERMINIO RODRIGUES DOS SANTOS APOIO ADM EDUC PROFISSIONALIZADO-30 PENSÃO 
+JOAO ANTONIO AGUILERA APOIO ADM EDUC PROFISSIONALIZADO-30 PENSÃO 
+LAURENTINA MARQUES DA SILVA APOIO ADM EDUC PROFISSIONALIZADO-30 PENSÃO 
+SEBASTIÃO PEDROSO DE BARROS APOIO ADM EDUC PROFISSIONALIZADO-30 PENSÃO 
+ERONDINA FERREIRA COELHO APOIO ADM. EDUCACIONAL-ELEMENTAR PENSÃO 
+JUDITE DE ARAUJO NISHYAMA APOIO DESENV ECO SOC L 10177/14 PENSÃO 
+VERONICA AMARAL DE LARA ASSISTENTE DE ADMINISTRACAO PENSÃO 
+ALICE CRISTO DE LIMA ASSISTENTE DO SUS PENSÃO 
+BRUNO CRISTO DE LIMA ASSISTENTE DO SUS PENSÃO 
+DAVINO BATISTA PEREIRA AUX. SISTEMA SOCIOEDUCATIVO PENSÃO 
+ANTONIO LUIZ MOREIRA AUXILIAR DE SERVICOS GERAIS I PENSÃO 
+AELSON RODRIGUES BISPO AUXILIAR DESENV. ECON. SOCIAL PENSÃO 
+ABIGAIL NUNES DA COSTA CABO PENSÃO 
+LEODETE CRISTINA DA SILVA CABO PENSÃO 
+
+[página 13]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 13 de 51 
+  
+MARCELENE ANTONIA DIAS SOUZA CABO PENSÃO 
+MARIOWILLIAN DIAS SOUZA CABO PENSÃO 
+GUSTAVO GABRIEL COSTA GARCIA CABO LC 541/2014 PENSÃO 
+LUCIENE FIGUEIREDO SILVA CABO LC 541/2014 PENSÃO 
+MARIA APARECIDA COSTA DA SILVA CABO LC 541/2014 PENSÃO 
+SEBASTIANA BENEDITA DA SILVA CABO LC 541/2014 PENSÃO 
+ANDREA REGINA ROSA DA SILVA CAPITAO PENSÃO 
+MARIA MARLENE DE OLIVEIRA CAPITAO PENSÃO 
+DORACY DE CARVALHO JORGE CAPITAO LC 541/2014 PENSÃO 
+RITA DE CASSIA CARDENAS TERRA CORONEL PENSÃO 
+DELZIMAR MARQUES COSTA AMORIM CORONEL LC 541/2014 PENSÃO 
+ADELINA DA SILVA OLIVEIRA E MELO DELEGADO DE POLÍCIA PENSÃO 
+HADSON MATHEUS DOS REIS PADILHA ESCRIVAO DE POLÍCIA/LC318/407 PENSÃO 
+IRIS ADELAIDE BANDEIRA BISPO DE MERCE ESCRIVAO DE POLÍCIA/LC318/407 PENSÃO 
+WALTER BUENO DOS SANTOS ESCRIVAO DE POLÍCIA/LC318/407 PENSÃO 
+WESLEY SANCHEZ LACERDA ESPECIALISTA DE EDUCACAO PENSÃO 
+IRENICE DA PAIXAO NEVES FISCAL DE TRIBUTOS EST/LC363 PENSÃO 
+MARIA MERCEDES CESPES RAMOS FISCAL DE TRIBUTOS EST/LC363 PENSÃO 
+ADELAIDE DA COSTA MEIRA SANTOS INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+DEOCELIA MASSANEIRO DOS SANTOS 
+OLIVEIRA INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+ELIZIA ANDRELINA DA SILVA DOMINGOS INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+ISABEL FRANCISCA DE MAGALHAES INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+LUCENIR MARIA DA SILVA MAGALHAES INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+LUCINEIDE RIBEIRO LIMA SOUZA DA SILVA INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+NELSON SIRINO DE CAMPOS INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+TANIA MARIA DE REZENDE BORGES INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+VERA LUCIA CALEGARE COSTA INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+AGNALDO DA SILVA CASTRO INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+ALCILENA CASTILHO QUEIROZ BOTELHO INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+AUREA COSTA DE ARRUDA INVESTIGADOR DE POLÍCIA/LC344/407 PENSÃO 
+ROSIMAR SANTOS DE SOUZA MAJOR LC 541/2014 PENSÃO 
+RYHAN NUNES SANTANA DE SOUZA MAJOR LC 541/2014 PENSÃO 
+DANIEL MARQUES DOS SANTOS NIVEL TECNICO ASSISTENCIAL PENSÃO 
+EDILES FRAGATA DE ANDRADE DA SILVA PART ASSIST/SANEPREV PENSÃO 
+MARIA JOSE BARBOSA MACHADO PRIMEIRO SARGENTO LC 541/2014 PENSÃO 
+ASSUNCAO DE OLIVEIRA ALVES PROF. NIVEL SUPERIOR SUS - MÉDICO PENSÃO 
+ANA BARROS DE SOUZA PROFESSOR EDUC. BÁSICA PENSÃO 
+
+[página 14]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 14 de 51 
+ 
+ANA LIVIA MONTEIRO QUEIROZ PROFESSOR EDUC. BÁSICA PENSÃO 
+ANGELA CRISTINA ZANIELO PROFESSOR EDUC. BÁSICA PENSÃO 
+CORACY LEAL BRITO PROFESSOR EDUC. BÁSICA PENSÃO 
+EDMUNDO SOUZA DE CARVALHO PROFESSOR EDUC. BÁSICA PENSÃO 
+EDNA CORREA DE OLIVEIRA PROFESSOR EDUC. BÁSICA PENSÃO 
+ERIVAL CAPISTRANO DE OLIVEIRA PROFESSOR EDUC. BÁSICA PENSÃO 
+FRANCISCO ZALINELO PROFESSOR EDUC. BÁSICA PENSÃO 
+JANAINA HELENA POMAR PROFESSOR EDUC. BÁSICA PENSÃO 
+JOSE ALDENOR PEREIRA SALES PROFESSOR EDUC. BÁSICA PENSÃO 
+JOSE LOPES REIS PROFESSOR EDUC. BÁSICA PENSÃO 
+JOSE VENTURA DA SILVA PROFESSOR EDUC. BÁSICA PENSÃO 
+KEILA RACIS GUEDES DE CARVALHO PROFESSOR EDUC. BÁSICA PENSÃO 
+MARIA CELESTE SANTOS DE SOUZA PROFESSOR EDUC. BÁSICA PENSÃO 
+MARIA CELESTE SANTOS DE SOUZA PROFESSOR EDUC. BÁSICA PENSÃO 
+MARIA CLARA GENORASSI CELESTINO PROFESSOR EDUC. BÁSICA PENSÃO 
+MARIA DEBORA RODOLFO DE ARAUJO PROFESSOR EDUC. BÁSICA PENSÃO 
+MARIA FELICIDADE DE PINHO SILVA DUARTE PROFESSOR EDUC. BÁSICA PENSÃO 
+MARTA JANIA RACIS PROFESSOR EDUC. BÁSICA PENSÃO 
+MERI ELISA DUMPKE TEODORO PROFESSOR EDUC. BÁSICA PENSÃO 
+NILTON ANTONIO DA COSTA PROFESSOR EDUC. BÁSICA PENSÃO 
+NILVE MARLI MULLER FELDMANN PROFESSOR EDUC. BÁSICA PENSÃO 
+NUREMBERG RODRIGUES DE FREITAS PROFESSOR EDUC. BÁSICA PENSÃO 
+PEDRO FERREIRA DA SILVA PROFESSOR EDUC. BÁSICA PENSÃO 
+ROBSON DE SOUZA ALVES PROFESSOR EDUC. BÁSICA PENSÃO 
+VALDEMAR MATIAS RIBEIRO PROFESSOR EDUC. BÁSICA PENSÃO 
+VERA VIDOR PROFESSOR EDUC. BÁSICA PENSÃO 
+VITORIA OLIVEIRA SAMPAIO PROFESSOR EDUC. BÁSICA PENSÃO 
+MARIA JOSE CASTRO FARIAS LIMA PROFESSOR EM EXTINCAO PENSÃO 
+FERNANDA BUENO FERREIRA DA SILVA PROFESSOR UNEMAT LC 534/2014 PENSÃO 
+RICARDO AMBROSIO CURVO FILHO PROFESSOR UNEMAT LC 534/2014 PENSÃO 
+JOSE RAIMUNDO DE LIMA PROFIS ASSIST NIV MEDIO SERV SAUDE SUS PENSÃO 
+CLAUDIO DA SILVA GONCALVES PROFIS TEC NIV MEDIO SERV SAUDE SUS PENSÃO 
+DANIEL DA SILVA GONCALVES PROFIS TEC NIV MEDIO SERV SAUDE SUS PENSÃO 
+JOSE AUGUSTO EUFRAZIO PROFIS TEC NIV MEDIO SERV SAUDE SUS PENSÃO 
+ANAIR PERES FRANK PROFIS TEC NIV SUPERIOR SERV SAUDE SUS PENSÃO 
+BENEDITO DA COSTA RIBEIRO FILHO PROFIS TEC NIV SUPERIOR SERV SAUDE SUS PENSÃO 
+
+[página 15]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 15 de 51 
+  
+MARLENE LOPES PLASTER PROFIS TEC NIV SUPERIOR SERV SAUDE SUS PENSÃO 
+WILSON SANTOS BARROS PROFIS TEC NIV SUPERIOR SERV SAUDE SUS PENSÃO 
+MARIA DO SOCORRO NERONE LEITE DE 
+OLIVEIRA SEGUNDO SARGENTO LC 541/2014 PENSÃO 
+SOLANGE ALVES CRUZ DE SOUZA SEGUNDO SARGENTO LC 541/2014 PENSÃO 
+APARECIDA DA CRUZ MORALECO SEGUNDO TENENTE LC 541/2014 PENSÃO 
+MARIA MAZZARELLO DA COSTA HOSHI SEGUNDO TENENTE LC 541/2014 PENSÃO 
+NILZETE GONCALINA MARTINS LARA SEGUNDO TENENTE LC 541/2014 PENSÃO 
+CLAUDILENE BOAVENTURA DE JESUS 
+MIRANDA SOLDADO PENSÃO 
+FLORIPES NETA SONAQUE SOLDADO PENSÃO 
+JULIA MONTEIRO SANTOS SOLDADO PENSÃO 
+NATA BOAVENTURA DE MIRANDA SOLDADO PENSÃO 
+RAFAEL JOSE SOUZA DOS SANTOS SOLDADO PENSÃO 
+REINALDO FELIPE JANUARIO SONAQUE SOLDADO PENSÃO 
+ANTHONY FRANCESCO REOLON LARA SOLDADO LC 541/2014 PENSÃO 
+GLEICIANI SAWARIS SOLDADO LC 541/2014 PENSÃO 
+GRAZIELLE THAYZE ALVES PRADO SOLDADO LC 541/2014 PENSÃO 
+IZABELLA REOLON LARA SOLDADO LC 541/2014 PENSÃO 
+LAURIANGE APARECIDA DE FIGUEIREDO SOLDADO LC 541/2014 PENSÃO 
+ROSA DOS SANTOS MENDES SOLDADO LC 541/2014 PENSÃO 
+EDJANE MARIA MARTINS PETEA SUB-TENENTE LC 541/2014 PENSÃO 
+LINDALVA CARNEIRO DA SILVA LUZ TEC ADM EDUC PROFISSIONALIZADO-30 PENSÃO 
+DANIEL KLEIN DOURADOS TECNICO ADMINISTRATIVO L 10052 PENSÃO 
+ALEXANDRINA BATISTA CAMPOS TECNICO DESENV ECO SOC L 10177/14 PENSÃO 
+DAVINA MOREIRA DE OLIVEIRA TECNICO DESENV ECO SOC L 10177/14 PENSÃO 
+EDMILSON VITAL DE FRANCA TECNICO DESENV ECO SOC L 10177/14 PENSÃO 
+LUANA LIMA CONCEICAO NASCIMENTO DE 
+CARVALHO TECNICO DESENV ECO SOC L 10177/14 PENSÃO 
+IRACY VITALINO DA SILVA VALERIANO TECNICO DO SUS PENSÃO 
+IRENE VIEIRA DA SILVA TENENTE CORONEL LC 541/2014 PENSÃO 
+MURILO FERNANDES AUGUSTO TENENTE CORONEL LC 541/2014 PENSÃO 
+RENATA FERNANDES DA SILVA AUGUSTO TENENTE CORONEL LC 541/2014 PENSÃO 
+MARIA DO SOCORRO SILVERIO DA SILVA DE 
+OLIVEIRA TERCEIRO SARGENTO PENSÃO 
+ADALBERTO CORVOSIER DE ALENCAR TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+DARLAN SANTANA LEITE TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+ELIZABETH NEVES DE CAMPOS TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+
+[página 16]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 16 de 51 
+ 
+MARGARETE FATIMA DE LIMA TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+MAURICEIA DE FREITAS SILVA FERREIRA TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+PEROLA SOFIA PEREIRA DA SILVA TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+SAMUEL FERREIRA DA SILVA TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+SEBASTIANA GONCALVES DE ARRUDA ROCHA TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+SHARA VITORIA FERREIRA DA SILVA TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+SUELEN DA VEIGA BORGES LEAO TERCEIRO SARGENTO LC 541/2014 PENSÃO 
+MARIA DALCA TOLENTINO SILVEIRO VIGIA PENSÃO 
+FRANTHYESCO GIMENES MAORALIS   PENSÃO 
+MARCOS FRANCISCO DE LIMA CUNHA TERCEIRO SARGENTO LC 541/2014 
+REFORMA POR 
+INVALIDEZ - 
+DEFINITIVA 
+JACKSON FABRICIO OLIVEIRA DWORAK AGENTE DO SERVICO DE TRÂNSITO LC 505/13 REVISÃO DE APOSENTADORIA 
+MARIA POLIANA DE LIMA ANTONIO PROFESSOR EDUC. BÁSICA REVISÃO DE APOSENTADORIA 
+CICERO GOMES SANTIAGO SOLDADO REVISÃO DE REFORMA 
+Segundo análise, atestamos, c onforme se observa, as inativações com 
+menor média de idade estão nas carreiras militar, sistema penitenciário e polícia civil.  
+Esta diferença se refere às particularidades da atividade que foram reconhecidas na 
+legislação previdenciária, em especial, na Emenda à Constituição Estadual n º 92/2020. 
+Os processos mapeados neste trimestre não apresentaram irregularidades e os envios 
+obedeceram aos prazos estabelecidos. 
+ 
+ 
+3.2. Folha de Pagamento 
+Com relação aos estornos ou algum tipo de ressarcimento, como de 
+praxe, através de conferências regulares, da Gerência de Folha de Pagamento foram 
+corrigidos a tempo de serem inseridos no ciclo da folha do mês corrente.  
+Valor pago a maior ou indevidamente na maioria dos casos é corrigido no 
+próprio ciclo de folha, se valor indevido a menor a diferença é ressarcida na próxima 
+folha. Se valor indevido recebido é a maior desconta-se aplicando o Art. 66 da LC 04/90. 
+
+[página 17]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 17 de 51 
+  
+Se identificado a posterior. É confeccionada  ordem de serviço e comunicação ao 
+servidor.  
+A unidade de Conformidade de Processos destaca que, neste 2° trimestre, 
+conforme verificação do mapeamento da folha de pagamento do MTprev, neste 2° 
+trimestre de 2021, não houve intercorrência, e nem a necessid ade de uma 
+suplementação orçamentaria.  
+ 
+ 
+3.2.1. Folha de Pagamento Aposentados / Pensionistas  
+Segue tabelas abaixo quantificando os trabalhos realizados na Folha de 
+Pagamento dos aposentados e pensionistas Civil e Militar. 
+ 
+Folha de 
+Pagamento  
+CIVIL 
+1º Trimestre 
+JAN FEV MAR 
+Quant R$ Quant R$ Quant R$ 
+Aposentados 24.776 198.078.441,87  24.760  197.966.832,32  24.722  198.157.592,35 
+Pensionistas 5.584 32.355.465,61  5.587  32.164.386,31  5.422  28.857.913,38 
+Total 30.360 230.433.807,48 30.347 230.728.218,63 30.144 227.015.505,73 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6 
+ 
+Folha de 
+Pagamento  
+CIVIL 
+2º Trimestre 
+ABR MAI JUN 
+Quant R$ Quant R$ Quant R$ 
+Aposentados 24.622 197.981.650,83 24.548 201.502.393,89 24.539 201.582.741,37 
+Pensionistas 5.426 30.762.142,47 5.419 31.081.693,87 5.443 31.406.019,45 
+Total 30.048 228.743.793,30 29.967 232.584.087,76 30.994 232.988.760,82 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6 
+ 
+Entre os períodos do 1° e 2° trimestre identificamos que houve uma 
+queda de quantidade de aposentados civil. Foram menos 237 nestes períodos e quanto 
+aos pensionistas foram no total de 141 pensões. 
+
+[página 18]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 18 de 51 
+ 
+ 
+Folha de 
+Pagamento  
+MILITAR 
+1º Trimestre 
+JAN FEV MAR 
+Quant R$ Quant R$ Quant R$ 
+Aposentados 3.818 41.512.735,93  3.829  41.749.708,49  3.824 41.183.868,71  
+Pensionistas 1.160 8.756.529,31  1.164  8.734.955,46  1.343 12.126.849,29  
+Total 4.978 50.269.265,24 4.993 50.484.663,95 5.167 53.310.718,00 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6 
+ 
+Folha de 
+Pagamento  
+MILITAR 
+1º Trimestre 
+ABR MAI JUN 
+Quant R$ Quant R$ Quant R$ 
+Aposentados 3.822 40.981.608,14 3.811  41.662.072,44  3.812  41.743.048,18 
+Pensionistas 1.346 10.236.402,75 1.352  10.358.064,90  1.369  10.506.684,65 
+Total 5.168 51.218.010,89 5.163 52.020.137,34 5.181 52.249.732,83 
+Fonte: relatório SEAP 1402,1406,1416 – FIPLAN – FIP 729 EXTRATO CONTA 1042705-6 /Gerencia de Arrecadação MTPREV 
+ 
+Em análise, do período na tabela dos aposentados e pensionistas militares 
+inativos, verificou-se que o aumento dos pensionistas, não foi proporcional ao número 
+dos aposentados. Do maior número apresentado de aposentados ao menor a diferença 
+é de 17 aposentadorias a menos, e quanto aos pensionistas de janeiro a junho houve 
+aumento de 229 pensões, devido aos óbitos ocorridos por causa da pandemia. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[página 19]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 19 de 51 
+  
+ 
+3.2.2. Folha de Pagamento de Ativos do MTPREV 
+Folha de 
+Pagamento  
+Ativos MTPREV 
+1º Trimestre 
+JAN FEV MAR 
+Quant R$ Quant R$ Quant R$ 
+Efetivos             
+Efetivos 
+comissionados             
+Exclusivamente 
+comissionados             
+Cedidos de 
+outros órgãos  12  223.878,86  13  225.352,45 13  238.192,60  
+Estagiários 47   49.696,58 45   53.174,09 53   53.535,03 
+Terceirizados    41.370,75    64.483,97    67.008,96 
+Total 0 0,00 0 0,00 0 0,00 
+   
+
+[página 20]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 20 de 51 
+ 
+Folha de 
+Pagamento  
+Ativos MTPREV 
+2º Trimestre 
+ABR MAI JUN 
+Quant R$ Quant R$ Quant R$ 
+Efetivos             
+Efetivos 
+comissionados             
+Exclusivamente 
+comissionados             
+Cedidos de 
+outros órgãos  13  222.336,60  13  230.036,29 14  356.796,95  
+Estagiários 50   58.944,08 53   63.321,86 58   68.571,42 
+Terceirizados    67.008,96    67.008,96    65.843,58 
+Total 0 0,00 0 0,00 0 0,00 
+ 
+ 
+ 
+4. CENSO PREVIDENCIÁRIO 
+A execução do Censo Previdenciário (recadastramento), foi realizado 
+através do Contrato Nº 033/2020/MTPREV celebrado com Agenda Censo, onde 
+descreve os resultados alcançados; as dificuldades encontradas; a tecnologia e a 
+metodologia utilizada; os dados quantitativos e comparativos, explicitando a situação 
+antes e após o Censo previdenciário; demonstrativo sintético da quantidade po r 
+categoria, por beneficiário; percentuais, identificação dos não recenseados; perfil dos 
+segurados com confecção de relatório estatístico e recomendações gerais. 
+Os atendimentos aos segurados inativos e pensionistas a princípio 
+ocorreriam em 08 polos decentralizados, porém em decorrência do Decreto Estadual Nº 
+837 publicado em 1º de março de 2021 aconteceram em 06 polos da seguinte forma: 
+Polo central Polo Cuiabá; Rota 01 Polo Cáceres; Polo Sinop; Polo Tangará da Serra; Rota 
+02 Polo Barra do Garças; Polo Rondonópolis; 
+
+[página 21]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 21 de 51 
+  
+Os polos de Alta Floresta e Vila Rica previstos inicialmente, foram 
+cancelados devido ao decreto Nº 836/2021 e o crescente aumento nos números de 
+mortes por COVID-19 no Estado. 
+ 
+ 
+Também foram feitos cadastros Backoffice, obedecendo as mesmas 
+regras do cadastro presencial. Caso fosse identificada inconsistência na fase de 
+auditoria, o registro era direcionado para uma equipe que e tais pendências eram 
+tratadas via telefone, e-mail e WhatsApp (MKTZAP), por isso foi de grande importância 
+a divulg ação do número de telefone do censo para dar segurança ao segurado em 
+replicar as informações. Caso a auditoria aprovasse o registro, o sistema gerava um 
+protocolo definitivo que era encaminhado via e -mail para o servidor, atestando a 
+conclusão do Censo. 
+O censo aconteceu de forma descentralizada sendo inicialmente 
+planejada para acontecer em oito polos no estado, tendo uma equipe fixa na capital e 
+duas rotas itinerantes pelo estado conforme segue:  
+• Polo Cuiabá: O censo presencial no estado de Cuiabá aconte ceu no 
+auditório da controladoria geral do estado (CGE) de 14/12/2020 a 11/06/2021, 
+tendo sido prorrogado até 09/07/2021. 
+• Polo Cáceres: Aconteceu entre os  dias 14/12/2020 a 13/01/2021 no 
+Campus da UNEMAT, com o bom andamento do processo. Registrou um total de 
+1.444 agendamentos, e  efetivou  1.141 atendimentos; 
+• Polo Tangará da Serra: Aconteceu nos dias 22/01/2021 a 10/02/2021 na 
+Escola Estadual 29 de Novembro. O polo teve um total de 853 agendamentos e 
+efetivou 704 atendimentos; 
+
+
+[página 22]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 22 de 51 
+ 
+• Polo Rondonópolis: Ocorreu nos dias 18/01/2021 a 08/02/2021 na Escola 
+Estadual Major Otávio Pitaluga; 
+• Polo Sinop: O polo teve seus atendimentos planejados para ocorrer 
+durante 10 dias úteis, do dia 23/02/2021 a 08/03/2021, porém conforme 
+decreto Nº 836/2021, o atendimento presencial  foi suspenso por 01 dia, 
+totalizando 06 (seis) dias úteis de atendimento. Nesses seis dias úteis o polo 
+apresentou um total de 395 agendamentos, efetivando 336 atendimentos; 
+• Polo Barra do Garças: O polo de Barra do Garças havia sido planejado para 
+funcionar durante 10 dias úteis, do dia 24/02/2021 a 09/03/2021, porém em 
+atendimento ao decreto Nº 836/2021, Foram feitos apenas 05 (cinco) dias uteis 
+de atendimento, o polo apresentou um total de 884 agendamentos, efetivou 824 
+atendimentos; 
+• Polo Vila Rica e Alta Floresta: Os polos de Vila Rica e Alta Floresta eram os 
+últimos polos do interior a acontecer, porém o decreto Nº 836/2021 e o 
+crescente aumento nos números de mortes por COVID -19 no Estado, a gestão 
+do MTPREV juntamente com a contratada procederam uma a nálise de riscos e 
+entenderam que no melhor cenário para os segurados seria a suspenção desses 
+polos, passando esses a realizarem o recadastramento de maneira online. 
+ 
+O censo Previdenciário, inicialmente aconteceria apenas para os 
+segurados do poder Executivo, porém, ao longo do andamento do projeto o TJ/MT - 
+Tribunal de Justiça do Estado de Mato Grosso e o TCE/MT – Tribunal de Contas do Estado 
+de Mato Grosso, aderiram ao censo. 
+ 
+ 
+Ao observar o número de não recadastrados é possível notar que das 
+5.132 fizeram o recadastramento, e  4.494 tiveram seu benefício encerrado durante o 
+censo, sendo o valor real de abstenção de apenas 638 entre aposentados e pensionistas, 
+tendo percentual real recadastrado de 98,13%. 
+ 
+
+
+[página 23]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 23 de 51 
+  
+ 
+Ao observar a base recadastrada do executivo, é possível notar que a 
+abstenção real foram de 550 entre aposentados e pensionistas, sendo o percentual real 
+de recadastrados de 98,29%. 
+ 
+Da base recadastrada do MTPREV, estão ligados ao TJ/MT , nota-se que a 
+abstenção ficou em 77  entre aposentados e pensionistas, sendo o percentual real de 
+recadastrados de 93,60%. 
+ 
+ 
+Já ao TCE/MT o percentual real de recadastrados de 95,04%. 
+A previsão era de 35.845 recadastramentos de segurados, todavia a base 
+de dados nos forneceu 38.624 segurados, visto que houve adesão dos Tribunais Justiça 
+e de Contas do estado de mato Grosso. Do total enviado para a base do censo, 32.492 
+segurados foram recadastrados, sendo que dos 638 não recadastrados,  4.494 não se 
+recadastraram por finalização do benefício. Caso o não comparecimento dentro do 
+prazo estipulado, a recomendação de procedimento é a suspensão do pagamento dos 
+
+
+[página 24]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 24 de 51 
+ 
+não recadastrados, com a finalidade de evitar ou mesmo reduzir os potenciais prejuízos 
+ao erário. 
+ 
+ 
+5. COMPENSAÇÃO PREVIDENCIÁRIA 
+Abaixo avaliamos os procedimentos que estão sendo adotados para o 
+levantamento de dados e apuração da Compensação Previdenciária entre os Regimes 
+de Previdência, sendo respectivamente: Requerimentos de Compensação 
+Previdenciária; Análise de Requerimentos do RGPS; Ajuste de Contas. 
+ 
+5.1. Requerimentos de Compensação Previdenciária 
+É o meio pelo qual o Regime Próprio de Previdência (RPPS) requer ao 
+Regime Geral de Previdência Social (RGPS) a compensação previdenciária de um 
+benefício de aposentadoria concedida com cômputo de tempo de contribuição ao RGPS 
+e as pensões por morte que deles decorrerem. 
+ 
+5.1.1. Requerimento de Aposentadoria 
+Para o requerimento de compensação de aposentadoria é realizada uma 
+triagem dos processos de concessão do benefício, onde são identificadas as averbações 
+com Certidão de Tempo de Contribuição do RGPS e dos demais RPPS e se o benefício já 
+foi homologado pelo Tribunal de Contas do Estado de Mato Grosso (TCE/MT). Em caso 
+positivo, informa -se na planilha de controle e cria -se uma pasta contendo os 
+documentos que deverão ser postados no requerimento ao RGPS do sistema Comprev, 
+são eles:  
+• CTC averbada;  
+• ato de aposentadoria publicado e  
+• a homologação do Tribunal de Contas publicada. 
+
+[página 25]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 25 de 51 
+  
+Em situações em que o servidor teve vínculo no Estado de Mato Grosso 
+com contribuições ao RGPS e que foi aproveitado na aposentadoria sem averbação de 
+CTC, é necessário salvar também u m documento que comprove a vinculação com o 
+RGPS para atestar a CTC do Ente. 
+Na fase de análise, acessa-se o espelho e a Vida Funcional no processo de 
+concessão de aposentadoria para elaborar o Mapa da Compensação onde são descritos 
+todos os períodos e contagem do tempo utilizado no benefício, bem como, o tempo de 
+contribuição ao Regime de Origem que será solicitado na compensação, nessa fase 
+elabora-se também a CTC do Ente, quando for o caso. 
+Feito isso, os documentos salvos, Mapa e CTC do Ente elaborados são 
+encaminhados aos conferentes, que faz a conferência na íntegra da triagem e análise 
+realizada. Se confirmarem a análise, encaminha-se o mapa e CTC do Ente para assinatura 
+do Gerente e do C oordenador que depois retornam ao analista para postagem no 
+sistema Comprev. 
+No segundo trimestre de 2021 (abril, maio e junho) foram requeridas 635 
+compensações de aposentadoria ao INSS, identificados 58 benefícios que deve aguardar 
+a Homologação do TCE/MT para posterior requerimento e 260 benefícios com 
+averbação de outros para requerer a compensação após a homologação deste módulo 
+no sistema Comprev. 
+Importante informar que nesse trimestre foram triados os processos de 
+aposentadorias concedidas em 2017, utilizando-se do sistema E-turmalina, e processos 
+do período de 2002 a 2010 do sistema Gdprev, portanto grande parte dos benefícios já 
+estavam homologados e com requerimento de compensação realizadas ao RGPS. 
+Ainda no trimestre foram cumpridas 03 exigências realizadas pelo INSS 
+para requerimentos de aposentadoria, que obt iveram aprovação e pagamento na 
+competência junho de 2021. 
+ 
+
+[página 26]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 26 de 51 
+ 
+5.1.2. Requerimento de Pensão 
+A triagem de Pensão por Morte é realizada a partir das compensações de 
+aposentadoria no sistema Comprev. Se a compensação foi cessada por óbito e o 
+benefício de aposentadoria gerou uma pensão, essa terá direito a compensação 
+previdenciária, essa identificação é feita na fase de triagem. 
+Ainda na triagem é verificado se a pensão foi homologada pelo TCE/MT e 
+em caso positivo, salva -se a publicação do Acordão, publicação do ato de concessão, 
+certidão de óbito, casamento, nascimento ou de união estável. Se a 
+homologação/acórdão ainda não foi publicada, apenas identifica -se na planilha de 
+controle. 
+Na análise de pensão não há necessidade de elaboração de documento 
+complementar, portanto a conferência consiste em confirmar o direito a compensação 
+e os documentos levantados. Após a conferência, efetiva-se o requerimento no sistema 
+Comprev. 
+No trimestre foram postados no sistema Comprev 97 requerimentos de 
+pensão por morte e identificados 151 aguardando homologação do TCE/MT para 
+posterior efetivação do requerimento. 
+ 
+5.2. Análise de Requerimentos do RGPS 
+São as solicitações de compensação previdenciária feitas pelo  INSS cujo 
+benefício tenha sido concedido com tempo de contribuição e CTC emitida pelo RPPS do 
+Estado de Mato Grosso. 
+Para análise dos requerimentos do INSS o analista acessa o requerimento 
+na ordem cronológica em que aparece no sistema Comprev e faz a conferência de todos 
+as informações e documentos apresentados, objetivando validar a compensação 
+previdenciária solicitada ou não. Caso alguma informação ou documento esteja em 
+
+[página 27]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 27 de 51 
+  
+desacordo, abre-se exigência para que o INSS corrija a informação indicada, apenas se o 
+analista julgar que o requerimento apresentado não é passível de compensação, este é 
+indeferido. 
+No segundo trimestre de 2021 foram analisados 174 requerimentos de 
+compensação emitidos pelo INSS, sendo que: 08 foram aprovados, 32 foram indeferidos 
+e para os outros 134 foram abertas exigências. 
+ 
+5.3. Ajuste de Contas 
+Ao término de cada competência aguarda -se a liberação da prévia e 
+consolidação da folha de pagamento no sistema Comprev conforme cronograma 
+disponibilizado mensalmente pela Secretaria de Previdência – SPREV, gera-se o relatório 
+de ajustes de contas da competência onde são levantados os valores de receitas de pro 
+rata, passivo e glosa ao RPPS e também as despesas de pro rata, passivo e glosa devidos 
+ao RGPS para controle e elaboração de relatórios que são enviados mensalmente à 
+Coordenadoria de Receitas Previdenciárias. 
+Os resultados do segundo trimestre de 2021  com valores acumulados, 
+estão apresentados no quadro abaixo: 
+Produto RPPS RGPS 
+Estoque e Passivo R$ 563.038,56 R$ 286.214,05 
+Fluxo de Pro rata Mensal R$ 5.639.932,18 R$ 733.181,41 
+Glosas R$ 2.040.598,37 R$ 7.622,38 
+Saldo Bruto R$ 5.050.460,58 R$ 1.011.810,94 
+Saldo líquido a receber (RPPS) R$ 4.038.649,64 
+ 
+Após confirmação pela Gerência de Arrecadação do valor creditado 
+referente ao saldo de compensação previdenciária em conta própria do Comprev 
+(ocorre no quinto dia útil do mês seguinte ao fechamento da folha), confere -se com o 
+valor informado no relatório do sistema Comprev para informar via Comunicação 
+
+[página 28]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 28 de 51 
+ 
+Interna - CI à Gerência Financeira. Nesse documento são informados os valores de 
+receita e despesas apuradas para a competência, bem como, o saldo líquido creditado. 
+Os valores acumulados no segundo trimestre de 2021, são apresentados 
+no quadro abaixo: 
+Valor da receita (RO) R$ 5.050.460,58 
+Valor da despesa (RI) R$ 1.011.810,94 
+Saldo Líquido recebido R$ 4.038.649,64 
+ 
+Analisando os procedimentos para requerimento de compensação 
+previdenciária junto ao INSS, segundo o manual e o fluxo de procedimentos, a Unidade 
+de Conformidade pode identificar que os 635 requerimentos postados estavam 
+conforme, pois ao ser inserido no sistema um requerimento com falta de documentação 
+ele é automaticamente colocado em exigência, o que não aconteceu com nenhuma das 
+solicitações. Os benefícios que aguardam homologação por parte do TCE -MT, estão na 
+fila de processos a serem analisados naquele Tribunal não havendo ações a serem feitas 
+antes dessa conclusão, segundo informações da Gerência de Compensação. 
+Quanto às 174 análises realizadas , identificamos que as aprovações e os 
+indeferimentos seguiram os parâmetros estabelecidos pelo DECRETO Nº 10.188, DE 20 
+DE DEZEMBRO DE 2019  bem como as exigências abertas nas quais d etectamos, por 
+amostragem em consulta a  8 requeri mentos com abertura de exigência  dentro do 
+sistema COMPREV , que as mesmas estão em conformidade com as normas 
+estabelecidas pelo decreto supracitado onde 04 requerimentos necessitam de correção 
+no cômputo de tempo e outros 04 de envio de Certidão de Tempo de Contribuição 
+completa. 
+Assim sendo, a Unidade de Conformidade conclui que os procedimentos 
+operacionais se encontram dentro dos critérios definidos no Mapeamento e 
+Manualização do MTPREV, bem como atendendo as legislações vigentes sobre o 
+assunto" 
+
+[página 29]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 29 de 51 
+  
+ 
+6. INVESTIMENTOS 
+Esta aferição visa o cumprimento do conjunto de atividades das áreas de 
+investimentos e atuária de maneira a possibilitar que as ações sejam desenvolvidas 
+dentro dos padrões de legalidade. 
+6.1. Gestão dos Investimentos 
+A política de investimentos foi elaborada pelo Comitê de Investimentos e 
+devidamente aprovada pelo Conselho de Previdência, encontra-se publicada no sítio do 
+MTPrev ( http://www.mtprev.mt.gov.br/politica-anual-de-investimentos ), diante de tal 
+aprovação e seguindo os padrões regulamentares e legais foi executado o 
+credenciamento do Banco do Brasil no prazo regulamentar, como o Banco do Brasil 
+possui contrato com o Estado de Mato Gro sso de exclusividade para  a gestão do caixa 
+estadual é feito ainda assim o levantamento dos indicadores de solvência do Banco do 
+Brasil a fim de permitir que os recursos previdenciários  sejam                                                       
+alocados em uma instituição financeira solvente, a documentação do                                                   
+credenciamento se encontra publicado no sítio do MTPrev                                                                                                                      
+(http://www.mtprev.mt.gov.br/credenciamento-das-instituicoes-financeiras ). 
+Constatou-se que o Banco do Brasil apresenta condições para 
+recepcionar os recursos previdenciários do Estado de Mato Grosso.  
+As autorizações de aplicações e resgates utilizadas para a movimentação 
+financeira dos recursos previdenciárias foram devidamente elaboradas para cada 
+movimento de aplicação e resgate dos recurso s previdenciários e encontra m-se 
+devidamente registrado s no Demonstrativo DAIR no Cadprev do Ministério da 
+Previdência e Trabalho além das publicações no sítio do MTPrev                                                                                       
+( http://www.mtprev.mt.gov.br/apr ). 
+Os ajustes para enquadramento das aplicações foram efetuados com 
+sucesso a fim de respeitar a legislação vigente sobre a matéria, a saber a Resolução do 
+
+[página 30]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 30 de 51 
+ 
+Conselho Monetário Nacional nº 3922/2010, prova disso é a aprovação sem ressalvas 
+pelo Comitê de Investimentos conforme atas publicadas no sítio do MTPrev  
+(http://www.mtprev.mt.gov.br/comite-de-investimentos), além da ausência de 
+notificações do CadPrev sobre possíveis desenquadramentos das aplicações. 
+Os Demonstrativos DAIR do MTPrev encontram -se devidamente 
+publicados no sítio do CADPREV e dessa maneira tem-se cumprido o envio mensal e no 
+prazo regulamentar dos demonstrativos DAIR, evidencia -se por meio da figura 
+apresentada a seguir: 
+ 
+ 
+Observa-se que os padrões normativos e legais estão devidamente 
+alcançados e dessa maneira a seguir apresentaremos os resultados gerenciais da 
+excelência de atendimento normativo/legal das aplicações de recursos previdenciários 
+do MTPrev, ainda que sejam r ecursos de fluxos de caixas e as operações sejam de 
+curtíssimo prazo não se enquadrando sequer no conceito de investimentos, que 
+pressupõe que os recursos ficam pelo menos um ano aplicado/investido.  
+ 
+
+
+[página 31]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+   Página 31 de 51 
+  
+6.2. Resultados da Gestão de Investimentos  
+Consequência da minúcia da observância normativa e do foco em 
+resultados, a seguir apresentamos os resultados alcançados: 
+ 
+✓ Alocações das Contas em seus respectivos Fundos de Investimentos 
+Observa-se que os recursos estão alocados em fundos do Banco do Brasil 
+específicos para atender carteiras previdenciárias e na conta benefícios estão alocados 
+R$ 61,8 milhões, na conta taxa administrativa R$ 25,3 milhões, na conta de Comprev R$ 
+903,5 mil e por fim na conta específica dos militares o montante aplicado é de R$ 23,8 
+milhões, totalizando R$ 111,9 milhões. 
+
+[página 32]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 32 de 51 
+ 
+✓ Tabela de Alocações das Contas em seus respectivos Fundos de Investimentos 
+ 
+ 
+
+
+[página 33]
+                                                                                                                         Mato Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 33 de 51 
+  
+ 
+✓ Enquadramento das Posições 
+ Os recursos estão alocados da seguinte forma: 80,3% em FI RFIRF -M1, o máximo permitido é 100%, e 19,89% FI RF 
+FLUXO, máximo permitido pela Resolução do CMN é 40%. Dessa maneira se evidencia o enquadramento da carteira. 
+ 
+
+
+[página 34]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 34 de 51 
+ 
+ 
+✓ Rentabilidade 
+No período de abril a junho aferiu um montante de R$ 481.712,36 de rendimento líquido, no acumulado do ano o 
+rendimento foi de R$ 629,5 mil, observa-se um crescimento da rentabilidade em função do aumento da SELIC. 
+ 
+
+
+[página 35]
+                                                                                                                         Mato Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 35 de 51 
+  
+✓ Comparativo de Rentabilidade 2021 versus 2020 
+ No período de abril a junho de 2021, o rendimento acumulado de 2021 foi 27,65% superior ao mesmo período de 
+2020, isso se deve basicamente ao aumento da taxa de juros básica da economia, SELIC, que saiu de um patamar de 2,00% em 2020  para 
+os atuais 5,25%.  Nos meses de abril a junho é perceptível o ganho de rentabilidade de 2021 em relação à 2020, decorrência da superação 
+da COVID-19 e do movimento de elevação da SELIC, tendência que deve se confirmar no período de agosto a dezembro de 2021.  
+ 
+
+
+[página 36]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 36 de 51 
+ 
+✓ Considerações relevantes   
+A análise recente dos indicadores de atividade econômica corrobora, em 
+grande medida, às expectativas da Coordenadoria de Investimentos e Atuária da 
+Diretoria de Receitas Previdenciárias do MTPrev em relação aos cenários de curto e 
+médio prazo para a economia brasileira – discutidos em julho deste ano no âmbito do 
+Comitê de Investimentos. Co nforme prevíamos, apesar da melhora no ambiente 
+macroeconômico, refletida no aumento generalizado dos indicadores de confiança nos 
+últimos meses, o produto interno bruto (PIB) deverá apresentar um resultado próximo 
+à estabilidade no segundo trimestre, quan do comparado aos primeiros três meses do 
+ano. Enquanto os resultados do Monitor do PIB, da Fundação Getúlio Vargas (FGV), 
+indicam uma contração de 0,3% na margem do PIB no segundo trimestre, o Índice de 
+Atividade Econômica do Banco Central (IBC-Br) estima crescimento de 0,1% da atividade 
+econômica no mesmo período. De um lado, os efeitos do recrudescimento da pandemia 
+de Covid-19 sobre o nível de atividade no início de 2021 se mostraram menos intensos 
+do que no início da crise sanitária – como discutido na Carta de Conjuntura n º 51. De 
+outro lado, a indústria de transformação continuou enfrentando escassez de matéria -
+prima, o que restringiu a oferta em alguns segmentos. Além disso, o ritmo de 
+recuperação ainda modesto observado nos indicadores de mercado de trabalho, 
+juntamente com a aceleração da inflação, constituiu dificuldades para um crescimento 
+mais robusto da demanda interna.  
+Dado o cenário e as expectativas de mercado apresentadas é notório que 
+ao longo dos próximos meses teremos uma melhora da rentabilidade impulsionada pelo 
+aumento da Selic e dos riscos fiscais e políticos do país. 
+Em análise das informações da Gestão de Investimentos, a Unidade de 
+Conformidade constatou que o credenciamento da instituição financeira Banco do Brasil 
+seguiu os p arâmetros regulamentares e legais sendo realizada dentro do prazo anual 
+
+[página 37]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 37 de 51 
+  
+para o feito. O documento comprobatório desse procedimento encontra -se no link  
+http://www.mtprev.mt.gov.br/comite-de-investimentos para consulta. 
+Identificamos que os Demonstrativos de Aplicações e Investimentos de 
+Recursos – DAIR de abril, maio e junho foram enviados dentro do prazo conforme 
+consulta ao site do CADPREV. 
+Quanto a alocação de recursos nota-se que estão em conformidade com 
+a política anual de investimentos do MTPrev e com a Resolução 3922 d o CMN – 
+Conselho Monetário Nacional. 
+ 
+ 
+7. ARRECADAÇÃO 
+Foram analisados os procedimentos executados pela Gerência de 
+Arrecadação, visando garantir a efetiva arrecadação da contribuição previdenciária e 
+seu controle.  
+A contribuição previdenciária é originária de servidores ativos, e, inativos 
+(aposentados e pensionistas), assim sendo, a Gerência apura os valores a serem pagos, 
+informa as respectivas Unidades Orçamentárias – UOs, monitora e concilia os valores 
+apurados /pagos. 
+ 
+7.1. Arrecadação 
+Refere-se ao c álculo, cobrança e controle dos valores das contribuições 
+previdenciárias dos servidores do Poder Executivo do Estado de Mato Grosso, retido na 
+folha de pagamento. 
+ 
+1. Servidores Cedidos:  
+
+[página 38]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 38 de 51 
+ 
+O servidor poderá ser colocado à disposição de quaisquer órgãos da 
+União, Estado e Município, administração diretas e indiretas, com ou sem ônus para o 
+órgão cedente. 
+Durante a cessão os servidores podem manter o vínculo com o MTPREV, 
+desde que mantida a contribuição previdenciária mensal. 
+Atualmente os servidores cedidos não impactam na arrecadação 
+previdenciária.  
+ 
+2. Servidores em Mandatos Eletivos: 
+O servidor que estiver em mandato eletivo tem a obrigação de continuar 
+contribuindo com o Regime Próprio de Previdência Social do Estado de Mato Grosso, o 
+órgão cessionário faz o repasse ao MTPREV dos 42 % (14 % do servidor e 28% do 
+patronal). 
+Nos meses de abril a junho, 17 servidores estavam em mandatos eletivos, 
+dos quais 13 fizeram o repas se previdenciário ao MTPREV, totalizando o montante no 
+trimestre de  R$ 177.136,78  (cento e setenta e sete mil, cento e trinta e seis reais e 
+setenta e oito centavos), e 04 estão inadimplentes, sendo que para estes foram 
+efetuadas cobranças administrativas via AR. 
+ 
+3. Servidores Licenciados: 
+O servidor que sair de licença de interesse particular, mantém a qualidade 
+de segurado, porém, sua contribuição ficará suspensa durante o período, salvo se optar 
+por continuar contribuindo, dessa maneira deverá pagar 42% do seu salário base, sendo 
+14% que é a alíquota mensal para o segurado, acrescida de 28% da cota patronal. 
+Nos meses de abril a junho , 02 servidores em licença de interesse 
+particular, optaram por continuar contribuindo com a previdência, realizando o 
+recolhimento ao MTPREV, totalizando R$ 27.  955,94 (vinte e sete mil, novecentos e 
+noventa e cinco reais e noventa e quatro centavos).  
+ 
+
+[página 39]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 39 de 51 
+  
+7.2. Cobrança e controle dos processos dos óbitos 
+(aposentados e pensionistas falecidos) 
+São valores recebidos após o falecimento  e sacado indevidamente por 
+terceiros, dessa forma, a Gerência inicia o processo de ressarcimento junto a Instituição 
+Financeira, não havendo saldo, faz -se cobrança administrativa, não obtendo sucesso, 
+será formalizado processo e encaminhado a Procuradoria Geral do Estado para cobrança 
+judicial e a devida inscrição em Dívida Ativa, conforme a Lei Complementar 659 de abril 
+de 2020. 
+No trimestre, de abril a junho, foram ressarcidos junto ao Banco do Brasil 
+e via cobranças administrativas o valor de  R$ 875.581,12 (oitocentos e setenta e cinco 
+mil, quinhentos e oitenta e um reais e doze centavos). 
+      
+7.3. Demonstrativo de Informações Previdenciárias e 
+Repasses – DIPR 
+Demonstrativo que consolida os repasses de receitas previdenciárias, 
+contendo informações das contribuições de ativos e inativos, ressarcimento dos óbitos, 
+COMPREV, indenizações e outras receitas previdenciárias. 
+Os dados são lançados bimestralmente no sistema CADPREV 
+https://cadprev.previdencia.gov.br/Cadprev/pages/index.xhtml , da Secretaria de 
+Previdência, até o último dia do mês seguinte ao encerramento de cada bimestre do ano 
+civil, conforme tela abaixo: 
+ 
+
+[página 40]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 40 de 51 
+ 
+ 
+ 
+7.4. Gestão de Resultados 
+ 
+São elaborados relatórios com informações referente ao realizado no 
+mês e enviado à Coordenadoria de Receitas Previdenciárias, contendo informações de: 
+ressarcimento de óbitos, contribuições previdenciárias dos servidores cedidos/mandato 
+eletivo/licenciados. 
+As informações de receitas e despesas oriundas de contribuição dos 
+segurados e inativos, são publicadas mensalmente no site do MTPREV 
+(http://www.mtprev.mt.gov.br/receitas-e-despesas), conforme recorte do site MTPREV 
+abaixo: 
+ 
+
+
+[página 41]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 41 de 51 
+  
+ 
+ 
+ 
+Demonstrativo dos valores arrecadados no 2º trimestre de 2021 
+ 
+ 
+Na análise dos procedimentos da Gerência de Arrecadação observou -se 
+que o controle dos licenciados seguiu em conformidade com o fluxo do processo, os 04 
+
+
+[página 42]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 42 de 51 
+ 
+inadimplentes foram notificados para regularização com A.Rs que se encontram 
+juntados em seus respectivos processos. 
+Nos processos de ressarcimento de óbitos identificamos o envio de 
+ofícios ao Banco do Brasil para devolução dos valores contidos em conta dos falecidos. 
+Os valores que não constavam em conta foram cobrados através de ofícios enviados via 
+A.R aos representantes do espólio e ocorreu uma publicação no Diário Oficial nº 28.011 
+de 01 de junho de 2021 nas páginas 37 a 41, ações que estão conforme o manual de 
+pagamento de óbito publicado no sítio do MTPrev no link 
+http://www.mtprev.mt.gov.br/documents/5342163/10090868/Manual+Pagamento+Ap%C3%
+B3s+o+%C3%93bito.pdf/18682dd7-a625-7a61-ac1e-e1796ec8f01c.  
+A Unidade de Conformidade ainda detectou que no envio do DIPR houve 
+atraso nos dois primeiros bimestres do ano conforme tabela abaixo: 
+Periodicidade Data Limite Data de envio Situação 
+Jan - Fev 31/03/2021 06/04/2021 Envio fora do prazo 
+Mar - Abr 31/05/2021 14/06/2021 Envio fora do prazo 
+Mai - Jun 31/07/2021 16/07/2021 Prazo em conformidade 
+Questionado os motivos dos atrasos, a Gerência respondeu por meio de 
+e-mail que nos meses de janeiro e fevereiro o envio ocorreu normalmente no prazo e 
+em abril houve uma alteração por isso a data aparecer fora do prazo. Já no segundo 
+bimestre o atraso de fato ocorreu devido a um problema no sistema CADPREV, no qual 
+na época  deveria ser atualizada a legislação no Gescon ocorrendo assim o atraso no 
+envio. 
+ 
+ 
+ 
+ 
+
+[página 43]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 43 de 51 
+  
+8. TECNOLOGIA DA INFORMAÇÃO - Procedimentos de 
+contingência que determinem a existência de cópias e 
+segurança dos sistemas informatizados e dos bancos de 
+dados, controle de acesso – físico e lógico. 
+ 
+Quanto às atividades relativas aos procedimentos de contingência para 
+realização de cópias e segurança dos sistemas informatizados e dos bancos de dados, 
+controle de acesso – físico e lógico da Coordenadoria de Tecnologia da informação, 
+verifica-se a existência regulamentos e fluxos divulgados no site da autarquia: 
+• Fluxo de Controle de acesso (físico e lógico) 
+ 
+• Política Corporativa de Segurança da Informação - PCSI 
+• Manual de Controle de Cópia de Segurança da Informação 
+• Plano de Contingência MTI 
+ 
+ 
+A fim de evidenciar se o setor vem cumprindo o estabelecido nos fluxos 
+processuais, foram analisad as as informações abaixo relatadas pelo Coordenador de 
+Tecnologia da Informação, referentes aos meses abril, maior e junho/2021:  
+ 
+✓ Cópia dos comprovantes de entrega de login e senha dos acessos criados: 
+Quanto aos comprovantes de entrega de login e senha dos acessos 
+criados nos meses em análise, encaminhou uma amostra de 10 (dez) Ficha do Controle 
+de Acessos aos Sistemas Corporativos, que demonstrar estar de acordo com o Fluxo de 
+Acessos (físico e logico) e POP 01.TI.  
+ 
+✓ Relatório dos chamados recebidos nos meses de abril a junho, especificando a 
+quantidade atendida e a quantidade ainda pendente, se houver, com a respectiva 
+justificativa:  
+
+[página 44]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 44 de 51 
+ 
+O relatório do Sistema GLPI demonstrada a quantidade de chamados 
+realizados pelos servidores da autarquia no período d a análise, num total de 786 
+(setecentos e oitenta e seis), todos atendidos no prazo previsto. 
+ 
+ 
+ 
+Número de 
+chamados 
+abertos 
+Número de 
+chamados 
+solucionados 
+Tempo 
+médio para 
+se levar em 
+conta 
+Tempo 
+médio para 
+solução 
+Justificativa 
+786 784 01:42:17 04:39:48 
+ A diferença de chamados é 
+de devido a abertura de 02 
+chamado no último dia da 
+pesquisa do relatório. Mas 
+informo que foram 
+solucionados nos dias 
+seguintes 
+ 
+✓ Relatório das atividades de controle de cópia de segurança da informação, com 
+as intercorrências ocorridas no mês:  
+Com relação à atividade de cópia de segurança, foram evidenciados os 
+relatórios dos backups realizados no 1º semestre de 2021, que demonstraram não ter 
+havido intercorrências capazes de comprometer a integridade das informações, bem 
+como o cumprimento da periodicidade no backup das informações. A informação 
+provém do MTI, responsável pelo processamento, armazenamento guarda das 
+informações desta Autarquia, conforme demonstrado abaixo 
+
+[página 45]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 45 de 51 
+  
+ 
+ 
+CONFORMIDADE 
+ 
+Observa-se pelos relatórios dos backups, que a periodicidade de 
+realização não é exatamente a estabelecida no Manual de Controle de cópia de segurança 
+da informação, sendo feita de maneira mais espaçada, contudo, verificou-se também que, 
+tais serviços são inteiramente delegados à MTI.  
+Quanto ao controle de acesso lógico, em conversas com os servidores 
+dos setores envolvidos conclui-se que o Fluxo de Controle de acesso (físico e lógico) está 
+sendo reformulado/alterado visando a melhoria do controle de acessos. Estão sendo 
+elaborados formulários para todos os sistemas existentes, sendo que no momento é 
+preenchido apenas o formulário de acesso para Sistema gerido pela TI, que pudemos 
+verificar por meio da amostra de 4 formulários preenchidos.  
+Os atendimentos das demandas internas ocorreram dentro do esperado. 
+Ressalvadas as considerações acima, que foram possíveis verificar com 
+o material analisado, pode -se afirmar que de maneira geral que os procedimentos do 
+MTPREV estão em acordo com as normas internas estabelecidas para o se tor de 
+Tecnologia da Informação, mediante as informações prestadas pela coordenadoria de TI 
+do MTPREV para o período de análise. 
+  
+Client Save Set VM Name Owner Workflow Files Save Time Clone Retention Time Status Size Bytes  Size Gigabytes
+vm-0015 E:\  #NOME? MT PREV 336508 05/06/2020 20:03 05/06/2021 23:59browsable 2,514E+11 234,1343538
+vm-0015 E:\  #NOME? MTPREV 336505 01/05/2020 20:00 01/05/2021 23:59browsable 2,51399E+11 234,1339132
+vm-0015 E:\  #NOME? MT PREV 12 16/04/2021 20:00 16/05/2021 23:59browsable 1662244 0,001548085
+vm-0015 E:\  #NOME? MT PREV 12 09/04/2021 20:00 09/05/2021 23:59browsable 1657352 0,001543529
+vm-0015 E:\  #NOME? MT PREV 12 26/03/2021 20:00 26/04/2021 23:59browsable 1654908 0,001541253
+acrobata /home/oc4j  #NOME? MT PREV 4 14/04/2021 22:54 21/04/2021 23:59browsable 1586364 0,001477417
+acrobata /home/oc4j  #NOME? MT PREV 4 13/04/2021 22:54 20/04/2021 23:59browsable 1194216 0,0011122
+acrobata /home/oc4j  #NOME? MT PREV 5 26/03/2021 23:00 26/04/2021 23:59browsable 1119400 0,001042522
+acrobata /home/oc4j  #NOME? MT PREV 4 21/04/2021 22:51 28/04/2021 23:59browsable 1002040 0,000933222
+acrobata /home/oc4j  #NOME? MT PREV 4 20/04/2021 22:52 27/04/2021 23:59browsable 975140 0,00090817
+acrobata /home/oc4j  #NOME? MT PREV 4 12/04/2021 22:54 19/04/2021 23:59browsable 901600 0,00083968
+vm-0015 E:\  #NOME? MT PREV 5 20/04/2021 20:00 27/04/2021 23:59browsable 637172 0,000593413
+vm-0015 E:\  #NOME? MT PREV 5 14/04/2021 20:00 21/04/2021 23:59browsable 634724 0,000591133
+acrobata /home/oc4j  #NOME? MT PREV 4 11/04/2021 22:55 18/04/2021 23:59browsable 599372 0,000558209
+acrobata /home/oc4j  #NOME? MT PREV 4 10/04/2021 22:55 17/04/2021 23:59browsable 598152 0,000557072
+acrobata /home/oc4j  #NOME? MT PREV 5 09/04/2021 22:55 09/05/2021 23:59browsable 596888 0,000555895
+acrobata /home/oc4j  #NOME? MT PREV 4 19/04/2021 22:52 26/04/2021 23:59browsable 595912 0,000554986
+acrobata /home/oc4j  #NOME? MT PREV 4 18/04/2021 22:53 25/04/2021 23:59browsable 323784 0,000301547
+acrobata /home/oc4j  #NOME? MT PREV 5 16/04/2021 22:53 16/05/2021 23:59browsable 313344 0,000291824
+acrobata /home/oc4j  #NOME? MT PREV 4 17/04/2021 22:53 24/04/2021 23:59browsable 309376 0,000288129
+acrobata /home/oc4j  #NOME? MT PREV 5 15/04/2021 22:53 22/04/2021 23:59browsable 38624 3,59714E-05
+vm-0015 E:\  #NOME? MT PREV 3 21/04/2021 20:00 28/04/2021 23:59browsable 1288 1,19954E-06
+vm-0015 E:\  #NOME? MT PREV 3 19/04/2021 20:00 26/04/2021 23:59browsable 1288 1,19954E-06
+vm-0015 E:\  #NOME? MT PREV 3 18/04/2021 20:00 25/04/2021 23:59browsable 1288 1,19954E-06
+vm-0015 E:\  #NOME? MT PREV 3 17/04/2021 20:00 24/04/2021 23:59browsable 1288 1,19954E-06
+vm-0015 E:\  #NOME? MT PREV 3 15/04/2021 20:00 22/04/2021 23:59browsable 1288 1,19954E-06
+vm-0015 E:\  #NOME? MT PREV 3 13/04/2021 20:00 20/04/2021 23:59browsable 1288 1,19954E-06
+vm-0015 E:\  #NOME? MT PREV 3 12/04/2021 20:00 19/04/2021 23:59browsable 1288 1,19954E-06
+vm-0015 E:\  #NOME? MT PREV 3 11/04/2021 20:00 18/04/2021 23:59browsable 1288 1,19954E-06
+vm-0015 E:\  #NOME? MT PREV 3 10/04/2021 20:00 17/04/2021 23:59browsable 1288 1,19954E-06
+
+
+[página 46]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 46 de 51 
+ 
+9. ANÁLISES JURÍDICAS 
+PROCESSOS RECEBIDOS 
+TOTAL DE PROCESSOS   291 
+ENCAMINHADOS PELA PGE   200 
+ENCAMINHADOS PELO PODER JUDICIÁRIO 
+ 
+69 
+DIVERSOS   22 
+      
+DECISÕES PROFERIDAS 
+LIMINARES DEFERIDAS   55 
+LIMINARES INDEFERIDAS   18 
+SENTENÇAS   52 
+ACORDÃOS   27 
+  
+  
+PROCESSOS ANALISADOS POR PESSOA 
+AMANDA   130 
+MARCOS    109 
+BRUNO    16 
+MARIA EUNICE   36 
+ 
+PROCESSOS POR ASSUNTO 
+ALÍQUOTA DE 14% - MILITARES   44 
+ 
+Cumprimento de Acórdão - Processo Judicial: 1004362 -11.2020.8.11.0013, Processo 
+Administrativo: 194804/2021 - Referente a Alíquota de 14% - Recurso Inominado interposto 
+pelo Estado de Mato Grosso - Decisão Favorável ao Estado - Julgou improcedente os pedidos 
+iniciais do autor com fundamento no art. 487, I, do Código de Processo Civil, determinando o 
+Retorno a Alíquota de 14% - Autor: ADSON FAGUNDES DOS SANTOS E OUTROS. Recebemos 
+e-mail do Procurador Denis Lima de Oliveira em 13/05/2021 solicitando cumpriment o do 
+referido acórdão. Após encaminhamos os autos a Diretoria de Previdência/Gerência de Folha 
+de Pagamento, onde foi feita a alteração do Sistema Estadual de Administração de Pessoas - 
+SEAP - retornando a alíquota referente a contribuição previdenciária d os autores a 14%. Os 
+autos retornaram a Assessoria Jurídica para oficiar a Procuradoria Geral do Estado acerca do 
+cumprimento do acórdão. Após foi encaminhado o Ofício nº 1746/GAB/MTPREV/2021 ao 
+Procurador Denis Lima de Oliveira em 24/05/2021 - informando o cumprimento da demanda. 
+Processo administrativo arquivado em 25/06/2021. 
+ 
+ 
+ 
+ 
+  
+11% - DOBRO DO TETO   49 
+
+[página 47]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 47 de 51 
+  
+Liminar deferida - Processo Judicial: 1009973 -21.2021.8.11.0041, Processo Administrativo: 
+2021.0.01229 - Autora: CIBELIA MARIA LENTE DE MENEZES  - Recebemos o 
+OFÍCIO:3471/2021 por e-mail da Sra. Adriana Nazareno da Silva  - Analista Desenvolvimento 
+Econômico da PGE/MT, solicitando o cumprimento da decisão que determinou a aplicação 
+da alíquota de 11 % (onze por cento) sobre os valores que excederem ao dobro do teto do 
+Regime Geral de Previdência Social, nos termos do art. 2o, inciso IV, da LC 202/2004. - 
+Encaminhamos os autos a Diretoria de Previdência/Gerência de Folha de Pagamento, onde 
+foi feita a alteração no Sistema Estadual de Adminis tração de Pessoas - SEAP, onde foi 
+aplicada a alíquota de 11 % (onze por cento) conforme determinado. Os autos retornaram a 
+Assessoria Jurídica para oficiar a Procuradora Geral do Estado acerca do cumprimento da 
+decisão. Foi encaminhado o Ofício nº 2478/GAB/MTPREV/2021 a Analista Adriana Nazareno 
+da Silva acerca do cumprimento. O processo administrativo foi arquivado em 14/07/2021. 
+ 
+CONTRIBUIÇÃO PREVIDENCIÁRIA SOBRE VERBAS INDENIZATÓRIAS   26 
+* Cumprimento de sentença procedente - Processo Judicial: 1007943 -36.2021.8.11.0001, 
+Processo administrativo: 246657/2021 - Autora: DEISE FERREIRA ROMÃO DO NASCIMENTO  -
+Após o recebimento do Ofício 2409/SUBJUDICIAL/2021 enviado pelo Procurador Luiz Carlos 
+Pinheiro de Souza, verificamos que se tratava de sentença procedente afim de que fosse 
+suspensa a contribuição previdenciária sobre os adicionais noturnos e de insalubridade 
+percebidos pela autora, bem como determinou a restituição da soma dos valores descontados 
+anteriormente.  Encaminhamos os autos para Secretaria de Estado de Planejamento e Gestão 
+- SEPLAG, para cumprimento, visto que é a gestora da folha de pagamento. Foi encaminhado 
+o Ofício nº 1887/GAB/MTPREV/2021 ao Procurador do Estado Luiz Carlos P inheiro 
+informando o encaminhamento dos autos a SEPLAG.  
+ 
+ISENÇÃO DE IMPOSTO DE RENDA   11 
+* Liminar indeferida - Prestar Informação à Procuradoria Geral do Estado - Processo judicial 
+nº :1000336-22.2021.8.11.0049, Processo administrativo nº 278229/2021 - Autor: WALTER 
+SILVEIRA DOS SANTOS - Após o recebimento do Ofício nº 3.087/PGE/SUBFISCAL/202 1 - 
+Encaminhado pela Procuradora do Estado Natália Maria Pereira dos Santos, onde solicitava 
+informações acerca dos fatos narrados na inicial. Logo, foi elaborada a INFORMAÇÃO Nº 
+238/GAB/PRES, contendo as informações solicitadas pela Procuradoria, sendo es sas 
+encaminhadas por e -mail a Procuradora através do Ofício 2.131/GAB/MTPREV/2021. O 
+processo administrativo seguiu para arquivamento no dia 11/08/2021.  
+  
+PENSÃO POR MORTE  25 
+* Liminar Deferida - Cumprimento e Informação a Procuradoria Geral do Estado - Processo 
+judicial nº 1014667 -50.2021.8.11.0003, Processo administrativo: 2021.0.01321 - Autora: 
+LAYANY ASCHYLLEY COSTA DE ARAÚJO - Após o recebimento do Ofício nº 2346/2021/SGJ/PGE 
+- Encaminhado pela Procuradora do Estado Patrícia Capeleiro, onde solicitava o cumprimento 
+da decisão liminar que determinou a implantação do benefício de pensão por morte em favor 
+da autora, bem como solicitava informação acerca dos fatos narrados na inicial para auxílio 
+na defesa do Estado. Logo, encaminhamos a Procuradora Patrícia Capeleiro, através do Ofício 
+
+[página 48]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 48 de 51 
+ 
+nº 2497/GAB/MTPREV/2021 a INFORMAÇÃO Nº 252/2021/GAB/PRESIDÊNCIA.  Os autos 
+foram encaminhados para Diretoria de Previdência para cumprimento da decisão, após todos 
+os trâmites internos da diretoria, os autos retornaram cumpridos, com a devida implantação 
+do benefício. Encaminhamos o OFÍCIO Nº 2707/GAB/MTPREV/2021 contendo os 
+comprovantes do cumprimento da demanda a PGE.  Após o envio das informa ções e do 
+cumprimento da ordem judicial, os autos foram encaminhados a Gerência de Conformidade 
+para providências junto ao TCE-MT.  
+ 
+DIVERSOS   136 
+* Implantação de penhora judicial em folha de pagamento - Cumprimento de Ordem Judicial. 
+Processo Judicial: 2872-98.2004.811.0055, Processo administrativo: 2021.0.00921, - Servidor 
+executado: CLOVIS FAVERA - Após o recebimento do  Ofício nº 346/2021 Expedido pela 
+Segunda Vara Cível da Comarca de Tangará da Serra, onde determinou -se a implantação do 
+desconto de 50 parcelas na folha de pagamento do servidor, no valor de R$ 1.000,00 (um mil 
+reais), a ser depositado em nome de Célia Maria dos Santos, encaminhamos os autos a 
+Diretoria de Previdência/Folha de Pagamento para cumprimento da demanda. Após a 
+implantação da penhora, os autos retornaram a Assessoria Jurídica para que fossem oficiados 
+o Juízo e a Procuradoria Geral do Estado acerca do Cumprimento, foi encaminhado o Ofício 
+nº 1908/GAB/MTPREV/2021 a Segunda Vara Cível da Comarca de Tangará da Serra e a  PGE, 
+contendo os comprovantes do cumprimento em anexo. Após os autos administrativos foram 
+arquivados em 16/06/2021. 
+ 
+ 
+PROVIDÊNCIAS 
+ENCAMINHADOS PARA DIRETORIA DE PREVIDÊNCIA   154 
+ENCAMINHADOS PARA PGE    92 
+ENCAMINHADOS PARA SEPLAG   26 
+DIVERSOS   19 
+ 
+DEVOLUÇÕES 
+RETORNO DIPREV   103 
+ENVIADOS A PGE COM CUMPRIMENTO   101 
+INFORMAÇÕES ENVIADAS   88 
+ 
+REQUISIÇÕES DE PEQUENO VALOR (PAGAMENTOS E BLOQUEIOS) 
+TOTAL DE PROCESSOS RECEBIDOS   139 
+ENCAMINHADOS POR AMANDA   71 
+ENCAMINHADOS POR MARCOS   68 
+VALOR TOTAL R$ 1.003.068,96 
+VALOR MÉDIO R$ 7.216,32 
+ 
+  
+
+[página 49]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 49 de 51 
+  
+10. CANAIS DE ATENDIMENTO 
+O atendimento é realizado mediante equipe própria e conta com auxílio 
+do sistema MKTZap para concentração dos chamados por WhatsApp, e-mail e chat 
+online no website. No período entre 01.04.2021 a 30.06.2021 foram realizados 12.198 
+atendimentos, conforme detalhado na imagem abaixo: 
+ 
+ 
+Segregando por canais de informação, temos que o WhatsApp representa 
+a maior via de contato pela modalidade digital: 
+ 
+
+
+[página 50]
+Mato Grosso Previdência  
+Av. Dr. Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+Página 50 de 51 
+ 
+Referente ao atendimento presencial, foram 2.912 atendimentos 
+realizados, concentrando a maior parte em orie ntações gerais e no fornecimento de 
+informações relacionadas ao censo/recadastramento: 
+ 
+ 
+Por fim, os atendimentos telefônicos contaram 11.056 chamadas 
+atendidas. As chamadas telefônicas ainda não apresentam atendimento robotizado.  
+Porém, nova contratação foi realizada e a implantação da automação das 
+ligações está prevista para ocorrem em setembro. A proposta é que o menu automático 
+do atendimento telefônico apresente gravações com soluções para os problemas mais 
+corriqueiros, evitando a necessidade de atendimento por servidores. 
+Consolidando as informações, foram 26.166 atendimentos realizado s 
+pela Coordenadoria de Atendimento no segundo trimestre do ano de 2021. Desponta o 
+censo previdenciário como o principal assunto.  
+
+
+[página 51]
+                                                                                                                         Mato 
+Grosso Previdência  
+                                                                                                                                                                                                                                Av. Dr. 
+Hélio Ribeiro, 487 • Edifício Concorde  
+Residencial Paiaguás • CEP 78048-250   
++55 65 3363 5300 
+www.mtprev.mt.gov.br 
+ 
+ 
+ 
+      Página 51 de 51 
+  
+Nos atendimentos presenciais também foi verificado o aumento 
+considerável de emissão de declarações previdenciárias que visam a isenção de IPTU ao 
+requerente. Este tipo de atendimento pode ser reduzido mediante fornecimento da 
+declaração pela internet. Para isso, há Ordem de Serviço aberta e, no momento, 
+aguardamos a implementação pela equipe de tecnolog ia da informação da Secretaria 
+de Planejamento e Gestão. 
+ 
+11. CONCLUSÃO 
+De acordo com as in formações prestadas pelas áreas envolvidas, bem 
+como em análise dos fluxos e mapeamento dos processos executados  verificando a 
+operacionalização dos processos , a Unidade de Conform idade dos Processos do 
+MTPREV, entende que os proce dimentos adotados est ão conforme as legislações 
+vigente pertinentes a cada área e conforme o mapeamento e ma nualização vigentes, 
+entendendo que estes processos estão passando por uma reavaliação e modelagem 
+para atender as melhorias que foram executadas ao longo do período avaliado.  
+Sendo assim, apresentamos o relatório a Direção Superior para 
+deliberações que se fizerem necessárias. 
+  
+EQUIPE TÉCNICA UNIDADE DE CONFORMIDADE DE PROCESSOS 
+• Processos Diretoria de Previdência: Herica Angela Preza da Costa 
+• Processos Diretoria de Receitas Previdenciárias:  Rilton Cassio de Almeida 
+• Processos Diretoria de Administração Sistêmica: Aline Mezzomo Vasconcelos  
+ 
+• NGER MTPREV:  GUELFO LUIS MUNHOZ RODRIGUES 
+ROSANA LEITE DE ALMEIDA 
+Cuiabá – MT, 30 de Junho de 2021 
+ 

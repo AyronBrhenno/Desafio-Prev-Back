@@ -1,0 +1,15 @@
+# A lista de permissão limita o contexto do backend aos arquivos usados no build.
+# (documentos_originais/ e documentos_mtp/ somam ~3,6 GB e parte dos arquivos contém dados pessoais reais — nunca deve entrar.)
+**
+!pyproject.toml
+!alembic.ini
+!alembic/
+!app/
+!scripts/
+scripts/*
+!scripts/__init__.py
+!scripts/importar_acervo.py
+!scripts/seed.py
+!data/catalogo/
+**/__pycache__
+**/*.pyc

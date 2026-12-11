@@ -1,0 +1,48 @@
+{
+  "evolucao_temporal": [
+    {
+      "data": "2026-12-10",
+      "recebidas": 4,
+      "respondidas": 2
+    }
+  ],
+  "distribuicao_servico": [
+    {
+      "codigo": "MTP03",
+      "nome": "Pensão por morte",
+      "valor": 4
+    }
+  ],
+  "distribuicao_situacao": [
+    {
+      "situacao": "RESPONDIDA",
+      "nome": "Respondida",
+      "valor": 2
+    },
+    {
+      "situacao": "REPROVADA",
+      "nome": "Reprovada pela revisão",
+      "valor": 1
+    },
+    {
+      "situacao": "AGUARDANDO_COMPLEMENTACAO",
+      "nome": "Aguardando complementação",
+      "valor": 1
+    }
+  ],
+  "aprovacoes_reprovacoes": [
+    {
+      "codigo": "MTP03",
+      "aprovadas": 2,
+      "reprovadas": 1,
+      "correcoes": 0
+    }
+  ],
+  "tempo_medio_servico": [
+    {
+      "codigo": "MTP03",
+      "nome": "Pensão por morte",
+      "media_h": 0.0
+    }
+  ]
+}

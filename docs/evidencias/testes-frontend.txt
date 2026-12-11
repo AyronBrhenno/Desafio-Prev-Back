@@ -1,0 +1,12 @@
+# Execução da suíte de testes do frontend
+# Data: 2026-12-10T11:15:39-04:00  |  Node v24.19.0
+
+
+ RUN  v5.1.2 C:/Users/Diego/Desktop/mtprev/frontend
+
+
+ Test Files  3 passed (3)
+      Tests  6 passed (6)
+   Start at  11:15:40
+   Duration  3.93s (environment 59%, import 21%, setup 13%, tests 4%, transform 3%, worker 1%)
+

@@ -1,0 +1,51 @@
+{
+  "indicadores": {
+    "total_solicitacoes": 4,
+    "recebidas": 0,
+    "em_processamento": 0,
+    "aguardando_revisao": 0,
+    "com_pendencias": 1,
+    "minutas_aprovadas": 2,
+    "minutas_reprovadas": 1,
+    "correcoes_solicitadas": 0,
+    "respondidas": 2,
+    "tempo_medio_processamento_h": 0.0,
+    "taxa_aprovacao": 0.6667,
+    "taxa_pendencias": 0.25,
+    "tempo_medio_revisao_h": 0.0,
+    "taxa_evidencia_insuficiente": 0.0,
+    "possiveis_duplicidades": 2,
+    "documentos_rejeitados": 0
+  },
+  "metadados": {
+    "versao_formulas": "1.0",
+    "formulas": {
+      "total_solicitacoes": "COUNT(solicitações no filtro)",
+      "recebidas": "COUNT(situação = RECEBIDA)",
+      "em_processamento": "COUNT(situação = EM_PROCESSAMENTO)",
+      "aguardando_revisao": "COUNT(situação = AGUARDANDO_REVISAO)",
+      "com_pendencias": "COUNT(DISTINCT solicitação com ≥1 pendência aberta)",
+      "minutas_aprovadas": "COUNT(decisões 'aprovar' de revisores sobre minutas das solicitações do filtro)",
+      "minutas_reprovadas": "COUNT(decisões 'reprovar')",
+      "correcoes_solicitadas": "COUNT(decisões 'solicitar_correcao')",
+      "respondidas": "COUNT(situação = RESPONDIDA)",
+      "tempo_medio_processamento_h": "AVG(processamento_concluido_em − criado_em) em horas; exclui registros sem conclusão",
+      "taxa_aprovacao": "minutas_aprovadas ÷ (aprovadas + reprovadas + correções solicitadas); nulo se denominador = 0",
+      "taxa_pendencias": "com_pendencias ÷ total_solicitacoes; nulo se total = 0",
+      "tempo_medio_revisao_h": "AVG(data da decisão − data de criação da minuta) em horas",
+      "taxa_evidencia_insuficiente": "minutas com cobertura 'insuficiente' ÷ minutas geradas pelo agente",
+      "possiveis_duplicidades": "COUNT(solicitações com possível duplicata sinalizada)",
+      "documentos_rejeitados": "COUNT(anexos rejeitados na validação)"
+    },
+    "versao_dados": "4:2026-12-10 15:09:42.442694+00",
+    "registros_sem_conclusao_excluidos_do_tempo": 0,
+    "calculado_em": "2026-12-10T11:09:42.879765-04:00",
+    "observacao": "Aprovação de minuta pelo revisor não equivale à concessão de benefício."
+  },
+  "filtros": {
+    "inicio": null,
+    "fim": null,
+    "categoria": null,
+    "situacao": null
+  }
+}

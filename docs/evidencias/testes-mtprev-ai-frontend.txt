@@ -1,0 +1,13 @@
+
+> mtprev-digital-frontend@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/Diego/Downloads/prev/frontend
+
+
+ Test Files  5 passed (5)
+      Tests  19 passed (19)
+   Start at  08:17:17
+   Duration  11.78s (environment 54%, import 18%, tests 14%, setup 10%, transform 3%)
+

@@ -1,0 +1,521 @@
+{
+  "id": "311d3580-cc13-442b-97fa-6b0e522521de",
+  "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+  "tarefa": "processar_solicitacao",
+  "protocolo": "MTP-2026-000001",
+  "situacao": "concluida",
+  "modelo": "extrativo-deterministico-v1",
+  "versao_prompt": "previa-prompts-v1.0",
+  "chamadas_ferramentas": 15,
+  "tentativa": 1,
+  "tokens_entrada": 0,
+  "tokens_saida": 0,
+  "custo_estimado_usd": 0.0,
+  "fontes": [
+    {
+      "pagina": null,
+      "identificador": "PAG-9cfbb2c260-pensao-por-mor-1"
+    },
+    {
+      "pagina": null,
+      "identificador": "PAG-pensao-por-morte"
+    },
+    {
+      "pagina": 4,
+      "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+    },
+    {
+      "pagina": 1,
+      "identificador": "DOC-ad1169487e-mt-prev-treinamento-tecnico-em-pensao-por-morte-di"
+    },
+    {
+      "pagina": 36,
+      "identificador": "DOC-cartilha-regras-2026-02"
+    },
+    {
+      "pagina": 2,
+      "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+    }
+  ],
+  "erro": null,
+  "iniciado_em": "2026-12-10T15:09:36.631912+00:00",
+  "duracao_ms": 762,
+  "plano": [
+    "classificar_solicitacao",
+    "extrair_documento:efae018e-81af-40c3-96a5-d31ae3ce2ff7",
+    "extrair_documento:6e1fa7e5-fb23-41e7-996f-a21b6f2af9a6",
+    "extrair_documento:c6648c96-bf99-4d7e-8311-7f5b05dd2ab2",
+    "extrair_documento:c28e4968-9134-4007-a6ec-8bcce25d0b8a",
+    "extrair_documento:3f14fdd1-d395-40a5-9f59-a7c7e4a9cb95",
+    "extrair_documento:e0bd108f-d2d1-44e1-9bc9-ea72782074a5",
+    "extrair_documento:b70460ff-e75d-4f3a-8592-297a3d514417",
+    "validar_dados",
+    "verificar_duplicidade",
+    "identificar_pendencias",
+    "buscar_acervo",
+    "consultar_regras",
+    "gerar_minuta_individual",
+    "encaminhar_revisao"
+  ],
+  "ferramentas": [
+    {
+      "ordem": 1,
+      "ferramenta": "classificar_solicitacao",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 0,
+      "entrada": {
+        "texto": "Solicito pensão por morte do meu cônjuge.",
+        "servico_informado": "MTP03"
+      },
+      "saida": {
+        "metodo": "palavras_chave_catalogo",
+        "ranking": [
+          [
+            "MTP03",
+            2
+          ]
+        ],
+        "servico_sugerido": "MTP03",
+        "consistente_com_informado": true
+      }
+    },
+    {
+      "ordem": 2,
+      "ferramenta": "extrair_documento",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 42,
+      "entrada": {
+        "documento_id": "efae018e-81af-40c3-96a5-d31ae3ce2ff7"
+      },
+      "saida": {
+        "erro": null,
+        "avisos": [],
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 5,
+        "documento_id": "efae018e-81af-40c3-96a5-d31ae3ce2ff7",
+        "reaproveitado": false,
+        "tipo_documental": "certidao_obito",
+        "suspeita_injecao": false
+      }
+    },
+    {
+      "ordem": 3,
+      "ferramenta": "extrair_documento",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 42,
+      "entrada": {
+        "documento_id": "6e1fa7e5-fb23-41e7-996f-a21b6f2af9a6"
+      },
+      "saida": {
+        "erro": null,
+        "avisos": [],
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 5,
+        "documento_id": "6e1fa7e5-fb23-41e7-996f-a21b6f2af9a6",
+        "reaproveitado": false,
+        "tipo_documental": "documento_identificacao_falecido",
+        "suspeita_injecao": false
+      }
+    },
+    {
+      "ordem": 4,
+      "ferramenta": "extrair_documento",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 28,
+      "entrada": {
+        "documento_id": "c6648c96-bf99-4d7e-8311-7f5b05dd2ab2"
+      },
+      "saida": {
+        "erro": null,
+        "avisos": [],
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 5,
+        "documento_id": "c6648c96-bf99-4d7e-8311-7f5b05dd2ab2",
+        "reaproveitado": false,
+        "tipo_documental": "requerimento_pensao",
+        "suspeita_injecao": false
+      }
+    },
+    {
+      "ordem": 5,
+      "ferramenta": "extrair_documento",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 28,
+      "entrada": {
+        "documento_id": "c28e4968-9134-4007-a6ec-8bcce25d0b8a"
+      },
+      "saida": {
+        "erro": null,
+        "avisos": [],
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 5,
+        "documento_id": "c28e4968-9134-4007-a6ec-8bcce25d0b8a",
+        "reaproveitado": false,
+        "tipo_documental": "documento_identificacao",
+        "suspeita_injecao": false
+      }
+    },
+    {
+      "ordem": 6,
+      "ferramenta": "extrair_documento",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 32,
+      "entrada": {
+        "documento_id": "3f14fdd1-d395-40a5-9f59-a7c7e4a9cb95"
+      },
+      "saida": {
+        "erro": null,
+        "avisos": [],
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 5,
+        "documento_id": "3f14fdd1-d395-40a5-9f59-a7c7e4a9cb95",
+        "reaproveitado": false,
+        "tipo_documental": "declaracao_nao_acumulo",
+        "suspeita_injecao": false
+      }
+    },
+    {
+      "ordem": 7,
+      "ferramenta": "extrair_documento",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 34,
+      "entrada": {
+        "documento_id": "e0bd108f-d2d1-44e1-9bc9-ea72782074a5"
+      },
+      "saida": {
+        "erro": null,
+        "avisos": [],
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 5,
+        "documento_id": "e0bd108f-d2d1-44e1-9bc9-ea72782074a5",
+        "reaproveitado": false,
+        "tipo_documental": "comprovante_endereco",
+        "suspeita_injecao": false
+      }
+    },
+    {
+      "ordem": 8,
+      "ferramenta": "extrair_documento",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 32,
+      "entrada": {
+        "documento_id": "b70460ff-e75d-4f3a-8592-297a3d514417"
+      },
+      "saida": {
+        "erro": null,
+        "avisos": [],
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 5,
+        "documento_id": "b70460ff-e75d-4f3a-8592-297a3d514417",
+        "reaproveitado": false,
+        "tipo_documental": "termo_consentimento_dados",
+        "suspeita_injecao": false
+      }
+    },
+    {
+      "ordem": 9,
+      "ferramenta": "validar_dados",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 92,
+      "entrada": {
+        "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+      },
+      "saida": {
+        "dados": {
+          "data_obito": {
+            "linha": null,
+            "valor": "2025-01-10",
+            "origem": "formulario",
+            "pagina": null,
+            "trecho": null,
+            "documento": null
+          },
+          "nome_segurado": {
+            "linha": null,
+            "valor": "José Fictício",
+            "origem": "formulario",
+            "pagina": null,
+            "trecho": null,
+            "documento": null
+          },
+          "vinculo_requerente": {
+            "linha": null,
+            "valor": "conjuge",
+            "origem": "formulario",
+            "pagina": null,
+            "trecho": null,
+            "documento": null
+          }
+        },
+        "verificacoes": [
+          {
+            "fonte": "catalogo",
+            "codigo": "CAMPO_VINCULO_REQUERENTE",
+            "detalhe": null,
+            "descricao": "Campo: Vínculo com o servidor falecido",
+            "resultado": "conforme"
+          },
+          {
+            "fonte": "catalogo",
+            "codigo": "CAMPO_NOME_SEGURADO",
+            "detalhe": null,
+            "descricao": "Campo: Nome do servidor falecido",
+            "resultado": "conforme"
+          },
+          {
+            "fonte": "catalogo",
+            "codigo": "CAMPO_DATA_OBITO",
+            "detalhe": null,
+            "descricao": "Campo: Data do óbito",
+            "resultado": "conforme"
+          }
+        ],
+        "nao_conformes": 0
+      }
+    },
+    {
+      "ordem": 10,
+      "ferramenta": "verificar_duplicidade",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 32,
+      "entrada": {
+        "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+      },
+      "saida": {
+        "documentos_repetidos": [],
+        "solicitacoes_abertas_mesmo_servico": []
+      }
+    },
+    {
+      "ordem": 11,
+      "ferramenta": "identificar_pendencias",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 33,
+      "entrada": {
+        "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+      },
+      "saida": {
+        "abertas": [],
+        "bloqueantes": 0,
+        "documentos_orgao_origem": []
+      }
+    },
+    {
+      "ordem": 12,
+      "ferramenta": "consultar_regras",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 0,
+      "entrada": {
+        "dados": {
+          "data_obito": "2025-01-10",
+          "nome_segurado": "José Fictício",
+          "vinculo_requerente": "conjuge"
+        },
+        "servico": "MTP03"
+      },
+      "saida": {
+        "nome": "Pensão por morte",
+        "campos": [
+          {
+            "nome": "vinculo_requerente",
+            "tipo": "opcao",
+            "opcoes": [
+              "conjuge",
+              "companheiro",
+              "ex_conjuge",
+              "filho",
+              "filho_invalido",
+              "pai_mae",
+              "irmao"
+            ],
+            "rotulo": "Vínculo com o servidor falecido",
+            "obrigatorio": true
+          },
+          {
+            "nome": "nome_segurado",
+            "tipo": "texto",
+            "rotulo": "Nome do servidor falecido",
+            "obrigatorio": true
+          },
+          {
+            "nome": "data_obito",
+            "tipo": "data",
+            "rotulo": "Data do óbito",
+            "obrigatorio": true
+          }
+        ],
+        "fontes": [
+          {
+            "id": "PAG-pensao-por-morte",
+            "url": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+            "titulo": "Auxílio Pensão por Morte — portal MTPrev"
+          },
+          {
+            "id": "DOC-checklist-pensao-ex-conjuge",
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/18975255/CHECKLIST+PENS%C3%83O+-+Benefici%C3%A1rio+-+Ex-conjuge.pdf/bd9dce69-75cb-a07b-6381-435f75ba0c1",
+            "titulo": "Checklist Pensão — Beneficiário Ex-cônjuge"
+          },
+          {
+            "id": "DOC-cartilha-regras-2026-02",
+            "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-12-02-2026-pdf",
+            "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)"
+          }
+        ],
+        "regras": [
+          {
+            "fonte": "PAG-pensao-por-morte",
+            "codigo": "R03-DIGITAL",
+            "descricao": "Documentos enviados digitalizados pelo requerimento online não precisam ser autenticados."
+          },
+          {
+            "fonte": "DOC-cartilha-regras-2026-02",
+            "codigo": "R03-DURACAO",
+            "descricao": "Duração da pensão para cônjuge varia conforme a idade do cônjuge na data do óbito (tabela da Cartilha, p. 34)."
+          }
+        ],
+        "servico": "MTP03",
+        "limitacoes": "O acervo coletado contém o checklist completo apenas para ex-cônjuge; para os demais vínculos foram adotados os documentos comuns listados na página oficial. Documentos específicos de outros vínculos devem ser conferidos pelo analista.",
+        "disponibilidade": "disponivel",
+        "documentos_exigidos": [
+          {
+            "tipo": "certidao_obito",
+            "fonte": "DOC-checklist-pensao-ex-conjuge",
+            "rotulo": "Certidão de óbito do segurado",
+            "obrigatorio": true,
+            "responsavel": "requerente"
+          },
+          {
+            "tipo": "documento_identificacao_falecido",
+            "fonte": "DOC-checklist-pensao-ex-conjuge",
+            "rotulo": "CPF e RG do servidor falecido",
+            "obrigatorio": true,
+            "responsavel": "requerente"
+          },
+          {
+            "tipo": "requerimento_pensao",
+            "fonte": "PAG-pensao-por-morte",
+            "rotulo": "Requerimento para Auxílio Pensão por Morte",
+            "obrigatorio": true,
+            "responsavel": "requerente"
+          },
+          {
+            "tipo": "documento_identificacao",
+            "fonte": "DOC-checklist-pensao-ex-conjuge",
+            "rotulo": "Documento de identificação oficial com foto (RG, CNH, CIN ou registro profissional)",
+            "obrigatorio": true,
+            "responsavel": "requerente"
+          },
+          {
+            "tipo": "declaracao_nao_acumulo",
+            "fonte": "PAG-pensao-por-morte",
+            "rotulo": "Declaração de acúmulo/não acúmulo de cargos e benefícios",
+            "obrigatorio": true,
+            "responsavel": "requerente"
+          },
+          {
+            "tipo": "comprovante_endereco",
+            "fonte": "DOC-checklist-pensao-ex-conjuge",
+            "rotulo": "Comprovante de endereço residencial ou declaração de residência",
+            "obrigatorio": true,
+            "responsavel": "requerente"
+          },
+          {
+            "tipo": "termo_consentimento_dados",
+            "fonte": "PAG-pensao-por-morte",
+            "rotulo": "Termo de ciência e consentimento de uso de dados pessoais",
+            "obrigatorio": true,
+            "responsavel": "requerente"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 13,
+      "ferramenta": "buscar_acervo",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 39,
+      "entrada": {
+        "k": 6,
+        "servico": "MTP03",
+        "consulta": "Pensão por morte: Solicito pensão por morte do meu cônjuge.",
+        "historico": false
+      },
+      "saida": {
+        "resumo": "{'evidencias': [{'documento_id': '44625829-0fa1-4d02-87c3-d0799972ad63', 'identificador': 'PAG-9cfbb2c260-pensao-por-mor-1', 'titulo': 'Regras de Pensão por Morte', 'url': 'https://www.mtprev.mt.gov.br/-/pensao-por-mor-1', 'pagina': None, 'trecho': 'Regras de Pensão por Morte\\n# Regras de Pensão por Morte\\nÉ o benefício previdenciário concedido aos dependentes do servidor falecido, previsto nas legislações e normas constitucionais vigentes na data do óbito do servidor.\\nQuem pode solicitar?\\n- Dependentes de servidores ativos ou aposentados falecidos\\nOnde solicitar?\\n- Requerimento de Pensão Online Novo\\n- Órgão de origem\\n- Pessoalmente no MT PREV\\n- Via Correios\\nQuais as Regras?\\nConfira a cartilha com as novas regras após a Emenda Constitucional 92/2020 (clique aqui)\\nQual a documentação necessária?\\nDocumentos Pensão Por Morte\\nCÔNJUGE\\nFILHO/\\nENTEADO/\\nTUTELADO\\nCOMPANHEIRO(A)\\nPAIS\\nEX - CÔNJUGE PENSÃO ALIMENTÍCIA\\n1 - REQUERIMENTO DE PENSÃO POR MORTE\\nX\\n2 - DOCUMENTOS DO SERVIDOR FALECIDO (Certidão de Óbito, RG e CPF)\\nX\\n3 - RG DO REQUERENTE\\nX\\n4 - CPF DO REQUERENTE\\nX\\n5 - COMPROVANTE DE ENDEREÇO DO REQUERENTE\\nX\\n6 - CERTIDÃO DE CASAMENTO COM AVERBAÇÃO DO ÓBITO E/OU SEPARAÇÃO/DIVÓRCIO\\nX\\nCertidão de Casamento com averbação de óbito.\\nX Certidão de Casamento com averbação de separação/divórcio.\\n7 - SENTENÇA UNIÃO ESTÁVEL\\nX', 'situacao_vigencia': 'vigente', 'pontuacao': 0.04032}, {'documento_id': 'c7dd18a0-64a5-40c6-831d-01bef27e0435', 'identificador': 'PAG-pensao-por-morte', 'titulo': 'Auxílio Pensão por Morte — portal MTPrev', 'url': 'https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte', 'pagina': None, 'trecho': 'Auxílio Pensão por Morte\\n# Auxílio Pensão por Morte\\nÉ o benefício previdenciário concedido aos dependentes do servidor falecido, previsto nas legislações e normas constitucionais vigentes na data do óbito do servidor.\\nQuem pode solicitar?\\n- Dependentes de servidores falecidos\\nOnde solicitar?\\n- Órgão de origem\\n- Pessoalmente no MTPrev\\n- Via Correios\\nQual a documentação necessária?\\nClique abaixo para abrir a lista de documentos de acordo com o vínculo do(a) requerente com o(a) servidor(a) falecido(a):', 'situacao_vigencia': 'vigente', 'pontuacao': 0.03606}, {'documento_id': 'e3d2ee07-d059-4ff6-96f0-42489b4c25b8', 'identificador': 'DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por', 'titulo': 'Manual de Revisão do Benefício Pensão por Morte', 'url': 'https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio++Pens%C3%A3o+por+Morte.pdf/4719407f-5dd1-6e71-100a-4d300eb4b8e2?t=1786029226710', 'pagina': 4, 'trecho': 'PROCEDIMENTO OPERACIONAL PADRÃO \\nUnidade Responsável: Diretoria Jurídica – Coordenadoria de Análise \\nJurídica – Revisão Jurídica \\nData de Elaboração: 05/2019 \\nRevisões: 11/2021, 01/2023; 09/23 e 09/2025 \\nPOP - Revisão de Pensão por Morte\\nREVISÃO DE BENEFÍCIO – PENSÃO POR MORTE \\n  1. Abertura de Processo;  2. Instrução Processual;  3. Implantação da Revisão de Benefício;  4. Validação da Revisão do Benefício.\\n1.1 Solicitação presencial na Gerência de Protocolo e Arquivo : o  servidor preencherá requerimento padrão e anexará as documentações exigidas (RG, \\nCPF e comprovante de endereço);  1.2 Após, será conferida a documentação e requerimento para protocolizar  a documentação, viabilizando a posterior instrução processual, implantação e  validação do benefício;  1.3 Solicitação de Revisão de Pensão por Morte: o requerent…"
+      }
+    },
+    {
+      "ordem": 14,
+      "ferramenta": "gerar_minuta_individual",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 140,
+      "entrada": {
+        "simulacao": null,
+        "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+      },
+      "saida": {
+        "fontes": 6,
+        "versao": 1,
+        "cobertura": "completa",
+        "minuta_id": "8f7f6503-07f2-45be-bcc7-8dc1c61870f1",
+        "modo_geracao": "extrativo",
+        "tokens_saida": 0,
+        "reaproveitada": false,
+        "tokens_entrada": 0,
+        "custo_estimado_usd": 0.0,
+        "resultado_proposto": "documentacao_completa"
+      }
+    },
+    {
+      "ordem": 15,
+      "ferramenta": "encaminhar_revisao",
+      "sucesso": true,
+      "erro": null,
+      "tentativas": 1,
+      "duracao_ms": 56,
+      "entrada": {
+        "motivo": "minuta v1 (documentacao_completa); evidências: completa",
+        "destino": "revisao",
+        "solicitacao_id": "d8b02804-6766-4156-818b-379bea68800d"
+      },
+      "saida": {
+        "situacao": "AGUARDANDO_REVISAO"
+      }
+    }
+  ]
+}

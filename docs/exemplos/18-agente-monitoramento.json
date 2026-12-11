@@ -1,0 +1,352 @@
+{
+  "resumo": {
+    "execucoes": 5,
+    "falhas": 0,
+    "taxa_falhas": 0.0,
+    "latencia_media_ms": 658,
+    "latencia_p95_ms": 786,
+    "tokens_entrada": 0,
+    "tokens_saida": 0,
+    "custo_estimado_usd": 0
+  },
+  "ferramentas": [
+    {
+      "ferramenta": "buscar_acervo",
+      "chamadas": 4,
+      "falhas": 0,
+      "latencia_media_ms": 38
+    },
+    {
+      "ferramenta": "calcular_indicadores",
+      "chamadas": 1,
+      "falhas": 0,
+      "latencia_media_ms": 38
+    },
+    {
+      "ferramenta": "classificar_solicitacao",
+      "chamadas": 4,
+      "falhas": 0,
+      "latencia_media_ms": 0
+    },
+    {
+      "ferramenta": "consultar_regras",
+      "chamadas": 4,
+      "falhas": 0,
+      "latencia_media_ms": 1
+    },
+    {
+      "ferramenta": "encaminhar_revisao",
+      "chamadas": 4,
+      "falhas": 0,
+      "latencia_media_ms": 52
+    },
+    {
+      "ferramenta": "extrair_documento",
+      "chamadas": 23,
+      "falhas": 0,
+      "latencia_media_ms": 33
+    },
+    {
+      "ferramenta": "gerar_minuta_gerencial",
+      "chamadas": 1,
+      "falhas": 0,
+      "latencia_media_ms": 0
+    },
+    {
+      "ferramenta": "gerar_minuta_individual",
+      "chamadas": 4,
+      "falhas": 0,
+      "latencia_media_ms": 124
+    },
+    {
+      "ferramenta": "identificar_pendencias",
+      "chamadas": 4,
+      "falhas": 0,
+      "latencia_media_ms": 39
+    },
+    {
+      "ferramenta": "validar_dados",
+      "chamadas": 4,
+      "falhas": 0,
+      "latencia_media_ms": 75
+    },
+    {
+      "ferramenta": "verificar_duplicidade",
+      "chamadas": 4,
+      "falhas": 0,
+      "latencia_media_ms": 29
+    }
+  ],
+  "tarefas": {
+    "concluida": 4
+  },
+  "ultimas_execucoes": [
+    {
+      "id": "ea4d132c-47ed-4e0f-a180-021aa8cde215",
+      "correlation_id": "eeb29ec05cf64745bab474e312defb21",
+      "tarefa": "gerar_relatorio_gerencial",
+      "protocolo": null,
+      "situacao": "concluida",
+      "modelo": "extrativo-deterministico-v1",
+      "versao_prompt": "previa-prompts-v1.0",
+      "chamadas_ferramentas": 2,
+      "tentativa": 1,
+      "tokens_entrada": 0,
+      "tokens_saida": 0,
+      "custo_estimado_usd": 0.0,
+      "fontes": null,
+      "erro": null,
+      "iniciado_em": "2026-12-10T15:09:43.064743+00:00",
+      "duracao_ms": null,
+      "plano": [
+        "calcular_indicadores",
+        "gerar_minuta_gerencial"
+      ]
+    },
+    {
+      "id": "c15074e7-e3a3-42ed-a43e-4126ee424560",
+      "correlation_id": "4031cb867b894081aecc46ed761794af",
+      "tarefa": "processar_solicitacao",
+      "protocolo": "MTP-2026-000004",
+      "situacao": "concluida",
+      "modelo": "extrativo-deterministico-v1",
+      "versao_prompt": "previa-prompts-v1.0",
+      "chamadas_ferramentas": 15,
+      "tentativa": 1,
+      "tokens_entrada": 0,
+      "tokens_saida": 0,
+      "custo_estimado_usd": 0.0,
+      "fontes": [
+        {
+          "pagina": null,
+          "identificador": "PAG-9cfbb2c260-pensao-por-mor-1"
+        },
+        {
+          "pagina": null,
+          "identificador": "PAG-pensao-por-morte"
+        },
+        {
+          "pagina": 4,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        },
+        {
+          "pagina": 1,
+          "identificador": "DOC-ad1169487e-mt-prev-treinamento-tecnico-em-pensao-por-morte-di"
+        },
+        {
+          "pagina": 36,
+          "identificador": "DOC-cartilha-regras-2026-02"
+        },
+        {
+          "pagina": 2,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        }
+      ],
+      "erro": null,
+      "iniciado_em": "2026-12-10T15:09:41.347311+00:00",
+      "duracao_ms": 574,
+      "plano": [
+        "classificar_solicitacao",
+        "extrair_documento:b486f1a8-87de-4a4d-808f-9e9ebb7d1f66",
+        "extrair_documento:b8c86451-ca8e-4d2b-927f-918b14c5d959",
+        "extrair_documento:5a4b69db-7a6b-4582-8fc4-7ba852f95d1b",
+        "extrair_documento:958b5938-4871-40ce-a40c-61d15ba003cd",
+        "extrair_documento:ecc8e37a-e5b0-4357-940a-36e933761596",
+        "extrair_documento:f274b659-83d1-4c6c-bea5-9bca51157ab5",
+        "extrair_documento:9d2e79a4-e2b7-4958-bace-c54d48a1ea7f",
+        "validar_dados",
+        "verificar_duplicidade",
+        "identificar_pendencias",
+        "buscar_acervo",
+        "consultar_regras",
+        "gerar_minuta_individual",
+        "encaminhar_revisao"
+      ]
+    },
+    {
+      "id": "83609bdb-042c-4264-b27a-9613f9a51ac0",
+      "correlation_id": "1f9cc65c9af04db79a697e5fcc001b10",
+      "tarefa": "processar_solicitacao",
+      "protocolo": "MTP-2026-000003",
+      "situacao": "concluida",
+      "modelo": "extrativo-deterministico-v1",
+      "versao_prompt": "previa-prompts-v1.0",
+      "chamadas_ferramentas": 15,
+      "tentativa": 1,
+      "tokens_entrada": 0,
+      "tokens_saida": 0,
+      "custo_estimado_usd": 0.0,
+      "fontes": [
+        {
+          "pagina": null,
+          "identificador": "PAG-9cfbb2c260-pensao-por-mor-1"
+        },
+        {
+          "pagina": null,
+          "identificador": "PAG-pensao-por-morte"
+        },
+        {
+          "pagina": 4,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        },
+        {
+          "pagina": 1,
+          "identificador": "DOC-ad1169487e-mt-prev-treinamento-tecnico-em-pensao-por-morte-di"
+        },
+        {
+          "pagina": 36,
+          "identificador": "DOC-cartilha-regras-2026-02"
+        },
+        {
+          "pagina": 2,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        }
+      ],
+      "erro": null,
+      "iniciado_em": "2026-12-10T15:09:39.527024+00:00",
+      "duracao_ms": 790,
+      "plano": [
+        "classificar_solicitacao",
+        "extrair_documento:36082e60-1b6e-4a92-9682-67d3eea6e4a0",
+        "extrair_documento:df2ea609-ce84-4654-a77d-4cee170b0245",
+        "extrair_documento:15e1e6ee-47cd-440c-a93a-7bab4f29a5db",
+        "extrair_documento:e8c386de-be1e-4b97-b563-ae539ad44d46",
+        "extrair_documento:989eec37-0e2d-474d-b0d6-f2cf807f8812",
+        "extrair_documento:a9ef6983-c7a0-45aa-9f6d-f99d764f535a",
+        "extrair_documento:8b17d809-7a03-40c6-a94e-c501f1997830",
+        "validar_dados",
+        "verificar_duplicidade",
+        "identificar_pendencias",
+        "buscar_acervo",
+        "consultar_regras",
+        "gerar_minuta_individual",
+        "encaminhar_revisao"
+      ]
+    },
+    {
+      "id": "36ba51c6-28e6-4aaa-b0df-cf18d790cf1a",
+      "correlation_id": "e2ae8bb7ec1043ebb2d54bf6f17ff739",
+      "tarefa": "processar_solicitacao",
+      "protocolo": "MTP-2026-000002",
+      "situacao": "concluida",
+      "modelo": "extrativo-deterministico-v1",
+      "versao_prompt": "previa-prompts-v1.0",
+      "chamadas_ferramentas": 10,
+      "tentativa": 1,
+      "tokens_entrada": 0,
+      "tokens_saida": 0,
+      "custo_estimado_usd": 0.0,
+      "fontes": [
+        {
+          "pagina": null,
+          "identificador": "PAG-9cfbb2c260-pensao-por-mor-1"
+        },
+        {
+          "pagina": null,
+          "identificador": "PAG-pensao-por-morte"
+        },
+        {
+          "pagina": 4,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        },
+        {
+          "pagina": 1,
+          "identificador": "DOC-ad1169487e-mt-prev-treinamento-tecnico-em-pensao-por-morte-di"
+        },
+        {
+          "pagina": 36,
+          "identificador": "DOC-cartilha-regras-2026-02"
+        },
+        {
+          "pagina": 2,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        }
+      ],
+      "erro": null,
+      "iniciado_em": "2026-12-10T15:09:38.528092+00:00",
+      "duracao_ms": 506,
+      "plano": [
+        "classificar_solicitacao",
+        "extrair_documento:73311661-ce64-44f0-ba79-ca70028359e0",
+        "extrair_documento:ffa6f7ee-9258-4c36-b740-8240b3c148ab",
+        "validar_dados",
+        "verificar_duplicidade",
+        "identificar_pendencias",
+        "buscar_acervo",
+        "consultar_regras",
+        "gerar_minuta_individual",
+        "encaminhar_revisao"
+      ]
+    },
+    {
+      "id": "311d3580-cc13-442b-97fa-6b0e522521de",
+      "correlation_id": "e81bebe9a5824ba187b49581fe293e96",
+      "tarefa": "processar_solicitacao",
+      "protocolo": "MTP-2026-000001",
+      "situacao": "concluida",
+      "modelo": "extrativo-deterministico-v1",
+      "versao_prompt": "previa-prompts-v1.0",
+      "chamadas_ferramentas": 15,
+      "tentativa": 1,
+      "tokens_entrada": 0,
+      "tokens_saida": 0,
+      "custo_estimado_usd": 0.0,
+      "fontes": [
+        {
+          "pagina": null,
+          "identificador": "PAG-9cfbb2c260-pensao-por-mor-1"
+        },
+        {
+          "pagina": null,
+          "identificador": "PAG-pensao-por-morte"
+        },
+        {
+          "pagina": 4,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        },
+        {
+          "pagina": 1,
+          "identificador": "DOC-ad1169487e-mt-prev-treinamento-tecnico-em-pensao-por-morte-di"
+        },
+        {
+          "pagina": 36,
+          "identificador": "DOC-cartilha-regras-2026-02"
+        },
+        {
+          "pagina": 2,
+          "identificador": "DOC-3ad2ed84c2-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        }
+      ],
+      "erro": null,
+      "iniciado_em": "2026-12-10T15:09:36.631912+00:00",
+      "duracao_ms": 762,
+      "plano": [
+        "classificar_solicitacao",
+        "extrair_documento:efae018e-81af-40c3-96a5-d31ae3ce2ff7",
+        "extrair_documento:6e1fa7e5-fb23-41e7-996f-a21b6f2af9a6",
+        "extrair_documento:c6648c96-bf99-4d7e-8311-7f5b05dd2ab2",
+        "extrair_documento:c28e4968-9134-4007-a6ec-8bcce25d0b8a",
+        "extrair_documento:3f14fdd1-d395-40a5-9f59-a7c7e4a9cb95",
+        "extrair_documento:e0bd108f-d2d1-44e1-9bc9-ea72782074a5",
+        "extrair_documento:b70460ff-e75d-4f3a-8592-297a3d514417",
+        "validar_dados",
+        "verificar_duplicidade",
+        "identificar_pendencias",
+        "buscar_acervo",
+        "consultar_regras",
+        "gerar_minuta_individual",
+        "encaminhar_revisao"
+      ]
+    }
+  ],
+  "configuracao": {
+    "llm_provedor": "nenhum",
+    "llm_modelo": null,
+    "embeddings": "hash:hash-768-v1",
+    "transcricao": "nenhum",
+    "max_chamadas": 25,
+    "timeout_s": 120,
+    "max_tentativas": 3,
+    "versao_prompt": "previa-prompts-v1.0"
+  }
+}

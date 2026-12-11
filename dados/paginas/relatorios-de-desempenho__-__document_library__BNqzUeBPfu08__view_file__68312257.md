@@ -1,0 +1,28 @@
+---
+url: https://www.mtprev.mt.gov.br/relatorios-de-desempenho/-/document_library/BNqzUeBPfu08/view_file/68312257
+titulo: MT PREV
+---
+
+# MT PREV
+
+Clique nos 3 pontos para baixar a pasta ou documento.
+
+# 09 - Relatório Mensal de Investimentos - Setembro 2024
+
+Relatório Mensal de Investimentos - Setembro 2024.pdf
+
+- Detalhes
+
+- Versões
+
+[Baixar](https://www.mtprev.mt.gov.br/documents/d/mt-prev/relatorio-mensal-de-investimentos-setembro-2024?download=true)
+
+[Leia mais.]({0})
+
+[Relatório Mensal de Investimentos](https://www.mtprev.mt.gov.br/relatorios-de-desempenho/-/document_library/BNqzUeBPfu08/view/64823357?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_BNqzUeBPfu08_redirect=https%3A%2F%2Fwww.mtprev.mt.gov.br%2Frelatorios-de-desempenho%2F-%2Fdocument_library%2FBNqzUeBPfu08%2Fview_file%2F68312257)
+
+- pt-BR Padrão
+
+- Versão 1.0 Por Joycy Ambrósio da Silva, em 29/10/24 14:57 Nenhum registro de alterações
+
+### 09 - Relatório Mensal de Investimentos - Setembro 2024

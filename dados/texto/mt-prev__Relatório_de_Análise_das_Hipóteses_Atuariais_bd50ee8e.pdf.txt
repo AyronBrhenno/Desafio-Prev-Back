@@ -1,0 +1,2538 @@
+arquivo: documentos_originais/mt-prev/Relatório_de_Análise_das_Hipóteses_Atuariais_bd50ee8e.pdf
+
+[página 1]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 1 de 30 
+ 
+ 
+ 
+ 
+ 
+RELATÓRIO DE ANÁLISE DAS 
+HIPÓTESES ATUARIAIS – 2021 
+ 
+ 
+ESTADO DE MATO GROSSO – MT 
+Mato Grosso Previdência - MTPREV 
+ 
+ 
+ 
+ 
+ 
+ 
+Versão 1 
+ 
+
+
+[página 2]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 2 de 30 
+ 
+RESUMO 
+ 
+ 
+Este Relatório tem como objetivo apresentar os resultados dos testes 
+estatísticos realizados para avaliar a aderência das hipóteses de crescimento real dos 
+salários, tábuas biométricas e a convergência da taxa de juros, em atendimento à 
+Portaria nº 464/2018. 
+ 
+As referidas hipóteses são utilizadas nas avaliações atuariais do plano de 
+benefícios administrado pelo MPTREV. 
+Os resultados foram os seguintes: 
+a) Crescimento Salarial: 5,77% 
+b) Tábua de Mortalidade Geral: Superior à GR 95 
+c) Mortalidade de Inválidos: Superior à GR 95 
+d) Tábua de Entrada em Invalidez: Álvaro Vindas 
+e) Taxa de Juros: 4,5% 
+
+
+[página 3]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 3 de 30 
+ 
+SUMÁRIO 
+1 
+INTRODUÇÃO................................................................................................4 
+2 
+DADOS DISPONIBILIZADOS.........................................................................6 
+2.1 
+TÁBUAS BIOMÉTRICAS...................................................................................................6 
+2.2 
+TAXA DE JUROS – CENÁRIOS E PREMISSAS DO RPPS........................................6 
+2.3 
+CRESCIMENTO SALARIAL..............................................................................................7 
+3 
+METODOLOGIAS............................................................................................8 
+3.1 
+HIPÓTESES BIOMÉTRICAS.............................................................................................8 
+3.1.1 
+TESTE KOLMOGOROV – SMIRNOV............................................................................9 
+3.1.2 
+TESTE BINOMIAL............................................................................................................10 
+3.1.3 
+TESTE QUI-QUADRADO..............................................................................................11 
+3.1.4 
+DESVIO QUADRÁTICO MÉDIO..................................................................................13 
+3.2 
+TAXA DE JUROS..............................................................................................................13 
+3.3 
+DEMAIS HIPÓTESES ATUARIAIS...............................................................................14 
+4 
+RESULTADOS ..............................................................................................14 
+4.1 
+HIPÓTESES BIOMÉTRICAS..........................................................................................14 
+4.1.1 
+MORTALIDADE GERAL.................................................................................................14 
+4.1.2 
+MORTALIDADE DE INVÁLIDOS................................................................................17 
+4.1.3 
+ENTRADA EM INVALIDEZ...........................................................................................18 
+4.2 
+TAXA DE JUROS..............................................................................................................18 
+4.3 
+CRESCIMENTO SALARIAL...........................................................................................19 
+5 
+CONSIDERAÇÕES FINAIS............................................................................22 
+ANEXO 1 – TESTE KOLMOGOROV-SMIRNOV......................................................23 
+ANEXO 2 – TESTE BINOMIAL.................................................................................24 
+ANEXO 3 – TESTE QUI-QUADRADO......................................................................28 
+ANEXO 4 – DESVIO QUADRÁTICO MÉDIO...........................................................29 
+ 
+ 
+ 
+ 
+
+
+[página 4]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 4 de 30 
+ 
+1 
+INTRODUÇÃO 
+Em atendimento ao disposto no Art. 17 da Portaria MF nº 464, de 19 de 
+novembro de 2018, que dispõe sobre as normas aplicáveis às avaliações atuariais dos 
+Regimes Próprios de Previdência Social - RPPS da União, dos Estados, do Distrito 
+Federal e dos Municípios e estabelece parâmetros para a definição do plano de custeio 
+e o equacionamento do déficit atuarial, se faz necessária a elaboração do Relatório de 
+Análise das Hipóteses para comprovação de sua adequação às características da massa 
+de beneficiários do regime. 
+Este relatório possui como principal objetivo apresentar os resultados dos 
+estudos estatísticos que foram realizados para a avaliação da aderência das hipóteses 
+biométricas, demográficas, econômicas e financeiras, como crescimento real dos 
+salários, tábuas biométricas e taxa de juros. Estas hipóteses são utilizadas nas 
+avaliações atuariais do Plano de Benefício administrado pelo MTPREV.  
+Levando em consideração as boas práticas atuariais, as hipóteses utilizadas 
+devem ser sempre as melhores estimativas possíveis para as variáveis adotadas na 
+apuração do custo e do custeio dos planos de benefícios, visando sempre a 
+sustentabilidade e a solvência dos planos de benefícios previdenciários.  
+Cabe destacar que o Risco Atuarial está relacionado à impossibilidade de honrar 
+os compromissos relativos aos benefícios oferecidos aos participantes, dada pela não 
+realização ou pelo excesso de realização de eventos aleatórios considerados na 
+Avaliação Atuarial de um plano de benefícios. 
+Assim, o Risco Atuarial pode ser decorrente da adoção de hipóteses e premissas 
+atuariais que não se confirmem, ou que se revelem pouco aderentes à massa de 
+participantes e aposentados ou, ainda, da adoção de metodologias que se mostrem 
+inadequadas. Desta forma, é primordial que as hipóteses utilizadas estejam as mais 
+aderentes possíveis às características da população analisada, a fim de se obter valores 
+das obrigações previdenciárias e do plano de custeio condizentes com a realidade do 
+plano. 
+Conforme disposto na Portaria MTPS nº 464, de 19 de novembro de 2018, o 
+ente federativo, a unidade gestora do RPPS e o atuário responsável pela elaboração 
+
+
+[página 5]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 5 de 30 
+ 
+da avaliação atuarial deverão eleger, conjuntamente, as hipóteses biométricas, 
+demográficas, econômicas e financeiras que serão adequadas às características da 
+massa de segurados e de seus dependentes, buscando sempre o correto 
+dimensionamento dos compromissos futuros do RPPS.  
+Para a realização deste relatório, foram adotadas as disposições da Portaria 
+MTPS nº 464/2018, da Instrução Normativa nº 9, de 21 de dezembro de 2018, Instrução 
+PREVIC nº 23, de 26 de junho de 2015 e da mais recente Instrução PREVIC nº 10, de 30 
+de novembro de 2018 como diretrizes técnicas, pois elas estabelecem orientações e 
+procedimentos a serem adotados pelas Entidades Fechadas de Previdência 
+Complementar na realização dos estudos técnicos, os quais visam atestar a adequação 
+das hipóteses às características da massa de participantes e assistidos e do plano de 
+benefícios de caráter previdenciário.  
+Os testes são realizados possuindo como objetivo principal a adequação e 
+sustentabilidade do plano às necessidades da população segurada, haja vista que a 
+precificação do passivo atuarial está fundamentada em tais hipóteses, adotadas como 
+premissas.  
+Este relatório está estruturado em 4 capítulos, sendo o segundo destinado à 
+descrição dos dados disponibilizados, o terceiro às metodologias adotadas, o quarto 
+aos resultados apurados para cada uma das classes de premissas atuariais e, por 
+último, a quinta seção são as considerações finais. 
+Dessa forma, o presente Relatório visa apresentar ao MTPREV o resultado do 
+estudo de aderência das hipóteses biométricas, demográficas, econômicas e 
+financeiras, com base nos dados e informações disponibilizadas pela Unidade Gestora 
+e na legislação específica. 
+De posse dos resultados e das recomendações dispostas no presente relatório, 
+o RPPS, em conjunto ao Ente Federativo, deverá avaliar a manutenção ou alteração das 
+hipóteses testadas ao longo das próximas avaliações atuariais, visando a 
+sustentabilidade do plano de benefícios e, consequentemente, da capacidade 
+orçamentária para manutenção do plano de custeio pelo Ente Federativo. 
+ 
+ 
+
+
+[página 6]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 6 de 30 
+ 
+2 
+DADOS DISPONIBILIZADOS 
+2.1 TÁBUAS BIOMÉTRICAS 
+Para a realização dos estudos, o MTPREV forneceu as estatísticas relacionadas 
+aos eventos de falecimentos de aposentados e pensionistas válidos e inválidos 
+(consolidado) por idade simples e sexo e expostos entre os anos de 2015 a 2020 no 
+mesmo nível de detalhe. Cabe destacar que nem todos os sexos foram identificados 
+na base de óbitos de aposentados e pensionistas. Para realização do teste, dividiu-se 
+os óbitos não identificados igualmente entre homens e mulheres com óbitos 
+excedentes sendo atribuídos aos homens. A distribuição dos óbitos por sexo pode 
+impactar nos resultados dos testes bem como a omissão dessa informação.  
+Foi disponibilizada informação sobre o número de servidores ativos expostos 
+por idade simples e sexo entre os anos de 2015 a 2020, porém não existem 
+informações de servidores ativos falecidos nesse período. 
+Com relação à informação de entrada em invalidez, foi utilizada a informação 
+disponibilizada para Avaliação Atuarial 2021 e disponibilizada na coluna CÓDIGO TIPO 
+DE APOSENTADORIA (valor igual a 4 – Aposentadoria por invalidez) em conjunto com 
+a coluna DATA DE INÍCIO DO BENEFÍCIO DE APOSENTADORIA. Os aposentados por 
+invalidez que faleceram entre os anos de 2015 a 2019 não serão considerados para o 
+teste. 
+2.2 TAXA DE JUROS – CENÁRIOS E PREMISSAS DO RPPS 
+Em relação às análises da convergência da taxa de juros, o MTPREV 
+disponibilizou uma série histórica contendo os rendimentos reais obtidos entre os 
+anos de 2015 a 2020. 
+Conforme determina a Portaria MF nº 464, de 19 de novembro de 2018, a taxa 
+de desconto atuarial efetiva máxima real admitida nas projeções atuariais será a 
+resultante do disposto no Art. 26, conforme:  
+Art. 26. A taxa de juros real anual a ser utilizada como taxa de desconto para apuração 
+do valor presente dos fluxos de benefícios e contribuições do RPPS deverá ter, como 
+limite máximo, o menor percentual dentre os seguintes:  
+
+
+[página 7]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 7 de 30 
+ 
+I - do valor esperado da rentabilidade futura dos investimentos dos ativos garantidores 
+do RPPS, conforme meta prevista na política anual de investimentos aprovada pelo 
+conselho deliberativo do regime; e  
+II - da taxa de juros parâmetro cujo ponto da Estrutura a Termo de Taxa de Juros Média 
+seja o mais próximo à duração do passivo do RPPS.  
+Segundo a Política de Investimentos do RPPS do exercício de 2021, a meta de 
+rentabilidade anual real esperada, aderente à rentabilidade futura dos investimentos 
+dos ativos garantidores, é de 4,5% ao ano. A duração do passivo corresponde à média 
+dos prazos dos fluxos de pagamentos de benefícios do RPPS, líquidos das 
+contribuições dos aposentados e pensionistas, ponderada pelos valores presentes 
+desses fluxos. Considerando os Fluxos Atuariais Plano Previdenciário para cálculo da 
+duração do passivo, obteve-se o valor de 26,45. A Portaria ME nº 12.233, de 14 de maio 
+de 2020, define a taxa de juros parâmetro a ser utilizada nas avaliações atuariais dos 
+Regimes Próprios de Previdência Social, e apresentou a Estrutura a Termo de Taxa de 
+Juros Média em seu Anexo I. Considerando a duração do passivo do Plano 
+Previdenciário de 26,45 a taxa de juros referencial para o exercício 2021, segundo a 
+Portaria nº 17/2019, é 5,45%. Para o exercício de 2022, a Portaria nº 6.132, de 25 de 
+maio de 2021, divulgou as novas taxas de juros parâmetro, e considerando a duração 
+do passivo do Plano Previdenciário de 26,45, a taxa de juros referencial a ser utilizada 
+na Avaliações Atuarial de 2022 é de 4,97%. 
+2.3 CRESCIMENTO SALARIAL 
+Por determinação da Portaria MF nº 464, de 19/11/2018, em seu art. 17, deverá 
+ser elaborado Relatório de Análise das Hipóteses de crescimento real das 
+remunerações, demonstrando os resultados dos estudos técnicos de aderência e de 
+acompanhamento. As diretrizes aplicadas à realização deste estudo estão 
+determinadas na Instrução Normativa MF nº 09, de 21/12/2018. 
+Para fins dos estudos relacionados às taxas de crescimento real de salários, 
+foram disponibilizados dados das carreiras de todos os servidores ativos através do 
+link: http://www.seplag.mt.gov.br/index.php?pg=remuneracao.   
+Para validação histórica dessa premissa, listou-se as bases de contribuição, por 
+cargos dentro de cada carreira informada na base cadastral e apurou-se a variação, 
+por cargo e variação salarial total. 
+
+
+[página 8]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 8 de 30 
+ 
+3 METODOLOGIA 
+3.1 HIPÓTESES BIOMÉTRICAS 
+É de suma importância que se opte por tábuas biométricas “aderentes” para 
+representar, da maneira mais real possível, as probabilidades de morte ou de 
+sobrevivência de determinada população, a fim de se evitar desvios indesejáveis no 
+cálculo das obrigações de determinado plano de benefícios, bem como a mitigação 
+dos ganhos e perdas atuariais. 
+Observada a Portaria MPS 464/2018, para as avaliações e reavaliações atuariais 
+deverão ser utilizadas as Tábuas Biométricas para projeção dos aspectos biométricos 
+dos segurados e de seus dependentes mais adequadas à respectiva massa, desde que 
+não indiquem obrigações inferiores às alcançadas pelas seguintes tábuas:  
+• Sobrevivência de Válidos e Inválidos: Tábua atual de mortalidade elaborada 
+para ambos os sexos pelo Instituto Brasileiro de Geografia e Estatísticas - IBGE, 
+como limite mínimo de taxa de sobrevivência; e  
+• Entrada em Invalidez: Álvaro Vindas, como limite mínimo de taxa de entrada em 
+invalidez. Para seleção de tábuas adequadas à massa de segurados fazem-se 
+necessários os testes estatísticos, os quais devem atestar a aderência decorrente 
+da confrontação entre as probabilidades de ocorrência de morte ou invalidez 
+constantes da tábua biométrica utilizada em relação àquelas constatadas junto 
+à massa de segurados considerada.  
+Para seleção de tábuas adequadas à massa de segurados fazem-se necessários 
+os testes estatísticos, os quais devem atestar a aderência decorrente da confrontação 
+entre as probabilidades de ocorrência de morte ou invalidez constantes da tábua 
+biométrica utilizada em relação àquelas constatadas junto à massa de segurados 
+considerada. Considerando os dados disponibilizados pelo MTPREV, buscou-se a 
+aplicação das diferentes metodologias apresentadas a seguir. 
+ 
+ 
+
+
+[página 9]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 9 de 30 
+ 
+3.1.1 TESTE KOLMOGOROV – SMIRNOV 
+De acordo com Siegel e Castellan Jr (2006), o Teste de Kolmogorov-Smirnov é 
+concernente com o grau de concordância entre a distribuição de um conjunto de 
+valores da amostra (observados) e alguma distribuição teórica especificada. Ou seja, o 
+teste compara a distribuição de frequência acumulada que ocorreria dada a 
+distribuição teórica com a distribuição de frequência acumulada observada. 
+No caso deste estudo, o Teste de Kolmogorov-Smirnov é utilizado para avaliar 
+a aderência da distribuição de óbitos, entradas em invalidez, rotatividade ou entradas 
+em aposentadoria da população segurada do plano de benefícios exposta aos 
+respectivos riscos. 
+O teste, então, baseia-se na maior distância absoluta entre as funções de 
+distribuição acumulada F(x) e G(x) extraídas dos eventos esperados e observados, 
+respectivamente.  Assim, o teste será em função das seguintes hipóteses: 
+• 𝐻0 (Hipótese Nula): A distribuição de probabilidade observada se aproxima da 
+distribuição de probabilidade esperada. 
+• 𝐻1 (Hipótese Alternativa): A distribuição de probabilidade observada não se 
+aproxima da distribuição de probabilidade esperada. 
+Com base nas duas distribuições acumuladas, pode-se apurar a seguinte 
+estatística: 
+𝐷𝑖= √[𝐹(𝑥𝑖) −𝐺(𝑥𝑖)]2 
+• 𝐷𝑀𝑎𝑥 = Máximo [𝐷𝑖], onde i = 1, 2, (...), w, sendo w a última idade da tábua 
+biométrica adotada. 
+Por meio da subtração, determinou-se a diferença entre as distribuições 
+acumuladas das amostras a cada ponto e determinada a maior destas diferenças 𝐷𝑀𝑎𝑥. 
+Em seguida, determinou-se a significância de 5%.  Caso o valor observado seja superior 
+ao valor tabelado, para o nível de significância de 5%, 𝐻0 pode ser rejeitada, ou seja, a 
+tábua biométrica não é aderente. 
+ 
+ 
+
+
+[página 10]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 10 de 30 
+ 
+3.1.2 TESTE BINOMIAL 
+A distribuição Binomial, de acordo com Siegel e Castellan Jr (2006), é utilizada 
+para determinar as probabilidades dos possíveis resultados de serem observados caso 
+a amostra seja de uma população binomial. No caso da distribuição Binomial, o 
+resultado 𝑋= 1 será denotado como “sucesso”, nesse caso atribui-se o sucesso à 
+ocorrência de óbitos ou entrada em invalidez, e 𝑋= 0 como “fracasso”, não ocorrência 
+de óbitos ou entrada em invalidez. Dessa forma, em uma sequência de N observações,  
+𝑋~𝐵𝑒𝑟𝑛𝑜𝑢𝑙𝑙𝑖(𝑞) {1,
+ó𝑏𝑖𝑡𝑜 𝑜𝑢 𝑖𝑛𝑣𝑎𝑙𝑖𝑑𝑒𝑧
+0,
+𝑐𝑎𝑠𝑜 𝑐𝑜𝑛𝑡𝑟á𝑟𝑖𝑜        
+Em que 𝑋 é o número de “sucessos” ou o número de resultados 𝑋= 1. 
+O teste Binomial pode ser aplicado quando se possui grandes amostras de 
+dados. Dessa forma, a determinação das hipóteses do Teste Binomial será: 
+• 𝐻0 (Hipótese Nula): probabilidade observada (𝑞0) equivalente à probabilidade 
+esperada (𝑞0). 
+• 𝐻1 (Hipótese 
+Alternativa): 
+probabilidade 
+observada 
+(𝑞) 
+diferente 
+da 
+probabilidade esperada (𝑞0). 
+Como forma de testar a hipótese 𝐻0, considerando um nível de significância 
+estatística α, é necessário construir um intervalo de confiança de 1 - α e verificar se a 
+observação está dentro do intervalo ou não. O intervalo pode ser descrito por: 
+𝐼𝐶(1−𝛼) = ((𝑛× 𝑞0) −𝑍𝛼
+2 × 𝜎; (𝑛× 𝑞0) + 𝑍𝛼
+2 × 𝜎) 
+Em que: 
+𝜎= √𝑛× 𝑞0 × (1 −𝑞0) 
+Considerando um intervalo de confiança de 95%, encontra-se 𝑍𝛼
+2 equivalente a 
+1,96, segundo a tabela da Distribuição Normal. 
+Caso o valor observado estiver dentro do intervalo de confiança, a Hipótese 
+Nula é aceita, mas caso o valor observado não estiver dentro do intervalo, ou seja, 
+estiver na região crítica, a Hipótese nula será rejeitada. 
+
+
+[página 11]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 11 de 30 
+ 
+O teste é realizado idade a idade e também considera o total de óbitos 
+observados em relação ao total de óbitos estimados, considerando seu intervalo de 
+confiança. 
+É possível, com o Teste Binomial, avaliar a aderência da distribuição de óbitos 
+ou entradas em invalidez da tábua em relação ao observado e também avaliar a 
+aderência do número total de óbitos ou entradas em invalidez em relação ao esperado. 
+Para a realização do teste binomial foi utilizada a função binom.test do pacote 
+stats do software RStudio versão 1.3.1093. 
+3.1.3 TESTE QUI-QUADRADO 
+Segundo Siegel e Castellan Jr (2006), o Teste Qui-Quadrado é apropriado para 
+testar dados que estão categorizados, sejam em duas categorias ou mais. Dessa forma, 
+a aderência do teste pode ser usada para testar a existência de uma diferença 
+significante entre um número observado de respostas em uma categoria e um número 
+esperado baseado na hipótese nula. Em suma, o Teste Qui-Quadrado estabelece o 
+grau de correspondência entre as observações observados e as esperadas em cada 
+categoria.  
+Para o presente estudo, o Teste Qui-Quadrado permite verificar se a população 
+estudada se comporta de forma semelhante à tábua adotada. Caso exista uma 
+diferença significativa, a aderência da tábua não será observada. 
+A hipótese nula (𝐻0) pode ser testada pela seguinte estatística: 
+χ2 = ∑
+(𝑂𝑖−𝐸𝑖)2
+𝐸𝑖
+𝑘
+𝑖=1
+ 
+Em que:  
+𝑂𝑖 = número de casos observados na categoria i; 
+𝐸𝑖 = número de casos esperados na categoria i; e 
+k = número de grupos etários. 
+ 
+Dessa forma, se as diferenças entre (𝑂𝑖−𝐸𝑖) forem pequenas, então a estatística 
+χ2 também será pequena, indicando que a tábua adotada é aderente à experiência da 
+
+
+[página 12]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 12 de 30 
+ 
+população em estudo. Porém, caso a divergência for grande, a aderência não será 
+verificada. Assim, o teste estatístico será: 
+• 𝐻0 (Hipótese Nula): A tábua adotada é aderente à experiência da população 
+estudada. 
+• 𝐻1 (Hipótese Alternativa): A tábua adotada não é aderente à experiência da 
+população estudada. 
+O Teste Qui-Quadrado mostra que, se o χ2 for superior ao “χ2 crítico”, então 
+a Hipótese Nula (𝐻0) será rejeitada, mas se ocorrer o contrário, a Hipótese Nula é aceita 
+ao nível de significância definido. Para este estudo, o nível de significância adotado foi 
+de 5%, sendo este o erro máximo de aceitação. O “χ2 crítico” será denotado por χ𝑔𝑙;𝛼
+2
+ 
+em que ‘gl’ são os graus de liberdade e o ‘α’ representa o nível de significância. 
+Com isso, dentre as inúmeras tábuas testadas, serão selecionadas aquelas que 
+se mostraram aderentes no Teste Qui-Quadrado, ou seja, nos casos em que a Hipótese 
+Nula não foi rejeitada. 
+Importante destacar que, conforme bibliografia científica, um importante 
+pressuposto do teste é possuir, em todas as faixas analisadas, um número de eventos 
+esperados igual ou maior que 5. Assim, as faixas etárias são constituídas agregando-
+se as idades de forma a se respeitar o pressuposto. 
+Segundo Siegel e Castellan Jr (2006), ao testar hipóteses sobre se uma amostra 
+foi extraída de uma população com uma distribuição especificada, o investigador pode 
+usar um dos três testes de aderência: o Teste Binomial, o Teste Qui-Quadrado e o Teste 
+de Kolmogorov-Smirnov.  
+Como os autores citam, o teste de Kolmogorov-Smirnov trata observações 
+individuais separadamente e não perde informação devido a agrupamentos, como 
+pode acontecer com o Teste Qui-Quadrado. Portanto, se a amostra é pequena e 
+categorias adjacentes precisam ser combinadas no Teste Qui-Quadrado, este teste é 
+menos poderoso do que o Teste de Kolmogorov-Smirnov. Entre os testes 
+apresentados, este último é o mais poderoso. 
+ 
+ 
+
+
+[página 13]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 13 de 30 
+ 
+3.1.4 DESVIO QUADRÁTICO MÉDIO 
+O Desvio Quadrático Médio (𝐷𝑄𝑀) pode ser utilizado como uma forma 
+complementar de avaliar os riscos de não adequação das tábuas biométricas. O 𝐷𝑄𝑀 
+é apurado por ano e por idade e sua formulação é a seguinte: 
+𝐷𝑄𝑀= √∑(𝐸𝑖
+𝑂𝑏𝑠−𝐸𝑖
+𝐸𝑠𝑝)
+2
+𝑛
+ 
+Em que: 
+𝐷𝑄𝑀 = Desvio Quadrático Médio apurado entre os eventos observados e os 
+esperados; 
+𝐸𝑖
+𝑂𝑏𝑠 = Eventos observados no ano (ou idade) i; e 
+𝐸𝑖
+𝐸𝑠𝑝 = Eventos esperados no ano (ou idade) i. 
+Dessa forma, quando menor for o 𝐷𝑄𝑀, mais aderentes serão as tábuas. 
+3.2 TAXA DE JUROS 
+Os estudos técnicos elaborados buscam observar a convergência entre a taxa 
+real de juros estabelecida nas projeções atuariais e a taxa de retorno real projetada 
+para as aplicações dos recursos garantidores. 
+Conforme informação recebida nos arquivos: 6748-2 CI.pdf, 6749-0 CI.pdf, CC 
+699-X dez 20.pdf, CC 705-8 dez 20.pdf, CC 707-4 dez 20.pdf, CC 811-9 dez 20.pdf e 
+EXTRATO DEZEMBRO 2020 SOLICITADO PELO COMITE.pdf, o RPPS do Estado de Mato 
+Grosso tem níveis baixos de recursos garantidores, operando de forma semelhante ao 
+regime de Repartição Simples.  
+O valor do ativo líquido do Plano, em 31/12/2020, foi de R$ 208.032.878,05, 
+sendo que a soma dos benefícios de aposentadoria e pensão somavam, na mesma 
+data, o valor mensal de R$ 262.841.846,59. Essa premissa será avaliada em relação aos 
+retornos históricos obtidos.  
+ 
+ 
+
+
+[página 14]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 14 de 30 
+ 
+3.3 CRESCIMENTO REAL DOS SALÁRIOS 
+A metodologia principal adotada para a análise da aderência da taxa de 
+crescimento real dos salários foi o método retrospectivo, por meio do qual se avaliou, 
+por carreira, a variação salarial para, então, apurar a média real (acima da inflação).  
+As carreiras dos servidores do Estado de Mato Grosso têm entre 1 a 12 cargos 
+diferentes sendo recorrentes as carreiras com 10 cargos diferentes. Considerando-se 
+que são necessários 30 anos de contribuição até a aposentadoria, assumir-se-á que os 
+servidores progridem a cada 3 anos e a cada 4 anos.  
+Para análise em perspectiva, será apresentada a variação das remunerações 
+médias obtidas apresentadas pelos DRAA 2015 a 2020. 
+ 
+4 RESULTADOS  
+4.1 HIPÓTESES BIOMÉTRICAS 
+Para realização do presente trabalho, buscou-se a aplicação das diferentes 
+metodologias apresentadas. A seguir estão apresentados os resultados encontrados 
+para as hipóteses biométricas, taxa de juros e crescimento salarial. 
+4.1.1 MORTALIDADE GERAL 
+Com base na experiência real do plano de benefícios, no que diz respeito à 
+hipótese de mortalidade geral, estudamos o comportamento das tábuas biométricas 
+utilizadas, em relação à massa vinculada ao RPPS, obtendo os resultados extraídos a 
+partir da aplicação do embasamento técnico de Teste de Aderência de Hipóteses 
+Biométricas, Demográficas, Econômicas e Financeiras. 
+Atualmente, é adotada tábua publicada pelo IBGE como hipótese de 
+mortalidade geral aos segurados do RPPS. Foram aplicados os diferentes testes 
+estatísticos apresentados, visando a análise da adequação da referida hipótese ou a 
+necessidade de substituição da mesma.  
+No Teste Kolmogorov-Smirnov, como apresentado anteriormente, caso o valor 
+observado seja superior ao valor tabelado, para o nível de significância de 5%, 𝐻0 pode 
+
+
+[página 15]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 15 de 30 
+ 
+ser rejeitada, ou seja, a tábua biométrica não é aderente. Dessa forma, neste caso, se 
+o valor calculado for superior ao valor tabelado (0,1263), rejeita-se a tábua; se for 
+menor, não rejeita-se. A seguir a lista contendo os valores das estatísticas calculadas 
+das cinco tábuas que apresentaram melhores resultados, sendo todas aderentes. A lista 
+de resultados de todas as tábuas está apresentada no Anexo 1 deste relatório. 
+QUADRO 1: RESULTADO TESTE KOLMOGOROV-SMIRNOV 
+ 
+Valor calculado 
+Aderência 
+SGB.75.Ambos.os.Sexos 
+0,072346429 
+Aderente 
+GKM.80.Ambos.os.Sexos 
+0,063878263 
+Aderente 
+SGB.51.Ambos.os.Sexos 
+0,062754961 
+Aderente 
+GKM.95.Ambos.os.Sexos 
+0,061065137 
+Aderente 
+GR.95.Segregada.por.Sexo 
+0,060584972 
+Aderente 
+ 
+O Teste Binomial, diferente dos demais, é realizado idade a idade e também 
+considera o total de óbitos observados em relação ao total de óbitos estimados, 
+considerando seu intervalo de confiança de 5%. Caso o valor observado estiver dentro 
+do intervalo de confiança, a Hipótese Nula é aceita, mas caso o valor observado não 
+estiver dentro do intervalo, ou seja, estiver na região crítica, a Hipótese nula será 
+rejeitada. O primeiro quadro a seguir corresponde ao resultado do Teste Binomial para 
+o sexo feminino e o segundo quadro ao sexo masculino. Como pode-se perceber, os 
+quadros apresentam as tábuas que contém o maior número de idades aderentes. A 
+lista com todas as idades aderentes e não aderentes destas cinco tábuas está presente 
+no Anexo 2 deste relatório. 
+QUADRO 2: RESULTADO TESTE BINOMIAL PARA O SEXO FEMININO 
+ 
+Nº de idades 
+Aderentes 
+Nº de idades 
+Não Aderentes 
+Nº de idades em que 
+o teste não se aplica 
+AT.83.Basic.Segregada.por.Sexo 
+51 
+16 
+49 
+GAM.94.Segregada.por.Sexo 
+48 
+19 
+49 
+AT.2000.Segregada.por.Sexo 
+48 
+19 
+49 
+AT.83.IAM.Segregada.por.Sexo 
+46 
+21 
+49 
+GAM.83.suav.10..Segregada.por.Sexo 
+49 
+18 
+49 
+ 
+ 
+
+
+[página 16]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 16 de 30 
+ 
+QUADRO 3: RESULTADO TESTE BINOMIAL PARA O SEXO MASCULINO 
+ 
+Nº de idades 
+Aderentes 
+Nº de idades Não 
+Aderentes 
+Nº de idades em 
+que o teste não 
+se aplica 
+IBGE.2015.Segregada.por.Sexo 
+46 
+28 
+42 
+IBGE.2017.Editada.Segregada.por.Sexo 
+45 
+29 
+42 
+IBGE.2016.Segregada.por.Sexo 
+45 
+29 
+42 
+IBGE.2018.Segregada.por.Sexo 
+44 
+30 
+42 
+IBGE.2019.Segregada.por.Sexo 
+43 
+31 
+42 
+ 
+No Teste Qui-Quadrado, como apresentado anteriormente, se o χ2 (qui-
+calculado) for superior ao “χ2 crítico” (qui-tabelado), rejeita-se a Hipótese Nula (𝐻0), 
+ou seja, a tábua não é aderente. Porém, se ocorrer o contrário, a tábua é aderente. Nos 
+testes realizados, todas as tábuas testadas foram rejeitadas, dessa forma, todos os 
+valores das estatísticas calculadas foram superiores ao qui-tabelado (9,4877). A seguir 
+a lista contendo os valores das estatísticas calculadas das cinco tábuas que 
+apresentaram melhores resultados, mas que, ainda assim, não se mostraram aderentes 
+segundo o presente teste. A lista dos valores calculados de todas as tábuas testadas 
+está presente no Anexo 3. 
+QUADRO 4: RESULTADO QUI-QUADRADO 
+Qui-Calculado 
+IBGE 2017 Editada Segregada por Sexo 
+520,89 
+BR EMS 2015 MT Segregada por Sexo 
+495,23 
+IBGE 2018 Segregada por Sexo 
+492,03 
+IBGE 2019 Segregada por Sexo 
+465,75 
+BR EMSmt 2010 Segregada por Sexo 
+459,12 
+ 
+O Desvio Quadrático Médio (𝐷𝑄𝑀), como apresentado anteriormente, pode ser 
+utilizado como uma forma complementar de avaliar os riscos de não adequação das 
+tábuas biométricas. Quando menor for o 𝐷𝑄𝑀, mais aderentes serão as tábuas. A 
+seguir estão apresentados os cinco menores valores de 𝐷𝑄𝑀. O valor do 𝐷𝑄𝑀 de todas 
+as tábuas testadas está no Anexo 4 deste relatório. 
+ 
+
+
+[página 17]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 17 de 30 
+ 
+QUADRO 5: RESULTADO DESVIO QUADRÁTICO MÉDIO 
+ 
+DQM 
+AT.2000.Segregada.por.Sexo 
+122,7201631 
+GKF.95.Ambos.os.Sexos 
+116,6430562 
+BR.EMSmt.2010.Segregada.por.Sexo 
+108,8184085 
+GR.95.Segregada.por.Sexo 
+104,7319341 
+BR.EMS.2015.MT.Segregada.por.Sexo 
+93,63182285 
+ 
+O Teste Binomial apontou, idade a idade, se existe aderência das tábuas 
+analisadas e os eventos de óbitos dos servidores do Estado de Mato Grosso entre os 
+anos de 2015 e 2020. Os resultados apresentados em anexo demonstram que os testes 
+não foram aderentes nos extremos das tábuas (idades precoces e idades mais 
+avançadas). Essas idades tem um número menor ou inexistente de expostos, em partes, 
+pela inexistência das informações de expostos de ativos. Essa variação nos extremos 
+da tábua pode comprometer os resultados dos demais testes realizados. 
+Para verificar o impacto das últimas faixas de idade, retirou-se do teste os 
+expostos e óbitos com idade de 90 ou superior. Os resultados obtidos no Teste Qui-
+Quadrado foram: 
+ QUADRO 6: RESULTADO QUI-QUADRADO (Idades 90 anos ou menos) 
+Qui-Calculado 
+IBGE.2015.Segregada.por.Sexo 
+153,91 
+IBGE.2016.Segregada.por.Sexo 
+145,33 
+IBGE.2017.Editada.Segregada.por.Sexo 
+137,78 
+IBGE 2018 Segregada por Sexo 
+132,17 
+IBGE 2019 Segregada por Sexo 
+127,57 
+ 
+A análise de eventos observados e estimados, para evitar a influência de idades 
+simples sem expostos, foi feita com grupos etários de tamanho 19 (máximo de 5 
+grupos etários). 
+4.1.2 MORTALIDADE DE INVÁLIDOS 
+Como os inválidos estão incluídos na base de aposentados e pensionistas e 
+considerando a inexistência de recenseamento demográfico, utilizou-se como tábua 
+
+
+[página 18]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 18 de 30 
+ 
+de mortalidade de inválidos a mesma tábua de válidos. Essa premissa tem caráter 
+conservador e tende a aumentar os custos previdenciários do MTPREV.  
+4.1.3 ENTRADA EM INVALIDEZ 
+Para teste de entrada em invalidez (incapacidade permanente ao trabalho), seria 
+necessário o fornecimento dos servidores ativos expostos ano a ano por idade simples 
+e sexo, além do número de aposentadorias por incapacidade permanente ano a ano. 
+Existem duas fontes de informação possíveis para obtenção dos novos aposentados 
+por incapacidade: Código do Tipo de Aposentadoria e a Condição do servidor 
+aposentado (sendo a primeira mais apropriada). Observou-se, na base posicionada em 
+31/12/2020, 164 servidores classificados como aposentadoria por invalidez. No 
+entanto, se aplicada a tábua Álvaro Vindas na base cadastral posicionada em 
+31/12/2020 o número esperado de novas aposentadorias por incapacidade 
+permanente ao trabalho seria de, aproximadamente, 86 novas aposentadorias (52,44% 
+do total de aposentados). Por se tratar de uma premissa conservadora e considerada 
+como parâmetro mínimo pelo inciso II, Art. 21 da Portaria 464/2018, recomenda-se a 
+manutenção dessa premissa.  
+4.2 TAXA DE JUROS 
+A partir do histórico das rentabilidades líquidas auferidas pelos recursos 
+garantidores do Plano de Benefícios, no período que compreende os anos de 2015 a 
+2020, apurou-se uma rentabilidade acumulada de 34,63% acima da inflação. Para o 
+mesmo período, a meta atuarial adotada (IPCA+ 4,5% a.a.) acumulada foi de 30,23% 
+acima da inflação. Deve-se destacar que a taxa de juros utilizada na Avaliação Atuarial 
+2021 é menor que a taxa de juros parâmetro determinada pela Secretaria de 
+Previdência. 
+Além disso, os níveis dos ativos garantidos de benefício do MTPREV estão em 
+níveis que aproximam o financiamento do sistema previdenciário ao regime de 
+Repartição Simples.  
+Considerando-se o elevado nível de incerteza relacionado à essa premissa e 
+considerando que a taxa de juros utilizada é inferior à taxa de juros parâmetro 
+
+
+[página 19]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 19 de 30 
+ 
+determinada pela Secretaria de Previdência, acredita-se como sendo prudente e 
+adequada a premissa de taxa de juros nos níveis de 4,5% ao ano. No entanto, testes 
+de hipótese com o nível de informação disponível pode levar a resultados 
+inconclusivos ou incorretos. 
+4.3 CRESCIMENTO SALARIAL 
+É necessário que a definição das hipóteses leve em consideração as perspectivas 
+do Ente Federativo. Para tanto, deve-se observar o que determina o Art. 16 da Portaria 
+nº 464/2018.  
+Art. 16. A unidade gestora do RPPS deverá solicitar dos representantes do ente 
+federativo informações e manifestação fundamentada das hipóteses econômicas e 
+financeiras relacionadas ao estabelecimento de políticas ou à execução de programas 
+e atividades sob responsabilidade do ente, especialmente daquelas relacionadas à 
+gestão de pessoal, para subsidiar a escolha e a análise da aderência.  
+Parágrafo único. Na circunstância de não serem apresentadas as informações e a 
+manifestação prevista neste artigo, caberá à unidade gestora do RPPS encaminhar ao 
+atuário as informações de que dispõe para a definição das hipóteses mencionadas no 
+caput, devendo constar do Relatório da Avaliação Atuarial as informações obtidas para 
+a definição dessas hipóteses. 
+Para apurar a variação nominal das remunerações por cargo (dentro de cada 
+carreira), verificou-se, na base cadastral posicionada em 31/12/2020, um representante 
+de cada um dos possíveis cargos dentro de cada carreira e apurou-se a variação salarial 
+entre os cargos. O resultado da variação total das remunerações e a variação anual 
+(crescimento salarial) nominal estão apresentados no quadro a seguir: 
+QUADRO 7: VARIAÇÃO DO CRESCIMENTO SALARIAL TOTAL E ANUAL 
+Crescimento 
+Salarial 
+Acumulado 
+Crescimento 
+Salarial por 
+ano / 3 anos 
+Crescimento 
+Salarial por ano / 
+4 anos 
+PROF DESENV ECO SOCI 
+40,41% 
+10,65% 
+7,89% 
+PROF.DA AREA MEIO 
+58,96% 
+15,39% 
+11,33% 
+CARREIRA MILITAR 
+15,68% 
+4,87% 
+3,63% 
+PROF. CEPROTEC 
+28,18% 
+8,50% 
+6,31% 
+PROF. EDUC. BASICA 
+38,05% 
+10,39% 
+7,70% 
+PROF. DO SUS 
+106,37% 
+26,18% 
+19,06% 
+PROF TECNIC EDUC SUP 
+56,44% 
+16,00% 
+11,78% 
+PROF. SIST. NAC.TRAN 
+67,08% 
+17,81% 
+13,08% 
+
+
+[página 20]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 20 de 30 
+ 
+PROF SIST SOC EDUC 
+33,78% 
+9,55% 
+7,08% 
+PROF. S. PENITENCIAR 
+35,75% 
+10,18% 
+7,54% 
+PROF. INDEA 
+11,72% 
+3,66% 
+2,74% 
+POLICIA TECNICA 
+21,58% 
+6,41% 
+4,77% 
+SERVIDORES PCCS/92 
+77,35% 
+10,19% 
+7,55% 
+PROF. M. AMBIENTE 
+37,43% 
+10,85% 
+8,03% 
+PROF METROL QUAL IND 
+37,05% 
+10,86% 
+8,04% 
+PROF. DO INTERMAT 
+10,14% 
+3,27% 
+2,44% 
+GRUPO TAF 
+20,13% 
+6,30% 
+4,69% 
+POLICIA CIVIL 
+109,28% 
+22,43% 
+16,39% 
+PROC. DO ESTADO 
+6,71% 
+2,13% 
+1,59% 
+PROF. Q. ADM. PGE 
+148,85% 
+35,51% 
+25,60% 
+SERVIDOR REQUISITADO 
+462,02% 
+77,79% 
+53,97% 
+PROF DEFESA CONSUM 
+26,83% 
+8,24% 
+6,12% 
+MAGISTERIO 
+88,54% 
+18,74% 
+13,75% 
+COMISSIONADO DA CASA ATUAL 
+19,75% 
+5,77% 
+4,30% 
+COMISSIONADOS DOS DEPUTADOS 
+0,26% 
+0,09% 
+0,07% 
+TEC. ADMINISTRATIVO 
+29,26% 
+8,23% 
+6,11% 
+AUXILIAR DE AGENTE ADMINISTRATIVO 
+73,13% 
+18,86% 
+13,84% 
+ANALISTA CONTADOR 
+45,31% 
+12,21% 
+9,03% 
+ASSISTENTE SOCIAL 
+182,05% 
+41,29% 
+29,59% 
+Oficial de Justiça 
+29,94% 
+8,21% 
+6,10% 
+Técnico Judiciário 
+4,97% 
+1,54% 
+1,15% 
+Analista Judiciário 
+5,41% 
+1,62% 
+1,21% 
+Agente da Infância e Juventude 
+5,06% 
+1,63% 
+1,22% 
+Auxiliar Judiciário 
+8,38% 
+2,56% 
+1,91% 
+Distribuidor, Contador e Partidor 
+9,69% 
+3,03% 
+2,27% 
+MAGISTRATURA 
+10,45% 
+3,37% 
+2,52% 
+TÉCNICO DE CONTROLE PÚBLICO EXTERNO 
+2,94% 
+0,94% 
+0,70% 
+AUDITOR PÚBLICO EXTERNO 
+3,06% 
+0,97% 
+0,73% 
+AGENTE DE APOIO TÉCNICO 
+14,30% 
+4,56% 
+3,40% 
+Nome da carreira não informado 
+160,88% 
+37,17% 
+26,75% 
+ 
+O crescimento médio (sem descontar a inflação) ponderado pelo número de 
+representantes em cada cargo foi de 11,90% ao ano considerando progressões a cada 
+
+
+[página 21]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 21 de 30 
+ 
+3 anos. Se considerada uma inflação média de 5,80% a.a.1, o crescimento salarial anual 
+real apurado, seria de 5,77% a.a. Caso as progressões ocorram a cada 4 anos, o 
+crescimento salarial histórico é de 8,77% a.a. (2,81% a.a. acima da inflação). 
+Para auxiliar na validação dessa premissa tendo em vista a inexistência de 
+informação individualizada dos servidores ativos, foi analisada a variação das 
+remunerações médias informadas pelo DRAA entre 2015 e 2020. 
+QUADRO 8: VARIAÇÃO DAS REMUNERAÇÕES MÉDIAS 
+Ano 
+Total das Remunerações 
+de Contribuição dos 
+Servidores Ativos 
+Total de 
+Servidores 
+Remuneração 
+Média 
+Variação 
+2015 
+243.881.006,58 
+44.838 
+5.439 
+- 
+2016 
+283.732.050,60 
+43.461 
+6.528 
+20,03% 
+2017 
+292.715.019,29 
+42.791 
+6.841 
+4,78% 
+2018 
+326.946.200,46 
+39.390 
+8.300 
+21,34% 
+2019 
+414.270.473,41 
+48.269 
+8.583 
+3,40% 
+2020 
+357.445.903,29 
+42.923 
+8.328 
+-2,97% 
+2021 
+414.917.179,64 
+42.427 
+9.780 
+17,44% 
+ 
+A variação média das bases de contribuição no período entre 2015 a 2021 foi 
+de 10,67%. Se descontada a inflação média de 4,45%2, o crescimento salarial no 
+período seria de 5,95%. 
+Apesar da obtenção de 3 valores diferentes pode-se notar que a variação salarial 
+considerando a evolução na carreira a cada 3 anos apresenta crescimento salarial 
+próximo ao observado pela remuneração média histórica. Sugere-se a adoção de 
+crescimento salarial de 5,77%, pois esse crescimento salarial médio foi obtido a partir 
+das informações cadastrais posicionadas em 31/12/2020. 
+  
+ 
+1 IPCA médio entre janeiro de 2010 a dezembro de 2020. Fonte: 
+http://www.ipeadata.gov.br/ExibeSerie.aspx?serid=38391 (Ipeadata) 
+2 IPCA médio entre janeiro de 2016 a dezembro de 2020. Fonte: 
+http://www.ipeadata.gov.br/ExibeSerie.aspx?serid=38391 (Ipeadata) 
+
+
+[página 22]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 22 de 30 
+ 
+5 
+CONSIDERAÇÕES FINAIS 
+Os 
+estudos 
+realizados 
+foram 
+desenvolvidos 
+com 
+base 
+nos 
+dados 
+disponibilizados pelo MTPREV, conforme disposições do presente relatório, e foram 
+efetuados com base em metodologias cientificamente reconhecidas.  
+Com relação à hipótese de crescimento salarial, recomenda-se a análise dos 
+resultados conjuntamente ao setor de recursos humanos do Ente Federativo, de forma 
+a definir as taxas que serão as práticas futuras. Se aderentes ao passado, recomenda-
+se adotar as médias apuradas pelos estudos estatísticos elaborados e devidamente 
+apresentados no presente documento.  
+Já em relação à taxa de juros, por sua vez, recomenda-se realizar tais estudos 
+periodicamente para adequação dos cenários econômicos definidos pelo RPPS. 
+Considerando que o MTPREV já aplica níveis inferior ao limite superior determinado 
+pela Duração do Passivo, recomenda-se a manutenção dessa premissa nos níveis 
+atuais.   
+Quanto às tábuas biométricas, recomenda-se estudos adicionais com base 
+cadastral contemplando histórico de ativos expostos para determinação da melhor 
+tábua biométrica. No entanto, deve-se destacar que a tábua GR 95 segregada por sexo 
+foi a que mais aderiu à experiência de sobrevivência dos aposentados e pensionistas. 
+Deve-se destacar que essa tábua não tem valores de probabilidade para idades inferior 
+a 16 anos. Nesse sentido recomenda-se uma tábua cuja expectativa de vida seja 
+superior à GR 95 segregada por sexo. 
+ 
+Belo Horizonte, 14 de julho de 2021. 
+ 
+LEONARDO HENRIQUE COSTA 
+ATUÁRIO - MIBA 2006 
+
+
+[página 23]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 23 de 30 
+ 
+ANEXO 1 – TESTE KOLMOGOROV-SMIRNOV 
+Nos testes realizados, a maioria das tábuas testadas foram rejeitadas. Para que 
+a hipótese de aderência seja rejeitada, o valor cálculo do teste deve ser maior que o 
+valor tabelado (0,1263). A seguir a lista contendo os valores das estatísticas calculadas 
+e as tábuas que se mostraram aderentes ou não. 
+ 
+Valor Estimado 
+Resultado 
+IBGE.2009.Ambos.os.Sexos 
+0,4688 
+Não aderente 
+IBGE.2008.Ambos.os.Sexos 
+0,4671 
+Não aderente 
+IBGE.2007.Ambos.os.Sexos 
+0,4654 
+Não aderente 
+IBGE.2006.Ambos.os.Sexos 
+0,4641 
+Não aderente 
+USTP.61.Ambos.os.Sexos 
+0,4231 
+Não aderente 
+ALLG.72.Ambos.os.Sexos 
+0,4195 
+Não aderente 
+GRUPAL.AMERICANA.Ambos.os.Sexos 
+0,4058 
+Não aderente 
+SGB.71.Ambos.os.Sexos 
+0,3323 
+Não aderente 
+BR.EMS.2015.SB.Segregada.por.Sexo 
+0,1961 
+Não aderente 
+BR.EMSsb.2010.Segregada.por.Sexo 
+0,1913 
+Não aderente 
+BR.EMSmt.2010.Segregada.por.Sexo 
+0,1874 
+Não aderente 
+AT.2000.Suavizada.Segregado.por.Sexo 
+0,1696 
+Não aderente 
+GAM.83.suav.10..Segregada.por.Sexo 
+0,1658 
+Não aderente 
+AT.2000.Segregada.por.Sexo 
+0,1654 
+Não aderente 
+GAM.83.BASICA.Segregada.por.Sexo 
+0,1636 
+Não aderente 
+AT.83.IAM.Segregada.por.Sexo 
+0,1602 
+Não aderente 
+RP.2000.Segregada.por.Sexo 
+0,1596 
+Não aderente 
+IBGE.2019.Segregada.por.Sexo 
+0,1575 
+Não aderente 
+AT.83.Basic.Segregada.por.Sexo 
+0,1571 
+Não aderente 
+IBGE.2018.Segregada.por.Sexo 
+0,1570 
+Não aderente 
+IBGE.2017.Editada.Segregada.por.Sexo 
+0,1566 
+Não aderente 
+IBGE.2015.Segregada.por.Sexo 
+0,1558 
+Não aderente 
+IBGE.2016.Segregada.por.Sexo 
+0,1556 
+Não aderente 
+GAM.94.Segregada.por.Sexo 
+0,1536 
+Não aderente 
+UP.94.Segregada.por.Sexo 
+0,1528 
+Não aderente 
+BR.EMS.2015.MT.Segregada.por.Sexo 
+0,1527 
+Não aderente 
+AT.49.Segregada.por.Sexo 
+0,1427 
+Não aderente 
+CSO.58.Segregada.por.Sexo 
+0,1404 
+Não aderente 
+AMERICAN.EXPERIENCE.Ambos.os.Sexos 
+0,1363 
+Não aderente 
+CSO.80.Ambos.os.Sexos 
+0,1360 
+Não aderente 
+AT.71.Ambos.os.Sexos 
+0,1334 
+Não aderente 
+GKF.95.Ambos.os.Sexos 
+0,1322 
+Não aderente 
+CSO.58.AGE.NEAREST.Segregada.por.Sexo 
+0,1303 
+Não aderente 
+
+
+[página 24]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 24 de 30 
+ 
+CSO.58.AGE.LAST.Segregada.por.Sexo 
+0,1281 
+Não aderente 
+GAM.71.Segregada.por.Sexo 
+0,1259 
+Aderente 
+UP.84.Segregada.por.Sexo 
+0,1178 
+Aderente 
+X.17.Ambos.os.Sexos 
+0,1172 
+Aderente 
+CSO.58.Ambos.os.Sexos 
+0,1169 
+Aderente 
+Prudential.50.Ambos.os.Sexos 
+0,1109 
+Aderente 
+CSG.60.Ambos.os.Sexos 
+0,1107 
+Aderente 
+EB7.75.Ambos.os.Sexos 
+0,0975 
+Aderente 
+UP.84.Ambos.os.Sexos 
+0,0970 
+Aderente 
+CSO.41.Ambos.os.Sexos 
+0,0955 
+Aderente 
+GKM.70.Ambos.os.Sexos 
+0,0942 
+Aderente 
+AT.50.Ambos.os.Sexos 
+0,0887 
+Aderente 
+AT.55.Ambos.os.Sexos 
+0,0874 
+Aderente 
+HUNTER.SEMITROPICAL.Ambos.os.Sexos 
+0,0784 
+Aderente 
+Rentiers.Français.Ambos.os.Sexos 
+0,0774 
+Aderente 
+SGB.75.Ambos.os.Sexos 
+0,0723 
+Aderente 
+GKM.80.Ambos.os.Sexos 
+0,0639 
+Aderente 
+SGB.51.Ambos.os.Sexos 
+0,0628 
+Aderente 
+GKM.95.Ambos.os.Sexos 
+0,0611 
+Aderente 
+GR.95.Segregada.por.Sexo 
+0,0606 
+Aderente 
+ 
+ANEXO 2 – TESTE BINOMIAL 
+Neste Anexo, não serão apresentados os resultados de todas as tábuas, já que 
+o Teste Binomial é realizado idade a idade. Serão apresentados apenas os resultados 
+das cinco tábuas que possuíram mais idades aderentes, tanto no sexo feminino quanto 
+no masculino. Além disso, serão apresentadas apenas as idades aderentes e não 
+aderentes. As idades em que o teste não foi aplicado, por não possuir número de 
+óbitos observados ou número de expostos, não serão apresentados, mas podem 
+facilmente ser contabilizados subtraindo 116 da soma entre o número de idades 
+aderentes e não aderentes. O primeiro quadro ilustra os resultados do sexo feminino 
+e no segundo quadro do sexo masculino. 
+ 
+ 
+
+
+[página 25]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 25 de 30 
+ 
+Idade 
+AT.2000.Segrega
+da.por.Sexo 
+AT.83.Basic.Segreg
+ada.por.Sexo 
+AT.83.IAM.Segrega
+da.por.Sexo 
+GAM.83.suav.10..Se
+gregada.por.Sexo 
+GAM.94.Segregada.por
+.Sexo 
+12 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+16 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+21 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+26 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+30 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+34 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+37 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+42 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+46 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+47 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+48 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+49 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+50 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+51 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+52 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+53 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+54 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Não aderente 
+55 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+56 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+57 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+58 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+59 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+60 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+61 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+62 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+63 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+64 
+Não aderente 
+Aderente 
+Não aderente 
+Não aderente 
+Aderente 
+65 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+66 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Não aderente 
+67 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+68 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+69 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+70 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+71 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+72 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+73 
+Aderente 
+Não aderente 
+Aderente 
+Não aderente 
+Não aderente 
+74 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+75 
+Não aderente 
+Aderente 
+Não aderente 
+Aderente 
+Aderente 
+76 
+Aderente 
+Aderente 
+Aderente 
+Não aderente 
+Aderente 
+77 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+78 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+
+
+[página 26]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 26 de 30 
+ 
+79 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+80 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+81 
+Não aderente 
+Aderente 
+Não aderente 
+Aderente 
+Não aderente 
+82 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+83 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+84 
+Aderente 
+Não aderente 
+Aderente 
+Não aderente 
+Aderente 
+85 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+86 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+87 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+88 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+89 
+Não aderente 
+Aderente 
+Não aderente 
+Não aderente 
+Aderente 
+90 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+91 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+92 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+93 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+94 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+95 
+Não aderente 
+Aderente 
+Não aderente 
+Aderente 
+Aderente 
+96 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+97 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+98 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+99 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+100 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+101 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+103 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+105 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+106 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+ 
+Idade IBGE.2019.Segregada
+.por.Sexo 
+IBGE.2018.Segrega
+da.por.Sexo 
+IBGE.2017.Editada.S
+egregada.por.Sexo 
+IBGE.2016.Segreg
+ada.por.Sexo 
+IBGE.2015.Segregada.
+por.Sexo 
+12 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+14 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+16 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+21 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+26 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+30 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+34 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+35 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+37 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+40 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+42 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+44 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+45 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+
+
+[página 27]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 27 de 30 
+ 
+46 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+47 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+48 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+49 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+50 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+51 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+52 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+53 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Aderente 
+54 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+55 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+56 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+57 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+58 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+59 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+60 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+61 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+62 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+63 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+64 
+Não aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+65 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+66 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+67 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+68 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+69 
+Não aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+70 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+71 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+72 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+73 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+74 
+Não aderente 
+Não aderente 
+Aderente 
+Aderente 
+Aderente 
+75 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+76 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+77 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+78 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+79 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+80 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+81 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+82 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+83 
+Aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+84 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+85 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+86 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+87 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+88 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+
+
+[página 28]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 28 de 30 
+ 
+89 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+90 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+91 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+92 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+Aderente 
+93 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+94 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+95 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+96 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+97 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+98 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+99 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+100 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+101 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+102 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+103 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+105 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+106 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+112 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+Não aderente 
+ 
+ANEXO 3 – TESTE QUI-QUADRADO 
+Nos testes realizados, todas as tábuas testadas foram rejeitadas. Para que a 
+hipótese de aderência seja rejeitada, o valor do qui-calculado deve ser maior que o 
+valor do qui-tabelado (9,4877). A seguir a lista contendo os valores das estatísticas 
+calculadas. 
+  
+Qui-
+Calculado 
+  
+Qui-
+Calculado 
+ALLG 72 Ambos os Sexos 
+16.636,52 
+GKM 95 Ambos os Sexos 
+1.293,30 
+AMERICAN EXPERIENCE Ambos os Sexos 
+7.937,47 
+GR 95 Segregada por Sexo 
+524,42 
+AT 2000 Suavizada Segregado por Sexo 
+854,34 
+GRUPAL AMERICANA Ambos os Sexos 
+19.270,89 
+AT 2000 Segregada por Sexo 
+669,80 
+HUNTER SEMITROPICAL Ambos os Sexos 
+411.768,07 
+AT 49 Segregada por Sexo 
+1.311,49 
+IBGE 2006 Ambos os Sexos 
+17.937,41 
+AT 50 Ambos os Sexos 
+1.944,68 
+IBGE 2007 Ambos os Sexos 
+17.918,33 
+AT 55 Ambos os Sexos 
+1.406,98 
+IBGE 2008 Ambos os Sexos 
+17.891,95 
+AT 71 Ambos os Sexos 
+1.110,58 
+IBGE 2009 Ambos os Sexos 
+17.866,15 
+AT 83 Basic Segregada por Sexo 
+552,98 
+Prudential 50 Ambos os Sexos 
+2.864,38 
+AT 83 IAM Segregada por Sexo 
+569,51 
+Rentiers Français Ambos os Sexos 
+4.971,46 
+BR EMSmt 2010 Segregada por Sexo 
+459,12 
+RP 2000 Segregada por Sexo 
+927,75 
+BR EMSsb 2010 Segregada por Sexo 
+949,48 
+SGB 51 Ambos os Sexos 
+12.034,91 
+
+
+[página 29]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 29 de 30 
+ 
+CSG 60 Ambos os Sexos 
+4.641,41 
+SGB 71 Ambos os Sexos 
+19.118,46 
+CSO 41 Ambos os Sexos 
+5.956,42 
+SGB 75 Ambos os Sexos 
+9.057,84 
+CSO 58 Ambos os Sexos 
+4.152,48 
+UP 84 Segregada por Sexo 
+1.632,58 
+CSO 58 AGE LAST Segregada por Sexo 
+3.435,89 
+UP 84 Ambos os Sexos 
+1.803,40 
+CSO 58 AGE NEAREST Segregada por Sexo 
+3.146,40 
+UP 94 Segregada por Sexo 
+754,63 
+CSO 58 Segregada por Sexo 
+2.342,20 
+USTP 61 Ambos os Sexos 
+16.480,17 
+CSO 80 Ambos os Sexos 
+3.170,59 
+X 17 Ambos os Sexos 
+4.180,19 
+EB7 75 Ambos os Sexos 
+3.641,52 
+IBGE 2019 Segregada por Sexo 
+465,75 
+GAM 71 Segregada por Sexo 
+945,21 
+IBGE 2018 Segregada por Sexo 
+492,03 
+GAM 83 suav 10  Segregada por Sexo 
+819,61 
+IBGE 2017 Editada Segregada por Sexo 
+520,89 
+GAM 83 BASICA Segregada por Sexo 
+918,71 
+IBGE 2016 Segregada por Sexo 
+547,80 
+GAM 94 Segregada por Sexo 
+749,17 
+IBGE 2015 Segregada por Sexo 
+588,94 
+GKF 95 Ambos os Sexos 
+930,16 
+BR EMS 2015 MT Segregada por Sexo 
+495,23 
+GKM 70 Ambos os Sexos 
+3.744,12 
+BR EMS 2015 SB Segregada por Sexo 
+1.311,15 
+GKM 80 Ambos os Sexos 
+2.980,66 
+ 
+ANEXO 4 – DESVIO QUADRÁTICO MÉDIO 
+O Desvio Quadrático Médio (𝐷𝑄𝑀) foi calculado para todas as tábuas testadas. 
+Quanto menor o seu valor, mais aderente é a tábua. Segue lista das tábuas e os 
+respectivos valores de 𝐷𝑄𝑀. 
+ 
+DQM 
+ 
+DQM 
+ALLG.72.Ambos.os.Sexos 
+3503,91 
+GKM.95.Ambos.os.Sexos 
+404,37 
+AMERICAN.EXPERIENCE.Ambos.os.Sexos 
+1541,88 
+GR.95.Segregada.por.Sexo 
+104,73 
+AT.2000.Suavizada.Segregado.por.Sexo 
+126,79 
+GRUPAL.AMERICANA.Ambos.os.Sexos 
+3937,96 
+AT.2000.Segregada.por.Sexo 
+122,72 
+HUNTER.SEMITROPICAL.Ambos.os.Sexos 
+1797,36 
+AT.49.Segregada.por.Sexo 
+422,22 
+IBGE.2006.Ambos.os.Sexos 
+3882,75 
+AT.50.Ambos.os.Sexos 
+516,28 
+IBGE.2007.Ambos.os.Sexos 
+3881,80 
+AT.55.Ambos.os.Sexos 
+413,61 
+IBGE.2008.Ambos.os.Sexos 
+3880,09 
+AT.71.Ambos.os.Sexos 
+354,17 
+IBGE.2009.Ambos.os.Sexos 
+3878,41 
+AT.83.Basic.Segregada.por.Sexo 
+165,83 
+Prudential.50.Ambos.os.Sexos 
+676,58 
+AT.83.IAM.Segregada.por.Sexo 
+130,04 
+Rentiers.Français.Ambos.os.Sexos 
+1047,54 
+BR.EMSmt.2010.Segregada.por.Sexo 
+108,82 
+RP.2000.Segregada.por.Sexo 
+197,32 
+BR.EMSsb.2010.Segregada.por.Sexo 
+141,62 
+SGB.51.Ambos.os.Sexos 
+2118,44 
+CSG.60.Ambos.os.Sexos 
+999,56 
+SGB.71.Ambos.os.Sexos 
+3705,99 
+CSO.41.Ambos.os.Sexos 
+1198,64 
+SGB.75.Ambos.os.Sexos 
+1684,05 
+CSO.58.Ambos.os.Sexos 
+925,58 
+UP.84.Segregada.por.Sexo 
+481,18 
+CSO.58.AGE.LAST.Segregada.por.Sexo 
+815,02 
+UP.84.Ambos.os.Sexos 
+504,75 
+CSO.58.AGE.NEAREST.Segregada.por.Sexo 
+767,04 
+UP.94.Segregada.por.Sexo 
+180,22 
+CSO.58.Segregada.por.Sexo 
+611,15 
+USTP.61.Ambos.os.Sexos 
+3468,91 
+
+
+[página 30]
+ 
+    
+ 
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+                                                                                                                                                                           Pág. 30 de 30 
+ 
+CSO.80.Ambos.os.Sexos 
+781,37 
+X.17.Ambos.os.Sexos 
+924,59 
+EB7.75.Ambos.os.Sexos 
+821,69 
+IBGE.2019.Segregada.por.Sexo 
+214,02 
+GAM.71.Segregada.por.Sexo 
+310,69 
+IBGE.2018.Segregada.por.Sexo 
+223,21 
+GAM.83.suav.10..Segregada.por.Sexo 
+214,54 
+IBGE.2017.Editada.Segregada.por.Sexo 
+232,98 
+GAM.83.BASICA.Segregada.por.Sexo 
+276,68 
+IBGE.2016.Segregada.por.Sexo 
+241,49 
+GAM.94.Segregada.por.Sexo 
+146,29 
+IBGE.2015.Segregada.por.Sexo 
+254,34 
+GKF.95.Ambos.os.Sexos 
+116,64 
+BR.EMS.2015.MT.Segregada.por.Sexo 
+93,63 
+GKM.70.Ambos.os.Sexos 
+862,10 
+BR.EMS.2015.SB.Segregada.por.Sexo 
+150,90 
+GKM.80.Ambos.os.Sexos 
+719,63 
+ 
+ 
+ 
+ 
+ 

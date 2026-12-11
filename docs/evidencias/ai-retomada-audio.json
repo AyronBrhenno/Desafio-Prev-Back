@@ -1,0 +1,2103 @@
+{
+  "coletado_em": "2026-12-11T12:12:02.615880+00:00",
+  "ambiente": "HTTP real, Docker local, sem mocks",
+  "protocolo": "MTP-2026-000038",
+  "situacao": "AGUARDANDO_REVISAO",
+  "documentos": [
+    {
+      "nome": "ctc.txt",
+      "formato": "texto",
+      "estado": "processado"
+    },
+    {
+      "nome": "requerimento_averbacao.txt",
+      "formato": "texto",
+      "estado": "processado"
+    },
+    {
+      "nome": "diego-fala-sintetica.wav",
+      "formato": "audio",
+      "estado": "processado"
+    },
+    {
+      "nome": "termo_consentimento_dados.txt",
+      "formato": "texto",
+      "estado": "processado"
+    }
+  ],
+  "execucoes": [
+    {
+      "id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "protocolo": "MTP-2026-000038",
+      "situacao": "concluida",
+      "tarefa": "reprocessar_correcao",
+      "plano": [
+        "classificar_solicitacao",
+        "transcrever_audio:0c85b196-742d-46db-842a-627fb44342cc",
+        "validar_dados",
+        "verificar_duplicidade",
+        "identificar_pendencias",
+        "buscar_acervo",
+        "consultar_regras",
+        "gerar_minuta_individual",
+        "encaminhar_revisao",
+        "MTP01",
+        "MTP02",
+        "MTP03",
+        "MTP04",
+        "MTP05"
+      ],
+      "inicio": "2026-12-11T15:59:45.911830+00:00",
+      "fim": "2026-12-11T16:00:01.234550+00:00",
+      "duracao_ms": 15296,
+      "tentativa": 1,
+      "modelo": "openai:gpt-4.1",
+      "tokens_entrada": 3528,
+      "tokens_saida": 487,
+      "custo_estimado_usd": 0.010952,
+      "erro": null
+    },
+    {
+      "id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "protocolo": "MTP-2026-000038",
+      "situacao": "concluida",
+      "tarefa": "processar_solicitacao",
+      "plano": [
+        "classificar_solicitacao",
+        "extrair_documento:3d7ebef8-0ea0-42b2-8d99-30c2c83d89b3",
+        "extrair_documento:c6dbe42c-e4c3-4075-b236-22ec21cd5fa5",
+        "extrair_documento:c5fab95c-ac5a-4d5c-b0d5-d8395e144336",
+        "transcrever_audio:0c85b196-742d-46db-842a-627fb44342cc",
+        "validar_dados",
+        "verificar_duplicidade",
+        "identificar_pendencias",
+        "buscar_acervo",
+        "consultar_regras",
+        "gerar_minuta_individual",
+        "encaminhar_revisao",
+        "MTP01",
+        "MTP02",
+        "MTP03",
+        "MTP04",
+        "MTP05"
+      ],
+      "inicio": "2026-12-11T05:39:38.008437+00:00",
+      "fim": "2026-12-11T05:39:50.510036+00:00",
+      "duracao_ms": 12497,
+      "tentativa": 1,
+      "modelo": "openai:gpt-4.1",
+      "tokens_entrada": 3415,
+      "tokens_saida": 514,
+      "custo_estimado_usd": 0.010942,
+      "erro": null
+    }
+  ],
+  "eventos": [
+    {
+      "id": "96",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "REQUEST_RECEIVED",
+      "horario": "2026-12-11T05:39:38.012197+00:00",
+      "estado": "EM_PROCESSAMENTO",
+      "protocolo": "MTP-2026-000038",
+      "tentativa": 1
+    },
+    {
+      "id": "97",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:38.016602+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "classificar_solicitacao"
+    },
+    {
+      "id": "98",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:38.024038+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "palavras_chave_catalogo"
+      },
+      "duracao_ms": 7,
+      "ferramenta": "classificar_solicitacao",
+      "tentativas": 1
+    },
+    {
+      "id": "99",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:38.028869+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "extrair_documento"
+    },
+    {
+      "id": "100",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:38.042577+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 3,
+        "documento_id": "3d7ebef8-0ea0-42b2-8d99-30c2c83d89b3"
+      },
+      "duracao_ms": 13,
+      "ferramenta": "extrair_documento",
+      "tentativas": 1
+    },
+    {
+      "id": "101",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "DOCUMENT_EXTRACTED",
+      "horario": "2026-12-11T05:39:38.048228+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 3,
+        "documento_id": "3d7ebef8-0ea0-42b2-8d99-30c2c83d89b3"
+      },
+      "ferramenta": "extrair_documento"
+    },
+    {
+      "id": "102",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:38.054778+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "extrair_documento"
+    },
+    {
+      "id": "103",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:38.068666+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 3,
+        "documento_id": "c6dbe42c-e4c3-4075-b236-22ec21cd5fa5"
+      },
+      "duracao_ms": 13,
+      "ferramenta": "extrair_documento",
+      "tentativas": 1
+    },
+    {
+      "id": "104",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "DOCUMENT_EXTRACTED",
+      "horario": "2026-12-11T05:39:38.074488+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 3,
+        "documento_id": "c6dbe42c-e4c3-4075-b236-22ec21cd5fa5"
+      },
+      "ferramenta": "extrair_documento"
+    },
+    {
+      "id": "105",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:38.080958+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "extrair_documento"
+    },
+    {
+      "id": "106",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:38.095069+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 3,
+        "documento_id": "c5fab95c-ac5a-4d5c-b0d5-d8395e144336"
+      },
+      "duracao_ms": 14,
+      "ferramenta": "extrair_documento",
+      "tentativas": 1
+    },
+    {
+      "id": "107",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "DOCUMENT_EXTRACTED",
+      "horario": "2026-12-11T05:39:38.101068+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "texto",
+        "status": "processado",
+        "trechos": 3,
+        "documento_id": "c5fab95c-ac5a-4d5c-b0d5-d8395e144336"
+      },
+      "ferramenta": "extrair_documento"
+    },
+    {
+      "id": "108",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:38.107324+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "transcrever_audio"
+    },
+    {
+      "id": "109",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:38.122010+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "audio",
+        "status": "erro",
+        "trechos": 0,
+        "documento_id": "0c85b196-742d-46db-842a-627fb44342cc"
+      },
+      "duracao_ms": 14,
+      "ferramenta": "transcrever_audio",
+      "tentativas": 1
+    },
+    {
+      "id": "110",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "DOCUMENT_EXTRACTED",
+      "horario": "2026-12-11T05:39:38.128067+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "audio",
+        "status": "erro",
+        "trechos": 0,
+        "documento_id": "0c85b196-742d-46db-842a-627fb44342cc"
+      },
+      "ferramenta": "transcrever_audio"
+    },
+    {
+      "id": "111",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "INTENT_CLASSIFIED",
+      "horario": "2026-12-11T05:39:39.678065+00:00",
+      "intencao": "MTP01 + MTP02 + MTP03 + MTP04 + MTP05",
+      "protocolo": "MTP-2026-000038",
+      "planejador": "modelo_estruturado",
+      "ferramentas": [
+        "MTP01",
+        "MTP02",
+        "MTP03",
+        "MTP04",
+        "MTP05"
+      ]
+    },
+    {
+      "id": "112",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:39.681405+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "validar_dados"
+    },
+    {
+      "id": "113",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:39.703853+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {},
+      "duracao_ms": 22,
+      "ferramenta": "validar_dados",
+      "tentativas": 1
+    },
+    {
+      "id": "114",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "VALIDATION_COMPLETED",
+      "horario": "2026-12-11T05:39:39.707716+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {},
+      "ferramenta": "validar_dados"
+    },
+    {
+      "id": "115",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:39.710875+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "verificar_duplicidade"
+    },
+    {
+      "id": "116",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:39.724280+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {},
+      "duracao_ms": 13,
+      "ferramenta": "verificar_duplicidade",
+      "tentativas": 1
+    },
+    {
+      "id": "117",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:39.728442+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "identificar_pendencias"
+    },
+    {
+      "id": "118",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:39.741709+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "bloqueantes": 1
+      },
+      "duracao_ms": 13,
+      "ferramenta": "identificar_pendencias",
+      "tentativas": 1
+    },
+    {
+      "id": "119",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:39.745201+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "consultar_regras"
+    },
+    {
+      "id": "120",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:39.749434+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "servico": "MTP01"
+      },
+      "duracao_ms": 4,
+      "ferramenta": "consultar_regras",
+      "tentativas": 1
+    },
+    {
+      "id": "121",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:39.752349+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "buscar_acervo"
+    },
+    {
+      "id": "122",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:40.444986+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "suficiente": true
+      },
+      "duracao_ms": 692,
+      "ferramenta": "buscar_acervo",
+      "tentativas": 1
+    },
+    {
+      "id": "123",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "RAG_RETRIEVAL_COMPLETED",
+      "horario": "2026-12-11T05:39:40.450112+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "suficiente": true
+      },
+      "ferramenta": "buscar_acervo"
+    },
+    {
+      "id": "124",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:41.772926+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "MTP01"
+    },
+    {
+      "id": "125",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:42.283701+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "analise_preliminar",
+        "servico": "MTP01"
+      },
+      "duracao_ms": 510,
+      "ferramenta": "MTP01",
+      "tentativas": 1
+    },
+    {
+      "id": "126",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "WORKFLOW_COMPLETED",
+      "horario": "2026-12-11T05:39:42.292644+00:00",
+      "modo": "n8n",
+      "fontes": [
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+          "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+          "pagina": 98,
+          "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+          "versao": 1,
+          "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+          "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+          "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+          "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+          "pagina": 101,
+          "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+          "versao": 1,
+          "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+          "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+          "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+          "hash": "f279e18c5b39e1c236e0073e3ec9f0c3978193c43e3611f3f44d3b83eb5e9b95",
+          "pagina": 1,
+          "titulo": "Perguntas Frequentes",
+          "versao": 1,
+          "versao_id": "364bd10a-2d68-4e15-bbd3-40eb13bb66e4",
+          "documento_id": "b9fb85c4-3432-4a32-a966-8de103ced08f",
+          "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+          "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+          "pagina": null,
+          "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+          "versao": 1,
+          "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+          "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+          "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+          "hash": "982fe3ca948885d8ebc6754cf4eeb99755e24dfa7246e03d8885e3268ef2631d",
+          "pagina": null,
+          "titulo": "Aposentadoria voluntária — portal MTPrev",
+          "versao": 1,
+          "versao_id": "12cc1d94-b112-47c3-80b6-8b5c5d316631",
+          "documento_id": "16f2de0c-0894-4df6-8cdd-223603fd6e7d",
+          "identificador": "PAG-aposentadoria-voluntaria"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+          "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+          "pagina": null,
+          "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+          "versao": 1,
+          "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+          "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+          "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria",
+          "hash": "1e0d47ca732bf105dd2247662162847ff4abfe656fde1150c5d15d3e379d9fba",
+          "pagina": null,
+          "titulo": "A aposentadoria compulsória o c o r r e aos 75 ( s e t e n ta e c i n c o) a n os, limite de idade permitido para o exercício de função no serviço público.",
+          "versao": 1,
+          "versao_id": "790a1fb3-05fb-48ca-8712-bf78c49ca897",
+          "documento_id": "c759a8a9-0184-4fce-86ea-c9cd11e123bb",
+          "identificador": "PAG-dabdc70ddf-aposentadoria-compulsoria"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria1",
+          "hash": "4ae2b7c5c4f3ece3ee17ca94b96e1b24a1d4fa3c23111d5ef539c9c6c0fe0c42",
+          "pagina": null,
+          "titulo": "A aposentadoria compulsória o c o r r e aos 75 ( s e t e n ta e c i n c o) a n os, limite de idade permitido para o exercício de função no serviço público.",
+          "versao": 1,
+          "versao_id": "6ec2098a-e48d-4521-91c7-40311a852dea",
+          "documento_id": "8afc7856-89eb-43a9-882d-f045f3adfb89",
+          "identificador": "PAG-c866993b83-aposentadoria-compulsoria1"
+        }
+      ],
+      "job_id": "a0fa19ee-91e3-4e0f-8843-7c389e3d87a9",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "analise_preliminar",
+        "calculo": null,
+        "servico": "MTP01",
+        "revisao_humana_obrigatoria": true
+      },
+      "ferramenta": "MTP01",
+      "pendencias": [],
+      "execucao_n8n": "221",
+      "orquestrador_n8n": "220"
+    },
+    {
+      "id": "127",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:42.390966+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "MTP02"
+    },
+    {
+      "id": "128",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:43.285555+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "analise_preliminar",
+        "servico": "MTP02"
+      },
+      "duracao_ms": 895,
+      "ferramenta": "MTP02",
+      "tentativas": 1
+    },
+    {
+      "id": "129",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "WORKFLOW_COMPLETED",
+      "horario": "2026-12-11T05:39:43.294425+00:00",
+      "modo": "n8n",
+      "fontes": [
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+          "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+          "pagina": 98,
+          "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+          "versao": 1,
+          "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+          "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+          "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+          "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+          "pagina": 101,
+          "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+          "versao": 1,
+          "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+          "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+          "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/aposentadoria-especial-de-exposicao-a-agentes-nocivos-a-saude-ajustado",
+          "hash": "fc0f4234a4ddcb9f8cc5bb29cba21b3bce38cfadf710b30442bb9216336d8e12",
+          "pagina": 1,
+          "titulo": "Aposentadoria especial de exposição a agentes nocivos à saúde AJUSTADO",
+          "versao": 1,
+          "versao_id": "46ebd586-7904-4b25-a92d-14c5a6d83768",
+          "documento_id": "9056475f-bc66-4676-898a-a8879152f4fa",
+          "identificador": "DOC-ef6d2bb157-mt-prev-aposentadoria-especial-de-exposicao-a-agen"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/-/5939324-certidao-e-declaracao-de-tempo-de-contribuicao-ctc-/-dtc-",
+          "hash": "160c3f5aa9679fb397058e88177dfff76f4abc8d35eed04e0f74adf495651752",
+          "pagina": null,
+          "titulo": "Certidão de Tempo de Contribuição (CTC)",
+          "versao": 1,
+          "versao_id": "9080c2b8-6129-4803-addf-de1c80bde0ac",
+          "documento_id": "ea4b7177-a4d6-4fe3-b695-163e9e1afc71",
+          "identificador": "PAG-4d6a92adae-5939324-certidao-e-declaracao-de-tempo-de-contrib"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+          "hash": "f279e18c5b39e1c236e0073e3ec9f0c3978193c43e3611f3f44d3b83eb5e9b95",
+          "pagina": 1,
+          "titulo": "Perguntas Frequentes",
+          "versao": 1,
+          "versao_id": "364bd10a-2d68-4e15-bbd3-40eb13bb66e4",
+          "documento_id": "b9fb85c4-3432-4a32-a966-8de103ced08f",
+          "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+          "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+          "pagina": null,
+          "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+          "versao": 1,
+          "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+          "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+          "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+          "hash": "982fe3ca948885d8ebc6754cf4eeb99755e24dfa7246e03d8885e3268ef2631d",
+          "pagina": null,
+          "titulo": "Aposentadoria voluntária — portal MTPrev",
+          "versao": 1,
+          "versao_id": "12cc1d94-b112-47c3-80b6-8b5c5d316631",
+          "documento_id": "16f2de0c-0894-4df6-8cdd-223603fd6e7d",
+          "identificador": "PAG-aposentadoria-voluntaria"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+          "hash": "f1f0725fbcb6e8a78059493510b9f23e7f94a717fe549a53058c2730d9e71976",
+          "pagina": null,
+          "titulo": "Auxílio Pensão por Morte",
+          "versao": 1,
+          "versao_id": "3d4158e7-5bc7-48fb-a86d-e2b981be4e03",
+          "documento_id": "07eef013-4573-4e31-9f97-1c2c9e2f1750",
+          "identificador": "PAG-1d148f7131-5939591-regras-de-pensao-por-morte"
+        }
+      ],
+      "job_id": "fa4090a9-f900-45d4-89aa-1a6d616554a4",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "analise_preliminar",
+        "calculo": {
+          "aviso": "Simulação acadêmica e orientativa, baseada na Cartilha MTPrev (fev/2026). Não constitui reconhecimento, concessão ou promessa de direito previdenciário. A análise oficial é feita exclusivamente pelo MTPrev.",
+          "fonte": {
+            "id": "DOC-cartilha-regras-2026-02",
+            "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)",
+            "vigencia_inicio": "2026-02-12"
+          },
+          "regras": [
+            {
+              "nome": "Regra de transição 1 — Pontuação",
+              "atende": false,
+              "codigo": "TRANSICAO_PONTOS",
+              "fundamento": "Art. 4º da EC 103/2019 (ingresso até 21/08/2020)",
+              "requisitos": [
+                {
+                  "nome": "Idade mínima",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "62 anos",
+                  "informado": "62 ano(s) e 7 mês(es)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo de contribuição",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "35 anos",
+                  "informado": "35 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo de serviço público",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "20 anos",
+                  "informado": "30 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo no cargo efetivo",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "5 anos",
+                  "informado": "10 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Pontuação (idade + contribuição)",
+                  "atende": false,
+                  "pagina": 26,
+                  "exigido": "103 pontos em 2026",
+                  "informado": "97.6 pontos",
+                  "observacao": null
+                }
+              ],
+              "observacoes": [],
+              "projecao_data": "2030-09-21"
+            },
+            {
+              "nome": "Regra de transição 2 — Pedágio 100%",
+              "atende": false,
+              "codigo": "TRANSICAO_PEDAGIO",
+              "fundamento": "Art. 20 da EC 103/2019 (ingresso até 21/08/2020)",
+              "requisitos": [
+                {
+                  "nome": "Idade mínima",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "60 anos",
+                  "informado": "62 ano(s) e 7 mês(es)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo de contribuição + pedágio (100%)",
+                  "atende": false,
+                  "pagina": 25,
+                  "exigido": "41 ano(s) e 4 mês(es) (35 + pedágio 6 ano(s) e 4 mês(es))",
+                  "informado": "35 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo de serviço público",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "20 anos",
+                  "informado": "30 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo no cargo efetivo",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "5 anos",
+                  "informado": "10 ano(s)",
+                  "observacao": null
+                }
+              ],
+              "observacoes": [],
+              "projecao_data": "2033-04-08"
+            }
+          ],
+          "situacao": "concluida",
+          "premissas": [
+            "Data de referência: 2026-12-11.",
+            "Tempo de contribuição em 21/08/2020 estimado supondo contribuição contínua desde então (informe o valor exato para maior precisão).",
+            "Ingresso no serviço público até 21/08/2020: aplicam-se as regras de transição (Cartilha, p. 24)."
+          ],
+          "limitacoes": [
+            "Não calcula o valor dos proventos.",
+            "Não considera averbações, abonos, licenças ou tempos especiais não informados.",
+            "Regras para policiais, agentes nocivos e pessoa com deficiência não implementadas nesta versão.",
+            "Projeções supõem continuidade da contribuição no mesmo cargo."
+          ],
+          "grupo_regras": "regras_transicao",
+          "versao_regras": "cartilha-2026-02/motor-1.0",
+          "data_referencia": "2026-12-11"
+        },
+        "servico": "MTP02",
+        "revisao_humana_obrigatoria": true
+      },
+      "ferramenta": "MTP02",
+      "pendencias": [],
+      "execucao_n8n": "222",
+      "orquestrador_n8n": "220"
+    },
+    {
+      "id": "130",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:43.363278+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "MTP03"
+    },
+    {
+      "id": "131",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:43.837344+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "analise_preliminar",
+        "servico": "MTP03"
+      },
+      "duracao_ms": 475,
+      "ferramenta": "MTP03",
+      "tentativas": 1
+    },
+    {
+      "id": "132",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "WORKFLOW_COMPLETED",
+      "horario": "2026-12-11T05:39:43.850965+00:00",
+      "modo": "n8n",
+      "fontes": [
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+          "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+          "pagina": 98,
+          "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+          "versao": 1,
+          "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+          "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+          "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+          "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+          "pagina": 101,
+          "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+          "versao": 1,
+          "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+          "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+          "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Pens%C3%A3o+Por+Morte.pdf/7acf3a8a-ec0d-942a-b69c-0bd29af8b33c",
+          "hash": "c56b07645e59370c7c6a1abe939401698c9e90fb44d1501a27fadb2e8d346600",
+          "pagina": 2,
+          "titulo": "Requerimento Pensão Por Morte",
+          "versao": 1,
+          "versao_id": "b411445e-6c75-4ad0-a328-aa8a11d01973",
+          "documento_id": "06ae6156-88ea-4347-bfc8-50bb1525169a",
+          "identificador": "DOC-5d870779e0-7815495-requerimento-pensao-por-morte-b296b30d-pdf"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Averba%C3%A7%C3%A3o+de+Tempo+de+Contribui%C3%A7%C3%A3o.pdf/ab795bcc-d380-49c5-a4b8-3ea9dde111ca",
+          "hash": "1d96193ff62f40f8188b27e3a610b02794cc89f5b4070a271c2fc8f194970b21",
+          "pagina": 1,
+          "titulo": "Requerimento Averbação de Tempo de Contribuição",
+          "versao": 1,
+          "versao_id": "513c70da-662a-4074-b16b-a177b2642912",
+          "documento_id": "c468dfb3-e865-475e-9073-625776722aba",
+          "identificador": "DOC-4ada4fd4b4-7815495-requerimento-averbacao-de-tempo-de-contrib"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+          "hash": "f279e18c5b39e1c236e0073e3ec9f0c3978193c43e3611f3f44d3b83eb5e9b95",
+          "pagina": 1,
+          "titulo": "Perguntas Frequentes",
+          "versao": 1,
+          "versao_id": "364bd10a-2d68-4e15-bbd3-40eb13bb66e4",
+          "documento_id": "b9fb85c4-3432-4a32-a966-8de103ced08f",
+          "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+          "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+          "pagina": null,
+          "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+          "versao": 1,
+          "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+          "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+          "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/-/5939324-certidao-e-declaracao-de-tempo-de-contribuicao-ctc-/-dtc-",
+          "hash": "160c3f5aa9679fb397058e88177dfff76f4abc8d35eed04e0f74adf495651752",
+          "pagina": null,
+          "titulo": "Certidão de Tempo de Contribuição (CTC)",
+          "versao": 1,
+          "versao_id": "9080c2b8-6129-4803-addf-de1c80bde0ac",
+          "documento_id": "ea4b7177-a4d6-4fe3-b695-163e9e1afc71",
+          "identificador": "PAG-4d6a92adae-5939324-certidao-e-declaracao-de-tempo-de-contrib"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+          "hash": "982fe3ca948885d8ebc6754cf4eeb99755e24dfa7246e03d8885e3268ef2631d",
+          "pagina": null,
+          "titulo": "Aposentadoria voluntária — portal MTPrev",
+          "versao": 1,
+          "versao_id": "12cc1d94-b112-47c3-80b6-8b5c5d316631",
+          "documento_id": "16f2de0c-0894-4df6-8cdd-223603fd6e7d",
+          "identificador": "PAG-aposentadoria-voluntaria"
+        }
+      ],
+      "job_id": "e3b70b52-c63d-4e3d-ae65-437067a7b018",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "analise_preliminar",
+        "calculo": null,
+        "servico": "MTP03",
+        "revisao_humana_obrigatoria": true
+      },
+      "ferramenta": "MTP03",
+      "pendencias": [],
+      "execucao_n8n": "223",
+      "orquestrador_n8n": "220"
+    },
+    {
+      "id": "133",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:43.925254+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "MTP04"
+    },
+    {
+      "id": "134",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:44.363899+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "analise_preliminar",
+        "servico": "MTP04"
+      },
+      "duracao_ms": 437,
+      "ferramenta": "MTP04",
+      "tentativas": 1
+    },
+    {
+      "id": "135",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "WORKFLOW_COMPLETED",
+      "horario": "2026-12-11T05:39:44.376090+00:00",
+      "modo": "n8n",
+      "fontes": [
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+          "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+          "pagina": 98,
+          "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+          "versao": 1,
+          "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+          "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+          "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+          "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+          "pagina": 101,
+          "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+          "versao": 1,
+          "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+          "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+          "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+          "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+          "pagina": null,
+          "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+          "versao": 1,
+          "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+          "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+          "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Pens%C3%A3o+Por+Morte.pdf/7acf3a8a-ec0d-942a-b69c-0bd29af8b33c",
+          "hash": "c56b07645e59370c7c6a1abe939401698c9e90fb44d1501a27fadb2e8d346600",
+          "pagina": 2,
+          "titulo": "Requerimento Pensão Por Morte",
+          "versao": 1,
+          "versao_id": "b411445e-6c75-4ad0-a328-aa8a11d01973",
+          "documento_id": "06ae6156-88ea-4347-bfc8-50bb1525169a",
+          "identificador": "DOC-5d870779e0-7815495-requerimento-pensao-por-morte-b296b30d-pdf"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+          "hash": "f1f0725fbcb6e8a78059493510b9f23e7f94a717fe549a53058c2730d9e71976",
+          "pagina": null,
+          "titulo": "Auxílio Pensão por Morte",
+          "versao": 1,
+          "versao_id": "3d4158e7-5bc7-48fb-a86d-e2b981be4e03",
+          "documento_id": "07eef013-4573-4e31-9f97-1c2c9e2f1750",
+          "identificador": "PAG-1d148f7131-5939591-regras-de-pensao-por-morte"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+          "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+          "pagina": null,
+          "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+          "versao": 1,
+          "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+          "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+          "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio++Pens%C3%A3o+por+Morte.pdf/4719407f-5dd1-6e71-100a-4d300eb4b8e2?t=1786029226710",
+          "hash": "753eaf2ef3f279c06a8cb73d1fdfd46308bc9f3e548ad561518bcd4865ada6ca",
+          "pagina": 4,
+          "titulo": "Manual de Revisão do Benefício Pensão por Morte",
+          "versao": 1,
+          "versao_id": "d3c3e639-2356-46a1-be58-49b0642872e5",
+          "documento_id": "e5436372-7246-4683-b324-9b9eb5e653c8",
+          "identificador": "DOC-8cfc4dc868-74716606-manual-de-revisao-do-beneficio-pensao-por"
+        },
+        {
+          "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+          "hash": "f279e18c5b39e1c236e0073e3ec9f0c3978193c43e3611f3f44d3b83eb5e9b95",
+          "pagina": 1,
+          "titulo": "Perguntas Frequentes",
+          "versao": 1,
+          "versao_id": "364bd10a-2d68-4e15-bbd3-40eb13bb66e4",
+          "documento_id": "b9fb85c4-3432-4a32-a966-8de103ced08f",
+          "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf"
+        }
+      ],
+      "job_id": "a3e37e77-3699-48b2-ad4f-8013fac2c633",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "analise_preliminar",
+        "calculo": null,
+        "servico": "MTP04",
+        "revisao_humana_obrigatoria": true
+      },
+      "ferramenta": "MTP04",
+      "pendencias": [],
+      "execucao_n8n": "224",
+      "orquestrador_n8n": "220"
+    },
+    {
+      "id": "136",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:44.469138+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "MTP05"
+    },
+    {
+      "id": "137",
+      "execucao_id": null,
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:44.488135+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "consulta",
+        "servico": "MTP05"
+      },
+      "duracao_ms": 19,
+      "ferramenta": "MTP05",
+      "tentativas": 1
+    },
+    {
+      "id": "138",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "WORKFLOW_COMPLETED",
+      "horario": "2026-12-11T05:39:44.495523+00:00",
+      "modo": "n8n",
+      "fontes": [],
+      "job_id": "696abd32-43f0-4113-9fbc-a2605a37f69c",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "estado": "consulta",
+        "calculo": null,
+        "servico": "MTP05",
+        "revisao_humana_obrigatoria": true
+      },
+      "ferramenta": "MTP05",
+      "pendencias": [],
+      "execucao_n8n": "225",
+      "orquestrador_n8n": "220"
+    },
+    {
+      "id": "139",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:45.760648+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "gerar_minuta_individual"
+    },
+    {
+      "id": "140",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:50.474908+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "fontes": 8,
+        "versao": 1,
+        "cobertura": "completa",
+        "minuta_id": "534eff67-6771-4a45-a895-c3427df8e933",
+        "reaproveitada": false,
+        "resultado_proposto": "pendencias_documentais"
+      },
+      "duracao_ms": 4713,
+      "ferramenta": "gerar_minuta_individual",
+      "tentativas": 1
+    },
+    {
+      "id": "141",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "DRAFT_GENERATED",
+      "horario": "2026-12-11T05:39:50.479906+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "fontes": 8,
+        "versao": 1,
+        "cobertura": "completa",
+        "minuta_id": "534eff67-6771-4a45-a895-c3427df8e933",
+        "reaproveitada": false,
+        "resultado_proposto": "pendencias_documentais"
+      },
+      "ferramenta": "gerar_minuta_individual"
+    },
+    {
+      "id": "142",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T05:39:50.483999+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "encaminhar_revisao"
+    },
+    {
+      "id": "143",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T05:39:50.504970+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "situacao": "AGUARDANDO_COMPLEMENTACAO"
+      },
+      "duracao_ms": 20,
+      "ferramenta": "encaminhar_revisao",
+      "tentativas": 1
+    },
+    {
+      "id": "144",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "MISSING_INFORMATION",
+      "horario": "2026-12-11T05:39:50.518804+00:00",
+      "estado": "AGUARDANDO_COMPLEMENTACAO",
+      "versao": 1,
+      "minuta_id": "534eff67-6771-4a45-a895-c3427df8e933",
+      "protocolo": "MTP-2026-000038",
+      "duracao_ms": 12497,
+      "pendencias": 1,
+      "tokens_saida": 514,
+      "tokens_entrada": 3415,
+      "custo_estimado_usd": 0.010942
+    },
+    {
+      "id": "157",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "REQUEST_RECEIVED",
+      "horario": "2026-12-11T15:59:45.928856+00:00",
+      "estado": "EM_PROCESSAMENTO",
+      "protocolo": "MTP-2026-000038",
+      "tentativa": 1
+    },
+    {
+      "id": "158",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T15:59:45.940769+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "classificar_solicitacao"
+    },
+    {
+      "id": "159",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T15:59:45.974782+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "palavras_chave_catalogo"
+      },
+      "duracao_ms": 25,
+      "ferramenta": "classificar_solicitacao",
+      "tentativas": 1
+    },
+    {
+      "id": "160",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T15:59:45.984173+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "transcrever_audio"
+    },
+    {
+      "id": "161",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T15:59:50.929306+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "faster_whisper:base",
+        "status": "processado",
+        "trechos": 6,
+        "documento_id": "0c85b196-742d-46db-842a-627fb44342cc"
+      },
+      "duracao_ms": 4944,
+      "ferramenta": "transcrever_audio",
+      "tentativas": 1
+    },
+    {
+      "id": "162",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "DOCUMENT_EXTRACTED",
+      "horario": "2026-12-11T15:59:50.936179+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "metodo": "faster_whisper:base",
+        "status": "processado",
+        "trechos": 6,
+        "documento_id": "0c85b196-742d-46db-842a-627fb44342cc"
+      },
+      "ferramenta": "transcrever_audio"
+    },
+    {
+      "id": "163",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "INTENT_CLASSIFIED",
+      "horario": "2026-12-11T15:59:54.532789+00:00",
+      "intencao": "MTP01 + MTP02 + MTP03 + MTP04 + MTP05",
+      "protocolo": "MTP-2026-000038",
+      "planejador": "modelo_estruturado",
+      "ferramentas": [
+        "MTP01",
+        "MTP02",
+        "MTP03",
+        "MTP04",
+        "MTP05"
+      ]
+    },
+    {
+      "id": "164",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T15:59:54.539097+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "validar_dados"
+    },
+    {
+      "id": "165",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T15:59:54.623931+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {},
+      "duracao_ms": 85,
+      "ferramenta": "validar_dados",
+      "tentativas": 1
+    },
+    {
+      "id": "166",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "VALIDATION_COMPLETED",
+      "horario": "2026-12-11T15:59:54.631728+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {},
+      "ferramenta": "validar_dados"
+    },
+    {
+      "id": "167",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T15:59:54.651020+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "verificar_duplicidade"
+    },
+    {
+      "id": "168",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T15:59:54.670525+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {},
+      "duracao_ms": 32,
+      "ferramenta": "verificar_duplicidade",
+      "tentativas": 1
+    },
+    {
+      "id": "169",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T15:59:54.674554+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "identificar_pendencias"
+    },
+    {
+      "id": "170",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T15:59:54.697322+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "bloqueantes": 0
+      },
+      "duracao_ms": 22,
+      "ferramenta": "identificar_pendencias",
+      "tentativas": 1
+    },
+    {
+      "id": "171",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T15:59:54.701107+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "consultar_regras"
+    },
+    {
+      "id": "172",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T15:59:54.709060+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "servico": "MTP01"
+      },
+      "duracao_ms": 7,
+      "ferramenta": "consultar_regras",
+      "tentativas": 1
+    },
+    {
+      "id": "173",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T15:59:54.713162+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "buscar_acervo"
+    },
+    {
+      "id": "174",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T15:59:56.190994+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "suficiente": true
+      },
+      "duracao_ms": 1477,
+      "ferramenta": "buscar_acervo",
+      "tentativas": 1
+    },
+    {
+      "id": "175",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "RAG_RETRIEVAL_COMPLETED",
+      "horario": "2026-12-11T15:59:56.199371+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "suficiente": true
+      },
+      "ferramenta": "buscar_acervo"
+    },
+    {
+      "id": "176",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T15:59:56.369562+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "gerar_minuta_individual"
+    },
+    {
+      "id": "177",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T16:00:01.196409+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "fontes": 8,
+        "versao": 2,
+        "cobertura": "completa",
+        "minuta_id": "de9a929c-cbdb-405b-bacd-8ac5b4955922",
+        "reaproveitada": false,
+        "resultado_proposto": "documentacao_completa"
+      },
+      "duracao_ms": 4827,
+      "ferramenta": "gerar_minuta_individual",
+      "tentativas": 1
+    },
+    {
+      "id": "178",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "DRAFT_GENERATED",
+      "horario": "2026-12-11T16:00:01.199636+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "fontes": 8,
+        "versao": 2,
+        "cobertura": "completa",
+        "minuta_id": "de9a929c-cbdb-405b-bacd-8ac5b4955922",
+        "reaproveitada": false,
+        "resultado_proposto": "documentacao_completa"
+      },
+      "ferramenta": "gerar_minuta_individual"
+    },
+    {
+      "id": "179",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_STARTED",
+      "horario": "2026-12-11T16:00:01.204239+00:00",
+      "protocolo": "MTP-2026-000038",
+      "ferramenta": "encaminhar_revisao"
+    },
+    {
+      "id": "180",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "TOOL_COMPLETED",
+      "horario": "2026-12-11T16:00:01.231244+00:00",
+      "protocolo": "MTP-2026-000038",
+      "resultado": {
+        "situacao": "AGUARDANDO_REVISAO"
+      },
+      "duracao_ms": 27,
+      "ferramenta": "encaminhar_revisao",
+      "tentativas": 1
+    },
+    {
+      "id": "181",
+      "execucao_id": "a096c04a-746f-45af-980b-bdb0d1fa1cdf",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "tipo": "HUMAN_REVIEW_REQUIRED",
+      "horario": "2026-12-11T16:00:01.242367+00:00",
+      "estado": "AGUARDANDO_REVISAO",
+      "versao": 2,
+      "minuta_id": "de9a929c-cbdb-405b-bacd-8ac5b4955922",
+      "protocolo": "MTP-2026-000038",
+      "duracao_ms": 15296,
+      "pendencias": 0,
+      "tokens_saida": 487,
+      "tokens_entrada": 3528,
+      "custo_estimado_usd": 0.010952
+    }
+  ],
+  "workflows": [
+    {
+      "id": "a0fa19ee-91e3-4e0f-8843-7c389e3d87a9",
+      "ferramenta": "MTP01",
+      "situacao": "concluida",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "MTP01",
+          "execucao_n8n": "221",
+          "orquestrador_n8n": "220"
+        }
+      ],
+      "resultado": {
+        "estado": "analise_preliminar",
+        "fontes": [
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+            "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+            "pagina": 98,
+            "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+            "versao": 1,
+            "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+            "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+            "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+            "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+            "pagina": 101,
+            "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+            "versao": 1,
+            "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+            "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+            "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+            "hash": "f279e18c5b39e1c236e0073e3ec9f0c3978193c43e3611f3f44d3b83eb5e9b95",
+            "pagina": 1,
+            "titulo": "Perguntas Frequentes",
+            "versao": 1,
+            "versao_id": "364bd10a-2d68-4e15-bbd3-40eb13bb66e4",
+            "documento_id": "b9fb85c4-3432-4a32-a966-8de103ced08f",
+            "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+            "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+            "pagina": null,
+            "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+            "versao": 1,
+            "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+            "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+            "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+            "hash": "982fe3ca948885d8ebc6754cf4eeb99755e24dfa7246e03d8885e3268ef2631d",
+            "pagina": null,
+            "titulo": "Aposentadoria voluntária — portal MTPrev",
+            "versao": 1,
+            "versao_id": "12cc1d94-b112-47c3-80b6-8b5c5d316631",
+            "documento_id": "16f2de0c-0894-4df6-8cdd-223603fd6e7d",
+            "identificador": "PAG-aposentadoria-voluntaria"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+            "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+            "pagina": null,
+            "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+            "versao": 1,
+            "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+            "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+            "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria",
+            "hash": "1e0d47ca732bf105dd2247662162847ff4abfe656fde1150c5d15d3e379d9fba",
+            "pagina": null,
+            "titulo": "A aposentadoria compulsória o c o r r e aos 75 ( s e t e n ta e c i n c o) a n os, limite de idade permitido para o exercício de função no serviço público.",
+            "versao": 1,
+            "versao_id": "790a1fb3-05fb-48ca-8712-bf78c49ca897",
+            "documento_id": "c759a8a9-0184-4fce-86ea-c9cd11e123bb",
+            "identificador": "PAG-dabdc70ddf-aposentadoria-compulsoria"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria1",
+            "hash": "4ae2b7c5c4f3ece3ee17ca94b96e1b24a1d4fa3c23111d5ef539c9c6c0fe0c42",
+            "pagina": null,
+            "titulo": "A aposentadoria compulsória o c o r r e aos 75 ( s e t e n ta e c i n c o) a n os, limite de idade permitido para o exercício de função no serviço público.",
+            "versao": 1,
+            "versao_id": "6ec2098a-e48d-4521-91c7-40311a852dea",
+            "documento_id": "8afc7856-89eb-43a9-882d-f045f3adfb89",
+            "identificador": "PAG-c866993b83-aposentadoria-compulsoria1"
+          }
+        ],
+        "resumo": "Análise preliminar concluída; exige conferência do gestor. Não concede aposentadoria ou benefício.",
+        "calculo": null,
+        "servico": "MTP01",
+        "protocolo": null,
+        "pendencias": [],
+        "revisao_humana_obrigatoria": true
+      }
+    },
+    {
+      "id": "fa4090a9-f900-45d4-89aa-1a6d616554a4",
+      "ferramenta": "MTP02",
+      "situacao": "concluida",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "MTP02",
+          "execucao_n8n": "222",
+          "orquestrador_n8n": "220"
+        }
+      ],
+      "resultado": {
+        "estado": "analise_preliminar",
+        "fontes": [
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+            "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+            "pagina": 98,
+            "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+            "versao": 1,
+            "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+            "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+            "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+            "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+            "pagina": 101,
+            "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+            "versao": 1,
+            "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+            "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+            "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/aposentadoria-especial-de-exposicao-a-agentes-nocivos-a-saude-ajustado",
+            "hash": "fc0f4234a4ddcb9f8cc5bb29cba21b3bce38cfadf710b30442bb9216336d8e12",
+            "pagina": 1,
+            "titulo": "Aposentadoria especial de exposição a agentes nocivos à saúde AJUSTADO",
+            "versao": 1,
+            "versao_id": "46ebd586-7904-4b25-a92d-14c5a6d83768",
+            "documento_id": "9056475f-bc66-4676-898a-a8879152f4fa",
+            "identificador": "DOC-ef6d2bb157-mt-prev-aposentadoria-especial-de-exposicao-a-agen"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/-/5939324-certidao-e-declaracao-de-tempo-de-contribuicao-ctc-/-dtc-",
+            "hash": "160c3f5aa9679fb397058e88177dfff76f4abc8d35eed04e0f74adf495651752",
+            "pagina": null,
+            "titulo": "Certidão de Tempo de Contribuição (CTC)",
+            "versao": 1,
+            "versao_id": "9080c2b8-6129-4803-addf-de1c80bde0ac",
+            "documento_id": "ea4b7177-a4d6-4fe3-b695-163e9e1afc71",
+            "identificador": "PAG-4d6a92adae-5939324-certidao-e-declaracao-de-tempo-de-contrib"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+            "hash": "f279e18c5b39e1c236e0073e3ec9f0c3978193c43e3611f3f44d3b83eb5e9b95",
+            "pagina": 1,
+            "titulo": "Perguntas Frequentes",
+            "versao": 1,
+            "versao_id": "364bd10a-2d68-4e15-bbd3-40eb13bb66e4",
+            "documento_id": "b9fb85c4-3432-4a32-a966-8de103ced08f",
+            "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+            "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+            "pagina": null,
+            "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+            "versao": 1,
+            "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+            "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+            "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+            "hash": "982fe3ca948885d8ebc6754cf4eeb99755e24dfa7246e03d8885e3268ef2631d",
+            "pagina": null,
+            "titulo": "Aposentadoria voluntária — portal MTPrev",
+            "versao": 1,
+            "versao_id": "12cc1d94-b112-47c3-80b6-8b5c5d316631",
+            "documento_id": "16f2de0c-0894-4df6-8cdd-223603fd6e7d",
+            "identificador": "PAG-aposentadoria-voluntaria"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+            "hash": "f1f0725fbcb6e8a78059493510b9f23e7f94a717fe549a53058c2730d9e71976",
+            "pagina": null,
+            "titulo": "Auxílio Pensão por Morte",
+            "versao": 1,
+            "versao_id": "3d4158e7-5bc7-48fb-a86d-e2b981be4e03",
+            "documento_id": "07eef013-4573-4e31-9f97-1c2c9e2f1750",
+            "identificador": "PAG-1d148f7131-5939591-regras-de-pensao-por-morte"
+          }
+        ],
+        "resumo": "Análise preliminar concluída; exige conferência do gestor. Não concede aposentadoria ou benefício.",
+        "calculo": {
+          "aviso": "Simulação acadêmica e orientativa, baseada na Cartilha MTPrev (fev/2026). Não constitui reconhecimento, concessão ou promessa de direito previdenciário. A análise oficial é feita exclusivamente pelo MTPrev.",
+          "fonte": {
+            "id": "DOC-cartilha-regras-2026-02",
+            "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)",
+            "vigencia_inicio": "2026-02-12"
+          },
+          "regras": [
+            {
+              "nome": "Regra de transição 1 — Pontuação",
+              "atende": false,
+              "codigo": "TRANSICAO_PONTOS",
+              "fundamento": "Art. 4º da EC 103/2019 (ingresso até 21/08/2020)",
+              "requisitos": [
+                {
+                  "nome": "Idade mínima",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "62 anos",
+                  "informado": "62 ano(s) e 7 mês(es)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo de contribuição",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "35 anos",
+                  "informado": "35 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo de serviço público",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "20 anos",
+                  "informado": "30 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo no cargo efetivo",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "5 anos",
+                  "informado": "10 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Pontuação (idade + contribuição)",
+                  "atende": false,
+                  "pagina": 26,
+                  "exigido": "103 pontos em 2026",
+                  "informado": "97.6 pontos",
+                  "observacao": null
+                }
+              ],
+              "observacoes": [],
+              "projecao_data": "2030-09-21"
+            },
+            {
+              "nome": "Regra de transição 2 — Pedágio 100%",
+              "atende": false,
+              "codigo": "TRANSICAO_PEDAGIO",
+              "fundamento": "Art. 20 da EC 103/2019 (ingresso até 21/08/2020)",
+              "requisitos": [
+                {
+                  "nome": "Idade mínima",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "60 anos",
+                  "informado": "62 ano(s) e 7 mês(es)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo de contribuição + pedágio (100%)",
+                  "atende": false,
+                  "pagina": 25,
+                  "exigido": "41 ano(s) e 4 mês(es) (35 + pedágio 6 ano(s) e 4 mês(es))",
+                  "informado": "35 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo de serviço público",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "20 anos",
+                  "informado": "30 ano(s)",
+                  "observacao": null
+                },
+                {
+                  "nome": "Tempo no cargo efetivo",
+                  "atende": true,
+                  "pagina": 25,
+                  "exigido": "5 anos",
+                  "informado": "10 ano(s)",
+                  "observacao": null
+                }
+              ],
+              "observacoes": [],
+              "projecao_data": "2033-04-08"
+            }
+          ],
+          "situacao": "concluida",
+          "premissas": [
+            "Data de referência: 2026-12-11.",
+            "Tempo de contribuição em 21/08/2020 estimado supondo contribuição contínua desde então (informe o valor exato para maior precisão).",
+            "Ingresso no serviço público até 21/08/2020: aplicam-se as regras de transição (Cartilha, p. 24)."
+          ],
+          "limitacoes": [
+            "Não calcula o valor dos proventos.",
+            "Não considera averbações, abonos, licenças ou tempos especiais não informados.",
+            "Regras para policiais, agentes nocivos e pessoa com deficiência não implementadas nesta versão.",
+            "Projeções supõem continuidade da contribuição no mesmo cargo."
+          ],
+          "grupo_regras": "regras_transicao",
+          "versao_regras": "cartilha-2026-02/motor-1.0",
+          "data_referencia": "2026-12-11"
+        },
+        "servico": "MTP02",
+        "protocolo": null,
+        "pendencias": [],
+        "revisao_humana_obrigatoria": true
+      }
+    },
+    {
+      "id": "e3b70b52-c63d-4e3d-ae65-437067a7b018",
+      "ferramenta": "MTP03",
+      "situacao": "concluida",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "MTP03",
+          "execucao_n8n": "223",
+          "orquestrador_n8n": "220"
+        }
+      ],
+      "resultado": {
+        "estado": "analise_preliminar",
+        "fontes": [
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+            "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+            "pagina": 98,
+            "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+            "versao": 1,
+            "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+            "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+            "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+            "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+            "pagina": 101,
+            "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+            "versao": 1,
+            "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+            "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+            "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Pens%C3%A3o+Por+Morte.pdf/7acf3a8a-ec0d-942a-b69c-0bd29af8b33c",
+            "hash": "c56b07645e59370c7c6a1abe939401698c9e90fb44d1501a27fadb2e8d346600",
+            "pagina": 2,
+            "titulo": "Requerimento Pensão Por Morte",
+            "versao": 1,
+            "versao_id": "b411445e-6c75-4ad0-a328-aa8a11d01973",
+            "documento_id": "06ae6156-88ea-4347-bfc8-50bb1525169a",
+            "identificador": "DOC-5d870779e0-7815495-requerimento-pensao-por-morte-b296b30d-pdf"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Averba%C3%A7%C3%A3o+de+Tempo+de+Contribui%C3%A7%C3%A3o.pdf/ab795bcc-d380-49c5-a4b8-3ea9dde111ca",
+            "hash": "1d96193ff62f40f8188b27e3a610b02794cc89f5b4070a271c2fc8f194970b21",
+            "pagina": 1,
+            "titulo": "Requerimento Averbação de Tempo de Contribuição",
+            "versao": 1,
+            "versao_id": "513c70da-662a-4074-b16b-a177b2642912",
+            "documento_id": "c468dfb3-e865-475e-9073-625776722aba",
+            "identificador": "DOC-4ada4fd4b4-7815495-requerimento-averbacao-de-tempo-de-contrib"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+            "hash": "f279e18c5b39e1c236e0073e3ec9f0c3978193c43e3611f3f44d3b83eb5e9b95",
+            "pagina": 1,
+            "titulo": "Perguntas Frequentes",
+            "versao": 1,
+            "versao_id": "364bd10a-2d68-4e15-bbd3-40eb13bb66e4",
+            "documento_id": "b9fb85c4-3432-4a32-a966-8de103ced08f",
+            "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+            "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+            "pagina": null,
+            "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+            "versao": 1,
+            "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+            "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+            "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/-/5939324-certidao-e-declaracao-de-tempo-de-contribuicao-ctc-/-dtc-",
+            "hash": "160c3f5aa9679fb397058e88177dfff76f4abc8d35eed04e0f74adf495651752",
+            "pagina": null,
+            "titulo": "Certidão de Tempo de Contribuição (CTC)",
+            "versao": 1,
+            "versao_id": "9080c2b8-6129-4803-addf-de1c80bde0ac",
+            "documento_id": "ea4b7177-a4d6-4fe3-b695-163e9e1afc71",
+            "identificador": "PAG-4d6a92adae-5939324-certidao-e-declaracao-de-tempo-de-contrib"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+            "hash": "982fe3ca948885d8ebc6754cf4eeb99755e24dfa7246e03d8885e3268ef2631d",
+            "pagina": null,
+            "titulo": "Aposentadoria voluntária — portal MTPrev",
+            "versao": 1,
+            "versao_id": "12cc1d94-b112-47c3-80b6-8b5c5d316631",
+            "documento_id": "16f2de0c-0894-4df6-8cdd-223603fd6e7d",
+            "identificador": "PAG-aposentadoria-voluntaria"
+          }
+        ],
+        "resumo": "Análise preliminar concluída; exige conferência do gestor. Não concede aposentadoria ou benefício.",
+        "calculo": null,
+        "servico": "MTP03",
+        "protocolo": null,
+        "pendencias": [],
+        "revisao_humana_obrigatoria": true
+      }
+    },
+    {
+      "id": "a3e37e77-3699-48b2-ad4f-8013fac2c633",
+      "ferramenta": "MTP04",
+      "situacao": "concluida",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "MTP04",
+          "execucao_n8n": "224",
+          "orquestrador_n8n": "220"
+        }
+      ],
+      "resultado": {
+        "estado": "analise_preliminar",
+        "fontes": [
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+            "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+            "pagina": 98,
+            "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+            "versao": 1,
+            "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+            "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+            "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+            "hash": "7ccb411cb26d7fadd54b3dfb96195e5e91ecf33576057998fb969d6cd18233fe",
+            "pagina": 101,
+            "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+            "versao": 1,
+            "versao_id": "8f44c177-0eaa-413b-9b04-84a5be70cb57",
+            "documento_id": "3c8055bc-35f5-44f5-a010-9424b65a2b20",
+            "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+            "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+            "pagina": null,
+            "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+            "versao": 1,
+            "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+            "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+            "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Pens%C3%A3o+Por+Morte.pdf/7acf3a8a-ec0d-942a-b69c-0bd29af8b33c",
+            "hash": "c56b07645e59370c7c6a1abe939401698c9e90fb44d1501a27fadb2e8d346600",
+            "pagina": 2,
+            "titulo": "Requerimento Pensão Por Morte",
+            "versao": 1,
+            "versao_id": "b411445e-6c75-4ad0-a328-aa8a11d01973",
+            "documento_id": "06ae6156-88ea-4347-bfc8-50bb1525169a",
+            "identificador": "DOC-5d870779e0-7815495-requerimento-pensao-por-morte-b296b30d-pdf"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+            "hash": "f1f0725fbcb6e8a78059493510b9f23e7f94a717fe549a53058c2730d9e71976",
+            "pagina": null,
+            "titulo": "Auxílio Pensão por Morte",
+            "versao": 1,
+            "versao_id": "3d4158e7-5bc7-48fb-a86d-e2b981be4e03",
+            "documento_id": "07eef013-4573-4e31-9f97-1c2c9e2f1750",
+            "identificador": "PAG-1d148f7131-5939591-regras-de-pensao-por-morte"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+            "hash": "d846ea3656d95638252ed61e6427c62d31d5777b527d76f7c7931c78f5721721",
+            "pagina": null,
+            "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+            "versao": 1,
+            "versao_id": "47ce152f-1438-44f9-9749-0d3efc8c048e",
+            "documento_id": "fc6296e7-8876-40a3-aede-4f0a04fcee09",
+            "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio++Pens%C3%A3o+por+Morte.pdf/4719407f-5dd1-6e71-100a-4d300eb4b8e2?t=1786029226710",
+            "hash": "753eaf2ef3f279c06a8cb73d1fdfd46308bc9f3e548ad561518bcd4865ada6ca",
+            "pagina": 4,
+            "titulo": "Manual de Revisão do Benefício Pensão por Morte",
+            "versao": 1,
+            "versao_id": "d3c3e639-2356-46a1-be58-49b0642872e5",
+            "documento_id": "e5436372-7246-4683-b324-9b9eb5e653c8",
+            "identificador": "DOC-8cfc4dc868-74716606-manual-de-revisao-do-beneficio-pensao-por"
+          },
+          {
+            "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+            "hash": "f279e18c5b39e1c236e0073e3ec9f0c3978193c43e3611f3f44d3b83eb5e9b95",
+            "pagina": 1,
+            "titulo": "Perguntas Frequentes",
+            "versao": 1,
+            "versao_id": "364bd10a-2d68-4e15-bbd3-40eb13bb66e4",
+            "documento_id": "b9fb85c4-3432-4a32-a966-8de103ced08f",
+            "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf"
+          }
+        ],
+        "resumo": "Análise preliminar concluída; exige conferência do gestor. Não concede aposentadoria ou benefício.",
+        "calculo": null,
+        "servico": "MTP04",
+        "protocolo": null,
+        "pendencias": [],
+        "revisao_humana_obrigatoria": true
+      }
+    },
+    {
+      "id": "696abd32-43f0-4113-9fbc-a2605a37f69c",
+      "ferramenta": "MTP05",
+      "situacao": "concluida",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "execucao_id": "cbbf1334-9f39-4bb0-8c78-410767cdcebd",
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "MTP05",
+          "execucao_n8n": "225",
+          "orquestrador_n8n": "220"
+        }
+      ],
+      "resultado": {
+        "estado": "consulta",
+        "fontes": [],
+        "resumo": "Andamento consultado no escopo do usuário.",
+        "calculo": null,
+        "servico": "MTP05",
+        "protocolo": {
+          "servico": "Aposentadoria",
+          "situacao": "EM_PROCESSAMENTO",
+          "protocolo": "MTP-2026-000038",
+          "registrada_em": "2026-12-11",
+          "ultimas_etapas": [
+            {
+              "data": "2026-12-11T05:39+00:00",
+              "descricao": "Sua solicitação está sendo analisada."
+            },
+            {
+              "data": "2026-12-11T05:39+00:00",
+              "descricao": "Solicitação registrada — protocolo MTP-2026-000038."
+            },
+            {
+              "data": "2026-12-11T05:39+00:00",
+              "descricao": "Documento recebido: ctc.txt."
+            },
+            {
+              "data": "2026-12-11T05:39+00:00",
+              "descricao": "Documento recebido: requerimento_averbacao.txt."
+            },
+            {
+              "data": "2026-12-11T05:39+00:00",
+              "descricao": "Documento recebido: termo_consentimento_dados.txt."
+            }
+          ],
+          "situacao_rotulo": "Em processamento",
+          "pendencias_abertas": [
+            "Não foi possível ler o arquivo 'diego-fala-sintetica.wav'. Envie uma versão legível."
+          ],
+          "resposta_disponivel": false
+        },
+        "pendencias": [],
+        "revisao_humana_obrigatoria": true
+      }
+    }
+  ],
+  "nota": "Primeira tentativa de audio falhou com PyAV 19; retomada real com PyAV 18.1.0 processou o WAV. Aprovacao humana permanece pendente."
+}

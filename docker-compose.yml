@@ -1,0 +1,135 @@
+# MTPrev Digital — protótipo acadêmico não oficial.
+# Uso: cp .env.example .env && docker compose up --build -d
+# PostgreSQL e Redis NÃO publicam portas no host por padrão (somente rede interna).
+# Para depuração local, use: docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+
+name: mtprev-digital
+
+x-backend-env: &backend-env
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-mtprev}:${POSTGRES_PASSWORD:-mtprev}@db:5432/${POSTGRES_DB:-mtprev}
+    REDIS_URL: redis://redis:6379/0
+    STORAGE_DIR: /data/storage
+    ACERVO_DIR: /acervo
+    DEMONSTRACAO_AUDIO_DIR: /data/demonstracao
+    TZ: America/Cuiaba
+    N8N_WEBHOOK_BASE: ${N8N_WEBHOOK_BASE:-http://n8n:5678/webhook}
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-mtprev}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mtprev}
+      POSTGRES_DB: ${POSTGRES_DB:-mtprev}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-mtprev} -d ${POSTGRES_DB:-mtprev}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7.4-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build:
+      context: .
+    image: mtprev-digital-backend:1.0.0
+    <<: *backend-env
+    restart: unless-stopped
+    command: ["sh", "-c", "alembic upgrade head && python -m scripts.seed && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers"]
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    volumes:
+      - storage:/data/storage
+      - ./dados:/acervo:ro
+      - ./docs/demonstracao:/data/demonstracao:ro
+    ports:
+      - "8000:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/api/v1/health/ready').status==200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+
+  worker:
+    image: mtprev-digital-backend:1.0.0
+    <<: *backend-env
+    restart: unless-stopped
+    command: ["celery", "-A", "app.workers.celery_app", "worker", "--loglevel=INFO", "--concurrency=2"]
+    depends_on:
+      api: { condition: service_healthy }
+    volumes:
+      - storage:/data/storage
+      - ./dados:/acervo:ro
+      - ./docs/demonstracao:/data/demonstracao:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD-SHELL", "celery -A app.workers.celery_app inspect ping -d celery@$$HOSTNAME --timeout 5 | grep -q pong"]
+      interval: 30s
+      timeout: 15s
+      retries: 5
+
+  beat:
+    image: mtprev-digital-backend:1.0.0
+    <<: *backend-env
+    restart: unless-stopped
+    command: ["celery", "-A", "app.workers.celery_app", "beat", "--loglevel=INFO", "--schedule=/tmp/celerybeat-schedule"]
+    depends_on:
+      api: { condition: service_healthy }
+
+  # Automações (RF): n8n recebe eventos do backend (webhooks) e chama de volta as rotas
+  # /api/v1/integracoes/n8n/* com o segredo compartilhado. Workflows versionados em ./n8n/workflows.
+  n8n:
+    image: n8nio/n8n:3.5.6
+    entrypoint: ["/bin/sh", "/bootstrap/entrypoint.sh"]
+    restart: unless-stopped
+    environment:
+      N8N_PORT: 5678
+      N8N_PROTOCOL: http
+      N8N_HOST: localhost
+      WEBHOOK_URL: http://localhost:5678/
+      GENERIC_TIMEZONE: America/Cuiaba
+      TZ: America/Cuiaba
+      N8N_SECURE_COOKIE: "false"
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_RUNNERS_ENABLED: "true"
+      N8N_BLOCK_ENV_ACCESS_IN_NODE: "false"
+      # Base do backend e segredo compartilhado, lidos pelos workflows via {{$env...}} (fora do JSON versionado).
+      MTPREV_API_BASE: http://api:8000/api/v1
+      MTPREV_SECRET: ${N8N_SECRET:-}
+      MTPREV_OPENAI_KEY: ${OPENAI_API_KEY:-}
+      MTPREV_MODEL: ${LLM_MODELO:-gpt-6.2-astra}
+      MTPREV_USE_MODEL: ${AI_N8N_USE_MODEL:-false}
+    ports:
+      - "5678:5678"
+    volumes:
+      - n8ndata:/home/node/.n8n
+      - ./n8n/workflows:/workflows:ro
+      - ./n8n/bootstrap:/bootstrap:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+volumes:
+  pgdata:
+  redisdata:
+  storage:
+  n8ndata:

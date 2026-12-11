@@ -1,0 +1,6602 @@
+arquivo: documentos_originais/mt-prev/Avaliação_Atuarial_2026_-_Militares_daa07d69.pdf
+
+[página 1]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 1 de 83 
+ 
+ 
+ 
+RELATÓRIO DA AVALIAÇÃO 
+ATUARIAL - 2026 
+FUNDAÇÃO MATO GROSSO 
+PREVIDENCIA- MTPREV 
+Governo do Estado do Mato Grosso - 
+MT  
+ 
+ 
+ 
+PLANO MILITAR 
+ 
+ 
+ 
+Perfil Atuarial do RPPS: Perfil IV 
+Data Base: 30/09/2025 
+NTA MILITARES:    
+Atuário: Leonardo Ferreira Stelmo 
+Atuário MIBA: 3646 
+Versão 01
+
+
+[página 2]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 2 de 83 
+ 
+SUMÁRIO EXECUTIVO 
+O presente relatório tem por finalidade apresentar os resultados da avaliação 
+atuarial do plano de benefícios previdenciários administrado pela FUNDAÇÃO MATO 
+GROSSO PREVIDENCIA - MTPREV, na data focal de 31/12/2025, à luz das disposições 
+legais e normativas vigentes.  
+O Sistema de Proteção Social dos Militares - SPSM possuía à época um 
+contingente de 8645 servidores ativos, 4122 aposentados e 1663 pensionistas. Ademais, 
+o SPSM possuía como somatório de Ativo Líquido destinado à cobertura dos benefícios 
+previdenciários assegurados pelo Regime um montante de R$ 24.873.995,57. São 
+assegurados pelo SPSM os benefícios de reforma, reserva remunerada e pensão por 
+morte.  
+Assim, considerados os benefícios garantidos, o plano de custeio vigente, as 
+metodologias de cálculo, entre outras variáveis, a Avaliação Atuarial dos Militares com 
+data focal de 31/12/2025, apurou um Déficit Técnico Atuarial no valor de R$ -
+22.077.597.514,87 que deverá ser financiado através do pagamento de aportes a serem 
+efetuados a partir de cada insuficiência financeira no exercício. 
+ 
+ 
+ 
+
+
+[página 3]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 3 de 83 
+ 
+SUMÁRIO 
+1 INTRODUÇÃO 
+7 
+2 BASE NORMATIVA 
+8 
+2.1 NORMAS GERAIS 
+8 
+2.1.1 LEI Nº 9.717, DE 27 DE NOVEMBRO DE 1998 
+8 
+2.1.2 LEI Nº 9.796, DE 05 DE MAIO DE 1999 
+9 
+2.1.3 LEI COMPLEMENTAR Nº 101, DE 04 DE MAIO DE 2000 
+9 
+2.1.4 PORTARIA Nº 204, DE 10 DE JULHO DE 2008 
+ERRO! INDICADOR NÃO DEFINIDO. 
+2.1.5 PORTARIA Nº 402, DE 10 DE DEZEMBRO DE 2008 
+ERRO! INDICADOR NÃO DEFINIDO. 
+2.1.6 PORTARIA Nº 746, DE 27 DE DEZEMBRO DE 2011 
+ERRO! INDICADOR NÃO DEFINIDO. 
+2.1.7 PORTARIA Nº 464, DE 19 DE NOVEMBRO DE 2018 
+ERRO! INDICADOR NÃO DEFINIDO. 
+2.1.8 PORTARIA Nº 1.467, DE 02 DE JUNHO DE 2022 
+9 
+2.1.9 LEI Nº 13.954, DE 16 DE DEZEMBRO DE 2019 
+9 
+2.2 NORMAS ESPECÍFICAS 
+9 
+3 PLANO DE BENEFÍCIOS E CONDIÇÕES DE ELEGIBILIDADE 
+10 
+3.1 DESCRIÇÃO DOS BENEFÍCIOS PREVIDENCIÁRIOS DO SPSM 
+10 
+3.1.1 TRANSFERÊNCIA PARA RESERVA REMUNERADA 
+10 
+3.1.2 REFORMA 
+11 
+3.1.3 PENSÃO POR MORTE 
+12 
+3.2 CONDIÇÕES DE ELEGIBILIDADE 
+13 
+4 REGIMES FINANCEIROS E MÉTODOS DE FINANCIAMENTO 
+13 
+4.1 DESCRIÇÃO DOS REGIMES FINANCEIROS 
+13 
+4.1.1 REGIME DE CAPITALIZAÇÃO 
+13 
+4.1.2 REGIME DE REPARTIÇÃO DE CAPITAIS DE COBERTURA 
+13 
+4.1.3 REGIME DE REPARTIÇÃO SIMPLES 
+14 
+4.2 DESCRIÇÃO DO MÉTODO DE FINANCIAMENTO 
+14 
+4.2.1 IDADE NORMAL DE ENTRADA 
+14 
+4.3 RESUMO DOS REGIMES FINANCEIROS E MÉTODOS POR BENEFÍCIO 
+14 
+5 HIPÓTESES ATUARIAIS E PREMISSAS 
+16 
+5.1 TÁBUAS BIOMÉTRICAS 
+16 
+5.2 ALTERAÇÕES FUTURAS NO PERFIL E COMPOSIÇÃO DAS MASSAS 
+17 
+5.2.1 ROTATIVIDADE 
+17 
+5.2.2 EXPECTATIVA DE REPOSIÇÃO DE SEGURADOS ATIVOS 
+17 
+5.3 ESTIMATIVAS DE REMUNERAÇÕES E PROVENTOS 
+18 
+5.3.1 TAXA REAL DE CRESCIMENTO DA REMUNERAÇÃO POR MÉRITO E PRODUTIVIDADE 
+18 
+5.3.2 TAXA REAL DO CRESCIMENTO DOS PROVENTOS 
+18 
+5.4 TAXA DE JUROS ATUARIAL 
+18 
+
+
+[página 4]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 4 de 83 
+ 
+5.5 ENTRADA EM ALGUM REGIME PREVIDENCIÁRIO E EM APOSENTADORIA 
+19 
+5.5.1 IDADE ESTIMADA DE INGRESSO EM ALGUM REGIME PREVIDENCIÁRIO 
+19 
+5.5.2 IDADE ESTIMADA DE ENTRADA EM APOSENTADORIA PROGRAMADA 
+19 
+5.6 COMPOSIÇÃO DO GRUPO FAMILIAR 
+20 
+5.7 COMPENSAÇÃO FINANCEIRA ENTRE OS REGIMES 
+20 
+5.8 DEMAIS PREMISSAS E HIPÓTESES 
+20 
+5.8.1 FATOR DE DETERMINAÇÃO DO VALOR REAL AO LONGO DO TEMPO DAS REMUNERAÇÕES E PROVENTOS 
+20 
+5.8.2 BENEFÍCIOS A CONCEDER COM BASE NA MÉDIA DAS REMUNERAÇÕES OU COM BASE NA ÚLTIMA REMUNERAÇÃO 
+21 
+5.8.3 ESTIMATIVA DO CRESCIMENTO REAL DO TETO DE CONTRIBUIÇÃO DO RGPS 
+21 
+5.9 RESUMO DAS HIPÓTESES ATUARIAIS E PREMISSAS 
+21 
+5.10 REGRAS NA INATIVIDADE 
+22 
+6 ANÁLISE DA BASE DE DADOS CADASTRAIS 
+23 
+6.1 DADOS FORNECIDOS E SUA DESCRIÇÃO 
+23 
+6.2 SERVIDORES AFASTADOS OU CEDIDOS 
+23 
+6.3 ANÁLISE DA QUALIDADE DA BASE CADASTRAL 
+24 
+7 RESULTADO ATUARIAL 
+24 
+7.1 BALANÇO ATUARIAL 
+24 
+7.2 ATIVOS GARANTIDORES E CRÉDITOS A RECEBER 
+25 
+8 CUSTOS E PLANO DE CUSTEIO 
+26 
+8.1 VALORES DAS REMUNERAÇÕES E PROVENTOS ATUAIS 
+26 
+8.2 CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL VIGENTES EM LEI 
+26 
+8.3 CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL, CALCULADAS POR BENEFÍCIO E CUSTEIO 
+ADMINISTRATIVO 
+27 
+8.4 CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL, CALCULADAS POR REGIME FINANCEIRO E CUSTEIO 
+ADMINISTRATIVO 
+27 
+8.5 CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL A CONSTAREM EM LEI 
+28 
+9 EQUACIONAMENTO DO DÉFICIT ATUARIAL 
+28 
+10 CUSTEIO ADMINISTRATIVO 
+29 
+10.1 LEVANTAMENTO DAS DESPESAS ADMINISTRATIVAS DOS ÚLTIMOS TRÊS ANOS 
+30 
+10.2 ESTIMATIVA DE DESPESAS ADMINISTRATIVAS PARA O PRÓXIMO EXERCÍCIO 
+31 
+10.3 RECOMENDAÇÕES DE MANUTENÇÃO OU ALTERAÇÃO 
+31 
+11 ANÁLISE DO COMPARATIVO DAS ÚLTIMAS AVALIAÇÕES ATUARIAIS 
+31 
+12 AVALIAÇÃO E IMPACTOS DO PERFIL ATUARIAL DO RPPS 
+32 
+
+
+[página 5]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 5 de 83 
+ 
+13 PARECER ATUARIAL 
+32 
+13.1 PERSPECTIVAS DE ALTERAÇÃO FUTURA NO PERFIL E NA COMPOSIÇÃO DA MASSA DE SEGURADOS 33 
+13.2 ADEQUAÇÃO DA BASE DE DADOS UTILIZADA E RESPECTIVOS IMPACTOS EM RELAÇÃO AOS 
+RESULTADOS APURADOS 
+34 
+13.3 ANÁLISE DOS REGIMES FINANCEIROS E MÉTODOS ATUARIAIS ADOTADOS E PERSPECTIVAS FUTURAS 
+DE COMPORTAMENTO DOS CUSTOS E DOS COMPROMISSOS DO PLANO DE BENEFÍCIOS 
+35 
+13.4 ADEQUAÇÃO DAS HIPÓTESES UTILIZADAS ÀS CARACTERÍSTICAS DA MASSA DE SEGURADOS E DE 
+SEUS DEPENDENTES E ANÁLISES DE SENSIBILIDADE PARA OS RESULTADOS 
+35 
+13.5 METODOLOGIA UTILIZADA PARA A DETERMINAÇÃO DO VALOR DA COMPENSAÇÃO PREVIDENCIÁRIA 
+A RECEBER E IMPACTOS NOS RESULTADOS 
+36 
+13.6 COMPOSIÇÃO E CARACTERÍSTICAS DOS ATIVOS GARANTIDORES DO PLANO DE BENEFÍCIOS 
+36 
+13.7 VARIAÇÃO DOS COMPROMISSOS DO PLANO (VABF E VACF) 
+36 
+13.8 RESULTADO DA AVALIAÇÃO E SITUAÇÃO FINANCEIRA E ATUARIAL DO RPPS 
+39 
+13.9 PLANO DE CUSTEIO A SER IMPLEMENTADO E MEDIDAS PARA A MANUTENÇÃO DO EQUILÍBRIO 
+FINANCEIRO E ATUARIAL 
+40 
+13.10 PARECER SOBRE A ANÁLISE COMPARATIVA DOS RESULTADOS DAS TRÊS ÚLTIMAS AVALIAÇÕES 
+ATUARIAIS 
+40 
+13.11 IDENTIFICAÇÃO DOS PRINCIPAIS RISCOS DO PLANO DE BENEFÍCIOS 
+41 
+13.12 CONSIDERAÇÕES FINAIS 
+42 
+ANEXO 1: CONCEITOS E DEFINIÇÕES 
+44 
+ANEXO 2: ESTATÍSTICAS 
+53 
+SERVIDORES ATIVOS 
+53 
+APOSENTADOS 
+55 
+PENSIONISTAS 
+56 
+ANEXO 3: PROVISÕES MATEMÁTICAS A CONTABILIZAR 
+57 
+ANEXO 4: PROJEÇÃO DA EVOLUÇÃO DAS PROVISÕES MATEMÁTICAS PARA OS PRÓXIMOS DOZE MESES
+ 
+58 
+ANEXO 5: RESUMO DOS FLUXOS ATUARIAIS E DA POPULAÇÃO COBERTA 
+60 
+ANEXO 6: PROJEÇÕES ATUARIAIS PARA O RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA 
+(RREO) 
+63 
+ANEXO 7: RESULTADO DA DURAÇÃO DO PASSIVO E ANÁLISE EVOLUTIVA 
+68 
+ANEXO 8: RESULTADO DA DEMONSTRAÇÃO DE VIABILIDADE DO PLANO DE CUSTEIO 
+69 
+ANEXO 9: TÁBUAS EM GERAL 
+72 
+
+
+[página 6]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 6 de 83 
+ 
+ANEXO 10 – GANHOS E PERDAS ATUARIAIS 
+78 
+ANEXO 11 – SENSIBILIDADES DAS PREMISSAS ATUARIAIS 
+79 
+ANEXO 12 – ANÁLISE CRÍTICA DA BASE CADASTRAL 
+81 
+ 
+ 
+ 
+
+
+[página 7]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 7 de 83 
+ 
+1 INTRODUÇÃO 
+O caput do artigo 1º e seu inciso I da Lei nº 9.717, de 27 de novembro de 1998, 
+determina que os RPPS sejam organizados “baseados em normas gerais de 
+contabilidade e atuária, de modo a garantir o seu equilíbrio financeiro e atuarial”, 
+mediante “realização de avaliação atuarial inicial e em cada balanço utilizando-se 
+parâmetros gerais, para a organização e revisão do plano de custeio e benefícios”. 
+Desta forma, a presente Avaliação Atuarial é um estudo técnico atuarial baseado 
+nas características biométricas, demográficas, financeiras e econômicas da população 
+analisada e tem por objetivo dimensionar os compromissos do plano de benefícios e 
+estabelecer o plano de custeio para garantir a observância do equilíbrio financeiro e 
+atuarial da SPSM. 
+A exigência de realização de estudo atuarial com o objetivo de monitorar o 
+equilíbrio econômico-financeiro presente e futuro dos respectivos regimes próprios visa 
+assegurar a necessária solvência para o cumprimento das obrigações previdenciárias que 
+lhes são pertinentes. 
+De modo a garantir tal equilíbrio, a Avaliação Atuarial se faz um instrumento 
+imprescindível, pois a partir dos resultados é possível indicar diretrizes para a elaboração 
+de um plano de investimento, financiamento e gestão na adoção de políticas de longo 
+prazo com responsabilidade social, que visem garantir os benefícios assegurados pelo 
+plano por meio da arrecadação dos recursos necessários. 
+Todos os dados e informações utilizados para a confecção dos cálculos em uma 
+Avaliação Atuarial envolvem, independentes do método atuarial de capitalização 
+utilizado, projeções futuras acerca de parâmetros, tais como salários, juros, inflação, 
+mortalidade, invalidez, rotatividade, dentre outros. Dessa forma, nenhum resultado 
+atuarial deve ser analisado sem o conhecimento prévio do cenário de hipóteses utilizado 
+na avaliação. 
+Os métodos atuariais permitem acumular, durante a carreira ativa do participante, 
+o custo do benefício que lhe será pago somente na data de aposentadoria. A principal 
+diferença entre os métodos atuariais é a forma de se apurar a provisão matemática e o 
+custo normal do plano de benefícios. 
+
+
+[página 8]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 8 de 83 
+ 
+Neste documento estão retratados os resultados da Avaliação Atuarial com 
+posição em 30/09/2025, relativa aos servidores da SPSM, a fim de apurar, dentre outras 
+informações, as estatísticas referentes aos segurados vinculados do Estado, as provisões 
+técnicas, o passivo atuarial, os custos, as contribuições necessárias dos servidores e do 
+ente federativo, destacando o plano de equacionamento para financiar um possível 
+déficit atuarial. 
+2 BASE NORMATIVA 
+2.1 NORMAS GERAIS  
+A presente Avaliação Atuarial foi desenvolvida em observância a todos os critérios 
+preconizados pela legislação em vigor, bem como as instruções e demais normas 
+emitidas pela Secretaria de Previdência Social aplicáveis à elaboração das Avaliações 
+Atuariais dos RPPS.  
+O demonstrativo contábil das provisões matemáticas atende a Portaria nº 509, de 
+12 de dezembro de 2013, que estabelece a adoção do Plano de Contas Aplicado ao Setor 
+Público – PCASP, além das Instruções de Procedimentos Contábeis emitida pela 
+Secretaria do Tesouro Nacional, ambos, atualizados de acordo com o exercício 
+pertinente.  
+2.1.1 Lei nº 9.717, de 27 de novembro de 1998  
+A Lei em epígrafe “dispõe sobre regras gerais para a organização e o 
+funcionamento dos regimes próprios de previdência social dos servidores públicos da 
+União, dos Estados, do Distrito Federal e dos Municípios, dos militares dos Estados e do 
+Distrito Federal e dá outras providências.” 
+Em seu Art. 1º, estabelece que os regimes próprios de previdência social dos 
+servidores públicos da União, dos Estados, do Distrito Federal e dos Municípios, dos 
+militares dos Estados e do Distrito Federal deverão ser organizados observando a 
+realização de avaliação atuarial inicial e em cada balanço utilizando-se parâmetros 
+gerais, para a organização e revisão do plano de custeio e benefícios.  
+
+
+[página 9]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 9 de 83 
+ 
+2.1.2 Lei nº 9.796, de 05 de maio de 1999  
+“Dispõe sobre a compensação financeira entre o Regime Geral de Previdência 
+Social e os regimes de previdência dos servidores da União, dos Estados, do Distrito 
+Federal e dos Municípios, nos casos de contagem recíproca de tempo de contribuição 
+para efeito de aposentadoria, e dá outras providências.”  
+2.1.3 Lei Complementar nº 101, de 04 de maio de 2000  
+“Estabelece normas de finanças públicas voltadas para a responsabilidade na 
+gestão fiscal e dá outras providências.”  
+2.1.4 Portaria nº 1.467, de 02 de junho de 2022  
+“Disciplina os parâmetros e as diretrizes gerais para organização e funcionamento 
+dos regimes próprios de previdência social dos servidores públicos da União, dos 
+Estados, do Distrito Federal e dos Municípios, em cumprimento à Lei nº 9.717, de 1998, 
+aos arts. 1º e 2º da Lei nº 10.887, de 2004 e à Emenda Constitucional nº 103, de 2019.” 
+2.1.5 LEI Nº 13.954, DE 16 DE DEZEMBRO DE 2019 
+“Altera a Lei nº 6.880, de 9 de dezembro de 1980 (Estatuto dos Militares), a Lei nº 
+3.765, de 4 de maio de 1960, a Lei nº 4.375, de 17 de agosto de 1964 (Lei do Serviço 
+Militar), a Lei nº 5.821, de 10 de novembro de 1972, a Lei nº 12.705, de 8 de agosto de 
+2012, e o Decreto-Lei nº 667, de 2 de julho de 1969, para reestruturar a carreira militar e 
+dispor sobre o Sistema de Proteção Social dos Militares; revoga dispositivos e anexos da 
+Medida Provisória nº 2.215-10, de 31 de agosto de 2001, e da Lei nº 11.784, de 22 de 
+setembro de 2008; e dá outras providências.” 
+2.2 NORMAS ESPECÍFICAS  
+Em complemento aos normativos federais supracitados, o presente estudo do 
+SPSM  também se embasou na legislação estadual que rege a matéria, com destaque a 
+Lei Complementar 555 de 2014, que instituiu os benefícios previdenciários dos Militares 
+estaduais. As alíquotas de contribuição normal vigente foram estabelecidas pela Lei 
+Complementar nº 712/2022. 
+
+
+[página 10]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 10 de 83 
+ 
+3 PLANO DE BENEFÍCIOS E CONDIÇÕES DE ELEGIBILIDADE 
+O SPSM gere um plano de benefícios na modalidade de benefício definido, onde 
+os benefícios programados têm seu valor ou nível previamente definidos pelo plano de 
+custeio determinado atuarialmente, de forma a assegurar sua concessão e manutenção, 
+por meio da contribuição dos servidores ativos, inativos, pensionistas, de acordo com os 
+limites impostos na legislação estadual, respeitada a legislação federal.  
+3.1 DESCRIÇÃO DOS BENEFÍCIOS PREVIDENCIÁRIOS DO SPSM 
+Referente aos benefícios previdenciários, inicialmente cumpre informar que os 
+proventos de aposentadoria e as pensões não poderão exceder a remuneração do 
+respectivo servidor no cargo efetivo em que se deu a aposentadoria ou que serviu de 
+referência para a concessão da pensão por ocasião de sua concessão.  
+Ressalta-se ainda que, em qualquer hipótese, é garantido um benefício inicial 
+equivalente, pelo menos, ao salário mínimo vigente, inclusive ao conjunto de 
+beneficiários, no caso de pensão por morte. Salvo nos casos permitidos em Lei, é vedada 
+a percepção de mais de uma aposentadoria, pelo mesmo segurado, por conta do SPSM.  
+A seguir estão explicitadas as principais características por benefício 
+previdenciário, em concordância com as normas federais e a Lei Complementar 555 de 
+2014. 
+3.1.1 Transferência para Reserva Remunerada 
+A transferência para a reserva remunerada constitui modalidade de passagem do 
+militar da situação de atividade para a inatividade, permanecendo vinculado à Força e 
+sujeito, quando convocado, ao retorno ao serviço ativo, nos termos da legislação 
+castrense. 
+Nos termos do Lei nº 6.880, especialmente em seus arts. 96 e 97, a reserva 
+remunerada poderá ocorrer Ex ofício ou a pedido, observados os requisitos de tempo 
+de serviço e demais condições estabelecidas em lei. Trata-se de instituto distinto da 
+reforma, pois, na reserva, o militar mantém vínculo jurídico com a Força, diferentemente 
+da situação de reforma, que possui caráter mais definitivo. 
+
+
+[página 11]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 11 de 83 
+ 
+Com as alterações introduzidas pela Lei nº 13.954, foram promovidos ajustes no 
+tempo mínimo de serviço para a inatividade remunerada, fixando-se, como regra geral, 
+o cumprimento de 35 (trinta e cinco) anos de serviço para a transferência voluntária à 
+reserva remunerada, além de alterações na sistemática de cálculo da remuneração na 
+inatividade. 
+A remuneração na reserva observará o soldo correspondente ao posto ou 
+graduação na data da transferência, acrescido das parcelas legalmente incorporáveis, 
+conforme o regime jurídico vigente, respeitadas as disposições específicas do Sistema 
+de Proteção Social dos Militares. 
+ 
+3.1.2 Reforma 
+A reforma por incapacidade definitiva para o serviço ativo encontra fundamento 
+no Estatuto dos Militares, especialmente nos dispositivos que tratam das hipóteses de 
+passagem à inatividade e das causas ensejadoras da incapacidade definitiva. 
+Nos termos do Lei nº 6.880, a reforma será aplicada ao militar que for julgado 
+incapaz definitivamente para o serviço ativo das Forças Armadas, conforme as hipóteses 
+previstas no art. 106, combinadas com as causas elencadas no art. 108, que abrangem, 
+dentre outras situações, ferimento recebido em campanha ou na manutenção da ordem 
+pública, acidente em serviço, moléstia profissional e demais doenças especificadas em 
+lei. 
+A forma de cálculo dos proventos observará o disposto nos arts. 109 e 110 do 
+mesmo diploma legal, variando conforme a existência, ou não, de nexo de causalidade 
+com o serviço. Quando a incapacidade decorrer de acidente em serviço ou moléstia com 
+relação direta com a atividade militar, poderá haver percepção de proventos com base 
+no soldo correspondente ao grau hierárquico imediato. Nas demais hipóteses, os 
+proventos serão fixados proporcionalmente ao tempo de serviço. 
+As alterações promovidas pela Lei nº 13.954 atualizaram a estrutura do Sistema 
+de Proteção Social dos Militares, promovendo ajustes nas regras de inatividade e no 
+tempo de serviço, sem afastar a disciplina estrutural já estabelecida no Estatuto quanto 
+à reforma por incapacidade definitiva. 
+
+
+[página 12]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 12 de 83 
+ 
+3.1.3 Pensão por Morte 
+A pensão por morte é o benefício previdenciário pago aos dependentes 
+habilitados do segurado em razão de seu falecimento, seja na condição de ativo ou 
+inativo. A pensão será concedida integralmente à quota destinada à pessoa separada.
+
+
+[página 13]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 13 de 83 
+ 
+3.2 CONDIÇÕES DE ELEGIBILIDADE 
+Para esta Avaliação, por falta de informações quanto a data de serviço anterior 
+destes servidores, estima-se que todos servidores cumprirão o tempo suficiente para se 
+aposentarem com direito a integralidade, conforme a Legislação Vigente. 
+4 REGIMES FINANCEIROS E MÉTODOS DE FINANCIAMENTO 
+Denomina-se regime financeiro a metodologia utilizada para determinar, sob o 
+ponto de vista atuarial, como se processa o financiamento das responsabilidades de um 
+plano de benefícios. Para os benefícios do Militar da SPSM, foram adotados os regimes 
+financeiros e método atuarial de financiamento elencados a seguir, em conformidade 
+com as disposições da Portaria nº 1.467/2022. 
+4.1 DESCRIÇÃO DOS REGIMES FINANCEIROS 
+4.1.1 Regime de Capitalização 
+De acordo com a Portaria nº 1.467/2022, o regime financeiro de capitalização será 
+utilizado para cálculo dos compromissos relativos às aposentadorias programadas e 
+pensões por morte decorrentes dessas aposentadorias. Deste modo, esse regime possui 
+uma estrutura técnica que consiste em determinar as contribuições necessárias e 
+suficientes a serem arrecadadas ao longo do período laborativo do segurado para 
+custear a sua aposentadoria ao longo da fase pós-laborativa. Portanto, o regime de 
+capitalização pressupõe a formação de reservas, já que as contribuições são antecipadas 
+no tempo em relação ao pagamento do benefício. 
+4.1.2 Regime de Repartição de Capitais de Cobertura 
+Considerando a Portaria nº 1.467/2022, o regime financeiro de repartição de 
+capitais de cobertura será utilizado como o mínimo aplicável para cálculo dos benefícios 
+não programáveis de aposentadorias por incapacidade permanente para o trabalho, 
+pensões por morte delas decorrentes, bem como pensão por morte de segurados em 
+atividade. Dessa forma, nesse regime, as receitas arrecadadas em um determinado 
+período devem ser suficientes para cobrir todas as despesas geradas no mesmo período 
+
+
+[página 14]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 14 de 83 
+ 
+até o fim de sua duração. Portanto, no regime de repartição de capitais de cobertura há 
+a formação de reservas apenas para benefícios concedidos. 
+4.1.3 Regime de Repartição Simples 
+Para esse regime, as receitas arrecadadas em um determinado período devem ser 
+suficientes para pagar toda a despesa ocorrida neste mesmo período, ou seja, as 
+despesas esperadas para um exercício devem ser financiadas no mesmo exercício. 
+Portanto, não há formação de reservas. 
+4.2 DESCRIÇÃO DO MÉTODO DE FINANCIAMENTO    
+4.2.1 Idade Normal de Entrada 
+O método de Idade Normal de Entrada surgiu com a necessidade de um método 
+que conseguisse estabelecer um custo normal mais constante ao longo do tempo. Dessa 
+forma, foi criado o método de idade normal de entrada em moeda constante. Esse método, 
+portanto, estabelece um custo normal nivelado a partir de determinada idade (geralmente 
+a data de admissão no plano ou no ente), chamada de idade normal de entrada, ou idade 
+de entrada normal. 
+O custo normal, então, consiste em dividir o valor presente dos benefícios na data 
+de entrada por uma anuidade temporária contada da idade de entrada normal até a data 
+prevista para a concessão do benefício.  Além disso, baseando-se no fato de que os salários 
+evoluem e se alteram ao longo do tempo, para alguns casos faria mais sentido estabelecer 
+um nível de contribuição em percentual da folha de salários e não em moeda constante. 
+Diante dessa consideração, desenvolveu-se o método de idade de entrada normal 
+em percentual do salário, que estabelece um custo normal uniforme em valor constante de 
+percentual de salário. O custo normal nesse método consiste em dividir o valor. 
+4.3 RESUMO DOS REGIMES FINANCEIROS E MÉTODOS POR BENEFÍCIO 
+O quadro a seguir apresenta os benefícios oferecidos pelo RPPS, bem como os 
+regimes financeiros e os métodos de financiamento utilizados neste estudo. 
+ 
+
+
+[página 15]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 15 de 83 
+ 
+Quadro 1:  TIPO DE BENEFÍCIO E REGIME FINANCEIRO UTILIZADO PARA O 
+CUSTEIO 
+BENEFÍCIO 
+RESPONSABILIDADE DO 
+RPPS 
+REGIME FINANCEIRO 
+MÉTODO DE 
+FINANCIAMENTO 
+Aposentadoria Voluntária e 
+Compulsória 
+SIM 
+CAP 
+IEN 
+Reversão da Aposentadoria 
+Voluntária/Compulsória em 
+Pensão 
+SIM 
+CAP 
+IEN 
+Aposentadoria por Invalidez SIM 
+RCC 
+ 
+Reversão da Aposentadoria 
+por Invalidez em Pensão 
+SIM 
+RCC 
+ 
+Pensão por Morte do 
+Servidor Ativo 
+SIM 
+RCC 
+ 
+Em que: 
+• CAP = Capitalização 
+• RCC = Repartição de Capitais de Cobertura 
+• RS = Repartição Simples  
+ 
+A metodologia de cálculo, bem como as formulações adotadas para a elaboração 
+desta Avaliação Atuarial, está de acordo com os Regimes Financeiros e o Método de 
+Custeio descrito no quadro anterior, assim como na Nota Técnica Atuarial vigente do 
+RPPS.  
+Ressalta-se que, somente, para o cálculo das provisões matemáticas 
+previdenciárias para fins de evidenciação em balanço patrimonial, foi utilizado,  a técnica 
+do valor presente atuarial e o método de financiamento de Crédito Unitário Projetado 
+(PUC). A alteração no anexo 3 e 6 tem por finalidade atender às recomendações com 
+base no item 59 da Norma Brasileira de Contabilidade Técnica Aplicada ao Setor Público 
+15 (NBC TSP 15) – Benefícios a Empregados c/c item 51 da Instrução de Procedimentos 
+Contábeis 14 (IPC 14) e 9ª edição do Manual de Contabilidade Aplicada ao Setor Público 
+(MCASP). 
+Segundo a Portaria 1.467, o cálculo dos compromissos relativos aos benefícios do 
+Fundo em Repartição, em caso de segregação da massa, que opera em regime financeiro 
+de repartição simples, deverá ser efetuado por processo atuarial, observadas as normas 
+de contabilidade aplicáveis ao setor público. 
+Destaca-se também que, as INSTRUÇÕES DE PROCEDIMENTOS CONTÁBEIS IPC 
+
+
+[página 16]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 16 de 83 
+ 
+14 – Procedimentos Contábeis Relativos aos RPPS, no item 52 diz que: 
+“De acordo com o parágrafo único do art. 30 da citada Portaria 
+1.467, os benefícios de aposentadoria e pensão por morte deverão 
+ser efetuados por processo atuarial(capitalização), ainda que 
+relativos a Fundo em Repartição, no caso de segregação da massa, 
+ou a massa de beneficiários sob responsabilidade financeira direta 
+do Tesouro.”  
+5 HIPÓTESES ATUARIAIS E PREMISSAS 
+A legislação brasileira estabelece alguns princípios básicos que devem ser 
+seguidos em uma Avaliação Atuarial, dentre eles os métodos aceitáveis para a Avaliação 
+dos custos de cada tipo de benefício, e regulamenta a aplicabilidade dos regimes de 
+financiamento em relação aos benefícios oferecidos.  
+Em conformidade com a legislação em vigor, em especial com a Portaria MTP nº 
+1.467, de 2 de junho de 2022, serão apresentadas a seguir as hipóteses biométricas, 
+demográficas, econômicas e financeiras que foram utilizadas na presente Avaliação 
+Atuarial. 
+Destaca-se que as hipóteses utilizadas para o Plano dos Militares condizem com 
+o Relatório de Teste de Hipóteses do SPSM. 
+5.1 TÁBUAS BIOMÉTRICAS 
+As tábuas biométricas para projeção da longevidade e da entrada em invalidez 
+utilizadas nesta Avaliação Atuarial, de acordo com a Portaria nº 1.467/2022, devem se 
+adequar à respectiva massa de beneficiários do RPPS. Portanto, para a taxa de 
+sobrevivência de válidos e inválidos, o limite mínimo estipulado pela legislação vigente 
+será a tábua anual de mortalidade do Mortalidade Geral - IBGE 2022 P/ Sexo e segregada 
+por sexo. Para a taxa de entrada em invalidez, o limite mínimo será a Tábua Entrada em 
+Invalidez - Álvaro Vindas.  
+As hipóteses referentes às tábuas biométricas são utilizadas para a mensuração 
+das ocorrências dos eventos atinentes à morte de válidos e inválidos e à entrada em 
+invalidez. A partir das tábuas biométricas também se obtêm as expectativas de 
+
+
+[página 17]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 17 de 83 
+ 
+sobrevivência daqueles que se aposentam e recebem pensão. Ademais, as tábuas 
+biométricas servem para a apuração dos compromissos referentes, principalmente, aos 
+benefícios de aposentadoria, aposentadoria por invalidez e pensão por morte.  
+5.2 ALTERAÇÕES FUTURAS NO PERFIL E COMPOSIÇÃO DAS MASSAS 
+5.2.1 Rotatividade 
+ A hipótese da rotatividade está relacionada à alteração do perfil da massa de 
+segurados por reposição de segurados ativos. Em outras palavras, é a saída de alguns 
+servidores, seja por desligamento, exoneração, aposentadoria ou falecimento, e a 
+entrada de outros servidores em substituição a estes. 
+A Portaria nº 1.467/2022 estipula uma taxa máxima de rotatividade de 1.00% a.a. 
+Para esta Avaliação Atuarial, a rotatividade considerada foi 0.00% a.a. 
+5.2.2 Expectativa de reposição de segurados ativos 
+A hipótese de reposição dos segurados ativos está relacionada ao perfil e forma 
+de ingresso de novos servidores no RPPS. Desta forma, considera-se um novo entrando 
+com características funcionais e previdenciárias semelhantes às do segurado que 
+substituiu para efeito de projeção, especialmente quanto à estimativa de idade de início 
+em algum regime previdenciário, de ingresso no serviço público e de remuneração inicial 
+desses segurados repostos para fins de projeções atuariais. 
+Esta hipótese poderá impactar, apenas, os valores dos compromissos e o 
+resultado atuarial, para fins de definição do plano de custeio de equilíbrio do RPPS, 
+observando os parâmetros na Portaria nº 1.467/2022 e Instrução Normativa pertinente 
+da Secretaria de Previdência.  
+Considerando as condições impostas acima e enquanto não definidos pelo MTP 
+critérios para sua utilização, nesta Avaliação Atuarial apenas a geração atual será 
+considerada no cálculo.  
+
+
+[página 18]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 18 de 83 
+ 
+5.3 ESTIMATIVAS DE REMUNERAÇÕES E PROVENTOS 
+5.3.1 Taxa real de crescimento da remuneração por mérito e produtividade 
+A hipótese de crescimento da remuneração está relacionada à expectativa de 
+futuros aumentos nas remunerações dos servidores. Como o valor do benefício está 
+diretamente relacionado ao valor da remuneração no momento da aposentadoria, é de 
+grande importância que exista um acompanhamento contínuo dessa hipótese, a fim de 
+conseguir calcular esse crescimento ao longo do tempo.  
+De acordo com a Portaria nº 1.467/2022, a hipótese de taxa real de crescimento 
+da remuneração ao longo da carreira deve ser, no mínimo, 1.00% a cada ano. Adotou-se 
+como hipótese de crescimento da remuneração o percentual equivalente à 1.67% ao 
+ano. 
+5.3.2 Taxa real do crescimento dos proventos 
+A hipótese de crescimento dos proventos, ou benefícios, está relacionada à 
+expectativa de aumento futuro no valor dos benefícios concedidos aos aposentados e 
+pensionistas do Estado. Como o valor do benefício está diretamente relacionado ao valor 
+das reservas matemáticas necessárias para custear tal benefício, quanto maior o 
+crescimento do benefício, maior o custo do plano. 
+Nesta Avaliação Atuarial, a taxa de crescimento dos benefícios considerado para 
+aposentados e pensionistas foi de 0.00%, adotando-se apenas reajustes anuais pela 
+inflação. Para aqueles inativos que possuem paridade foi utilizada a mesma taxa dos 
+servidores ativos. 
+5.4 TAXA DE JUROS ATUARIAL 
+A taxa de juros pode ser descrita como o valor para a taxa de retorno esperada 
+acima da inflação nas aplicações dos recursos do Militar. Dessa forma, a lógica é: quanto 
+maior a taxa de juros a ser alcançada, maior a contribuição do mercado financeiro para 
+o pagamento dos benefícios, diminuindo o esforço contributivo por parte do Estado e 
+dos segurados. 
+De acordo com a Portaria nº 1.467/2022 a taxa de juros real a ser utilizada como 
+taxa de desconto para apuração presente dos fluxos de benefícios e contribuições do 
+
+
+[página 19]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 19 de 83 
+ 
+RPPS, será equivalente à taxa de juros parâmetro cujo ponto da Estrutura a Termo de 
+Taxa de Juros Média - ETTJ seja o mais próximo à duração do passivo do RPPS. 
+Poderão ser acrescidas nas hipóteses da taxa de juros real dos exercicios a partir 
+de 2023, em 0,15 pontos percentuais para cada ano em que a taxa de juros utilizada nas 
+avaliações atuariais dos últimos 5 (cinco) exercícios antecedentes à data focal da 
+avaliação tiverem sido alcançados pelo RPPS, limitada a 0,6 pontos percentuais. Na qual 
+, os acréscimos so serão aplicados aos fundos em capitalização do RPPS que possuam 
+recursos superiores a R$ 10.000.000,00 (dez milhões de reais). 
+Desta forma, para esta Avaliação Atuarial, resulta como hipótese de taxa de juros 
+atuarial o percentual equivalente a 5.13% ao ano. Relata-se que para esse ano, o SPSM 
+utiliza-se de taxas de juros menores  à aquelas sugeridas pela taxa duration por motivos 
+prudenciais. 
+5.5 ENTRADA EM ALGUM REGIME PREVIDENCIÁRIO E EM APOSENTADORIA 
+5.5.1 Idade estimada de ingresso em algum regime previdenciário 
+De acordo com a Portaria nº 1.467/2022, o tempo de contribuição do segurado ativo 
+ao RPPS deverá ser obtido através da base cadastral que o RPPS disponibilizou ao atuário 
+responsável pela Avaliação Atuarial. Porém, no caso de não haver informações sobre tempo 
+de contribuição anterior ao seu ingresso no ente federativo, sua apuração será obtida pela 
+diferença entre a idade do segurado na data de ingresso no ente ou de vinculação ao RPPS 
+e a idade de 25 anos. 
+ Nesta Avaliação, para aqueles servidores que não possuem a informação do tempo 
+de contribuição anterior, utilizou-se a hipótese de 25 anos como a idade de início das 
+atividades profissionais. 
+5.5.2 Idade estimada de entrada em aposentadoria programada 
+Com relação à estimativa da data provável de entrada em aposentadoria, a 
+hipótese adotada foi de aposentadoria quando elegível. Atendendo à Portaria nº 
+1.467/2022, no caso de inexistência de informação relacionada a tempo de contribuição 
+pregresso, adota-se como idade inicial de contribuição a idade de 25 anos. 
+
+
+[página 20]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 20 de 83 
+ 
+5.6 COMPOSIÇÃO DO GRUPO FAMILIAR 
+De acordo com a Portaria nº 1.467/2022, na falta ou inconsistência de dados 
+cadastrais dos dependentes, deverá ser estimada a composição do grupo familiar para 
+fins de cálculo do compromisso gerado pela morte de segurado ativo ou aposentado 
+com o pagamento de pensões por morte, sempre numa perspectiva conservadora 
+quanto aos impactos nos custos e provisões. 
+Nesta Avaliação Atuarial, assumiram-se as seguintes hipóteses: o perfil familiar, 
+quando informado na base cadastral, foi utilizado conforme registrado. Já para os 
+servidores considerados casados e que não possuíam dependentes cadastrados, foi 
+adotada a seguinte premissa: 
+• Servidores 3 anos mais velhos que as esposas; 
+• Servidoras 4 anos mais jovem que os maridos; 
+• Filhas 24 anos mais novas que os servidores. 
+5.7 COMPENSAÇÃO FINANCEIRA ENTRE OS REGIMES 
+A compensação financeira, conhecida como COMPREV, foi regulada pela Lei n° 
+9.796, de 5 de maio de 1999, e pode ser considerada um acerto de contas entre o Regime 
+Geral de Previdência Social (RGPS) e o Regime Próprio de Previdência Social (RPPS) ou 
+entre Regimes Próprios de Previdência Social.  
+O valor de COMPREV a receber pelo RPPS pode ser estimado por valor pró rata, 
+pela aplicação de percentual de proporção do tempo de contribuição sobre valor médio 
+per capita dos benefícios pagos pelo RPGS, ou por percentual do VABF conforme 
+previsto na Portaria MTP nº 1.467, de 02 de junho de 2022. Nesta Avaliação Atuarial, 
+utilizou-se para o cálculo do COMPREV o que está previsto nos Art. 34 e no Parágrafo 
+Único do Anexo VI da Portaria MTP nº 1.467/2022. 
+5.8 DEMAIS PREMISSAS E HIPÓTESES 
+5.8.1 Fator de determinação do valor real ao longo do tempo das remunerações 
+e proventos 
+A hipótese do fator de determinação é utilizada para estimar as perdas 
+inflacionárias decorrentes dos efeitos da inflação futura ao longo do tempo sobre as 
+
+
+[página 21]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 21 de 83 
+ 
+remunerações e benefícios. Os efeitos da inflação provocam perdas no poder de compra 
+tanto das remunerações dos segurados ativos como dos benefícios dos aposentados e 
+pensionistas. Nesta Avaliação Atuarial, os fatores de determinação das remunerações e 
+proventos adotados foram de 100%. 
+5.8.2 Benefícios a conceder com base na média das remunerações ou com base 
+na última remuneração 
+ 
+O valor dos benefícios previdenciários dos servidores que não têm direito à 
+paridade é calculado a partir de um percentual médio de queda entre o último salário e 
+o primeiro benefício. Nesse sentido, os benefícios são estimados pela multiplicação do 
+salário projetado na data da aposentadoria, através do crescimento salarial, e do Fator 
+Atuarial de Correção – FAC. 
+5.8.3 Estimativa do crescimento real do teto de contribuição do RGPS 
+ 
+Nesta Avaliação Atuarial, o crescimento real do teto de contribuição do RGPS 
+utilizado é igual a 0.00%. 
+5.9 RESUMO DAS HIPÓTESES ATUARIAIS E PREMISSAS 
+Quadro 2:  PREMISSAS ATUARIAIS 
+DISCRIMINAÇÃO 
+HIPÓTESE ADOTADA 
+Meta Atuarial 
+5.13% a.a. 
+Crescimento Salarial 
+1.67% a.a. 
+Crescimento Benefício Aposentados e 
+Pensionistas 
+0.00% a.a. 
+Rotatividade 
+0.00% a.a. 
+Taxa de Sobrevivência e Mortalidade Geral Mortalidade Geral - IBGE 2022 P/ Sexo (Ambos os Sexos) 
+Taxa de Sobrevivência e Mortalidade de 
+Inválidos 
+Mortalidade de Inválidos IBGE 2022 P/ Sexo (Ambos os Sexos) 
+Taxa de Invalidez 
+Entrada em Invalidez - Alvaro Vindas (Ambos os Sexos) 
+Salário Mínimo 
+R$ 1518.00 
+Compensação Previdenciária 
+Utilizada conforme Art. 34 e o Parágrafo único do anexo VI da Portaria 
+MTP Nº 1.467/2022 
+ 
+ 
+ 
+
+
+[página 22]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 22 de 83 
+ 
+Quadro 3:  PREMISSAS ATUARIAIS - Alíquota de Contribuição 
+Descrição 
+Faixa Inicial 
+Faixa Final 
+Isenção 
+na Faixa 
+Aliq 
+Participante 
+Aliq 
+Patronal 
+Aplicação 
+Contribuição Servidor 
+Ativo 
+R$ 0,00 
+R$ 10.442,08 
+R$ 0,00 
+10,50 % 
+0,00 % 
+Aliquotra progressiva 
+obedecendo a 
+evolução das faixas 
+anteriores 
+Contribuição Servidor 
+Ativo 
+R$ 10.442,09 
+R$ 1.000.000,00 
+R$ 0,00 
+14,00 % 
+0,00 % 
+Aliquotra progressiva 
+obedecendo a 
+evolução das faixas 
+anteriores 
+Contribuição do 
+Aposentado 
+R$ 0,00 
+R$ 10.442,08 
+R$ 0,00 
+10,50 % 
+0,00 % 
+Aliquotra progressiva 
+obedecendo a 
+evolução das faixas 
+anteriores 
+Contribuição do 
+Aposentado 
+R$ 10.442,09 
+R$ 1.000.000,00 
+R$ 0,00 
+14,00 % 
+0,00 % 
+Aliquotra progressiva 
+obedecendo a 
+evolção das faixas 
+anteriores 
+Contribuição do 
+Pensionista 
+R$ 0,00 
+R$ 10.442,08 
+R$ 0,00 
+10,50 % 
+0,00 % 
+Aliquotra progressiva 
+obedecendo a 
+evolução das faixas 
+anteriores 
+Contribuição do 
+Pensionista 
+R$ 10.442,09 
+R$ 1.000.000,00 
+R$ 0,00 
+14,00 % 
+0,00 % 
+Aliquotra progressiva 
+obedecendo a 
+evolução das faixas 
+anteriores 
+5.10 REGRAS NA INATIVIDADE  
+-Paridade na Inatividade:  
+“Art. 24-A. Observado o disposto nos arts. 24-F e 24-G deste 
+Decreto-Lei, aplicam-se aos militares dos Estados, do Distrito 
+Federal e dos Territórios as seguintes normas gerais relativas à 
+inatividade:  
+(...)  
+III - a remuneração na inatividade é irredutível e deve ser revista 
+automaticamente na mesma data da revisão da remuneração dos 
+militares da ativa, para preservar o valor equivalente à 
+remuneração do militar da ativa do correspondente posto ou 
+graduação(Incluído pela Lei nº 13.954, de 2019)”  
+Art. 75 É assegurado ao militar estadual da reserva remunerada ou 
+reformado, e ainda, aos (as) pensionistas, a paridade com os 
+militares estaduais da ativa de mesmo posto, graduação e nível.(Lei 
+Complementar 555/2014)  
+-Paridade da Pensão:  
+“Art. 118. Por morte do militar estadual, o cônjuge ou convivente 
+e seus dependentes fazem jus a uma pensão mensal de valor 
+correspondente ao do respectivo subsídio, sendo majorada na 
+mesma proporção sempre que houver reajuste no subsídio do 
+militar estadual da ativa.” (Lei Complementar 555/2014)”  
+“Art. 24-B. Aplicam-se aos militares dos Estados, do Distrito Federal 
+e dos Territórios as seguintes normas gerais relativas à pensão 
+militar:  
+
+
+[página 23]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 23 de 83 
+ 
+II - O benefício da pensão militar é irredutível e deve ser revisto 
+automaticamente, na mesma data da revisão das remunerações 
+dos militares da ativa, para preservar o valor equivalente à 
+remuneração do militar da ativa do posto ou graduação que lhe 
+deu origem; e (Incluído pela Lei nº 13.954, de 2019)”  
+Art. 75 É assegurado ao militar estadual da reserva remunerada ou 
+reformado, e ainda, aos (as) pensionistas, a paridade com os 
+militares estaduais 
+6 ANÁLISE DA BASE DE DADOS CADASTRAIS 
+Para a realização desta Avaliação Atuarial, a FUNDAÇÃO MATO GROSSO 
+PREVIDENCIA disponibilizou a base cadastral da SPSM contendo os dados de todos os 
+servidores ativos, aposentados e pensionistas que compõem este Fundo. 
+6.1 DADOS FORNECIDOS E SUA DESCRIÇÃO 
+Os dados utilizados nesta Avaliação, sobre os segurados ativos, aposentados, 
+dependentes e pensionistas, foram fornecidos no período que antecede sua realização, 
+via e-mail, pelo SPSM, com data base de 30/09/2025. 
+O quadro e gráfico seguintes apresentam o resumo estatístico da massa de 
+servidores efetivos, aposentados e pensionistas do Estado do Mato Grosso repassados 
+pelo SPSM utilizados na presente avaliação atuarial. 
+Quadro 4:  POPULAÇÃO EM ANÁLISE 
+DISCRIMINAÇÃO 
+FOLHA MENSAL 
+QUANTIDADE 
+REMUNERAÇÃO MÉDIA 
+Servidores Ativos 
+R$ 104.965.777,51 
+8.645 
+R$ 12.141,79 
+Servidores Aposentados 
+R$ 61.064.739,12 
+4.122 
+R$ 14.814,35 
+Pensionistas 
+R$ 16.410.974,34 
+1.663 
+R$ 9.868,29 
+Total 
+R$ 182.441.490,98 
+14.430 
+R$ 12.643,21 
+6.2 SERVIDORES AFASTADOS OU CEDIDOS 
+Um resumo dos dados dos servidores afastados ou cedidos está expresso no 
+quadro a seguir. 
+Quadro 5:  RESUMO DOS DADOS DOS SERVIDORES AFASTADOS OU CEDIDOS 
+DISCRIMINAÇÃO 
+PROFESSOR 
+NÃO PROFESSOR 
+TOTAL 
+Frequência 
+0 
+661 
+661 
+Idade Média 
+0 
+41 
+41 
+Remuneração Média 
+R$ 0,00 
+R$ 14.727,43 
+R$ 14.727,43 
+Remuneração Total 
+R$ 0,00 
+R$ 9.734.828,43 
+R$ 9.734.828,43 
+
+
+[página 24]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 24 de 83 
+ 
+ 6.3 ANÁLISE DA QUALIDADE DA BASE CADASTRAL 
+A descrição com a análise da qualidade da base cadastral se encontra no Anexo 
+deste relatório. 
+7 RESULTADO ATUARIAL 
+Elaborou-se a Avaliação Atuarial com o objetivo de apurar os encargos 
+previdenciários para subsidiar tecnicamente o equilíbrio da previdência dos servidores 
+públicos do Estado do Mato Grosso. 
+Segmentou-se o grupo de estudo em riscos expirados e riscos não expirados. Os 
+riscos expirados representam o passivo atuarial relativo aos benefícios já concedidos e 
+aqueles que já teriam, de acordo com as premissas da avaliação, direito à aposentadoria. 
+7.1 BALANÇO ATUARIAL 
+De acordo com os dados recebidos, o SPSM apresenta a seguinte situação 
+financeira e atuarial: 
+ 
+Quadro 6:  ALÍQUOTAS NORMAIS 
+DESCRIÇÃO 
+ALÍQUOTA NORMAL VIGENTE 
+EM LEI 
+ALÍQUOTA NORMAL VIGENTE 
+DE EQUILIBRIO 
+Alíquota Normal (Patronal + Servidor) (A) 
+18,02 % 
+34,38 % 
+Desconto das alíquotas dos benefícios 
+calculados por RS, RCC e taxa de 
+administração (B) 
+8,30 % 
+5,44 % 
+Alíquota Normal por regime de capitalização 
+para apuração dos resultados atuariais (C = 
+A - B) 
+9,72 % 
+28,94 % 
+ 
+Quadro 7:  BALANÇO ATUARIAL 
+DISCRIMINAÇÃO 
+VALORES COM 
+ALÍQUOTAS VIGENTES 
+VALORES COM 
+ALÍQUOTAS DE 
+EQUILÍBRIO 
+VALORES COM META 
+ATUARIAL  0% 
+ATIVOS GARANTIDORES DOS COMPROMISSOS DO 
+PLANO DE BENEFÍCIOS 
+R$ 24.873.995,57 
+R$ 24.873.995,57 
+R$ 24.873.995,57 
+Demais bens direitos e ativos 
+R$ 24.873.995,57 
+R$ 24.873.995,57 
+R$ 24.873.995,57 
+PROVISÃO MATEMÁTICA – TOTAL 
+R$ -22.736.662.058,43 R$ -21.113.001.499,03 
+R$ -74.100.099.606,62 
+Provisão Matemática de Benefícios Concedidos - 
+PMBC 
+R$ -13.151.630.362,42 R$ -13.151.630.362,42 
+R$ -27.604.285.396,44 
+Valor Atual dos Benefícios Futuros – Concedidos 
+R$ -14.857.888.733,63 
+R$ -14.857.888.733,63 
+R$ -31.167.113.659,78 
+(-) Valor Atual das Contribuições Futuras - 
+Concedidos (Ente) 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+
+
+[página 25]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 25 de 83 
+ 
+(-) Valor Atual das Contribuições Futuras - 
+Concedidos (Servidores) 
+R$ 1.706.258.371,21 
+R$ 1.706.258.371,21 
+R$ 3.562.828.263,35 
+Provisão Matemática de Benefícios a Conceder - 
+PMBaC 
+R$ -9.585.031.696,01 
+R$ -7.961.371.136,61 
+R$ -46.495.814.210,18 
+Valor Atual dos Benefícios Futuros - a Conceder 
+R$ -12.683.810.959,74 R$ -12.683.810.959,74 
+R$ -55.446.629.288,72 
+(-) Valor Atual das Contribuições Futuras - a 
+Conceder (Ente) 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+(-) Valor Atual das Contribuições Futuras - a 
+Conceder (Servidores) 
+R$ 3.098.779.263,73 
+R$ 4.722.439.823,13 
+R$ 8.950.815.078,54 
+AJUSTE DA PROVISÃO MATEMÁTICA DE 
+BENEFÍCIOS CONCEDIDOS E A CONCEDER 
+REFERENTE À COMPENSAÇÃO PREVIDENCIÁRIA 
+R$ 634.190.548,00 
+R$ 634.190.548,00 
+R$ 2.772.331.464,45 
+(-)Valor Atual da Compensação Previdenciária a Pagar 
+- Benefícios Concedidos 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+(-) Valor Atual da Compensação Previdenciária a 
+Receber - Benefícios Concedidos 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+Valor Atual da Compensação Previdenciária a Pagar - 
+Benefícios a Conceder 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+Valor Atual da Compensação Previdenciária a Receber 
+- Benefícios a Conceder 
+R$ 634.190.548,00 
+R$ 634.190.548,00 
+R$ 2.772.331.464,45 
+RESULTADO ATUARIAL 
+R$ -22.077.597.514,86 R$ -20.453.936.955,46 
+R$ -71.302.894.146,59 
+Superávit 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+Reserva de Contingência 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+Reserva para Ajuste do Plano 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+Déficit 
+R$ -22.077.597.514,86 
+R$ -20.453.936.955,46 
+R$ -71.302.894.146,59 
+Déficit Equacionado 
+R$ -22.077.597.514,86 
+R$ -20.453.936.955,46 
+R$ -71.302.894.146,59 
+Valor Atual do Plano de Amortização do Déficit 
+Atuarial estabelecido em lei 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+Valor Atual da Cobertura de Insuficiência Financeira 
+R$ 22.077.597.514,86 
+R$ 20.453.936.955,46 
+R$ 71.302.894.146,59 
+Déficit Atuarial a Equacionar 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+Valor Atuarial dos Salários Futuros (VASF) 
+R$ 14.416.638.077,43 
+R$ 14.416.638.077,43 
+R$ 22.768.921.191,30 
+ 
+O valor atual das remunerações futuras (VASF) apurado nesta Avaliação Atuarial 
+foi de R$ 14.416.638.077,43. 
+7.2 ATIVOS GARANTIDORES E CRÉDITOS A RECEBER 
+ 
+A seguir quadro contendo a composição dos ativos garantidores e demais 
+créditos a receber.  
+Quadro 8:  Ativos Garantidores e Créditos a Receber 
+DISCRIMINAÇÃO 
+VALORES VIGENTES 
+Demais bens direitos e ativos 
+R$ 24.873.995,57 
+Valor Atual da Compensação Previdenciária a Receber - 
+Benefícios Concedidos 
+R$ 0,00 
+Valor Atual da Compensação Previdenciária a Receber - 
+Benefícios a Conceder 
+R$ 634.190.548,00 
+
+
+[página 26]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 26 de 83 
+ 
+Valor Atual do Plano de Amortização do Déficit Atuarial 
+estabelecido em lei 
+R$ 0,00 
+8 CUSTOS E PLANO DE CUSTEIO 
+O plano de custeio é composto por todas as fontes de recursos necessárias para 
+o financiamento dos benefícios oferecidos pelo plano de benefícios e taxa de 
+administração, representada pelas alíquotas de contribuições previdenciárias a serem 
+pagas pelo ente federativo, pelos servidores ativos, aposentados e pensionistas ao 
+respectivo RPPS, além dos aportes necessários ao atingimento do equilíbrio financeiro e 
+atuarial. 
+8.1 VALORES DAS REMUNERAÇÕES E PROVENTOS ATUAIS 
+De acordo com a Instrução Normativa nº 8, de 21 de dezembro de 2018, os valores 
+das remunerações e proventos atuais serão apresentados em valores mensais e valores 
+anuais, como especificado no quadro abaixo. 
+Quadro 9:  VALORES DAS BASES DE CONTRIBUIÇÃO 
+CATEGORIAS  
+VALORES MENSAIS 
+VALORES ANUAIS 
+Total das Bases de Contribuição dos 
+Servidores Ativos 
+R$ 104.965.777,51 
+R$ 1.364.555.107,63 
+Total das Bases de Contribuição dos 
+Aposentados 
+R$ 61.064.739,12 
+R$ 793.841.608,61 
+Total das Bases de Contribuição dos 
+Pensionistas 
+R$ 16.410.974,34 
+R$ 213.342.666,47 
+TOTAL 
+R$ 182.441.490,98 
+R$ 2.371.739.382,70 
+8.2 CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL VIGENTES EM LEI 
+Inicialmente, cumpre lembrar que o plano de custeio atual está definido conforme 
+demonstrado a seguir. 
+ 
+Quadro 10:  CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL VIGENTES EM LEI 
+CATEGORIAS  
+VALOR ANUAL BASE DE 
+CÁLCULO 
+ALÍQUOTA VIGENTE 
+VALOR CONTRIBUIÇÃO 
+ESPERADA 
+Ente Federativo 
+R$ 1.364.555.107,63 
+0,00% 
+R$ 0,00 
+Taxa de Administração 
+R$ 1.364.555.107,63 
+0,77923 % 
+R$ 10.633.022,77 
+Aporte Anual para Custeio 
+das Despesas 
+Administrativas 
+ 
+ 
+ 
+Ente Federativo - Total 
+R$ 1.364.555.107,63 
+0,77923 % 
+R$ 10.633.022,77 
+
+
+[página 27]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 27 de 83 
+ 
+Segurados Ativos 
+R$ 1.364.555.107,63 
+11,31 % 
+R$ 154.331.182,67 
+Aposentados 
+R$ 793.841.608,61 
+11,65 % 
+R$ 92.475.244,06 
+Pensionistas 
+R$ 213.342.666,47 
+11,27 % 
+R$ 24.040.305,03 
+CONTRIBUIÇÃO TOTAL 
+ 
+ 
+R$ 281.479.754,53 
+8.3 CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL, CALCULADAS POR BENEFÍCIO 
+E CUSTEIO ADMINISTRATIVO 
+No quadro abaixo seguem as alíquotas de custeio normal, calculadas por 
+benefício e o custeio administrativo, considerando os resultados apurados, os regimes 
+financeiros, métodos de financiamento e hipóteses atuariais e premissas adotados. 
+Quadro 11:  CUSTO NORMAL - Contribuição Sobre Folha 
+DISCRIMINAÇÃO 
+CUSTO TOTAL 
+Aliquota  
+REGIME FINANCEIRO 
+Aposentadoria Programada 
+R$ 320.121.899,21 
+23,46 % 
+CAP 
+Rev. Aposentadoria Normal 
+em Pensão por Morte 
+R$ 74.750.328,90 
+5,48 % 
+CAP 
+Aposentadoria por Invalidez 
+R$ 21.596.371,35 
+1,58 % 
+RCC 
+Rev. Aposent. por Invalidez 
+em Pensão por Morte 
+R$ 55.006,06 
+0,00 % 
+RCC 
+Pensão Por Morte de Ativo 
+R$ 41.984.915,64 
+3,08 % 
+RCC 
+Taxa Administrativa 
+R$ 10.633.022,77 
+0,77923 % 
+ 
+TOTAL 
+R$ 469.141.543,93 
+34,38055 % 
+ 
+8.4 CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL, CALCULADAS POR REGIME 
+FINANCEIRO E CUSTEIO ADMINISTRATIVO 
+No quadro abaixo seguem as alíquotas de custeio normal, calculadas por regime 
+financeiro e o custeio administrativo, considerando os resultados apurados, os regimes 
+financeiros, métodos de financiamento e hipóteses atuariais e premissas adotados. 
+Quadro 12:  CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL CALCULADOS POR 
+REGIME FINANCEIRO 
+REGIME FINANCEIRO 
+CUSTO ANUAL PREVISTO  
+ALÍQUOTA 
+Capitalização 
+R$ 394.872.228,11 
+28,94 % 
+Repartição de Capitais de Cobertura 
+R$ 63.636.293,05 
+4,66 % 
+Repartição Simples 
+R$ 0,00 
+0,00 % 
+Custeio Administrativo 
+R$ 10.633.022,77 
+0,77923 % 
+Alíquota Total 
+R$ 469.141.543,93 
+34,38055 % 
+
+
+[página 28]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 28 de 83 
+ 
+8.5 CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL A CONSTAREM EM LEI 
+Considerando as atuais contribuições normais vertidas pelos militares, verifica-se 
+que o patamar contributivo baseado no custeio normal deverá ser: 
+Quadro 13:  CUSTOS E ALÍQUOTAS DE CUSTEIO NORMAL A CONSTAREM EM 
+LEI 
+CATEGORIAS  
+VALOR ANUAL BASE DE 
+CÁLCULO 
+ALÍQUOTA VIGENTE 
+VALOR CONTRIBUIÇÃO 
+ESPERADA 
+Ente Federativo 
+R$ 1.364.555.107,63 
+19,60 % 
+R$ 267.470.813,22 
+Taxa de Administração 
+R$ 1.364.555.107,63 
+0,77923 % 
+R$ 10.633.022,77 
+Aporte Anual para Custeio 
+das Despesas 
+Administrativas 
+ 
+ 
+ 
+Ente Federativo - Total 
+R$ 1.364.555.107,63 
+20,38 % 
+R$ 278.103.835,99 
+Segurados Ativos 
+R$ 1.364.555.107,63 
+14,00 % 
+R$ 191.037.715,07 
+Aposentados 
+R$ 793.841.608,61 
+11,65 % 
+R$ 92.475.244,06 
+Pensionistas 
+R$ 213.342.666,47 
+11,27 % 
+R$ 24.040.305,03 
+CONTRIBUIÇÃO TOTAL 
+ 
+ 
+R$ 585.657.100,15 
+9 EQUACIONAMENTO DO DÉFICIT ATUARIAL 
+Na hipótese de apuração de Déficit Técnico Atuarial, o SPSM é custeado pelo Ente 
+Público mediante a cobertura da insuficiência financeira apurada em cada exercício, asse-
+gurando o pagamento regular dos benefícios previdenciários e a manutenção do equilíbrio 
+financeiro e atuarial do plano. 
+No Plano dos Militares, o financiamento suplementar ocorre por meio de aportes 
+extraordinários, destinados à cobertura das insuficiências financeiras que se manifestam ao 
+longo do tempo.  
+Desta forma destaca-se a Lei 13.954/2019, que prevê:  
+“Art. 24-C. Incide contribuição sobre a totalidade da remuneração dos mi-
+litares dos Estados, do Distrito Federal e dos Territórios, ativos ou inativos, e 
+de seus pensionistas, com alíquota igual à aplicável às Forças Armadas, cuja 
+receita é destinada ao custeio das pensões militares e da inatividade dos 
+militares.  
+§ 1º Compete ao ente federativo a cobertura de eventuais insuficiências 
+financeiras decorrentes do pagamento das pensões militares e da 
+remuneração da inatividade, que não tem natureza contributiva 
+ 
+ 
+ 
+ 
+
+
+[página 29]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 29 de 83 
+ 
+10 CUSTEIO ADMINISTRATIVO 
+A Portaria MTP nº 1.467, de 02 de junho de 2022, alterou os parâmetros para 
+cálculo da taxa de administração dos Regimes Próprios de Previdência Social (RPPS) dos 
+estados, Distrito Federal e municípios. O limite da taxa de administração deixou de ser 
+apurado pelo percentual único de 3% sobre a base de contribuição dos servidores ativos 
+com base no exercício financeiro anterior e passa a ter duas opções de cálculo. 
+A seguir estão os novos valores da taxa de administração proposta por essa 
+Portaria, que levam em consideração não só uma regulação proporcional à 
+complexidade dos RPPS, mas também incentivam uma melhoria da gestão dos RPPS. 
+i. 
+de até 2,0% (dois por cento) para os RPPS dos Estados e 
+Distrito Federal, classificados no grupo Porte Especial do ISP-
+RPPS, de que trata o art. 238, aplicado sobre o somatório da 
+base de cálculo das contribuições dos servidores ou de até 
+1,3% (um inteiro e três décimos por cento), sobre o somatório 
+das remunerações brutas dos servidores, aposentados e 
+pensionistas;  
+ii. 
+de até 2,4% (dois inteiros e quatro décimos por cento) para os 
+RPPS dos Municípios classificados no grupo Grande Porte do 
+ISP-RPPS, aplicado sobre o somatório da base de cálculo das 
+contribuições dos servidores ou de até 1,7% (um inteiro e sete 
+décimos por cento), sobre o somatório das remunerações 
+brutas dos servidores, aposentados e pensionistas;  
+iii. 
+de até 3,0% (três por cento) para os RPPS dos Municípios 
+classificados no grupo Médio Porte do ISP-RPPS, aplicado 
+sobre o somatório da base de cálculo das contribuições dos 
+servidores ou de até 2,3% (dois inteiros e três décimos por 
+cento), sobre o somatório das remunerações brutas dos 
+servidores, aposentados e pensionistas; ou  
+iv. 
+de até 3,6% (três inteiros e seis décimos por cento) para os 
+RPPS dos Municípios classificados no grupo Pequeno Porte do 
+ISP-RPPS, aplicado sobre o somatório da base de cálculo das 
+
+
+[página 30]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 30 de 83 
+ 
+contribuições dos servidores ou de até 2,7% (dois inteiros e 
+sete décimos por cento), sobre o somatório das remunerações 
+brutas dos servidores, aposentados e pensionistas; 
+A lei do ente federativo poderá autorizar que o percentual da taxa de 
+administração, seja elevado em até 20% (vinte e cinco por cento), exclusivamente para o 
+custeio de despesas administrativas relacionadas a:  
+I - Obtenção e manutenção de certificação institucional no âmbito do Pró-Gestão 
+RPPS, a ser obtida no prazo de 2 (dois) anos, contado da data da formalização da adesão 
+ao programa, contemplando, entre outros, gastos referentes a:  
+a) preparação para a auditoria de certificação;  
+b) elaboração e execução do plano de trabalho para implantação do Pró-Gestão 
+RPPS;  
+c) cumprimento das ações previstas no programa, inclusive aquisição de insumos 
+materiais e tecnológicos necessários;  
+d) auditoria de certificação, procedimentos periódicos de autoavaliação e 
+auditoria de supervisão; e  
+e) processo de renovação ou de alteração do nível de certificação; e  
+II - Obtenção e manutenção de certificação pelos dirigentes da unidade gestora 
+e membros dos conselhos deliberativo e fiscal e do comitê de investimentos do RPPS, 
+contemplando, entre outros, gastos referentes a:  
+a) preparação, obtenção e renovação da certificação; e  
+b) capacitação e atualização dos gestores e membros dos conselhos e comitê.   
+Para esta Avaliação Atuarial, a taxa de administração utilizada foi de 0.77923%. 
+10.1 LEVANTAMENTO DAS DESPESAS ADMINISTRATIVAS DOS ÚLTIMOS TRÊS 
+ANOS 
+Conforme Art. 11 da Instrução Normativa nº 08 de 21 de dezembro de 2018, o 
+custeio administrativo deverá conter, no mínimo, as despesas administrativas dos 
+últimos 3 anos.  
+ 
+ 
+
+
+[página 31]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 31 de 83 
+ 
+Quadro 14:  DESPESAS ADMINISTRATIVAS DOS ÚLTIMOS TRÊS ANOS 
+ANO 
+Base Calc Tx Admin 
+Tx Adm Prevista Lei 
+Limite Gastos com Desp 
+Adm 
+2025 
+R$ 1.273.343.845,65 
+0,71% 
+R$ 9.040.741,30 
+2024 
+R$ 2.064.310.885,78 
+0,67 % 
+R$ 13.830.882,93 
+2023 
+R$ 2.199.505.669,79 
+0,63 % 
+R$ 13.856.885,72 
+10.2 ESTIMATIVA DE DESPESAS ADMINISTRATIVAS PARA O PRÓXIMO 
+EXERCÍCIO 
+Conforme Art. 11 da Instrução Normativa nº 08 de 21 de dezembro de 2018, o 
+custeio administrativo deverá conter, no mínimo, a estimativa de despesas 
+administrativas para o próximo exercício.  
+Quadro 15:  ESTIMATIVA DE DESPESAS ADMINISTRATIVAS PARA O PRÓXIMO 
+ANO 
+Vlr Remuneração 
+Serv Ativo 
+Vlr Proventos 
+Aposentados 
+Vlr Pensões por 
+Morte 
+Vlr Desp Adm 
+Prevista 
+2026 
+R$ 1.364.555.107,63 
+R$ 793.841.608,61 
+R$ 213.342.666,47 
+R$ 10.633.022,77 
+10.3 RECOMENDAÇÕES DE MANUTENÇÃO OU ALTERAÇÃO 
+Conforme Art. 11 da Instrução Normativa nº 08, de 21 de dezembro de 2018, o 
+custeio administrativo deverá conter recomendações de manutenção ou alteração da 
+fonte de custeio das despesas administrativas do RPPS.  
+O Estado do Mato Grosso utiliza, nesta Avaliação Atuarial, o limite de gastos de 
+0.77923% do Total Base Contribuição Ativo, estabelecida pela Resolução 111/2025: 
+Art. 1º Aprovar a alíquota da taxa de administração para o exercício financeiro 
+de 2026, conforme disposto no Anexo Único desta Resolução, no percentual de 
+0,77923%, incidente sobre: 
+I - O somatório da base de cálculo das contribuições dos servidores ativos do 
+Regime Próprio de Previdência Social - RPPS/MT, nos termos do art. 84, inciso II, 
+alínea “a”, da Portaria MTP nº 1.467, de 2 de junho de 2022; 
+II - O somatório da base de cálculo das contribuições dos militares ativos do 
+Sistema de Proteção Social dos Militares. 
+11 ANÁLISE DO COMPARATIVO DAS ÚLTIMAS AVALIAÇÕES 
+ATUARIAIS   
+Os quadros abaixo contêm as variações dos custos normais e dos resultados nas 
+últimas três avaliações atuariais. 
+
+
+[página 32]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 32 de 83 
+ 
+Quadro 16:  VARIAÇÃO DOS CUSTOS NORMAIS DAS ÚLTIMAS AVALIAÇÕES 
+CUSTO NORMAL 
+AV.ATUARIAL 2024 
+AV.ATUARIAL 2025 
+AV.ATUARIAL 2026 
+Benefícios em Regime de 
+Capitalização 
+16,80 % 
+29,12 % 
+28,94 % 
+Benefícios em RCC 
+8,14 % 
+8,30 % 
+4,66 % 
+Benefícios em RS 
+0,00 % 
+0,00 % 
+0,00 % 
+ 
+Quadro 17:  VARIAÇÃO DOS RESULTADOS DAS ÚLTIMAS AVALIAÇÕES 
+ATUARIAIS 
+RESERVAS MATEMÁTICAS (RMBAC 
++ RMBC) 
+AV.ATUARIAL 2024 
+AV.ATUARIAL 2025 
+AV.ATUARIAL 2026 
+(-) Reserva Matemática de Benefícios 
+Concedidos (RMBC) 
+R$ -12.245.922.870,31 
+R$ -14.113.051.199,95 
+R$ -13.151.630.362,43 
+(-) Reserva Matemática de Benefícios 
+a Conceder (RMBaC) 
+R$ -6.382.801.699,38 
+R$ -10.445.849.900,27 
+R$ -8.950.841.148,01 
+(=) Reserva Matemática (RMBaC + 
+RMBC) 
+R$ -18.628.724.569,69 
+R$ -24.558.901.100,22 
+R$ -22.102.471.510,44 
+(+) Ativo Líquido do Plano 
+R$ 0,00 
+R$ 30.897.073,79 
+R$ 24.873.995,57 
+si(=) RESERVA A AMORTIZAR 
+R$ -18.628.724.569,69 
+R$ -24.528.004.026,43 
+R$ -22.077.597.514,87 
+12 AVALIAÇÃO E IMPACTOS DO PERFIL ATUARIAL DO RPPS 
+O perfil de risco atuarial, segundo a Instrução Normativa nº 01, de 23 de agosto 
+de 2019, será estabelecido por meio de matriz de risco elaborada pela Secretaria de 
+Previdência, que considerará o porte do RPPS e indicadores de risco atuarial, baseando-
+se em subíndices do Indicador de Situação Previdenciária dos RPPS (ISP-RPPS). 
+Dessa forma, segundo a planilha disponibilizada pela Secretaria de Previdência, 
+podemos observar que o Estado do Mato Grosso possui perfil atuarial IV e Indicador 
+de Situação Previdenciária A. 
+Quadro 18:  PERFIL ATUARIAL E ISP-2025 
+Perfil Atuarial 
+Indicador de Situação Previdenciária 
+Perfil IV 
+A 
+13 PARECER ATUARIAL 
+Atendendo às disposições da Lei nº 9.717/98, Portaria MPS nº 464/18, Portaria 
+MTP nº 1.467/2022 e outras, apresentamos o Parecer Técnico Atuarial do SPSM, 
+administrado pelo MTPREV, em face da Avaliação Atuarial anual do exercício de 2026. 
+
+
+[página 33]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 33 de 83 
+ 
+Procedeu-se a Avaliação Atuarial do exercício de 2026, com data base 
+posicionada em 30/09/2025, contemplando as normas vigentes e a Nota Técnica Atuarial 
+do Plano, bem como os dados individualizados dos servidores ativos, aposentados e 
+pensionistas e as informações contábeis e patrimoniais, levantados e informados pelo 
+RPPS. 
+13.1 PERSPECTIVAS DE ALTERAÇÃO FUTURA NO PERFIL E NA COMPOSIÇÃO DA 
+MASSA DE SEGURADOS 
+Inicialmente, destaca-se que, ao se mencionar, por exemplo, a Avaliação Atuarial 
+de 2024, esta possui data-base posicionada no exercício de 2023, premissa que deve ser 
+considerada para todas as análises desenvolvidas a seguir. 
+No período compreendido entre 2024 e 2026, a quantidade de segurados ativos 
+apresentou leve oscilação, com recuperação ao final do período, em um contexto que 
+evidencia sinais claros de maturação do Plano dos Militares. Em 2024, registravam-se 
+8.531 segurados ativos, número que sofreu redução para 8.398 em 2025 (-1,56%) e 
+voltou a crescer em 2026, alcançando 8.645 segurados, o que representa aumento de 
+2,94% em relação a 2025 e variação praticamente neutra no triênio (+1,33%). Tal 
+comportamento indica estabilidade do quadro ativo, porém inserida em um ambiente 
+de envelhecimento gradual da massa e elevação do custo médio dos benefícios futuros. 
+A massa de aposentados apresentou crescimento contínuo ao longo de todo o 
+período analisado, passando de 3.883 beneficiários em 2024 para 3.985 em 2025 
+(+2,63%) e alcançando 4.122 em 2026, o que representa elevação acumulada de 6,16% 
+no triênio. Esse movimento reforça o avanço do processo de maturação do plano, com 
+ampliação progressiva do volume de benefícios concedidos e maior pressão sobre o 
+passivo atuarial. 
+Entre os pensionistas, observa-se também trajetória de crescimento, com 
+quantitativos de 1.624 em 2024, 1.658 em 2025 e 1.663 em 2026. Essa expansão contribui 
+para a elevação da despesa previdenciária e para o fortalecimento do componente 
+estrutural do passivo relacionado aos benefícios continuados. 
+Sob a ótica econômica, a Média da Base de Cálculo dos Segurados Ativos 
+apresentou crescimento expressivo e contínuo. O valor médio passou de R$ 10.920,74 
+em 2024 para R$ 11.663,43 em 2025 (+6,80%) e atingiu R$ 12.141,79 em 2026, 
+
+
+[página 34]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 34 de 83 
+ 
+acumulando elevação de 11,18% no triênio. Esse comportamento evidencia a valorização 
+da remuneração média da massa ativa, com reflexos diretos tanto sobre a arrecadação 
+contributiva quanto sobre o custo atuarial dos benefícios previdenciários futuros. 
+No que se refere aos benefícios concedidos, observa-se igualmente crescimento 
+consistente dos valores médios pagos. Para os aposentados, a média do benefício 
+evoluiu de R$ 13.147,34 em 2024 para R$ 13.931,99 em 2025 (+5,97%), alcançando R$ 
+14.814,35 em 2026, o que corresponde a aumento acumulado de 12,69% no período. 
+Entre os pensionistas, a elevação foi ainda mais pronunciada, com crescimento da 
+média do benefício de R$ 8.910,24 em 2024 para R$ 9.496,37 em 2025 (+6,58%) e R$ 
+9.868,29 em 2026, totalizando variação acumulada de 10,76%, o que contribui de forma 
+relevante para a ampliação do passivo atuarial associado aos benefícios concedidos. 
+Do ponto de vista demográfico, verifica-se envelhecimento gradual da população 
+previdenciária, com relativa estabilidade da idade média dos segurados ativos. A idade 
+média dos ativos passou de 38,31 anos em 2024 para 39,12 anos em 2025 e 39,35 anos 
+em 2026, indicando avanço etário progressivo e sinalizando baixa renovação da massa 
+por entradas mais jovens. 
+Entre os aposentados, a idade média elevou-se de 59,06 anos em 2024 para 59,63 
+anos em 2025 e 60,11 anos em 2026, refletindo tanto a concessão de benefícios em 
+idades mais elevadas quanto o aumento da longevidade. Comportamento semelhante é 
+observado entre os pensionistas, cuja idade média passou de 51,97 anos em 2024 para 
+53,14 anos em 2025 e 53,32 anos em 2026, reforçando o processo de maturação do 
+plano e seus efeitos sobre o equilíbrio atuarial de longo prazo. 
+13.2 ADEQUAÇÃO DA BASE DE DADOS UTILIZADA E RESPECTIVOS IMPACTOS 
+EM RELAÇÃO AOS RESULTADOS APURADOS 
+Procedemos à Avaliação Atuarial com o intuito de avaliar as alíquotas de 
+contribuições com base nos dados individualizados dos servidores ativos, aposentados e 
+pensionistas do Estado do Mato Grosso, na data base de 30/09/2025. 
+Para a validação dos dados nesse exercício, adequou-se a base cadastral em até 
+considerá-la suficiente e consistente para a elaboração da presente Avaliação Atuarial. 
+Destaca-se que a relação das inconsistências se encontra em anexo, e que as premissas 
+utilizadas possuem caráter conservador gerando impacto no Plano. 
+
+
+[página 35]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 35 de 83 
+ 
+13.3 ANÁLISE DOS REGIMES FINANCEIROS E MÉTODOS ATUARIAIS ADOTADOS 
+E PERSPECTIVAS FUTURAS DE COMPORTAMENTO DOS CUSTOS E DOS 
+COMPROMISSOS DO PLANO DE BENEFÍCIOS 
+Para os benefícios de aposentadoria e pensão por morte, adota-se o processo 
+atuarial de capitalização, mesmo quando relacionados a Fundo em Repartição, no caso 
+de segregação da massa, ou à massa de beneficiários sob responsabilidade financeira 
+direta do Tesouro, em conformidade com o IPC-14. Nesse contexto, opta-se pelo Método 
+Capitalizado (IEN) para o cálculo dos benefícios, mesmo quando as contribuições 
+possuem caráter retributivo. 
+No presente relatório, é evidenciado o impacto da utilização da meta atuarial a 
+uma taxa de 0%, considerando que este fundo se trata exclusivamente de fluxos de caixa 
+e não possui retorno em investimentos. 
+Ressalta-se que, de acordo com o art. 26, §3º a da Portaria MTP nº 1.467/2022, as 
+provisões matemáticas a serem contabilizadas devem ser apuradas conforme as normas 
+de contabilidade aplicáveis ao setor público. 
+Assim, com base no item 59 da Norma Brasileira de Contabilidade Técnica 
+Aplicada ao Setor Público 15 (NBC TSP 15) – Benefícios a Empregados, em conjunto com 
+o item 51 da Instrução de Procedimentos Contábeis 14 (IPC 14) e a 9ª edição do Manual 
+de Contabilidade Aplicada ao Setor Público (MCASP), as provisões matemáticas que 
+constarão no balanço patrimonial para esta Avaliação serão contabilizadas pelo Método 
+PUC (Crédito Unitário Projetado). Este enfoque contábil visa proporcionar uma 
+representação adequada das obrigações decorrentes dos benefícios previdenciários, 
+considerando as normas e procedimentos contábeis vigentes no setor público. 
+13.4 ADEQUAÇÃO DAS HIPÓTESES UTILIZADAS ÀS CARACTERÍSTICAS DA 
+MASSA DE SEGURADOS E DE SEUS DEPENDENTES E ANÁLISES DE 
+SENSIBILIDADE PARA OS RESULTADOS 
+Utilizou-se as tábuas Mortalidade Geral - IBGE 2022 P/ Sexo para mortalidade de 
+válidos e Mortalidade de Inválidos IBGE 2022 P/ Sexo para mortalidade de inválidos, 
+conforme recomendado pela legislação vigente, a tábua Entrada em Invalidez - Álvaro 
+Vindas para entrada em invalidez, crescimento salarial de 1.67% a.a., rotatividade de 
+0.00% a.a., fator de capacidade de 100% e taxa de juros de 5.13% a.a. 
+
+
+[página 36]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 36 de 83 
+ 
+Para aqueles servidores que não possuem a informação do tempo de contribuição 
+anterior, utilizou-se a hipótese de 25 anos como a idade de início das atividades 
+profissionais. Hipótese como esta, tende a antecipar possível volatilidade no Passivo 
+Atuarial. 
+No que se refere aos dependentes, utiliza-se a premissa de família padrão para 
+aqueles servidores que eram considerados casados e não possuíam este dependente. 
+13.5 METODOLOGIA UTILIZADA PARA A DETERMINAÇÃO DO VALOR DA 
+COMPENSAÇÃO PREVIDENCIÁRIA A RECEBER E IMPACTOS NOS RESULTADOS 
+Utiliza-se o método de estimação de compensação previdenciária para os 
+servidores ativos conforme cita a Portaria MTP nº 1467/2022. Para os servidores 
+aposentados utiliza-se o pro rata mensal. 
+13.6 COMPOSIÇÃO E CARACTERÍSTICAS DOS ATIVOS GARANTIDORES DO 
+PLANO DE BENEFÍCIOS 
+Por se tratar de recursos do tesouro e estar em déficit financeiro, este plano possui 
+somente R$ 24.873.995,57 em  Ativo Garantidor que suprirá os pagamentos do Mês. 
+Além do que, cabe ressalta que as contribuições desse regime possuem caráter 
+retributivo. 
+13.7 VARIAÇÃO DOS COMPROMISSOS DO PLANO (VABF e VACF) 
+A evolução entre a despesa previdenciária e a capacidade de financiamento no 
+período de 2024 a 2026 evidencia alterações relevantes na estrutura atuarial do plano 
+previdenciário, especialmente no comportamento do Valor Presente dos Benefícios 
+Futuros (VABF) e do Valor Presente das Contribuições Futuras e da Compensação 
+Previdenciária (VACF). A análise considera os valores apurados nas Avaliações Atuariais 
+do período e o perfil atualizado da massa segurada, caracterizado pelo crescimento do 
+contingente de beneficiários, elevação das médias remuneratórias, envelhecimento 
+progressivo da população e estabilidade relativa da massa ativa, elementos típicos de 
+planos em estágio avançado de maturação. 
+1. Benefícios Concedidos 
+1.1. VABF – Benefícios Concedidos 
+
+
+[página 37]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 37 de 83 
+ 
+O Valor Presente dos Benefícios Futuros dos benefícios concedidos apresentou 
+crescimento significativo ao longo do período analisado, refletindo o avanço consistente 
+do processo de maturação do plano previdenciário. Considerando conjuntamente 
+aposentados e pensionistas, observa-se: 
+• 
+2024: R$ 13,68 bilhões 
+• 
+2025: R$ 15,77 bilhões 
+• 
+2026: R$ 14,86 bilhões 
+O aumento expressivo observado entre 2024 e 2025 decorre, principalmente, dos 
+seguintes fatores: 
+• 
+crescimento do número de aposentados e pensionistas; 
+• 
+elevação consistente dos valores médios dos benefícios concedidos; 
+• 
+avanço da idade média dos beneficiários, associado ao aumento da longevidade; 
+• 
+atualização das premissas atuariais aplicadas às projeções de longo prazo. 
+A redução observada em 2026 não representa reversão estrutural do passivo, mas 
+sim reacomodação atuarial, associada à revisão das hipóteses e à dinâmica de fluxo da 
+massa de beneficiários. 
+1.2. VACF – Benefícios Concedidos 
+O Valor Presente das Contribuições Futuras associadas aos benefícios concedidos, 
+composto essencialmente pelas contribuições incidentes sobre aposentadorias e 
+pensões, apresentou crescimento moderado ao longo do período: 
+• 
+2024: R$ 1,44 bilhão 
+• 
+2025: R$ 1,66 bilhão 
+• 
+2026: R$ 1,71 bilhão 
+Esse comportamento é explicado pela: 
+• 
+manutenção das contribuições previdenciárias sobre benefícios concedidos, 
+conforme legislação vigente; 
+• 
+crescimento nominal da folha de benefícios; 
+• 
+inexistência de contribuição patronal direta relevante e de compensação 
+previdenciária para benefícios já concedidos. 
+
+
+[página 38]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 38 de 83 
+ 
+Como resultado da diferença estrutural entre VABF e VACF, a Reserva Matemática 
+de Benefícios Concedidos (RMBC) manteve-se em patamar elevado ao longo de todo o 
+período: 
+• 
+2024: R$ 12,25 bilhões 
+• 
+2025: R$ 14,11 bilhões 
+• 
+2026: R$ 13,15 bilhões 
+Esses valores evidenciam a predominância do passivo já constituído no equilíbrio 
+atuarial do plano, característica típica de regimes previdenciários maduros. 
+2. Benefícios a Conceder 
+2.1. VABF – Benefícios a Conceder 
+O Valor Presente dos Benefícios Futuros a Conceder apresentou crescimento 
+relevante entre 2024 e 2025, seguido de redução em 2026: 
+• 
+2024: R$ 9,40 bilhões 
+• 
+2025: R$ 14,07 bilhões 
+• 
+2026: R$ 12,68 bilhões 
+O aumento observado até 2025 está associado, sobretudo, a: 
+• 
+elevação expressiva da base de cálculo média dos segurados ativos; 
+• 
+envelhecimento da massa ativa, com maior concentração em faixas etárias 
+próximas à elegibilidade; 
+A redução em 2026 reflete a migração estrutural de parte desse passivo para o 
+grupo de benefícios concedidos, coerente com o avanço do ciclo previdenciário. Assim 
+como a à revisão das hipóteses e à dinâmica de fluxo da massa de beneficiários. 
+2.2. VACF – Benefícios a Conceder 
+O VACF dos benefícios a conceder apresentou crescimento contínuo ao longo do 
+período, impulsionado principalmente pelo aumento das contribuições futuras 
+projetadas: 
+• 
+2024: R$ 3,01 bilhões 
+• 
+2025: R$ 3,63 bilhões 
+• 
+2026: R$ 3,73 bilhões 
+Esse comportamento decorre: 
+• 
+da elevação das bases salariais da massa ativa; 
+
+
+[página 39]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 39 de 83 
+ 
+• 
+da projeção das contribuições futuras dos segurados; 
+• 
+da inclusão da compensação previdenciária projetada, ainda que em magnitude 
+insuficiente para neutralizar o passivo. 
+Mesmo com esse crescimento, o VACF permaneceu estruturalmente inferior ao 
+VABF, resultando em elevação da Reserva Matemática de Benefícios a Conceder (RMBaC) 
+entre 2024 e 2025, seguida de redução em 2026: 
+• 
+2024: R$ 6,38 bilhões 
+• 
+2025: R$ 10,45 bilhões 
+• 
+2026: R$ 8,95 bilhões 
+Esse movimento confirma o processo de transição do passivo atuarial, com 
+redução relativa do estoque a conceder e ampliação do passivo de benefícios já 
+concedidos. 
+3. Relação entre VABF e VACF 
+A análise conjunta do VABF e do VACF no período de 2024 a 2026 evidencia: 
+• 
+crescimento estrutural do passivo atuarial, com predominância dos benefícios 
+concedidos; 
+• 
+deslocamento progressivo do passivo do grupo “a conceder” para o grupo 
+“concedidos”, típico de planos em maturação; 
+• 
+insuficiência estrutural das contribuições futuras frente às obrigações projetadas; 
+• 
+pressão crescente sobre o equilíbrio atuarial, intensificada pelo envelhecimento 
+populacional e pela elevação dos valores médios dos benefícios. 
+Esse conjunto de fatores reforça a necessidade de equacionamento atuarial 
+consistente, compatível com o estágio de maturação do plano e com a sustentabilidade 
+de longo prazo do regime previdenciário. 
+13.8 RESULTADO DA AVALIAÇÃO E SITUAÇÃO FINANCEIRA E ATUARIAL DO 
+RPPS 
+As Provisões (Reservas) Matemáticas de Benefícios Concedidos (RMBC), fixadas, 
+com base nas informações individuais dos servidores aposentados e pensionistas do 
+SPSM, existentes em 30/09/2025, são determinadas atuarialmente pelo valor presente 
+dos benefícios futuros líquido de eventuais contribuições de aposentados e pensionistas. 
+
+
+[página 40]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 40 de 83 
+ 
+Assim, as RMBC perfaziam, na data-base da Avaliação Atuarial, o montante de 
+R$ -13.151.630.362,43. Já as Provisões (Reservas) Matemáticas de Benefícios a Conceder 
+(RMBaC) foram avaliadas em R$ -8.950.841.148,01. Com base na metodologia utilizada 
+para se estimar a compensação previdenciária sobre os benefícios concedidos, o valor 
+estimado encontrado foi de R$ 0,00. 
+Sendo o Ativo Líquido de cobertura das obrigações do passivo atuarial no 
+montante de R$ 24.873.995,57, atestamos que o plano de benefícios previdenciário do 
+SPSM apresentou um Déficit Técnico Atuarial no valor de R$ -22.077.597.514,87. 
+O Plano atual vigente atualmente só cumprirá com suas obrigações dentro do 
+prazo previsto, caso sejam realizados os aportes a partir de eventuais insuficiências 
+financeiras que surgirão ao longo dos anos. Desta forma, será garantido o equilíbrio 
+financeiro e atuarial do plano de benefício previdenciário administrado pelo Sistema de 
+Proteção Social do Estado. 
+13.9 PLANO DE CUSTEIO A SER IMPLEMENTADO E MEDIDAS PARA A 
+MANUTENÇÃO DO EQUILÍBRIO FINANCEIRO E ATUARIAL 
+O Plano dos Militares, na existência de Déficit Técnico Atuarial, é financiado pelo 
+Ente Público através de eventual insuficiência financeira no exercício em que se observa 
+essa eventual insuficiência. A garantia de pagamento dessa eventual insuficiência garantirá 
+o equilíbrio financeiro e atuarial do plano de benefícios.  
+Segundo a Lei 13.954/2019:  
+“Art. 24-C. Incide contribuição sobre a totalidade da remuneração dos mi-
+litares dos Estados, do Distrito Federal e dos Territórios, ativos ou inativos, e 
+de seus pensionistas, com alíquota igual à aplicável às Forças Armadas, cuja 
+receita é destinada ao custeio das pensões militares e da inatividade dos 
+militares.  
+§ 1º Compete ao ente federativo a cobertura de eventuais insuficiências 
+financeiras decorrentes do pagamento das pensões militares e da 
+remuneração da inatividade, que não tem natureza contributiva. 
+13.10 PARECER SOBRE A ANÁLISE COMPARATIVA DOS RESULTADOS DAS TRÊS 
+ÚLTIMAS AVALIAÇÕES ATUARIAIS 
+1. Evolução das Reservas Matemáticas (RMBC + RMBaC) 
+No período de 2024 a 2026, observa-se manutenção de elevado passivo atuarial, 
+compatível com o estágio de maturação do plano militar. A Reserva Matemática de 
+Benefícios Concedidos (RMBC) apresentou crescimento relevante entre 2024 e 2025, 
+
+
+[página 41]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 41 de 83 
+ 
+passando de R$ 12,25 bilhões para R$ 14,11 bilhões, com leve redução em 2026, quando 
+atingiu R$ 13,15 bilhões. Esse comportamento reflete o crescimento do contingente de 
+beneficiários, a elevação dos valores médios dos benefícios e o aumento da longevidade 
+da população assistida. 
+A Reserva Matemática de Benefícios a Conceder (RMBaC) elevou-se de R$ 6,38 
+bilhões em 2024 para R$ 10,45 bilhões em 2025, reduzindo-se para R$ 8,95 bilhões em 
+2026, evidenciando a migração gradual do passivo atuarial do grupo de benefícios a 
+conceder para o grupo de benefícios concedidos, típica de planos em processo de 
+maturação. 
+Como resultado, a Reserva Matemática total atingiu R$ 18,63 bilhões em 2024, R$ 
+24,56 bilhões em 2025 e R$ 22,10 bilhões em 2026, permanecendo em patamar elevado, 
+ainda que com melhora relativa no último exercício. 
+2. Ativo Líquido do Plano e Reserva a Amortizar 
+O Ativo Líquido do Plano manteve-se residual ao longo do período, totalizando 
+R$ 30,90 milhões em 2025 e R$ 24,87 milhões em 2026, sem capacidade estrutural de 
+compensar o passivo atuarial. 
+Consequentemente, o Déficit Técnico Atuarial, coincidente com a Reserva a 
+Amortizar, permaneceu elevado, alcançando R$ 18,63 bilhões em 2024, R$ 24,53 bilhões 
+em 2025 e R$ 22,08 bilhões em 2026, evidenciando a persistência de desequilíbrio 
+estrutural e a necessidade de equacionamento atuarial compatível com a 
+sustentabilidade do plano no longo prazo. 
+Esse comportamento evidencia que, apesar de oscilações favoráveis no curto 
+prazo, o plano permanece em desequilíbrio estrutural, exigindo a manutenção de 
+mecanismos de equacionamento atuarial compatíveis com o estágio de maturação do 
+regime, sob pena de comprometimento da sustentabilidade previdenciária no longo 
+prazo. 
+13.11 IDENTIFICAÇÃO DOS PRINCIPAIS RISCOS DO PLANO DE BENEFÍCIOS 
+A qualidade da base de dados pode representar impacto relevante na Avaliação 
+Atuarial. Recomenda-se a melhora na estruturação da base cadastral para garantir 
+
+
+[página 42]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 42 de 83 
+ 
+melhor precisão no resultado da Avaliação Atuarial, principalmente no que se refere a 
+dependentes.  
+A variação do crescimento real dos salários pode comprometer o equilíbrio 
+atuarial no longo prazo. O acompanhamento das premissas atuariais e dos fluxos, em 
+especial em relação às receitas e despesas previstas e realizadas pode indicar possíveis 
+fontes de riscos não identificadas em relatórios anteriores.  
+Alteração na administração pública que consideram impacto de longo prazo 
+também podem impactar no Resultado Técnico Atuarial ao longo dos anos como 
+contratação de novos servidores, reajuste a servidores ativos e/ou aposentados, 
+alteração nas regras de elegibilidade etc.  
+Outro aspecto relevante a ser considerado é que, por se tratar de um plano 
+estruturado sob o regime financeiro de repartição simples, a não obtenção da meta 
+atuarial, conforme demonstrado no Quadro 7 (com meta atuarial de 0%), resulta em um 
+aumento do passivo atuarial associado às Reservas Apuradas exercício após exercício. 
+Esse impacto decorre do fato de que o referido fundo não opera sob um modelo de 
+capitalização, impossibilitando a acumulação de recursos para cobertura de passivos 
+futuros. 
+13.12 CONSIDERAÇÕES FINAIS 
+Ante todo o exposto, conclui-se que a situação econômico-atuarial do Plano de 
+Benefício Previdenciário do SPSM, considerando a base de dados cadastrais em 
+30/09/2025, atingiu um Déficit Técnico Atuarial no valor de R$ -22.077.597.514,87. 
+Concluindo-se que o Plano de Benefícios está em Déficit Técnico Atuarial. 
+Recomenda-se o contínuo acompanhamento das receitas e despesas financeiras 
+de cada exercício deste fundo, por se tratar de um regime retributivo e não contributivo, 
+podendo até mesmo gerar a longo prazo um problema com a Lei de Responsabilidade 
+Fiscal. 
+O Plano atual vigente atualmente só cumprirá com suas obrigações dentro do 
+prazo previsto, caso sejam realizados os aportes a partir de eventuais insuficiências 
+financeiras que surgirão ao longo dos anos. Desta forma, será garantido o equilíbrio 
+financeiro e atuarial do plano de benefício previdenciário administrado pelo SPSM. 
+
+
+[página 43]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 43 de 83 
+ 
+Adicionalmente, sugere-se a realização de uma melhor coleta nos dados dos 
+dependentes dos Militares para aferir com maior precisão o Resultado Técnico Atuarial. 
+É realmente importante o acompanhamento das receitas e despesas financeiras 
+de cada exercício para o seu devido Planejamento. Para cada ano deverão ser realizados 
+aportes a partir de eventuais insuficiências financeiras que tendem a crescer até certo 
+ponto e começarão a diminuir a partir da diminuição dos inativos. Esses pagamentos 
+podem gerar a longo prazo um problema com a Lei de Responsabilidade Fiscal, assim 
+como um comprometimento das receitas do estado com o Fundo dos Militares, 
+principalmente em caso da Receita Líquida do Estado não cresça em um nível maior que 
+a sua Despesa Líquida. 
+Em caso de mudança em legislação que influencie diretamente na contribuição 
+esperada, faz-se necessário o acompanhamento do gestor acima da diminuição das 
+receitas esperadas. Assim como das novas insuficiências financeiras que serão geradas 
+ao longo dos anos. 
+Portanto, a partir do entendimento das variáveis deste relatório e quanto maior 
+for a antecedência do Estado em tomar as providências possíveis nas decisões para 
+entender os riscos em que está composto, menor tenderá a ser o custo para os 
+segurados e para o Ente. 
+ 
+Estado do Mato Grosso, 09/02/2026. 
+ 
+____________________________________________________________ 
+ATUÁRIO – LEONARDO FERREIRA STELMO 
+MIBA - 3646 
+ 
+ 
+ 
+
+
+[página 44]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 44 de 83 
+ 
+ANEXO 1: CONCEITOS E DEFINIÇÕES 
+A seguir estão descritos uma série de conceitos e definições inerentes ao relatório, 
+a fim de subsidiar o acompanhamento da leitura e compreensão da presente Avaliação 
+Atuarial.  
+1)        Alíquota de Contribuição Normal: percentual de contribuição, instituído em lei 
+do ente federativo, definido, anualmente, para cobertura do custo normal e cujos 
+valores são destinados à constituição de reservas com a finalidade de prover o 
+pagamento de benefícios; 
+2)         Alíquota de Contribuição Suplementar: percentual de contribuição, 
+estabelecido em lei do ente federativo, para cobertura do custo suplementar e 
+equacionamento do deficit atuarial; 
+3)         Análise de Sensibilidade: método que busca mensurar o efeito de uma 
+hipótese ou premissa no resultado final de um estudo ou avaliação atuarial;  
+4)         Ativos Garantidores dos Compromissos do Plano de Benefícios: somatório 
+dos recursos provenientes das contribuições, das disponibilidades decorrentes das 
+receitas correntes e de capital e demais ingressos financeiros auferidos pelo RPPS, e 
+dos bens, direitos, ativos financeiros e ativos de qualquer natureza vinculados, por 
+lei, ao regime, destacados como investimentos, conforme normas contábeis 
+aplicáveis ao setor público, excluídos os recursos relativos ao financiamento das 
+despesas administrativas do regime e aqueles vinculados aos fundos para oscilação 
+de riscos e os valores das provisões para pagamento dos benefícios avaliados em 
+regime de repartição de capitais de cobertura;  
+5)         Atuário: profissional técnico especializado, bacharel em Ciências Atuariais e 
+legalmente habilitado para o exercício da profissão nos termos do Decreto-lei nº 806, 
+de 04 de setembro de 1969;  
+6)         Avaliação Atuarial: documento elaborado por atuário, em conformidade com 
+as bases técnicas estabelecidas para o plano de benefícios do RPPS, que caracteriza 
+a massa de segurados e beneficiários e a base cadastral utilizada, discrimina os 
+encargos, estima os recursos necessários e as alíquotas de contribuição normal e 
+suplementar do plano de custeio de equilíbrio para todos os benefícios do plano, 
+que apresenta os montantes dos fundos de natureza atuarial, das reservas técnicas e 
+
+
+[página 45]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 45 de 83 
+ 
+provisões matemáticas a contabilizar, o fluxo atuarial e as projeções atuariais exigidas 
+pela legislação pertinente e que contem parecer atuarial conclusivo relativo à 
+solvência e liquidez do plano de benefícios;  
+7)        Bases Técnicas: premissas, pressupostos, hipóteses e parâmetros biométricos, 
+demográficos, econômicos e financeiros utilizados e adotados no plano de benefícios 
+pelo atuário, com a concordância dos representantes do RPPS, adequados e 
+aderentes às características da massa de segurados e beneficiários do RPPS e ao seu 
+regramento, compreendo, também, os regimes financeiros adotados para o 
+financiamento dos benefícios, as tábuas biométricas utilizadas, bem como fatores e 
+taxas utilizados para a estimação de receitas e encargos;  
+8)       Custo Normal: o valor correspondente às necessidades de custeio do plano de 
+benefícios do RPPS, atuarialmente calculadas, conforme os regimes financeiros 
+adotados, referentes a períodos compreendidos entre a data da avaliação e a data 
+de início dos benefícios;  
+9)       Custo Suplementar: o valor correspondente às necessidades de custeio, 
+atuarialmente calculadas, destinado à cobertura do tempo de serviço passado, ao 
+equacionamento de deficit gerados pela ausência ou insuficiência de alíquotas de 
+contribuição, inadequação das bases técnicas ou outras causas que ocasionaram a 
+insuficiência de ativos garantidores necessários à cobertura das provisões 
+matemáticas previdenciárias; 
+10) 
+Data Focal da Avaliação Atuarial: data na qual foram posicionados, a valor 
+presente, os encargos, as contribuições e aportes relativos ao plano de benefícios, 
+bem como os ativos garantidores, e na qual foram apurados o resultado e a situação 
+atuarial do plano, sendo que nas avaliações atuariais anuais, a data focal é a data do 
+último dia do ano civil, 31 de dezembro;  
+11) 
+Déficit Atuarial: resultado negativo apurado por meio do confronto entre o 
+somatório dos ativos garantidores dos compromissos do plano de benefícios e os 
+valores atuais do fluxo de contribuições futuras, do fluxo dos valores líquidos da 
+compensação financeira a receber e dos parcelamentos vigentes a receber, menos o 
+somatório dos valores atuais dos fluxos futuros de pagamento dos benefícios do 
+plano de benefícios; 
+
+
+[página 46]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 46 de 83 
+ 
+12) 
+Deficit Financeiro: valor da insuficiência financeira, período a período, apurada 
+por meio do confronto entre o fluxo das receitas e o fluxo das despesas do RPPS em 
+cada exercício financeiro;  
+13) 
+Demonstrativo de Resultado da Avaliação Atuarial - DRAA: documento 
+exclusivo de cada RPPS, que demonstra, as características gerais do plano de 
+benefícios, da massa segurada pelo plano e os principais resultados da avaliação 
+atuarial, elaborado conforme definido pela Secretaria de Previdência - SPREV do 
+Ministério do Trabalho e Previdência - MTP;  
+14) 
+Duração do Passivo: a média ponderada dos prazos dos fluxos de pagamentos 
+de benefícios de cada plano, líquidos de contribuições incidentes sobre esses 
+pagamentos;  
+15) 
+Equacionamento de Déficit Atuarial: decisão do ente federativo quanto às 
+formas, prazos, valores e condições em que se dará o completo reequilíbrio dos 
+planos de custeio e de benefícios do RPPS, observadas as normas legais e 
+regulamentares;  
+16) 
+Equilíbrio Atuarial: garantia de equivalência, a valor presente, entre o fluxo das 
+receitas estimadas e das obrigações projetadas, ambas estimadas e projetadas 
+atuarialmente, até a extinção da massa de segurados a que se refere; expressão 
+utilizada para denotar a igualdade entre o total dos recursos garantidores do plano 
+de benefícios do RPPS, acrescido das contribuições futuras e direitos, e o total de 
+compromissos atuais e futuros do regime;  
+17) 
+Equilíbrio Financeiro: garantia de equivalência entre as receitas auferidas e as 
+obrigações do RPPS em cada exercício financeiro; 
+18) 
+Estrutura a Termo de Taxa de Juros Média - ETTJM: a média das Estruturas a 
+Termo de Taxa de Juros diárias embasadas nos títulos públicos federais indexados ao 
+Índice de Preço ao Consumidor Amplo - IPCA;  
+19) 
+Evento Gerador do Benefício: evento que gera o direito e torna o segurado ativo 
+do RPPS, ou o seu dependente, e o segurado inativo elegíveis ao benefício;  
+20) 
+Fundo em Capitalização: fundo especial, instituído nos termos da Lei nº 4.320, 
+de 17 de março de 1964, com a finalidade de acumulação de recursos para 
+pagamento dos compromissos definidos no plano de benefícios do RPPS, no qual, 
+
+
+[página 47]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 47 de 83 
+ 
+pelo menos, as aposentadorias programadas e as pensões por morte decorrentes 
+dessas aposentadorias são estruturadas sob o regime financeiro de capitalização; 
+21) 
+Fundo em Repartição: fundo especial, instituído nos termos da Lei nº 4.320, de 
+1964, em caso de segregação da massa, em que as contribuições a serem pagas pelo 
+ente federativo, pelos segurados e beneficiários filiados ao RPPS são fixadas sem 
+objetivo de acumulação de recursos, sendo as insuficiências aportadas pelo ente 
+federativo, admitida a constituição de fundo para oscilação de riscos;  
+22) 
+Fluxo Atuarial: discriminação dos fluxos de recursos, direitos, receitas e encargos 
+do plano de benefícios do RPPS, benefício a benefício, período a período, que se 
+trazidos a valor presente pela taxa atuarial de juros adotada no plano, convergem 
+para os resultados do Valor Atual dos Benefícios Futuros e do Valor Atual das 
+Contribuições Futuras que deram origem aos montantes dos fundos de natureza 
+atuarial, às provisões matemáticas (reservas) a contabilizar e ao eventual deficit ou 
+superavit apurados da Avaliação Atuarial;  
+23) 
+Fundo para Oscilação de Riscos: valor destinado à cobertura de riscos 
+decorrentes de desvios das hipóteses adotadas na avaliação atuarial ou com o 
+objetivo de anti-seleção de riscos, cuja finalidade é manter nível de estabilidade do 
+plano de custeio do RPPS e garantir sua solvência;  
+24) 
+Ganhos e Perdas Atuariais: demonstrativo sobre o ajuste entre a realidade e a 
+expectativa que se tinha quando da formulação do plano de custeio, acerca do 
+comportamento das hipóteses ou premissas atuariais;  
+25) 
+Método de Financiamento Atuarial: metodologia adotada pelo atuário para 
+estabelecer o nível de constituição das provisões necessárias à cobertura dos 
+benefícios estruturados no regime financeiro de capitalização, em face das 
+características biométricas, demográficas, econômicas e financeiras dos segurados 
+do RPPS;  
+26) 
+Nota Técnica Atuarial - NTA: documento técnico elaborado por atuário e 
+exclusivo de cada RPPS, que contém todas as formulações e expressões de cálculo 
+utilizadas nas avaliações atuariais do regime, relativas às alíquotas de contribuição e 
+encargos do plano de benefícios, às provisões (reservas) matemáticas previdenciárias 
+e aos fundos de natureza atuarial, em conformidade com as bases técnicas aderentes 
+
+
+[página 48]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 48 de 83 
+ 
+à massa de segurados e beneficiários do RPPS, bem como descreve, de forma clara e 
+precisa, as características gerais dos benefícios, as bases técnicas adotadas e 
+metodologias utilizadas nas formulações; 
+27) 
+Provisão Matemática de Benefícios a Conceder: corresponde ao valor presente 
+dos encargos (compromissos) com um determinado benefício não concedido, 
+líquidos das contribuições futuras e aportes futuros, ambos também a valor presente; 
+28) 
+Provisão Matemática de Benefícios Concedidos: corresponde ao valor presente 
+dos encargos (compromissos) com um determinado benefício já concedido, líquidos 
+das contribuições futuras e aportes futuros, ambos também a valor presente;  
+29) 
+Passivo Atuarial: é o valor presente, atuarialmente calculado, dos benefícios 
+referentes aos servidores, dado determinado método de financiamento do plano de 
+benefícios;  
+30) 
+Parecer Atuarial: documento emitido por atuário que apresenta de forma 
+conclusiva a situação financeira e atuarial do plano de benefícios, no que se refere à 
+sua liquidez de curto prazo e solvência, que certifica a adequação da base cadastral 
+e das bases técnicas utilizadas na avaliação atuarial, a regularidade ou não do repasse 
+de contribuições ao RPPS e a observância do plano de custeio vigente, a discrepância 
+ou não entre o plano de custeio vigente e o plano de custeio de equilíbrio 
+estabelecido na última avaliação atuarial e aponta medidas para a busca e 
+manutenção do equilíbrio financeiro e atuarial; 
+31) 
+Paridade: forma de revisão dos proventos de aposentadoria e das pensões por 
+morte aos quais foi assegurada a aplicação dessa regra, que ocorrerá na mesma 
+proporção e na mesma data, sempre que se modificar a remuneração ou subsídio 
+dos segurados em atividade, sendo também estendidos aos aposentados e 
+pensionistas quaisquer benefícios ou vantagens posteriormente concedidos aos 
+segurados, inclusive quando decorrentes da transformação ou reclassificação do 
+cargo ou função em que se deu a aposentadoria ou que serviu de referência para a 
+concessão de pensão por morte, desde que tenham natureza permanente e geral e 
+sejam compatíveis com o regime jurídico dos segurados em atividade, na forma da 
+lei; 
+
+
+[página 49]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 49 de 83 
+ 
+32) 
+Plano de Benefícios: o conjunto de benefícios de natureza previdenciária 
+oferecidos aos segurados do RPPS, segundo as regras constitucionais e legais, 
+limitado às aposentadorias e pensões por morte; 
+33) 
+Plano de Custeio de Equilíbrio: conjunto de alíquotas normais e suplementares 
+e de aportes, discriminadas por benefício, para financiamento do plano de benefícios 
+e dos custos com a sua administração, necessários para se garantir o equilíbrio 
+financeiro e atuarial do plano de benefícios, proposto na avaliação atuarial;  
+34) 
+Plano de Custeio Vigente: conjunto de alíquotas normais e suplementares e de 
+aportes para financiamento do plano de benefícios e dos custos com a administração 
+desse plano, estabelecido em lei pelo ente federativo e vigente na posição da 
+avaliação atuarial;  
+35) 
+Projeções Atuariais: compreendem as projeções de todas as receitas e despesas 
+do RPPS, considerando o fluxo atuarial dos benefícios calculados pelo regime 
+financeiro de capitalização, os benefícios calculados por capitais de cobertura e os 
+benefícios calculados por repartição simples, em caso de Fundo em Repartição e 
+benefícios mantidos pelo Tesouro e taxa de administração;  
+36) 
+Relatório da Avaliação Atuarial: documento elaborado por atuário legalmente 
+habilitado que apresenta os resultados do estudo técnico desenvolvido, baseado na 
+NTA e demais bases técnicas, com o objetivo principal de estabelecer, de forma 
+suficiente e adequada, os recursos necessários para a garantia do equilíbrio 
+financeiro e atuarial do plano de previdência; 
+37) 
+Relatório de Análise das Hipóteses: instrumento de responsabilidade da 
+unidade gestora do RPPS, elaborado por atuário legalmente responsável, pelo qual 
+demonstra-se a adequação e aderência das bases técnicas adotadas na avaliação 
+atuarial do regime próprio às características da massa de beneficiários do regime e 
+aos parâmetros gerais estabelecidos neste Anexo; 
+38) 
+Regime Financeiro de Capitalização: regime no qual o valor atual de todo o 
+fluxo de contribuições normais e suplementares futuras acrescido ao patrimônio do 
+plano é igual ao valor atual de todo o fluxo de pagamento de benefícios futuros, 
+fluxo este considerado até sua extinção e para todos os benefícios cujo evento 
+
+
+[página 50]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 50 de 83 
+ 
+gerador venha a ocorrer no período futuro dos fluxos, requerendo o regime, pelo 
+menos, a constituição: 
+a) de provisão matemática de benefícios a conceder até a data prevista para início 
+do benefício, apurada de acordo com o método de financiamento estabelecido; e 
+b) de provisão matemática de benefícios concedidos para cada benefício do plano a 
+partir da data de sua concessão; 
+39) 
+Regime Financeiro de Repartição de Capitais de Cobertura: regime no qual o 
+valor atual de todo o fluxo de contribuições normais futuras de um único período é 
+igual ao valor atual de todo o fluxo de pagamento de benefícios futuros, considerado 
+até sua extinção, para os benefícios cujo evento gerador venha a ocorrer naquele 
+único período, requerendo o regime, no mínimo, a constituição de provisão 
+matemática de benefícios concedidos para cada benefício a partir da data de 
+concessão do mesmo;  
+40) 
+Regime Financeiro de Repartição Simples: regime em que o valor atual do fluxo 
+de contribuições normais futuras de um único exercício é igual ao valor atual de todo 
+o fluxo de benefícios futuros cujo pagamento venha a ocorrer nesse mesmo exercício;  
+41) 
+Resultado Atuarial: resultado apurado por meio do confronto entre o somatório 
+dos ativos garantidores dos compromissos do plano de benefícios com os valores 
+atuais do fluxo de contribuições futuras, do fluxo dos valores líquidos da 
+compensação financeira a receber, menos o somatório dos valores atuais dos fluxos 
+futuros de pagamento dos benefícios do plano de benefícios, sendo superavitário, 
+caso as receitas superem as despesas, e, deficitário, em caso contrário; 
+42) 
+Segregação da Massa: a separação dos segurados do plano de benefícios do 
+RPPS em grupos distintos que integrarão o Fundo em Capitalização e o Fundo em 
+Repartição;  
+43) 
+Serviço Passado: parcela do passivo atuarial do segurado correspondente ao 
+período anterior a seu ingresso no RPPS do ente, para a qual não exista compensação 
+financeira integral, e, para os beneficiários, à parcela do passivo atuarial relativa ao 
+período anterior à assunção pelo regime próprio e para o qual não houve 
+contribuição para custear esses benefícios; 
+
+
+[página 51]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 51 de 83 
+ 
+44) 
+Sobrevida Média dos Beneficiários: representa a sobrevida média da tábua de 
+mortalidade na data da avaliação atuarial e expresso em anos dos aposentados e 
+pensionistas vitalícios e da duração do tempo do benefício das pensões temporárias; 
+45) 
+Superávit Atuarial: resultado positivo apurado por meio do confronto entre o 
+somatório dos ativos garantidores dos compromissos do plano de benefícios com os 
+valores atuais do fluxo de contribuições futuras, do fluxo dos valores líquidos da 
+compensação financeira a receber, menos o somatório dos valores atuais dos fluxos 
+futuros de pagamento dos benefícios do plano de benefícios; 
+46) 
+Tábuas Biométricas: instrumentos demográficos estatísticos utilizados nas bases 
+técnicas da avaliação atuarial que estimam as probabilidades de ocorrência de 
+eventos relacionados de determinado grupo de pessoas, como sobrevivência, 
+mortalidade, invalidez e morbidade; 
+47) 
+Taxa Atuarial de Juros: é a taxa anual utilizada no cálculo dos direitos e 
+compromissos do plano de benefícios a valor presente, sem utilização do índice 
+oficial de inflação de referência do plano de benefícios;  
+48) 
+Taxa de Administração: o valor financiado por meio de alíquota de contribuição, 
+a ser somada às alíquotas de cobertura do custo normal do RPPS previstas em lei de 
+cada ente, para custeio das despesas correntes e de capital necessárias à organização, 
+administração e ao funcionamento do regime, inclusive para conservação de seu 
+patrimônio, observados limites anuais de gastos e a sua manutenção de forma 
+segregada dos recursos destinados ao pagamento de benefícios; 
+49) 
+Taxa de Juros Parâmetro: aquela cujo ponto da Estrutura a Termo de Taxa de 
+Juros Média - ETTJ, divulgado anualmente no Anexo VII desta Portaria, seja o mais 
+próximo à duração do passivo do respectivo plano de benefícios;  
+50) 
+Valor Atual das Contribuições Futuras - VACF: valor presente atuarial do fluxo 
+das futuras contribuições de um plano de benefícios, considerando as bases técnicas 
+indicadas na NTA e os preceitos da Ciência Atuarial; 
+51) 
+Valor Atual dos Benefícios Futuros - VABF: valor presente atuarial do fluxo de 
+futuros pagamentos de benefícios de um plano de benefícios, considerados as bases 
+técnicas indicadas na NTA e os preceitos da Ciência Atuarial;  
+
+
+[página 52]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 52 de 83 
+ 
+52) 
+Viabilidade Financeira: capacidade de o ente federativo dispor de recursos 
+financeiros suficientes para honrar os compromissos previstos no plano de benefícios 
+do RPPS; 
+53) 
+Viabilidade Fiscal: capacidade de cumprimento dos limites fiscais previstos na 
+Lei Complementar nº 101, de 04 de maio de 2000; 
+54) 
+Viabilidade Orçamentária: capacidade de o ente federativo consignar receitas e 
+fixar despesas, em seu orçamento anual, suficientes para honrar os compromissos 
+com o RPPS.  
+55) 
+Às alíquotas ou contribuições normais estão compreendidas as alíquotas ou 
+contribuições normais do ente, dos segurados e beneficiários; e  
+56) 
+Às alíquotas ou contribuições suplementares estão compreendidas as 
+alíquotas ou contribuições suplementares do ente. 
+ 
+
+
+[página 53]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 53 de 83 
+ 
+     
+ANEXO 2: ESTATÍSTICAS 
+Servidores Ativos 
+A base de dados dos servidores ativos do Militar contemplou 8645 registros, um 
+para cada servidor efetivo do Estado do Mato Grosso com a identificação (matrícula), data 
+de nascimento, data de admissão no Ente, data de admissão no primeiro emprego, 
+cargo, sexo, data de nascimento do cônjuge, data de nascimento do filho mais novo, 
+número de filhos menores de 24 anos, número de filhos inválidos e valor do salário real 
+de contribuição. 
+Quadro 20:  RESUMO DOS DADOS DOS SERVIDORES ATIVOS 
+DISCRIMINAÇÃO 
+FEMININO 
+MASCULINO 
+TOTAL 
+Frequência 
+876 
+7.769 
+8.645 
+Idade Média 
+38 
+40 
+39 
+Idade Média Admissão 
+25 
+24 
+24 
+Idade Média Aposentadoria 
+Projetada 
+57 
+56 
+56 
+Remuneração Média 
+R$ 11.536,85 
+R$ 12.210,00 
+R$ 12.141,79 
+Remuneração Total 
+R$ 10.106.280,17 
+R$ 94.859.497,34 
+R$ 104.965.777,51 
+O quadro a seguir apresenta o resumo dos dados dos servidores ativos 
+segmentados entre professores e não-professores. 
+Conforme as regras atuais de concessão do benefício de aposentadoria, os 
+servidores professores tem cinco anos de redução na idade e no tempo de contribuição 
+para preenchimento dos requisitos mínimos. 
+Quadro 21:  RESUMO DOS DADOS DOS SERVIDORES ATIVOS POR CARREIRA 
+DISCRIMINAÇÃO 
+PROFESSOR 
+NÃO PROFESSOR 
+TOTAL 
+Frequência 
+0 
+8.645 
+8.645 
+Idade Média 
+0 
+39 
+39 
+Idade Média Admissão 
+0 
+24 
+24 
+Idade Média Aposentadoria 
+Projetada 
+0 
+56 
+56 
+Remuneração Média 
+R$ 0,00 
+R$ 12.141,79 
+R$ 12.141,79 
+Remuneração Total 
+R$ 0,00 
+R$ 104.965.777,51 
+R$ 104.965.777,51 
+Quadro 22:  DISTRIBUIÇÃO DA FREQUÊNCIA POR IDADE E REMUNERAÇÃO 
+INTERVALO IDADE 
+FREQUÊNCIA 
+REMUNERAÇÃO MÉDIA 
+REMUNERAÇÃO TOTAL 
+Ate 25 
+106 
+R$ 4.553,30 
+R$ 482.649,53 
+
+
+[página 54]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 54 de 83 
+ 
+26 a 30 
+560 
+R$ 7.348,26 
+R$ 4.115.027,69 
+31 a 35 
+2.261 
+R$ 9.653,36 
+R$ 21.826.238,02 
+36 a 40 
+2.196 
+R$ 11.660,00 
+R$ 25.605.361,51 
+41 a 45 
+1.451 
+R$ 14.970,50 
+R$ 21.722.197,84 
+46 a 50 
+1.541 
+R$ 15.093,71 
+R$ 23.259.403,17 
+51 a 55 
+490 
+R$ 15.064,08 
+R$ 7.381.399,99 
+56 a 60 
+36 
+R$ 14.436,96 
+R$ 519.730,57 
+61 a 65 
+4 
+R$ 13.442,30 
+R$ 53.769,19 
+66 a 75 
+0 
+R$ 0,00 
+R$ 0,00 
+Acima de 75 
+0 
+R$ 0,00 
+R$ 0,00 
+TOTAL 
+8.645 
+R$ 12.141,79 
+R$ 104.965.777,51 
+Os dados relativos à admissão e tempo anterior, combinados com a idade, são os 
+ingredientes para a definição de uma função vital no estudo em epígrafe, que é o tempo 
+que falta para a aposentadoria. 
+Quadro 23:  DISTRIBUIÇÃO DA FREQUÊNCIA DA IDADE DE ADMISSÃO 
+INTERVALO IDADE 
+QUANTITATIVO 
+FREQUÊNCIA 
+FREQUÊNCIA 
+ACUMULADA 
+Ate 25 
+6.103 
+70,60 % 
+70,60 % 
+26 a 30 
+1.936 
+22,39 % 
+92,99 % 
+31 a 35 
+495 
+5,73 % 
+98,72 % 
+36 a 40 
+103 
+1,19 % 
+99,91 % 
+41 a 45 
+6 
+0,07 % 
+99,98 % 
+46 a 50 
+2 
+0,02 % 
+100,00 % 
+51 a 55 
+0 
+0,00 % 
+100,00 % 
+56 a 60 
+0 
+0,00 % 
+100,00 % 
+61 a 65 
+0 
+0,00 % 
+100,00 % 
+66 a 75 
+0 
+0,00 % 
+100,00 % 
+Acima de 75 
+0 
+0,00 % 
+100,00 % 
+TOTAL 
+8.645 
+100,00 % 
+100,00 % 
+Quadro 24:  DISTRIBUIÇÃO DA IDADE DE APOSENTADORIA PROJETADA 
+INTERVALO IDADE 
+FEMININO 
+MASCULINO 
+ Até 50 
+4 
+35 
+51 a 55 
+322 
+2.987 
+56 a 60 
+392 
+4.209 
+61 a 65 
+121 
+420 
+66 a 75 
+37 
+118 
+Acima de 75 
+0 
+0 
+
+
+[página 55]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 55 de 83 
+ 
+TOTAL 
+876 
+7.769 
+Aposentados 
+Os arquivos contemplaram as informações de 4122 aposentados do Militar do 
+SPSM. Cada um dos registros contendo a identificação (matrícula); sexo; data de 
+nascimento; data de entrada no mercado de trabalho; data de vínculo; tipo de 
+aposentadoria (Normal ou Invalidez); Salário Real de Benefício atual; Salário Real de 
+Benefício na data da aposentadoria; data de nascimento do cônjuge, se houver; data de 
+nascimento do filho mais novo, se houver; frequência dos filhos, número de filhos 
+menores de 24 anos e data de nascimento do filho inválido, se houver. 
+Quadro 25:  RESUMO DOS DADOS DOS SERVIDORES APOSENTADOS 
+DISCRIMINAÇÃO 
+FEMININO 
+MASCULINO 
+TOTAL 
+Frequência 
+236 
+3.886 
+4.122 
+Idade Mínima 
+38 
+30 
+30 
+Idade Média 
+53 
+61 
+60 
+Idade Máxima 
+69 
+100 
+100 
+Benefício Médio 
+R$ 16.541,00 
+R$ 14.709,49 
+R$ 14.814,35 
+Benefício Total 
+R$ 3.903.677,07 
+R$ 57.161.062,05 
+R$ 61.064.739,12 
+Quadro 26:  DISTRIBUIÇÃO DA FREQUÊNCIA POR IDADE E BENEFÍCIO MÉDIO - 
+APOSENTADO   
+INTERVALO IDADE 
+FREQUÊNCIA 
+BENEFÍCIO MÉDIO 
+BENEFÍCIO TOTAL 
+Ate 50 
+328 
+R$ 13.800,90 
+R$ 4.526.695,31 
+51 a 55 
+831 
+R$ 16.465,47 
+R$ 13.682.802,42 
+56 a 60 
+1.143 
+R$ 14.449,98 
+R$ 16.516.330,55 
+61 a 65 
+858 
+R$ 14.307,70 
+R$ 12.276.008,19 
+66 a 70 
+608 
+R$ 13.688,51 
+R$ 8.322.617,01 
+71 a 75 
+226 
+R$ 15.029,08 
+R$ 3.396.573,07 
+76 a 80 
+70 
+R$ 19.993,90 
+R$ 1.399.573,16 
+81 a 85 
+35 
+R$ 17.109,52 
+R$ 598.833,28 
+86 a 90 
+15 
+R$ 14.538,62 
+R$ 218.079,34 
+91 a 95 
+4 
+R$ 11.645,65 
+R$ 46.582,61 
+Acima de 95 
+4 
+R$ 20.161,05 
+R$ 80.644,18 
+TOTAL 
+4.122 
+R$ 14.814,35 
+R$ 61.064.739,12 
+
+
+[página 56]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 56 de 83 
+ 
+Pensionistas 
+O arquivo apresentou informações para pensionistas distribuídos em grupos 
+familiares, contemplando a identificação (matrícula) da (o) pensionista, data de início do 
+benefício, provento, sexo, data de nascimento da (o) pensionista, data de admissão do 
+servidor falecido no Estado. Os resumos das informações sobre o conjunto de 
+pensionistas do SPSM se encontram detalhados a seguir: 
+Quadro 27:  RESUMO DOS DADOS DOS PENSIONISTAS 
+DISCRIMINAÇÃO 
+INSTITUIDOR 
+FEMININO 
+MASCULINO 
+TOTAL 
+Frequência 
+1.365 
+1.490 
+173 
+1.663 
+Idade Mínima 
+ 
+2 
+1 
+1 
+Idade Média 
+ 
+57 
+21 
+53 
+Idade Máxima 
+ 
+100 
+87 
+100 
+Benefício Médio 
+ 
+R$ 10.404,13 
+R$ 5.253,27 
+R$ 9.868,29 
+Benefício Total 
+ 
+R$ 15.502.158,69 
+R$ 908.815,65 
+R$ 16.410.974,34 
+Quadro 28:  DISTRIBUIÇÃO DA FREQUÊNCIA POR IDADE E BENEFÍCIO MÉDIO 
+- PENSIONISTA 
+INTERVALO IDADE 
+FREQUÊNCIA 
+BENEFÍCIO MÉDIO 
+BENEFÍCIO TOTAL 
+0 a 18 
+242 
+R$ 4.537,06 
+R$ 1.097.967,83 
+19 a 25 
+46 
+R$ 5.172,53 
+R$ 237.936,26 
+26 a 30 
+9 
+R$ 8.874,57 
+R$ 79.871,09 
+31 a 35 
+24 
+R$ 7.934,45 
+R$ 190.426,90 
+36 a 40 
+34 
+R$ 8.414,96 
+R$ 286.108,63 
+41 a 45 
+90 
+R$ 9.140,70 
+R$ 822.662,99 
+46 a 50 
+114 
+R$ 9.401,11 
+R$ 1.071.726,45 
+51 a 55 
+185 
+R$ 10.414,61 
+R$ 1.926.703,18 
+56 a 60 
+197 
+R$ 10.420,44 
+R$ 2.052.827,63 
+61 a 65 
+212 
+R$ 11.075,25 
+R$ 2.347.953,49 
+66 a 70 
+147 
+R$ 11.549,38 
+R$ 1.697.759,48 
+71 a 75 
+141 
+R$ 11.477,57 
+R$ 1.618.337,54 
+Acima de 75 
+222 
+R$ 13.426,54 
+R$ 2.980.692,86 
+TOTAL 
+1.663 
+R$ 9.868,29 
+R$ 16.410.974,34 
+ 
+ 
+ 
+
+
+[página 57]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 57 de 83 
+ 
+ 
+ 
+ 
+ANEXO 3: PROVISÕES MATEMÁTICAS A CONTABILIZAR 
+Atendendo ao disposto na Lei 9.717, de 27/11/1998, Portaria 7.796 de 28/02/2000 e demais disposições legais, apresentamos os 
+valores das Provisões Matemáticas, que devem ser consignadas no Balanço Patrimonial do SPSM, levantadas na data base 30/09/2025. 
+Os valores apresentados foram determinados a partir da aplicação dos critérios estabelecidos na Nota Técnica Atuarial, sobre a 
+população segurada. 
+Consta-se em perspectiva, a seguir, o método PUC e o método utilizado em Nota Técnica Atuarial pelo ente, para atender 
+especialmente o exposto acima e ao item 4.3 deste Relatório. 
+Quadro 29:  Registros Contábeis Das Provisões Matemáticas 
+PROVISÕES MATEMÁTICAS PREVIDENCIÁRIAS - REGISTROS CONTÁBEIS 
+NOME DO ESTADO: Governo do Estado do Mato Grosso        ESTADO: MT 
+DRAA/DADOS CADASTRAIS DO MÊS DE SETEMBRO DO EXERCÍCIO DE 2025 
+ATIVO 
+CÓDIGO DA CONTA 
+NOME 
+VALORES PUC (R$) 
+VALORES IEN (R$) 
+(APM) 
+ATIVO - PLANO MILITAR 
+24.873.995,57 
+24.873.995,57 
+TOTAL CONCEDIDOS + CONCEDER 
+2.2.7.2.1.08.00.00  
+SPSM - PROVISÕES DE BENEFICIOS CONCEDIDOS 
+R$ 19.565.089.586,10 
+22.102.471.510,44 
+2.2.7.2.1.08.01.00 
+Beneficios Com Militares Inativos Concedidos 
+R$ 24.646.147.287,68 
+24.646.147.287,68 
+2.2.7.2.1.08.02.00 
+(-)Contribuições do Inativo Para o SPSM 
+R$ 7.017.767.228,95 
+4.480.385.304,61 
+2.2.7.2.1.08.03.00  
+(-)Compensação Previdenciária do Inativo Para o SPSM 
+R$ 634.190.548,00 
+634.190.548,00 
+2.2.7.2.1.08.04.00 
+ Pensões Militares Concedidas 
+R$ 2.895.552.405,70 
+2.895.552.405,70 
+2.2.7.2.1.08.05.00  
+(-)Contribuições do Pensionista para o SPSM 
+R$ 324.652.330,33 
+324.652.330,33 
+2.2.7.2.1.08.06.00  
+(-)Compensação Previdenciária do Pensionista para o SPSM 
+R$ 0,00 
+0,00 
+2.2.7.2.1.08.99.00  
+(-)Outras Deduções 
+R$ 0,00 
+0,00 
+
+
+[página 58]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 58 de 83 
+ 
+ 
+ANEXO 4: PROJEÇÃO DA EVOLUÇÃO DAS PROVISÕES MATEMÁTICAS PARA OS PRÓXIMOS DOZE 
+MESES  
+Quadro 1: PROJEÇÃO DAS PROVISÕES MATEMÁTICAS PARA OS DOZE MESES DE  2026 
+PROVISÕES MATEMÁTICAS PREVIDENCIÁRIAS - REGISTROS CONTÁBEIS 
+ATIVO 
+CÓDIGO DA CONTA 
+NOME 
+JAN 
+FEV 
+MAR 
+ABR 
+MAI 
+JUN 
+(APM) 
+ATIVO - PLANO MILITAR 
+24.873.995,57 
+24.977.910,67 
+25.082.259,88 
+25.187.045,04 
+25.292.267,95 
+25.397.930,44 
+TOTAL CONCEDIDOS + CONCEDER 
+2.2.7.2.1.08.00.00  SPSM - PROVISÕES DE BENEFICIOS CONCEDIDOS 
+22.102.471.510,44 22.194.808.121,06 22.287.530.482,65 22.380.640.206,73 22.474.138.911,58 22.568.028.222,23 
+2.2.7.2.1.08.01.00 
+Beneficios Com Militares Inativos Concedidos 
+24.646.147.287,68 24.749.110.510,79 24.852.503.879,24 24.956.329.190,02 25.060.588.247,65 25.165.282.864,18 
+2.2.7.2.1.08.02.00 
+(-)Contribuições do Inativo Para o SPSM 
+4.480.385.304,61 
+4.499.102.830,98 
+4.517.898.552,81 
+4.536.772.796,77 
+4.555.725.890,91 
+4.574.758.164,63 
+2.2.7.2.1.08.03.00  (-)Compensação Previdenciária do Inativo Para o SPSM 
+634.190.548,00 
+636.839.980,47 
+639.500.481,37 
+642.172.096,93 
+644.854.873,60 
+647.548.858,00 
+2.2.7.2.1.08.04.00 
+ Pensões Militares Concedidas 
+2.895.552.405,70 
+2.907.649.039,10 
+2.919.796.208,11 
+2.931.994.123,87 
+2.944.242.998,38 
+2.956.543.044,52 
+2.2.7.2.1.08.05.00  (-)Contribuições do Pensionista para o SPSM 
+324.652.330,33 
+326.008.617,38 
+327.370.570,53 
+328.738.213,46 
+330.111.569,94 
+331.490.663,83 
+2.2.7.2.1.08.06.00  (-)Compensação Previdenciária do Pensionista para o SPSM 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+2.2.7.2.1.08.99.00  (-)Outras Deduções 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+ATIVO 
+CÓDIGO DA CONTA 
+NOME 
+JUL 
+AGO 
+SET 
+OUT 
+NOV 
+DEZ 
+(APM) 
+ATIVO - PLANO MILITAR 
+25.504.034,36 
+25.610.581,54 
+25.717.573,84 
+25.825.013,12 
+25.932.901,25 
+26.041.240,09 
+TOTAL CONCEDIDOS + CONCEDER 
+2.2.7.2.1.08.00.00  SPSM - PROVISÕES DE BENEFICIOS CONCEDIDOS 
+22.662.309.770,49 22.756.985.195,01 22.852.056.141,25 22.947.524.261,59 23.043.391.215,27 23.139.658.668,48 
+2.2.7.2.1.08.01.00 
+Beneficios Com Militares Inativos Concedidos 
+25.270.414.859,21 25.375.986.059,97 25.481.998.301,31 25.588.453.425,74 25.695.353.283,49 25.802.699.732,50 
+2.2.7.2.1.08.02.00 
+(-)Contribuições do Inativo Para o SPSM 
+4.593.869.948,72 
+4.613.061.575,34 
+4.632.333.378,06 
+4.651.685.691,81 
+4.671.118.852,95 
+4.690.633.199,23 
+2.2.7.2.1.08.03.00  (-)Compensação Previdenciária do Inativo Para o SPSM 
+650.254.096,95 
+652.970.637,46 
+655.698.526,76 
+658.437.812,25 
+661.188.541,55 
+663.950.762,46 
+2.2.7.2.1.08.04.00 
+ Pensões Militares Concedidas 
+2.968.894.476,06 
+2.981.297.507,69 
+2.993.752.354,97 
+3.006.259.234,36 
+3.018.818.363,25 
+3.031.429.959,90 
+2.2.7.2.1.08.05.00  (-)Contribuições do Pensionista para o SPSM 
+332.875.519,11 
+334.266.159,84 
+335.662.610,20 
+337.064.894,45 
+338.473.036,97 
+339.887.062,23 
+
+
+[página 59]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 59 de 83 
+ 
+2.2.7.2.1.08.06.00  (-)Compensação Previdenciária do Pensionista para o SPSM 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+2.2.7.2.1.08.99.00  (-)Outras Deduções 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+ 
+
+
+[página 60]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 60 de 83 
+ 
+ANEXO 5: RESUMO DOS FLUXOS ATUARIAIS E DA POPULAÇÃO 
+COBERTA 
+Neste anexo, encontram-se as projeções atuariais contendo os valores estimados, 
+considerando o plano de custeio vigente na data base desta Avaliação Atuarial, bem com 
+as premissas e hipóteses apresentadas anteriormente, das despesas com benefícios e 
+das receitas das contribuições do SPSM. Além disso, também projetou-se o número de 
+novos servidores, aposentados e pensionistas, bem como o número de óbitos esperados 
+e o número esperado de exonerados para o período de 75 anos. 
+Quadro 30: RESUMO DOS FLUXOS ATUARIAIS E DA POPULAÇÃO COBERTA 
+EXERCÍCIO 
+NOVOS 
+APOSENTADO
+S 
+NOVOS 
+PENSIONISTAS 
+Nº DE 
+ÓBITOS 
+ESPERADO 
+NOVOS 
+SERVIDORE
+S 
+Nº 
+ESPERADO 
+DE 
+EXONERADO
+S 
+RECEITAS 
+PREVIDENCIÁRIA
+S 
+DESPESAS 
+PREVIDENCIÁRIA
+S 
+2026 
+59 
+128 
+109 
+59 
+0 
+R$ 280.393.070,88 
+R$ 
+1.009.437.130,94 
+2027 
+64 
+133 
+114 
+65 
+0 
+R$ 282.553.460,23 
+R$ 
+1.025.056.788,83 
+2028 
+44 
+139 
+119 
+45 
+0 
+R$ 285.982.328,69 
+R$ 
+1.044.333.641,83 
+2029 
+47 
+145 
+125 
+49 
+0 
+R$ 288.174.786,04 
+R$ 
+1.058.079.488,27 
+2030 
+350 
+150 
+130 
+353 
+0 
+R$ 282.970.270,54 
+R$ 
+1.073.172.547,37 
+2031 
+322 
+157 
+137 
+328 
+0 
+R$ 288.575.737,74 
+R$ 
+1.150.148.438,85 
+2032 
+139 
+163 
+143 
+149 
+0 
+R$ 298.486.688,63 
+R$ 
+1.222.080.789,45 
+2033 
+349 
+170 
+150 
+361 
+0 
+R$ 295.811.610,42 
+R$ 
+1.250.936.022,91 
+2034 
+551 
+176 
+156 
+567 
+0 
+R$ 296.228.803,91 
+R$ 
+1.322.128.205,55 
+2035 
+429 
+182 
+163 
+451 
+0 
+R$ 305.082.034,16 
+R$ 
+1.427.853.402,80 
+2036 
+481 
+187 
+170 
+509 
+0 
+R$ 307.702.384,06 
+R$ 
+1.510.248.834,25 
+2037 
+330 
+194 
+178 
+364 
+0 
+R$ 317.732.718,62 
+R$ 
+1.609.798.468,77 
+2038 
+40 
+200 
+185 
+79 
+0 
+R$ 327.737.938,02 
+R$ 
+1.673.489.164,79 
+2039 
+8 
+205 
+191 
+50 
+0 
+R$ 330.359.216,66 
+R$ 
+1.682.616.379,34 
+2040 
+107 
+211 
+199 
+152 
+0 
+R$ 328.103.189,92 
+R$ 
+1.677.586.957,89 
+2041 
+329 
+217 
+206 
+378 
+0 
+R$ 322.998.945,79 
+R$ 
+1.688.741.596,69 
+
+
+[página 61]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 61 de 83 
+ 
+2042 
+186 
+222 
+213 
+240 
+0 
+R$ 328.989.560,45 
+R$ 
+1.744.384.223,49 
+2043 
+926 
+227 
+220 
+986 
+0 
+R$ 313.437.932,83 
+R$ 
+1.769.036.774,25 
+2044 
+144 
+233 
+227 
+216 
+0 
+R$ 336.495.292,79 
+R$ 
+1.933.530.572,26 
+2045 
+62 
+239 
+233 
+139 
+0 
+R$ 341.258.811,38 
+R$ 
+1.962.468.200,93 
+2046 
+485 
+244 
+239 
+567 
+0 
+R$ 332.760.122,35 
+R$ 
+1.957.192.983,44 
+2047 
+994 
+247 
+243 
+1.086 
+0 
+R$ 325.590.806,53 
+R$ 
+2.014.043.787,59 
+2048 
+987 
+254 
+249 
+1.094 
+0 
+R$ 333.833.535,09 
+R$ 
+2.149.193.438,98 
+2049 
+40 
+258 
+253 
+162 
+0 
+R$ 352.191.473,19 
+R$ 
+2.259.652.487,63 
+2050 
+15 
+263 
+258 
+144 
+0 
+R$ 349.360.152,09 
+R$ 
+2.235.607.666,83 
+2051 
+4 
+268 
+262 
+140 
+0 
+R$ 345.658.508,76 
+R$ 
+2.205.046.586,65 
+2052 
+2 
+271 
+265 
+145 
+0 
+R$ 341.335.908,78 
+R$ 
+2.170.088.222,18 
+2053 
+430 
+275 
+269 
+579 
+0 
+R$ 330.892.926,86 
+R$ 
+2.131.734.269,52 
+2054 
+65 
+277 
+271 
+227 
+0 
+R$ 332.630.228,92 
+R$ 
+2.139.513.167,05 
+2055 
+480 
+209 
+273 
+650 
+0 
+R$ 323.328.354,30 
+R$ 
+2.102.739.317,94 
+2056 
+85 
+191 
+274 
+268 
+0 
+R$ 322.952.772,57 
+R$ 
+2.098.360.743,63 
+2057 
+50 
+198 
+275 
+241 
+0 
+R$ 317.208.145,93 
+R$ 
+2.057.060.490,32 
+2058 
+41 
+205 
+276 
+239 
+0 
+R$ 310.396.697,87 
+R$ 
+2.008.394.542,10 
+2059 
+0 
+212 
+276 
+205 
+0 
+R$ 303.256.645,84 
+R$ 
+1.955.948.014,72 
+2060 
+0 
+218 
+275 
+211 
+0 
+R$ 295.207.070,03 
+R$ 
+1.898.032.894,08 
+2061 
+0 
+223 
+274 
+216 
+0 
+R$ 286.691.571,82 
+R$ 
+1.837.582.534,10 
+2062 
+0 
+228 
+273 
+221 
+0 
+R$ 277.649.131,68 
+R$ 
+1.774.315.161,63 
+2063 
+0 
+232 
+271 
+225 
+0 
+R$ 268.114.299,97 
+R$ 
+1.708.442.060,34 
+2064 
+0 
+235 
+268 
+228 
+0 
+R$ 258.166.057,62 
+R$ 
+1.640.499.067,33 
+2065 
+0 
+236 
+264 
+229 
+0 
+R$ 247.862.923,80 
+R$ 
+1.570.909.019,04 
+2066 
+0 
+237 
+261 
+230 
+0 
+R$ 237.241.751,24 
+R$ 
+1.499.910.703,76 
+2067 
+0 
+236 
+256 
+229 
+0 
+R$ 226.337.103,78 
+R$ 
+1.427.729.973,09 
+
+
+[página 62]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 62 de 83 
+ 
+2068 
+0 
+234 
+251 
+228 
+0 
+R$ 215.211.448,01 
+R$ 
+1.354.740.272,31 
+2069 
+0 
+231 
+244 
+225 
+0 
+R$ 203.887.895,36 
+R$ 
+1.281.085.273,97 
+2070 
+0 
+228 
+238 
+222 
+0 
+R$ 192.435.688,51 
+R$ 
+1.207.160.741,69 
+2071 
+0 
+223 
+231 
+218 
+0 
+R$ 180.855.750,83 
+R$ 
+1.132.960.929,96 
+2072 
+0 
+218 
+224 
+213 
+0 
+R$ 169.200.147,06 
+R$ 
+1.058.770.029,04 
+2073 
+0 
+212 
+216 
+207 
+0 
+R$ 157.571.354,83 R$ 985.160.782,07 
+2074 
+0 
+203 
+206 
+199 
+0 
+R$ 145.999.799,45 R$ 912.271.314,64 
+2075 
+0 
+195 
+196 
+191 
+0 
+R$ 134.562.424,34 R$ 840.531.298,56 
+2076 
+0 
+186 
+186 
+182 
+0 
+R$ 123.305.225,67 R$ 770.172.299,06 
+2077 
+0 
+175 
+175 
+172 
+0 
+R$ 112.316.228,13 R$ 701.692.435,77 
+2078 
+0 
+163 
+163 
+160 
+0 
+R$ 101.654.228,50 R$ 635.379.600,25 
+2079 
+0 
+150 
+149 
+147 
+0 
+R$ 91.393.221,66 
+R$ 571.660.185,92 
+2080 
+0 
+137 
+137 
+135 
+0 
+R$ 81.620.883,62 
+R$ 511.034.221,17 
+2081 
+0 
+124 
+123 
+122 
+0 
+R$ 72.397.952,61 
+R$ 453.832.850,08 
+2082 
+0 
+112 
+111 
+110 
+0 
+R$ 63.693.922,96 
+R$ 399.860.703,92 
+2083 
+0 
+99 
+98 
+97 
+0 
+R$ 55.662.127,01 
+R$ 350.047.773,77 
+2084 
+0 
+87 
+87 
+86 
+0 
+R$ 48.259.149,56 
+R$ 304.059.175,93 
+2085 
+0 
+77 
+76 
+76 
+0 
+R$ 41.505.393,49 
+R$ 262.107.405,34 
+2086 
+0 
+67 
+66 
+66 
+0 
+R$ 35.427.563,06 
+R$ 224.290.867,35 
+2087 
+0 
+58 
+57 
+57 
+0 
+R$ 29.854.318,59 
+R$ 189.541.787,91 
+2088 
+0 
+48 
+48 
+48 
+0 
+R$ 25.048.722,10 
+R$ 159.535.500,28 
+2089 
+0 
+41 
+41 
+41 
+0 
+R$ 20.626.033,12 
+R$ 131.854.230,43 
+2090 
+0 
+34 
+34 
+34 
+0 
+R$ 16.768.915,62 
+R$ 107.668.876,79 
+2091 
+0 
+28 
+28 
+28 
+0 
+R$ 13.498.287,79 
+R$ 87.102.859,92 
+2092 
+0 
+22 
+22 
+22 
+0 
+R$ 10.685.862,36 
+R$ 69.365.822,69 
+2093 
+0 
+17 
+17 
+17 
+0 
+R$ 8.344.145,99 
+R$ 54.534.550,92 
+2094 
+0 
+13 
+13 
+13 
+0 
+R$ 6.406.979,49 
+R$ 42.219.606,76 
+2095 
+0 
+10 
+10 
+10 
+0 
+R$ 4.855.678,90 
+R$ 32.305.306,22 
+2096 
+0 
+7 
+7 
+7 
+0 
+R$ 3.612.882,01 
+R$ 24.320.286,63 
+2097 
+0 
+5 
+5 
+5 
+0 
+R$ 2.648.543,77 
+R$ 18.080.483,32 
+2098 
+0 
+4 
+4 
+4 
+0 
+R$ 1.917.471,45 
+R$ 13.316.599,42 
+2099 
+0 
+2 
+2 
+2 
+0 
+R$ 1.388.986,84 
+R$ 9.832.229,78 
+2100 
+0 
+2 
+2 
+2 
+0 
+R$ 978.700,04 
+R$ 7.097.162,85 
+ 
+ 
+
+
+[página 63]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 63 de 83 
+ 
+ 
+ANEXO 6: PROJEÇÕES ATUARIAIS PARA O RELATÓRIO RESUMIDO 
+DA EXECUÇÃO ORÇAMENTÁRIA (RREO) 
+A Constituição Federal de 1988 estabelece, em seu Art. 165, que o Poder Executivo 
+publicará, bimestralmente, o Relatório Resumido da Execução Orçamentária (RREO), que 
+busca dar transparência à gestão fiscal. Dessa forma, a Lei de Responsabilidade Fiscal 
+regulamentou a elaboração do RREO para consolidar os dados da execução 
+orçamentária e financeira dos órgãos da administração direta de todos os Poderes e das 
+entidades da administração indireta. 
+Demonstrar-se-á, primeiramente, as projeções atuariais pelo método PUC para 
+fins de evidenciação contábil, conforme o item 59 da Norma Brasileira de Contabilidade 
+Técnica Aplicada ao Setor Público 15 (NBC TSP 15) – Benefícios a Empregados c/c item 
+51 da Instrução de Procedimentos Contábeis 14 (IPC 14) e 9ª edição do Manual de 
+Contabilidade Aplicada ao Setor Público (MCASP). E, logo em seguida, a partir do Método 
+Financeiro utilizado pelo Ente. 
+Quadro 31: PROJEÇÃO ATUARIAL – RREO - Método PUC-e 
+EXERCÍCIO 
+RECEITAS 
+PREVIDENCIÁRIAS 
+(a) 
+DESPESAS 
+PREVIDENCIÁRIAS 
+(b) 
+RESULTADO 
+PREVIDENCIÁRIO (c) 
+= (a - b) 
+SALDO FINANCEIRO 
+DO EXERCÍCIO (d) = 
+("d" exercício 
+anterior) + (c) 
+2025 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+R$ 24.873.995,57 
+2026 
+R$ 457.084.143,68 
+R$ 1.009.437.130,95 
+R$ -552.352.987,26 
+R$ -527.478.991,69 
+2027 
+R$ 471.756.748,68 
+R$ 1.025.056.788,83 
+R$ -553.300.040,15 
+R$ -1.080.779.031,84 
+2028 
+R$ 485.781.221,57 
+R$ 1.044.333.641,84 
+R$ -558.552.420,27 
+R$ -1.639.331.452,12 
+2029 
+R$ 501.298.908,84 
+R$ 1.058.079.488,27 
+R$ -556.780.579,43 
+R$ -2.196.112.031,54 
+2030 
+R$ 516.973.661,17 
+R$ 1.073.172.547,37 
+R$ -556.198.886,20 
+R$ -2.752.310.917,75 
+2031 
+R$ 514.979.442,40 
+R$ 1.150.148.438,86 
+R$ -635.168.996,46 
+R$ -3.387.479.914,21 
+2032 
+R$ 513.991.911,62 
+R$ 1.222.080.789,45 
+R$ -708.088.877,83 
+R$ -4.095.568.792,03 
+2033 
+R$ 523.581.882,87 
+R$ 1.250.936.022,91 
+R$ -727.354.140,04 
+R$ -4.822.922.932,07 
+2034 
+R$ 521.578.449,87 
+R$ 1.322.128.205,55 
+R$ -800.549.755,68 
+R$ -5.623.472.687,75 
+2035 
+R$ 507.869.356,10 
+R$ 1.427.853.402,81 
+R$ -919.984.046,70 
+R$ -6.543.456.734,45 
+2036 
+R$ 499.962.666,70 
+R$ 1.510.248.834,26 
+R$ -1.010.286.167,55 
+R$ -7.553.742.902,00 
+2037 
+R$ 487.224.642,82 
+R$ 1.609.798.468,77 
+R$ -1.122.573.825,95 
+R$ -8.676.316.727,95 
+2038 
+R$ 482.215.827,49 
+R$ 1.673.489.164,80 
+R$ -1.191.273.337,31 
+R$ -9.867.590.065,26 
+2039 
+R$ 490.644.695,92 
+R$ 1.682.616.379,35 
+R$ -1.191.971.683,43 
+R$ -11.059.561.748,69 
+2040 
+R$ 502.014.685,50 
+R$ 1.677.586.957,90 
+R$ -1.175.572.272,40 
+R$ -12.235.134.021,08 
+
+
+[página 64]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 64 de 83 
+ 
+2041 
+R$ 508.150.525,89 
+R$ 1.688.741.596,69 
+R$ -1.180.591.070,80 
+R$ -13.415.725.091,89 
+2042 
+R$ 502.257.195,55 
+R$ 1.744.384.223,49 
+R$ -1.242.127.027,95 
+R$ -14.657.852.119,83 
+2043 
+R$ 503.173.323,93 
+R$ 1.769.036.774,25 
+R$ -1.265.863.450,32 
+R$ -15.923.715.570,15 
+2044 
+R$ 464.389.262,07 
+R$ 1.933.530.572,27 
+R$ -1.469.141.310,19 
+R$ -17.392.856.880,35 
+2045 
+R$ 460.470.232,12 
+R$ 1.962.468.200,94 
+R$ -1.501.997.968,82 
+R$ -18.894.854.849,17 
+2046 
+R$ 463.082.600,01 
+R$ 1.957.192.983,45 
+R$ -1.494.110.383,44 
+R$ -20.388.965.232,61 
+2047 
+R$ 448.366.521,69 
+R$ 2.014.043.787,59 
+R$ -1.565.677.265,91 
+R$ -21.954.642.498,51 
+2048 
+R$ 410.929.666,98 
+R$ 2.149.193.438,99 
+R$ -1.738.263.772,01 
+R$ -23.692.906.270,52 
+2049 
+R$ 376.123.072,38 
+R$ 2.259.652.487,64 
+R$ -1.883.529.415,26 
+R$ -25.576.435.685,78 
+2050 
+R$ 373.068.965,37 
+R$ 2.235.607.666,84 
+R$ -1.862.538.701,47 
+R$ -27.438.974.387,25 
+2051 
+R$ 370.497.117,61 
+R$ 2.205.046.586,65 
+R$ -1.834.549.469,04 
+R$ -29.273.523.856,29 
+2052 
+R$ 367.878.892,44 
+R$ 2.170.088.222,19 
+R$ -1.802.209.329,74 
+R$ -31.075.733.186,04 
+2053 
+R$ 364.992.769,40 
+R$ 2.131.734.269,53 
+R$ -1.766.741.500,13 
+R$ -32.842.474.686,17 
+2054 
+R$ 349.617.707,86 
+R$ 2.139.513.167,05 
+R$ -1.789.895.459,19 
+R$ -34.632.370.145,36 
+2055 
+R$ 343.126.211,04 
+R$ 2.102.739.317,95 
+R$ -1.759.613.106,90 
+R$ -36.391.983.252,26 
+2056 
+R$ 327.908.731,68 
+R$ 2.098.360.743,64 
+R$ -1.770.452.011,96 
+R$ -38.162.435.264,22 
+2057 
+R$ 319.450.319,09 
+R$ 2.057.060.490,33 
+R$ -1.737.610.171,24 
+R$ -39.900.045.435,46 
+2058 
+R$ 311.494.179,80 
+R$ 2.008.394.542,11 
+R$ -1.696.900.362,31 
+R$ -41.596.945.797,77 
+2059 
+R$ 303.256.645,85 
+R$ 1.955.948.014,73 
+R$ -1.652.691.368,88 
+R$ -43.249.637.166,65 
+2060 
+R$ 295.207.070,04 
+R$ 1.898.032.894,09 
+R$ -1.602.825.824,05 
+R$ -44.852.462.990,70 
+2061 
+R$ 286.691.571,83 
+R$ 1.837.582.534,11 
+R$ -1.550.890.962,28 
+R$ -46.403.353.952,98 
+2062 
+R$ 277.649.131,69 
+R$ 1.774.315.161,63 
+R$ -1.496.666.029,95 
+R$ -47.900.019.982,93 
+2063 
+R$ 268.114.299,98 
+R$ 1.708.442.060,35 
+R$ -1.440.327.760,37 
+R$ -49.340.347.743,30 
+2064 
+R$ 258.166.057,62 
+R$ 1.640.499.067,33 
+R$ -1.382.333.009,71 
+R$ -50.722.680.753,01 
+2065 
+R$ 247.862.923,80 
+R$ 1.570.909.019,05 
+R$ -1.323.046.095,24 
+R$ -52.045.726.848,26 
+2066 
+R$ 237.241.751,24 
+R$ 1.499.910.703,76 
+R$ -1.262.668.952,52 
+R$ -53.308.395.800,78 
+2067 
+R$ 226.337.103,78 
+R$ 1.427.729.973,09 
+R$ -1.201.392.869,31 
+R$ -54.509.788.670,09 
+2068 
+R$ 215.211.448,02 
+R$ 1.354.740.272,31 
+R$ -1.139.528.824,30 
+R$ -55.649.317.494,38 
+2069 
+R$ 203.887.895,36 
+R$ 1.281.085.273,97 
+R$ -1.077.197.378,61 
+R$ -56.726.514.873,00 
+2070 
+R$ 192.435.688,51 
+R$ 1.207.160.741,69 
+R$ -1.014.725.053,18 
+R$ -57.741.239.926,18 
+2071 
+R$ 180.855.750,84 
+R$ 1.132.960.929,96 
+R$ -952.105.179,12 
+R$ -58.693.345.105,30 
+2072 
+R$ 169.200.147,06 
+R$ 1.058.770.029,04 
+R$ -889.569.881,98 
+R$ -59.582.914.987,28 
+2073 
+R$ 157.571.354,84 
+R$ 985.160.782,07 
+R$ -827.589.427,23 
+R$ -60.410.504.414,52 
+2074 
+R$ 145.999.799,46 
+R$ 912.271.314,65 
+R$ -766.271.515,19 
+R$ -61.176.775.929,71 
+2075 
+R$ 134.562.424,34 
+R$ 840.531.298,57 
+R$ -705.968.874,22 
+R$ -61.882.744.803,93 
+2076 
+R$ 123.305.225,67 
+R$ 770.172.299,06 
+R$ -646.867.073,39 
+R$ -62.529.611.877,32 
+2077 
+R$ 112.316.228,14 
+R$ 701.692.435,78 
+R$ -589.376.207,64 
+R$ -63.118.988.084,97 
+2078 
+R$ 101.654.228,51 
+R$ 635.379.600,26 
+R$ -533.725.371,75 
+R$ -63.652.713.456,71 
+2079 
+R$ 91.393.221,67 
+R$ 571.660.185,93 
+R$ -480.266.964,26 
+R$ -64.132.980.420,97 
+
+
+[página 65]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 65 de 83 
+ 
+2080 
+R$ 81.620.883,63 
+R$ 511.034.221,18 
+R$ -429.413.337,55 
+R$ -64.562.393.758,52 
+2081 
+R$ 72.397.952,61 
+R$ 453.832.850,09 
+R$ -381.434.897,48 
+R$ -64.943.828.656,00 
+2082 
+R$ 63.693.922,96 
+R$ 399.860.703,92 
+R$ -336.166.780,96 
+R$ -65.279.995.436,96 
+2083 
+R$ 55.662.127,02 
+R$ 350.047.773,77 
+R$ -294.385.646,75 
+R$ -65.574.381.083,71 
+2084 
+R$ 48.259.149,56 
+R$ 304.059.175,94 
+R$ -255.800.026,38 
+R$ -65.830.181.110,09 
+2085 
+R$ 41.505.393,50 
+R$ 262.107.405,34 
+R$ -220.602.011,85 
+R$ -66.050.783.121,94 
+2086 
+R$ 35.427.563,07 
+R$ 224.290.867,36 
+R$ -188.863.304,29 
+R$ -66.239.646.426,22 
+2087 
+R$ 29.854.318,59 
+R$ 189.541.787,92 
+R$ -159.687.469,33 
+R$ -66.399.333.895,55 
+2088 
+R$ 25.048.722,10 
+R$ 159.535.500,29 
+R$ -134.486.778,19 
+R$ -66.533.820.673,74 
+2089 
+R$ 20.626.033,12 
+R$ 131.854.230,44 
+R$ -111.228.197,32 
+R$ -66.645.048.871,05 
+2090 
+R$ 16.768.915,62 
+R$ 107.668.876,79 
+R$ -90.899.961,17 
+R$ -66.735.948.832,23 
+2091 
+R$ 13.498.287,80 
+R$ 87.102.859,92 
+R$ -73.604.572,13 
+R$ -66.809.553.404,35 
+2092 
+R$ 10.685.862,37 
+R$ 69.365.822,70 
+R$ -58.679.960,33 
+R$ -66.868.233.364,68 
+2093 
+R$ 8.344.145,99 
+R$ 54.534.550,93 
+R$ -46.190.404,93 
+R$ -66.914.423.769,61 
+2094 
+R$ 6.406.979,50 
+R$ 42.219.606,76 
+R$ -35.812.627,27 
+R$ -66.950.236.396,88 
+2095 
+R$ 4.855.678,90 
+R$ 32.305.306,22 
+R$ -27.449.627,32 
+R$ -66.977.686.024,19 
+2096 
+R$ 3.612.882,02 
+R$ 24.320.286,64 
+R$ -20.707.404,62 
+R$ -66.998.393.428,82 
+2097 
+R$ 2.648.543,78 
+R$ 18.080.483,33 
+R$ -15.431.939,55 
+R$ -67.013.825.368,37 
+2098 
+R$ 1.917.471,45 
+R$ 13.316.599,43 
+R$ -11.399.127,97 
+R$ -67.025.224.496,34 
+2099 
+R$ 1.388.986,85 
+R$ 9.832.229,79 
+R$ -8.443.242,94 
+R$ -67.033.667.739,28 
+2100 
+R$ 978.700,04 
+R$ 7.097.162,86 
+R$ -6.118.462,81 
+R$ -67.039.786.202,09 
+Quadro 32: PROJEÇÃO ATUARIAL – RREO - Método IEN 
+EXERCÍCIO 
+RECEITAS 
+PREVIDENCIÁRIAS 
+(a) 
+DESPESAS 
+PREVIDENCIÁRIAS 
+(b) 
+RESULTADO 
+PREVIDENCIÁRIO (c) 
+= (a - b) 
+SALDO FINANCEIRO 
+DO EXERCÍCIO (d) = 
+("d" exercício 
+anterior) + (c) 
+2025 
+R$ 0,00 
+R$ 0,00 
+R$ 0,00 
+R$ 24.873.995,57 
+2026 
+R$ 280.393.070,88 
+R$ 1.009.437.130,95 
+R$ -729.044.060,07 
+R$ -704.170.064,50 
+2027 
+R$ 282.553.460,24 
+R$ 1.025.056.788,83 
+R$ -742.503.328,60 
+R$ -1.446.673.393,09 
+2028 
+R$ 285.982.328,69 
+R$ 1.044.333.641,84 
+R$ -758.351.313,15 
+R$ -2.205.024.706,24 
+2029 
+R$ 288.174.786,04 
+R$ 1.058.079.488,27 
+R$ -769.904.702,23 
+R$ -2.974.929.408,47 
+2030 
+R$ 282.970.270,54 
+R$ 1.073.172.547,37 
+R$ -790.202.276,83 
+R$ -3.765.131.685,30 
+2031 
+R$ 288.575.737,75 
+R$ 1.150.148.438,86 
+R$ -861.572.701,11 
+R$ -4.626.704.386,41 
+2032 
+R$ 298.486.688,64 
+R$ 1.222.080.789,45 
+R$ -923.594.100,81 
+R$ -5.550.298.487,23 
+2033 
+R$ 295.811.610,42 
+R$ 1.250.936.022,91 
+R$ -955.124.412,49 
+R$ -6.505.422.899,72 
+2034 
+R$ 296.228.803,91 
+R$ 1.322.128.205,55 
+R$ -1.025.899.401,64 
+R$ -7.531.322.301,36 
+2035 
+R$ 305.082.034,16 
+R$ 1.427.853.402,81 
+R$ -1.122.771.368,64 
+R$ -8.654.093.670,00 
+2036 
+R$ 307.702.384,06 
+R$ 1.510.248.834,26 
+R$ -1.202.546.450,20 
+R$ -9.856.640.120,20 
+2037 
+R$ 317.732.718,63 
+R$ 1.609.798.468,77 
+R$ -1.292.065.750,14 
+R$ -11.148.705.870,34 
+2038 
+R$ 327.737.938,03 
+R$ 1.673.489.164,80 
+R$ -1.345.751.226,77 
+R$ -12.494.457.097,11 
+
+
+[página 66]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 66 de 83 
+ 
+2039 
+R$ 330.359.216,66 
+R$ 1.682.616.379,35 
+R$ -1.352.257.162,69 
+R$ -13.846.714.259,79 
+2040 
+R$ 328.103.189,93 
+R$ 1.677.586.957,90 
+R$ -1.349.483.767,97 
+R$ -15.196.198.027,77 
+2041 
+R$ 322.998.945,79 
+R$ 1.688.741.596,69 
+R$ -1.365.742.650,90 
+R$ -16.561.940.678,67 
+2042 
+R$ 328.989.560,45 
+R$ 1.744.384.223,49 
+R$ -1.415.394.663,04 
+R$ -17.977.335.341,71 
+2043 
+R$ 313.437.932,83 
+R$ 1.769.036.774,25 
+R$ -1.455.598.841,42 
+R$ -19.432.934.183,13 
+2044 
+R$ 336.495.292,80 
+R$ 1.933.530.572,27 
+R$ -1.597.035.279,47 
+R$ -21.029.969.462,60 
+2045 
+R$ 341.258.811,39 
+R$ 1.962.468.200,94 
+R$ -1.621.209.389,55 
+R$ -22.651.178.852,15 
+2046 
+R$ 332.760.122,35 
+R$ 1.957.192.983,45 
+R$ -1.624.432.861,10 
+R$ -24.275.611.713,25 
+2047 
+R$ 325.590.806,53 
+R$ 2.014.043.787,59 
+R$ -1.688.452.981,06 
+R$ -25.964.064.694,31 
+2048 
+R$ 333.833.535,09 
+R$ 2.149.193.438,99 
+R$ -1.815.359.903,89 
+R$ -27.779.424.598,21 
+2049 
+R$ 352.191.473,20 
+R$ 2.259.652.487,64 
+R$ -1.907.461.014,44 
+R$ -29.686.885.612,65 
+2050 
+R$ 349.360.152,10 
+R$ 2.235.607.666,84 
+R$ -1.886.247.514,74 
+R$ -31.573.133.127,39 
+2051 
+R$ 345.658.508,77 
+R$ 2.205.046.586,65 
+R$ -1.859.388.077,88 
+R$ -33.432.521.205,27 
+2052 
+R$ 341.335.908,79 
+R$ 2.170.088.222,19 
+R$ -1.828.752.313,40 
+R$ -35.261.273.518,67 
+2053 
+R$ 330.892.926,87 
+R$ 2.131.734.269,53 
+R$ -1.800.841.342,66 
+R$ -37.062.114.861,33 
+2054 
+R$ 332.630.228,92 
+R$ 2.139.513.167,05 
+R$ -1.806.882.938,13 
+R$ -38.868.997.799,46 
+2055 
+R$ 323.328.354,30 
+R$ 2.102.739.317,95 
+R$ -1.779.410.963,64 
+R$ -40.648.408.763,10 
+2056 
+R$ 322.952.772,58 
+R$ 2.098.360.743,64 
+R$ -1.775.407.971,06 
+R$ -42.423.816.734,16 
+2057 
+R$ 317.208.145,93 
+R$ 2.057.060.490,33 
+R$ -1.739.852.344,40 
+R$ -44.163.669.078,55 
+2058 
+R$ 310.396.697,88 
+R$ 2.008.394.542,11 
+R$ -1.697.997.844,23 
+R$ -45.861.666.922,78 
+2059 
+R$ 303.256.645,85 
+R$ 1.955.948.014,73 
+R$ -1.652.691.368,88 
+R$ -47.514.358.291,67 
+2060 
+R$ 295.207.070,04 
+R$ 1.898.032.894,09 
+R$ -1.602.825.824,05 
+R$ -49.117.184.115,71 
+2061 
+R$ 286.691.571,83 
+R$ 1.837.582.534,11 
+R$ -1.550.890.962,28 
+R$ -50.668.075.078,00 
+2062 
+R$ 277.649.131,69 
+R$ 1.774.315.161,63 
+R$ -1.496.666.029,95 
+R$ -52.164.741.107,94 
+2063 
+R$ 268.114.299,98 
+R$ 1.708.442.060,35 
+R$ -1.440.327.760,37 
+R$ -53.605.068.868,31 
+2064 
+R$ 258.166.057,62 
+R$ 1.640.499.067,33 
+R$ -1.382.333.009,71 
+R$ -54.987.401.878,03 
+2065 
+R$ 247.862.923,80 
+R$ 1.570.909.019,05 
+R$ -1.323.046.095,24 
+R$ -56.310.447.973,27 
+2066 
+R$ 237.241.751,24 
+R$ 1.499.910.703,76 
+R$ -1.262.668.952,52 
+R$ -57.573.116.925,79 
+2067 
+R$ 226.337.103,78 
+R$ 1.427.729.973,09 
+R$ -1.201.392.869,31 
+R$ -58.774.509.795,10 
+2068 
+R$ 215.211.448,02 
+R$ 1.354.740.272,31 
+R$ -1.139.528.824,30 
+R$ -59.914.038.619,40 
+2069 
+R$ 203.887.895,36 
+R$ 1.281.085.273,97 
+R$ -1.077.197.378,61 
+R$ -60.991.235.998,01 
+2070 
+R$ 192.435.688,51 
+R$ 1.207.160.741,69 
+R$ -1.014.725.053,18 
+R$ -62.005.961.051,20 
+2071 
+R$ 180.855.750,84 
+R$ 1.132.960.929,96 
+R$ -952.105.179,12 
+R$ -62.958.066.230,32 
+2072 
+R$ 169.200.147,06 
+R$ 1.058.770.029,04 
+R$ -889.569.881,98 
+R$ -63.847.636.112,30 
+2073 
+R$ 157.571.354,84 
+R$ 985.160.782,07 
+R$ -827.589.427,23 
+R$ -64.675.225.539,53 
+2074 
+R$ 145.999.799,46 
+R$ 912.271.314,65 
+R$ -766.271.515,19 
+R$ -65.441.497.054,72 
+2075 
+R$ 134.562.424,34 
+R$ 840.531.298,57 
+R$ -705.968.874,22 
+R$ -66.147.465.928,94 
+2076 
+R$ 123.305.225,67 
+R$ 770.172.299,06 
+R$ -646.867.073,39 
+R$ -66.794.333.002,34 
+2077 
+R$ 112.316.228,14 
+R$ 701.692.435,78 
+R$ -589.376.207,64 
+R$ -67.383.709.209,98 
+
+
+[página 67]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 67 de 83 
+ 
+2078 
+R$ 101.654.228,51 
+R$ 635.379.600,26 
+R$ -533.725.371,75 
+R$ -67.917.434.581,73 
+2079 
+R$ 91.393.221,67 
+R$ 571.660.185,93 
+R$ -480.266.964,26 
+R$ -68.397.701.545,99 
+2080 
+R$ 81.620.883,63 
+R$ 511.034.221,18 
+R$ -429.413.337,55 
+R$ -68.827.114.883,54 
+2081 
+R$ 72.397.952,61 
+R$ 453.832.850,09 
+R$ -381.434.897,48 
+R$ -69.208.549.781,01 
+2082 
+R$ 63.693.922,96 
+R$ 399.860.703,92 
+R$ -336.166.780,96 
+R$ -69.544.716.561,98 
+2083 
+R$ 55.662.127,02 
+R$ 350.047.773,77 
+R$ -294.385.646,75 
+R$ -69.839.102.208,73 
+2084 
+R$ 48.259.149,56 
+R$ 304.059.175,94 
+R$ -255.800.026,38 
+R$ -70.094.902.235,10 
+2085 
+R$ 41.505.393,50 
+R$ 262.107.405,34 
+R$ -220.602.011,85 
+R$ -70.315.504.246,95 
+2086 
+R$ 35.427.563,07 
+R$ 224.290.867,36 
+R$ -188.863.304,29 
+R$ -70.504.367.551,24 
+2087 
+R$ 29.854.318,59 
+R$ 189.541.787,92 
+R$ -159.687.469,33 
+R$ -70.664.055.020,56 
+2088 
+R$ 25.048.722,10 
+R$ 159.535.500,29 
+R$ -134.486.778,19 
+R$ -70.798.541.798,75 
+2089 
+R$ 20.626.033,12 
+R$ 131.854.230,44 
+R$ -111.228.197,32 
+R$ -70.909.769.996,07 
+2090 
+R$ 16.768.915,62 
+R$ 107.668.876,79 
+R$ -90.899.961,17 
+R$ -71.000.669.957,24 
+2091 
+R$ 13.498.287,80 
+R$ 87.102.859,92 
+R$ -73.604.572,13 
+R$ -71.074.274.529,37 
+2092 
+R$ 10.685.862,37 
+R$ 69.365.822,70 
+R$ -58.679.960,33 
+R$ -71.132.954.489,69 
+2093 
+R$ 8.344.145,99 
+R$ 54.534.550,93 
+R$ -46.190.404,93 
+R$ -71.179.144.894,63 
+2094 
+R$ 6.406.979,50 
+R$ 42.219.606,76 
+R$ -35.812.627,27 
+R$ -71.214.957.521,89 
+2095 
+R$ 4.855.678,90 
+R$ 32.305.306,22 
+R$ -27.449.627,32 
+R$ -71.242.407.149,21 
+2096 
+R$ 3.612.882,02 
+R$ 24.320.286,64 
+R$ -20.707.404,62 
+R$ -71.263.114.553,83 
+2097 
+R$ 2.648.543,78 
+R$ 18.080.483,33 
+R$ -15.431.939,55 
+R$ -71.278.546.493,38 
+2098 
+R$ 1.917.471,45 
+R$ 13.316.599,43 
+R$ -11.399.127,97 
+R$ -71.289.945.621,35 
+2099 
+R$ 1.388.986,85 
+R$ 9.832.229,79 
+R$ -8.443.242,94 
+R$ -71.298.388.864,29 
+2100 
+R$ 978.700,04 
+R$ 7.097.162,86 
+R$ -6.118.462,81 
+R$ -71.304.507.327,11 
+ 
+ 
+
+
+[página 68]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 68 de 83 
+ 
+ 
+ANEXO 7: RESULTADO DA DURAÇÃO DO PASSIVO E ANÁLISE 
+EVOLUTIVA 
+A duração do passivo corresponde ao valor médio, em anos, dos prazos dos fluxos 
+de pagamentos de benefícios do RPPS, líquidos das contribuições dos aposentados e 
+pensionistas, ponderados pelos valores presentes desses fluxos.  
+ 
+ANOS 
+Evolução da Duração do Passivo 
+2022 
+18,77 
+2023 
+18,96 
+2024 
+18,47 
+2025 
+19,39 
+2026 
+17,87 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 69]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 69 de 83 
+ 
+ 
+ANEXO 8: RESULTADO DA DEMONSTRAÇÃO DE VIABILIDADE DO 
+PLANO DE CUSTEIO 
+Este anexo tem como intuito demonstrar a adequação do plano de custeio do 
+RPPS à sua capacidade orçamentária e financeira e aos limites de gastos com pessoal 
+impostos pela Lei Complementar nº 101, de 2000, na qual deverão ser garantidos os 
+recursos econômicos suficientes para honrar os compromissos estabelecidos no plano 
+de custeio e na segregação da massa. 
+Para isso, o Demonstrativo de Viabilidade do Plano de Custeio contemplará 
+informações estruturadas relativas ao histórico de receitas e despesas do ente federativo, 
+às projeções de receitas e despesas do RPPS e ao plano de equacionamento do deficit 
+atuarial do regime e o cálculo de indicadores que visem avaliar o impacto do plano de 
+custeio para a situação financeira e fiscal do ente federativo, considerando-se o 
+equilíbrio financeiro e atuarial do RPPS. 
+ 
+Quadro 1 – DESPESA COM PESSOAL 2025 
+DESPESA COM PESSOAL 
+DESPESAS EXECUTADAS 
+(Últimos 12 Meses) 
+DESPESA BRUTA COM PESSOAL (I) 
+21.076.128.540,59 
+    Pessoal Ativo 
+        
+15.415.612.976,97 
+    Pessoal Inativo e Pensionistas 
+        
+5.660.512.529,11 
+    Outras despesas de pessoal decorrentes de contratos de terceirização (§ 1º do art. 18 da LRF) 
+        
+3.034,51 
+DESPESAS NÃO COMPUTADAS (§ 1º do art. 19 da LRF) (II) 
+        
+5.098.602.870,56 
+Indenizações por Demissão e Incentivos à Demissão Voluntária 
+        
+109.347.985,15 
+Decorrentes de Decisão Judicial de período anterior ao da apuração/Instrução Normativa TCE/PR 56/2011 - IRRF 
+      
+382.850.874,07 
+Despesas de Exercícios Anteriores de período anterior ao da apuração 
+        
+547.320.471,32 
+Inativos e Pensionistas com Recursos Vinculados 
+        
+4.211.261.016,63 
+DESPESA LÍQUIDA COM PESSOAL (III) = (I - II) 
+        
+15.977.525.670,03 
+DESPESA TOTAL COM PESSOAL - DTP (IV) = (III a + III b) 
+        
+15.977.525.670,03 
+  
+        
+  
+APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL 
+VALOR 
+RECEITA CORRENTE LÍQUIDA - RCL (V) 
+        
+37.257.271.565,12 
+% do DESPESA TOTAL COM PESSOAL - DTP sobre a RCL (VI) = (IV/V)*100 
+        
+42,88% 
+LIMITE MÁXIMO (incisos I, II e III, art. 20 da LRF) - <%> 
+60,0% 
+LIMITE PRUDENCIAL (parágrafo único, art. 22 da LRF) - <%> 
+        
+57,0% 
+LIMITE DE ALERTA (inciso II do § 1º do art. 59 da LRF) - <%> 
+        
+54,0% 
+ 
+Quadro 2 - Variação Média da Receita e da Despesa Para Projeção 
+Variação Média - RECEITA CORRENTE LÍQUIDA - RCL 
+8,07% 
+Variação Média - DESPESA LÍQUIDA COM PESSOAL 
+4,06% 
+ 
+
+
+[página 70]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 70 de 83 
+ 
+ 
+Quadro 3 -  RCL e DESPESA LIQUIDA com Pessoal Anual 
+ANO 
+RECEITA CORRENTE LÍQUIDA 
+- RCL 
+DESPESA LÍQUIDA COM 
+PESSOAL 
+Inflação 
+do Ano 
+2017 
+13.389.766.593,46 
+7.959.480.238,45 
+2,95% 
+2018 
+15.226.929.608,40 
+10.378.550.881,66 
+3,75% 
+2019 
+17.154.484.294,75 
+10.667.242.516,18 
+4,31% 
+2020 
+20.481.972.452,51 
+10.697.955.372,08 
+4,52% 
+2021 
+24.604.584.741,02 
+10.912.614.774,68 
+10,06% 
+2022 
+29.374.848.838,94 
+12.583.879.022,94 
+5,79% 
+2023 
+30.863.753.729,07 
+13.627.431.939,93 
+4,62% 
+2024 
+32.886.763.926,20 
+14.852.542.517,89 
+4,83% 
+2025 
+37.257.271.565,12 
+15.977.525.670,03 
+4,26% 
+ 
+QUADRO 4: VIABILIDADE DO PLANO DE CUSTEIO 
+ANO 
+No. 
+Impacto da Despesa Total 
+de Pessoal na RCL 
+Relação com Limite Pruden-
+cial (Parágrafo único do art. 
+22 da LRF) 
+Efetividade do Plano de 
+Amortização 
+2026 
+0 
+41,36% 
+-19,38% 
+  
+2027 
+1 
+39,76% 
+-22,49% 
+5,11% 
+2028 
+2 
+38,29% 
+-25,37% 
+5,21% 
+2029 
+3 
+36,87% 
+-28,14% 
+5,28% 
+2030 
+4 
+35,50% 
+-30,80% 
+5,02% 
+2031 
+5 
+34,18% 
+-33,37% 
+5,07% 
+2032 
+6 
+32,91% 
+-35,84% 
+5,11% 
+2033 
+7 
+31,69% 
+-38,22% 
+5,14% 
+2034 
+8 
+30,52% 
+-40,51% 
+5,14% 
+2035 
+9 
+29,38% 
+-42,72% 
+5,13% 
+2036 
+10 
+28,29% 
+-44,85% 
+5,12% 
+2037 
+11 
+27,24% 
+-46,89% 
+5,09% 
+2038 
+12 
+26,23% 
+-48,86% 
+5,05% 
+2039 
+13 
+25,26% 
+-50,76% 
+5,21% 
+2040 
+14 
+24,32% 
+-52,59% 
+5,14% 
+2041 
+15 
+23,42% 
+-54,34% 
+5,07% 
+2042 
+16 
+22,55% 
+-56,04% 
+5,17% 
+2043 
+17 
+21,72% 
+-57,67% 
+5,08% 
+2044 
+18 
+20,91% 
+-59,24% 
+5,15% 
+2045 
+19 
+20,13% 
+-60,75% 
+5,19% 
+2046 
+20 
+19,39% 
+-62,21% 
+5,08% 
+
+
+[página 71]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 71 de 83 
+ 
+2047 
+21 
+18,67% 
+-63,61% 
+5,10% 
+2048 
+22 
+17,98% 
+-64,96% 
+5,11% 
+2049 
+23 
+17,31% 
+-66,26% 
+5,10% 
+2050 
+24 
+16,67% 
+-67,51% 
+5,09% 
+2051 
+25 
+16,05% 
+-68,72% 
+5,17% 
+2052 
+26 
+15,45% 
+-69,88% 
+5,13% 
+2053 
+27 
+14,88% 
+-70,99% 
+5,17% 
+2054 
+28 
+14,33% 
+-72,07% 
+5,11% 
+2055 
+29 
+13,80% 
+-73,11% 
+5,13% 
+2056 
+30 
+13,28% 
+-74,10% 
+5,14% 
+2057 
+31 
+12,79% 
+-75,07% 
+5,13% 
+2058 
+32 
+12,32% 
+-75,99% 
+5,11% 
+2059 
+33 
+11,86% 
+-76,88% 
+5,16% 
+2060 
+34 
+11,42% 
+-77,74% 
+5,12% 
+2061 
+35 
+11,00% 
+-78,56% 
+5,13% 
+2062 
+36 
+10,59% 
+-79,36% 
+5,14% 
+2063 
+37 
+10,20% 
+-80,13% 
+28,41% 
+2064 
+38 
+9,82% 
+-80,86% 
+-100,00% 
+2065 
+39 
+9,45% 
+-81,57% 
+ 
+2066 
+40 
+9,10% 
+-82,26% 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 72]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 72 de 83 
+ 
+ANEXO 9: TÁBUAS EM GERAL 
+A seguir as tábuas de mortalidade de válidos e inválidos utilizadas nesta Avaliação 
+Atuarial: 
+ Quadro 33: Mortalidade Geral - IBGE 2022 P/ Sexo 
+IDADE 
+FEMININA 
+MASCULINA 
+X 
+q (x) 
+e (x) 
+q (x) 
+e (x) 
+0 
+0.01168638 
+78.96 
+0.01394032 
+71.96 
+1 
+0.00086714 
+78.89 
+0.00093524 
+71.98 
+2 
+0.00063078 
+77.96 
+0.00071899 
+71.05 
+3 
+0.00046448 
+77.01 
+0.00055583 
+70.10 
+4 
+0.00035084 
+76.05 
+0.00043479 
+69.14 
+5 
+0.00027575 
+75.07 
+0.00034678 
+68.17 
+6 
+0.00022887 
+74.09 
+0.00028476 
+67.19 
+7 
+0.00020277 
+73.11 
+0.00024328 
+66.21 
+8 
+0.00019210 
+72.13 
+0.00021877 
+65.22 
+9 
+0.00019402 
+71.14 
+0.00020948 
+64.24 
+10 
+0.00020646 
+70.15 
+0.00021608 
+63.25 
+11 
+0.00022838 
+69.17 
+0.00024218 
+62.27 
+12 
+0.00025868 
+68.18 
+0.00029542 
+61.28 
+13 
+0.00029593 
+67.20 
+0.00039015 
+60.30 
+14 
+0.00033857 
+66.22 
+0.00054643 
+59.32 
+15 
+0.00038434 
+65.24 
+0.00078962 
+58.35 
+16 
+0.00043118 
+64.27 
+0.00113173 
+57.40 
+17 
+0.00047686 
+63.30 
+0.00155032 
+56.46 
+18 
+0.00051971 
+62.33 
+0.00198246 
+55.55 
+19 
+0.00055852 
+61.36 
+0.00233505 
+54.66 
+20 
+0.00059329 
+60.39 
+0.00256261 
+53.79 
+21 
+0.00062467 
+59.43 
+0.00266742 
+52.92 
+22 
+0.00065376 
+58.46 
+0.00269288 
+52.06 
+23 
+0.00068177 
+57.50 
+0.00269115 
+51.20 
+24 
+0.00070937 
+56.54 
+0.00268815 
+50.34 
+25 
+0.00073707 
+55.58 
+0.00269859 
+49.47 
+26 
+0.00076497 
+54.62 
+0.00271885 
+48.61 
+27 
+0.00079319 
+53.66 
+0.00274135 
+47.74 
+28 
+0.00082236 
+52.70 
+0.00276133 
+46.87 
+29 
+0.00085346 
+51.75 
+0.00277597 
+46.00 
+30 
+0.00088815 
+50.79 
+0.00278812 
+45.12 
+
+
+[página 73]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 73 de 83 
+ 
+31 
+0.00092838 
+49.84 
+0.00280239 
+44.25 
+32 
+0.00097583 
+48.88 
+0.00282364 
+43.37 
+33 
+0.00103203 
+47.93 
+0.00285647 
+42.49 
+34 
+0.00109734 
+46.98 
+0.00290298 
+41.61 
+35 
+0.00117147 
+46.03 
+0.00296440 
+40.73 
+36 
+0.00125340 
+45.08 
+0.00304091 
+39.85 
+37 
+0.00134168 
+44.14 
+0.00313263 
+38.97 
+38 
+0.00143613 
+43.20 
+0.00324125 
+38.09 
+39 
+0.00153740 
+42.26 
+0.00336955 
+37.21 
+40 
+0.00164823 
+41.32 
+0.00352213 
+36.34 
+41 
+0.00177273 
+40.39 
+0.00370468 
+35.47 
+42 
+0.00191448 
+39.46 
+0.00392130 
+34.60 
+43 
+0.00207669 
+38.54 
+0.00417495 
+33.73 
+44 
+0.00225897 
+37.62 
+0.00446357 
+32.87 
+45 
+0.00245794 
+36.70 
+0.00478114 
+32.01 
+46 
+0.00266751 
+35.79 
+0.00511912 
+31.17 
+47 
+0.00287938 
+34.88 
+0.00546707 
+30.32 
+48 
+0.00308920 
+33.98 
+0.00582209 
+29.49 
+49 
+0.00329627 
+33.09 
+0.00618776 
+28.66 
+50 
+0.00350708 
+32.19 
+0.00657882 
+27.83 
+51 
+0.00373407 
+31.31 
+0.00701919 
+27.01 
+52 
+0.00398966 
+30.42 
+0.00753027 
+26.20 
+53 
+0.00428653 
+29.54 
+0.00813168 
+25.40 
+54 
+0.00463134 
+28.67 
+0.00882784 
+24.60 
+55 
+0.00502514 
+27.80 
+0.00960776 
+23.81 
+56 
+0.00546481 
+26.93 
+0.01044946 
+23.04 
+57 
+0.00594272 
+26.08 
+0.01131952 
+22.28 
+58 
+0.00645572 
+25.23 
+0.01219856 
+21.53 
+59 
+0.00700615 
+24.39 
+0.01308467 
+20.79 
+60 
+0.00760503 
+23.56 
+0.01400180 
+20.06 
+61 
+0.00827339 
+22.74 
+0.01500160 
+19.33 
+62 
+0.00903167 
+21.92 
+0.01613308 
+18.62 
+63 
+0.00989849 
+21.12 
+0.01744027 
+17.92 
+64 
+0.01088061 
+20.33 
+0.01893891 
+17.23 
+65 
+0.01196766 
+19.54 
+0.02060665 
+16.55 
+66 
+0.01314058 
+18.77 
+0.02240209 
+15.89 
+67 
+0.01437106 
+18.02 
+0.02426259 
+15.24 
+68 
+0.01564602 
+17.27 
+0.02615271 
+14.61 
+69 
+0.01697945 
+16.54 
+0.02808412 
+13.99 
+
+
+[página 74]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 74 de 83 
+ 
+70 
+0.01841478 
+15.82 
+0.03011652 
+13.38 
+71 
+0.02003559 
+15.10 
+0.03237282 
+12.78 
+72 
+0.02192773 
+14.40 
+0.03497063 
+12.19 
+73 
+0.02416876 
+13.71 
+0.03800373 
+11.61 
+74 
+0.02680608 
+13.04 
+0.04150990 
+11.05 
+75 
+0.02982294 
+12.39 
+0.04542311 
+10.51 
+76 
+0.03317326 
+11.75 
+0.04963972 
+9.98 
+77 
+0.03677748 
+11.14 
+0.05402300 
+9.48 
+78 
+0.04058891 
+10.54 
+0.05850429 
+8.99 
+79 
+0.04466077 
+9.97 
+0.06317835 
+8.52 
+80 
+0.04912981 
+9.41 
+0.06825638 
+8.06 
+81 
+0.05426806 
+8.87 
+0.07412252 
+7.61 
+82 
+0.06035468 
+8.35 
+0.08113914 
+7.18 
+83 
+0.06758119 
+7.86 
+0.08950872 
+6.77 
+84 
+0.07600319 
+7.39 
+0.09923260 
+6.39 
+85 
+0.08532962 
+6.96 
+0.10984481 
+6.04 
+86 
+0.09508786 
+6.56 
+0.12067368 
+5.72 
+87 
+0.10468715 
+6.20 
+0.13095818 
+5.44 
+88 
+0.11363776 
+5.86 
+0.14011900 
+5.18 
+89 
+0.12195353 
+5.53 
+0.14824709 
+4.92 
+90 
+0.12521323 
+5.20 
+0.14916785 
+4.65 
+91 
+0.13372595 
+4.88 
+0.15715547 
+4.38 
+92 
+0.14334904 
+4.55 
+0.16644006 
+4.10 
+93 
+0.15431544 
+4.23 
+0.17731217 
+3.82 
+94 
+0.16692603 
+3.91 
+0.19015160 
+3.54 
+95 
+0.18157550 
+3.59 
+0.20546321 
+3.25 
+96 
+0.19879045 
+3.28 
+0.22393052 
+2.96 
+97 
+0.21928663 
+2.97 
+0.24649751 
+2.67 
+98 
+0.24405653 
+2.66 
+0.27449561 
+2.38 
+99 
+0.27450583 
+2.36 
+0.30984256 
+2.09 
+100 
+0.31266697 
+2.06 
+0.35535051 
+1.81 
+101 
+0.36152793 
+1.77 
+0.41517031 
+1.53 
+102 
+0.42549372 
+1.49 
+0.49525730 
+1.26 
+103 
+0.51080275 
+1.22 
+0.60297368 
+1.01 
+104 
+0.62471642 
+0.97 
+0.74177440 
+0.79 
+105 
+0.76841300 
+0.75 
+0.89029687 
+0.61 
+106 
+0.91272000 
+0.59 
+0.98242761 
+0.52 
+107 
+0.98927678 
+0.51 
+0.99963985 
+0.50 
+108 
+0.99987049 
+0.50 
+0.99999987 
+0.50 
+
+
+[página 75]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 75 de 83 
+ 
+109 
+0.99999998 
+0.50 
+1.00000000 
+0.50 
+110 
+1.00000000 
+0.50 
+1.00000000 
+0.50 
+111 
+1.00000000 
+0.50 
+1.00000000 
+0.50 
+ 
+Quadro 34: Mortalidade de Inválidos IBGE 2022 P/ Sexo 
+IDADE 
+FEMININA 
+MASCULINA 
+Entrada em 
+Invalidez - 
+Alvaro Vindas 
+X 
+q (x) 
+e (x) 
+q (x) 
+e (x) 
+i (x) 
+0 
+0.01168638 
+78.96 
+0.01394032 
+71.96 
+0.00000000 
+1 
+0.00086714 
+78.89 
+0.00093524 
+71.98 
+0.00000000 
+2 
+0.00063078 
+77.96 
+0.00071899 
+71.05 
+0.00000000 
+3 
+0.00046448 
+77.01 
+0.00055583 
+70.10 
+0.00000000 
+4 
+0.00035084 
+76.05 
+0.00043479 
+69.14 
+0.00000000 
+5 
+0.00027575 
+75.07 
+0.00034678 
+68.17 
+0.00000000 
+6 
+0.00022887 
+74.09 
+0.00028476 
+67.19 
+0.00000000 
+7 
+0.00020277 
+73.11 
+0.00024328 
+66.21 
+0.00000000 
+8 
+0.00019210 
+72.13 
+0.00021877 
+65.22 
+0.00000000 
+9 
+0.00019402 
+71.14 
+0.00020948 
+64.24 
+0.00000000 
+10 
+0.00020646 
+70.15 
+0.00021608 
+63.25 
+0.00000000 
+11 
+0.00022838 
+69.17 
+0.00024218 
+62.27 
+0.00000000 
+12 
+0.00025868 
+68.18 
+0.00029542 
+61.28 
+0.00000000 
+13 
+0.00029593 
+67.20 
+0.00039015 
+60.30 
+0.00000000 
+14 
+0.00033857 
+66.22 
+0.00054643 
+59.32 
+0.00000000 
+15 
+0.00038434 
+65.24 
+0.00078962 
+58.35 
+0.00057500 
+16 
+0.00043118 
+64.27 
+0.00113173 
+57.40 
+0.00057300 
+17 
+0.00047686 
+63.30 
+0.00155032 
+56.46 
+0.00057200 
+18 
+0.00051971 
+62.33 
+0.00198246 
+55.55 
+0.00057000 
+19 
+0.00055852 
+61.36 
+0.00233505 
+54.66 
+0.00056900 
+20 
+0.00059329 
+60.39 
+0.00256261 
+53.79 
+0.00056900 
+21 
+0.00062467 
+59.43 
+0.00266742 
+52.92 
+0.00056900 
+22 
+0.00065376 
+58.46 
+0.00269288 
+52.06 
+0.00056900 
+23 
+0.00068177 
+57.50 
+0.00269115 
+51.20 
+0.00057000 
+24 
+0.00070937 
+56.54 
+0.00268815 
+50.34 
+0.00057200 
+25 
+0.00073707 
+55.58 
+0.00269859 
+49.47 
+0.00057500 
+26 
+0.00076497 
+54.62 
+0.00271885 
+48.61 
+0.00057900 
+27 
+0.00079319 
+53.66 
+0.00274135 
+47.74 
+0.00058300 
+28 
+0.00082236 
+52.70 
+0.00276133 
+46.87 
+0.00058900 
+29 
+0.00085346 
+51.75 
+0.00277597 
+46.00 
+0.00059600 
+30 
+0.00088815 
+50.79 
+0.00278812 
+45.12 
+0.00060500 
+
+
+[página 76]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 76 de 83 
+ 
+31 
+0.00092838 
+49.84 
+0.00280239 
+44.25 
+0.00061500 
+32 
+0.00097583 
+48.88 
+0.00282364 
+43.37 
+0.00062800 
+33 
+0.00103203 
+47.93 
+0.00285647 
+42.49 
+0.00064300 
+34 
+0.00109734 
+46.98 
+0.00290298 
+41.61 
+0.00066000 
+35 
+0.00117147 
+46.03 
+0.00296440 
+40.73 
+0.00068100 
+36 
+0.00125340 
+45.08 
+0.00304091 
+39.85 
+0.00070400 
+37 
+0.00134168 
+44.14 
+0.00313263 
+38.97 
+0.00073200 
+38 
+0.00143613 
+43.20 
+0.00324125 
+38.09 
+0.00076400 
+39 
+0.00153740 
+42.26 
+0.00336955 
+37.21 
+0.00080100 
+40 
+0.00164823 
+41.32 
+0.00352213 
+36.34 
+0.00084400 
+41 
+0.00177273 
+40.39 
+0.00370468 
+35.47 
+0.00089300 
+42 
+0.00191448 
+39.46 
+0.00392130 
+34.60 
+0.00094900 
+43 
+0.00207669 
+38.54 
+0.00417495 
+33.73 
+0.00101400 
+44 
+0.00225897 
+37.62 
+0.00446357 
+32.87 
+0.00108800 
+45 
+0.00245794 
+36.70 
+0.00478114 
+32.01 
+0.00117400 
+46 
+0.00266751 
+35.79 
+0.00511912 
+31.17 
+0.00127100 
+47 
+0.00287938 
+34.88 
+0.00546707 
+30.32 
+0.00138300 
+48 
+0.00308920 
+33.98 
+0.00582209 
+29.49 
+0.00151100 
+49 
+0.00329627 
+33.09 
+0.00618776 
+28.66 
+0.00165700 
+50 
+0.00350708 
+32.19 
+0.00657882 
+27.83 
+0.00182300 
+51 
+0.00373407 
+31.31 
+0.00701919 
+27.01 
+0.00201400 
+52 
+0.00398966 
+30.42 
+0.00753027 
+26.20 
+0.00223100 
+53 
+0.00428653 
+29.54 
+0.00813168 
+25.40 
+0.00247900 
+54 
+0.00463134 
+28.67 
+0.00882784 
+24.60 
+0.00276200 
+55 
+0.00502514 
+27.80 
+0.00960776 
+23.81 
+0.00308900 
+56 
+0.00546481 
+26.93 
+0.01044946 
+23.04 
+0.00345200 
+57 
+0.00594272 
+26.08 
+0.01131952 
+22.28 
+0.00387200 
+58 
+0.00645572 
+25.23 
+0.01219856 
+21.53 
+0.00435000 
+59 
+0.00700615 
+24.39 
+0.01308467 
+20.79 
+0.00489500 
+60 
+0.00760503 
+23.56 
+0.01400180 
+20.06 
+0.00551600 
+61 
+0.00827339 
+22.74 
+0.01500160 
+19.33 
+0.00622300 
+62 
+0.00903167 
+21.92 
+0.01613308 
+18.62 
+0.00702900 
+63 
+0.00989849 
+21.12 
+0.01744027 
+17.92 
+0.00794700 
+64 
+0.01088061 
+20.33 
+0.01893891 
+17.23 
+0.00899300 
+65 
+0.01196766 
+19.54 
+0.02060665 
+16.55 
+0.01018300 
+66 
+0.01314058 
+18.77 
+0.02240209 
+15.89 
+0.01154200 
+67 
+0.01437106 
+18.02 
+0.02426259 
+15.24 
+0.01308700 
+68 
+0.01564602 
+17.27 
+0.02615271 
+14.61 
+0.01484700 
+69 
+0.01697945 
+16.54 
+0.02808412 
+13.99 
+0.01685200 
+
+
+[página 77]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 77 de 83 
+ 
+70 
+0.01841478 
+15.82 
+0.03011652 
+13.38 
+0.01913500 
+71 
+0.02003559 
+15.10 
+0.03237282 
+12.78 
+0.02173400 
+72 
+0.02192773 
+14.40 
+0.03497063 
+12.19 
+0.02469500 
+73 
+0.02416876 
+13.71 
+0.03800373 
+11.61 
+0.02806600 
+74 
+0.02680608 
+13.04 
+0.04150990 
+11.05 
+0.03190400 
+75 
+0.02982294 
+12.39 
+0.04542311 
+10.51 
+0.03627500 
+76 
+0.03317326 
+11.75 
+0.04963972 
+9.98 
+0.04125200 
+77 
+0.03677748 
+11.14 
+0.05402300 
+9.48 
+0.04691900 
+78 
+0.04058891 
+10.54 
+0.05850429 
+8.99 
+0.05537100 
+79 
+0.04466077 
+9.97 
+0.06317835 
+8.52 
+0.06071800 
+80 
+0.04912981 
+9.41 
+0.06825638 
+8.06 
+0.06908400 
+81 
+0.05426806 
+8.87 
+0.07412252 
+7.61 
+0.07860800 
+82 
+0.06035468 
+8.35 
+0.08113914 
+7.18 
+0.08945300 
+83 
+0.06758119 
+7.86 
+0.08950872 
+6.77 
+0.10180000 
+84 
+0.07600319 
+7.39 
+0.09923260 
+6.39 
+0.11585900 
+85 
+0.08532962 
+6.96 
+0.10984481 
+6.04 
+0.13180500 
+86 
+0.09508786 
+6.56 
+0.12067368 
+5.72 
+0.15009000 
+87 
+0.10468715 
+6.20 
+0.13095818 
+5.44 
+0.17084000 
+88 
+0.11363776 
+5.86 
+0.14011900 
+5.18 
+0.19446500 
+89 
+0.12195353 
+5.53 
+0.14824709 
+4.92 
+0.22136300 
+90 
+0.12521323 
+5.20 
+0.14916785 
+4.65 
+0.25198800 
+ 
+ 
+
+
+[página 78]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 78 de 83 
+ 
+ 
+ANEXO 10 – GANHOS E PERDAS ATUARIAIS 
+Conforme previsto na Nota Técnica Atuarial, a análise de ganhos e perdas 
+atuariais dependerá da própria fonte geradora de divergência entre Avaliações Atuariais. 
+Considerando divergência proveniente de premissa, poderá ser apresentado Plano de 
+Contas das premissas divergentes e o ganho ou perda atuarial será apresentado de 
+forma consolidada. No entanto, se a divergência for causada principalmente por variação 
+cadastral, poderá se apresentado resultado a nível de servidor que fundamentará o 
+ganho ou a perda atuarial causada pela variação na base. Finalmente, alteração 
+proveniente de alteração legal poderá ser feita por análise temporal do Plano de Contas.  
+ORA-OUTROS RESULTADOS ABRANGENTES 
+31/12/2025 
+(1) Ganhos/Perdas Ativos 
+R$ 6.023.078,22 
+•         Ativos 
+R$ 6.023.078,22 
+•      Parcelamentos 
+R$ 0,00 
+(2) Ganhos/Perdas Atuariais da Obrigação por Mudança de Premissas 
+R$ 1.759.434.483,12 
+(a) Efeito de Transição de Exercício 
+R$ 1.062.439.376,46 
+•         Alteração da Base Cadastral e Valores Previstos e Não Ocorridos 
+R$ 1.062.439.376,46 
+(c) Efeito da Alteração de Premissas Financeiras 
+R$ 696.995.106,66 
+•         Meta Atuarial 
+R$ 696.995.106,66 
+(b) Efeito da Alteração de Premissas 
+R$ 0,00 
+•         Mudança do CRESCIMENTO SALARIAL 
+R$ 0,00 
+(1) +(2) Ganhos/Perda Atuarial Total 
+R$ 1.765.457.561,34 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 79]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 79 de 83 
+ 
+ 
+ANEXO 11 – SENSIBILIDADES DAS PREMISSAS ATUARIAIS  
+Para análise de sensibilidade das premissas, serão apresentados diversos Planos 
+de Contas considerando premissas divergentes. 
+ 
+ 
+Discriminação 
+IBGE 2022 
+IBGE 2015 
+(-) Valor Presente dos Benefícios Futuros (Aposentados) 
+R$ -11.962.336.327,94 
+R$ -12.271.838.214,71 
+(+) Valor Presente das Contribuições Futuras Participante (Aposentados) 
+R$ 1.381.606.040,88 
+R$ 1.419.086.540,10 
+(+) Valor Presente das Contribuições Futuras Patrocinador (Aposentados) 
+R$ 0,00 
+R$ 0,00 
+(-) Valor Presente dos Benefícios Futuros (Pensionistas) 
+R$ -2.895.552.405,70 
+R$ -2.782.981.841,33 
+(+) Valor Presente das Contribuições Futuras Participante (Pensionistas) 
+R$ 324.652.330,33 
+R$ 312.084.346,76 
+(+) Valor Presente das Contribuições Futuras Patrocinador (Pensionistas) 
+R$ 0,00 
+R$ 0,00 
+(+) Valor da Compensação Previdenciária (Beneficios Concedidos) 
+R$ 0,00 
+R$ 0,00 
+(=) Reserva Matemática de Benefícios Concedidos (RMB - Concedidos) 
+R$ -13.151.630.362,43 
+R$ -13.323.649.169,18 
+(-) Valor Presente dos Benefícios Futuros (A Conceder) 
+R$ -12.683.810.959,74 
+R$ -13.139.735.385,62 
+(+) Valor Presente das Contribuições Futuras Participante 
+R$ 3.098.779.263,73 
+R$ 3.163.712.295,10 
+(+) Valor Presente das Contribuições Futuras Patrocinador 
+R$ 0,00 
+R$ 0,00 
+(+) Valor da Compensação Previdenciária (Beneficios a Conceder) 
+R$ 634.190.548,00 
+R$ 656.986.769,31 
+(=) Reserva Matemática de Benefícios a Conceder (RMB a Conceder) 
+R$ -8.950.841.148,01 
+R$ -9.319.036.321,20 
+(=) Reserva Matemática (RMBC + RMBaC) 
+R$ -22.102.471.510,44 
+R$ -22.642.685.490,38 
+(+) Valor Presente dos Acordos de Parcelamentos 
+R$ 0,00 
+R$ 0,00 
+(+) Ativo Líquido do Plano 
+R$ 24.873.995,57 
+R$ 24.873.995,57 
+(=) Ativo Total do Plano 
+R$ 24.873.995,57 
+R$ 24.873.995,57 
+    Déficit Técnico Atuarial 
+R$ -22.077.597.514,87 
+R$ -22.617.811.494,81 
+    RESERVA A AMORTIZAR 
+R$ -22.077.597.514,87 
+R$ -22.617.811.494,81 
+ 
+
+
+[página 80]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+ 
+Página 80 de 83 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Discriminação 
+META 5,13% 
+META 0% 
+(-) Valor Presente dos Benefícios Futuros (Aposentados) 
+R$ -11.962.336.327,94 
+R$ -24.846.555.596,66 
+(+) Valor Presente das Contribuições Futuras Participante (Aposentados) 
+R$ 1.381.606.040,88 
+R$ 2.856.148.979,54 
+(+) Valor Presente das Contribuições Futuras Patrocinador (Aposentados) 
+R$ 0,00 
+R$ 0,00 
+(-) Valor Presente dos Benefícios Futuros (Pensionistas) 
+R$ -2.895.552.405,70 
+R$ -6.320.558.063,12 
+(+) Valor Presente das Contribuições Futuras Participante (Pensionistas) 
+R$ 324.652.330,33 
+R$ 706.679.283,80 
+(+) Valor Presente das Contribuições Futuras Patrocinador (Pensionistas) 
+R$ 0,00 
+R$ 0,00 
+(+) Valor da Compensação Previdenciária (Beneficios Concedidos) 
+R$ 0,00 
+R$ 0,00 
+(=) Reserva Matemática de Benefícios Concedidos (RMB - Concedidos) 
+R$ -13.151.630.362,43 
+R$ -27.604.285.396,44 
+(-) Valor Presente dos Benefícios Futuros (A Conceder) 
+R$ -12.683.810.959,74 
+R$ -55.446.629.288,72 
+(+) Valor Presente das Contribuições Futuras Participante 
+R$ 3.098.779.263,73 
+R$ 8.950.815.078,54 
+(+) Valor Presente das Contribuições Futuras Patrocinador 
+R$ 0,00 
+R$ 0,00 
+(+) Valor da Compensação Previdenciária (Beneficios a Conceder) 
+R$ 634.190.548,00 
+R$ 2.772.331.464,45 
+(=) Reserva Matemática de Benefícios a Conceder (RMB a Conceder) 
+R$ -8.950.841.148,01 
+R$ -43.723.482.745,73 
+(=) Reserva Matemática (RMBC + RMBaC) 
+R$ -22.102.471.510,44 
+R$ -71.327.768.142,17 
+(+) Valor Presente dos Acordos de Parcelamentos 
+R$ 0,00 
+R$ 0,00 
+(+) Ativo Líquido do Plano 
+R$ 24.873.995,57 
+R$ 24.873.995,57 
+(=) Ativo Total do Plano 
+R$ 24.873.995,57 
+R$ 24.873.995,57 
+    Déficit Técnico Atuarial 
+R$ -22.077.597.514,87 
+R$ -71.302.894.146,60 
+    RESERVA A AMORTIZAR 
+R$ -22.077.597.514,87 
+R$ -71.302.894.146,60 
+
+
+[página 81]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 81 de 83 
+ 
+ 
+ANEXO 12 – ANÁLISE CRÍTICA DA BASE CADASTRAL  
+ 
+ 
+ 
+ 
+ 
+ANÁLISE DE CONSISTÊNCIA DA BASE 
+CADASTRAL UTILIZADA NA AVALIAÇÃO 
+ATUARIAL 2026 
+ 
+ESTADO DE MATO GROSSO – MT 
+MTPREV 
+ 
+MILITARES 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Versão 1 
+
+
+[página 82]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 82 de 83 
+ 
+1 INTRODUÇÃO 
+Este breve relatório apresenta o resumo das inconsistências das bases dos Militares.  
+2 ANÁLISE DA BASE CADASTRAL 
+A seguir, serão exibidos os quadros com a descrição das inconsistências e as 
+premissas de correção. 
+2.1 Militares 
+2.1.1 Base de Ativos  
+Quadro 1- Ativos 
+Descrição Código Erro 
+Número de 
+Ocorrências 
+Ajuste 
+Possível Filho(a) declarado como cônjuge 
+1 
+Alterar tipo dependência para filho 
+Cód. Condição Dependente não informado 
+4.297 
+Assumir que o dependente é válido 
+Idade Dependente Conflitante com Idade Servidor 
+17 
+Alterar tipo de relação de acordo a 
+partir da diferença de idade 
+Idade Dependente maior que Limite Idade Universitá-
+rio 
+117 
+Remover da base cadastral (24+) 
+Servidor Casado ou c/ União Estável sem dependente 
+como cônjuge ou companheiro  
+5222 
+Assumir hipótese de Família Padrão 
+Servidor não Casado e sem União Estável com depen-
+dente como cônjuge ou companheiro  
+27 
+Alterar estado civil de acordo com a 
+base cadastral 
+2.1.2 Base de Aposentados 
+Quadro 2- Aposentados 
+Descrição Código Erro 
+Número de 
+Ocorrências 
+Ajuste 
+CNPJ Origem não informado 
+28 
+Utilizar o CNPJ da base de ativos 
+Valor Benefício não Informado 
+53 
+Assumir valor do benefício de 
+acordo a média deste valor na base 
+cadastral final 
+Cód. Condição Dependente não informado 
+26 
+Assumir que o dependente é válido 
+Idade Dependente maior que Limite Idade Universitá-
+rio 
+1 
+Remover da base cadastral 
+Número Dependentes Encontrados menor que infor-
+mado 
+2576 
+Alterar número de dependentes de 
+acordo com base cadastral 
+Servidor Casado ou c/ União Estável sem dependente 
+como cônjuge ou companheiro  
+3142 
+Assumir hipótese de Família Padrão 
+Data Ingresso Serviço Público e Data Nascimento 
+Conflitantes 
+3 
+Alterar para ingresso aos 25 anos 
+ 
+
+
+[página 83]
+Inovação Tecnológica em Gestão Atuarial 
+ 
+Página 83 de 83 
+ 
+2.1.3 Base de Pensionistas  
+Quadro 3- Pensionistas 
+Descrição Código Erro 
+Número de 
+Ocorrências 
+Ajustes 
+CNPJ Instituição não informado 
+274 
+Utilizar CNPJ da base de ativos 
+Data Inicio Beneficio menor que Data Falecimento 
+Instituidor 
+3 
+Alterar o início do benefício para 1 
+dia antes da data de falecimento 
+Valor Benefício não Informado 
+15 
+Assumir valor do benefício de 
+acordo a média deste valor na base 
+cadastral final 
+Instituidor Matricula com Valor Beneficio Inferior ao 
+Mínimo 
+8 
+Alterar para média da base 
+ 
+ 

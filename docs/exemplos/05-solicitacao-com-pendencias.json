@@ -1,0 +1,100 @@
+{
+  "id": "7c8b05ad-db93-4796-9092-6b9f4ff43152",
+  "protocolo": "MTP-2026-000002",
+  "categoria": "MTP03",
+  "servico_nome": "Pensão por morte",
+  "situacao": "AGUARDANDO_COMPLEMENTACAO",
+  "situacao_rotulo": "Aguardando complementação",
+  "criado_em": "2026-12-10T15:09:38.321706Z",
+  "atualizado_em": "2026-12-10T15:09:39.029378Z",
+  "responsavel_nome": null,
+  "solicitante_nome": null,
+  "pendencias_abertas": 5,
+  "descricao": "Solicito pensão por morte do meu cônjuge.",
+  "dados_informados": {
+    "data_obito": "2025-01-10",
+    "nome_segurado": "José Fictício",
+    "vinculo_requerente": "conjuge"
+  },
+  "documentos": [
+    {
+      "id": "73311661-ce64-44f0-ba79-ca70028359e0",
+      "nome_original": "documento_identificacao_falecido.txt",
+      "formato": "texto",
+      "tamanho_bytes": 184,
+      "status": "processado",
+      "tipo_documental": "documento_identificacao_falecido",
+      "metodo_extracao": "texto",
+      "paginas": null,
+      "erro": null,
+      "origem": "solicitacao",
+      "criado_em": "2026-12-10T15:09:38.286578Z",
+      "sha256": "89d0f62265f332ce34fe9de22696ea38cb0e610b5f72d410163cdec885e03455"
+    },
+    {
+      "id": "ffa6f7ee-9258-4c36-b740-8240b3c148ab",
+      "nome_original": "certidao_obito.txt",
+      "formato": "texto",
+      "tamanho_bytes": 201,
+      "status": "processado",
+      "tipo_documental": "certidao_obito",
+      "metodo_extracao": "texto",
+      "paginas": null,
+      "erro": null,
+      "origem": "solicitacao",
+      "criado_em": "2026-12-10T15:09:38.286578Z",
+      "sha256": "dfc1014ff6e506f66c83722b493de5ebff9c0d1745635ca7c551119919d7236a"
+    }
+  ],
+  "pendencias": [
+    {
+      "id": "d9febac3-ed1c-44fc-b2e5-1b526dbd69ee",
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Requerimento para Auxílio Pensão por Morte.",
+      "fonte": "PAG-pensao-por-morte",
+      "situacao": "aberta",
+      "criado_em": "2026-12-10T15:09:38.646520Z",
+      "resolvida_em": null
+    },
+    {
+      "id": "cedfaa9b-fd40-49ce-9f79-24664eabd2f3",
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Documento de identificação oficial com foto (RG, CNH, CIN ou registro profissional).",
+      "fonte": "DOC-checklist-pensao-ex-conjuge",
+      "situacao": "aberta",
+      "criado_em": "2026-12-10T15:09:38.646520Z",
+      "resolvida_em": null
+    },
+    {
+      "id": "f7ac877f-2b91-4712-9122-f9abf40311aa",
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Declaração de acúmulo/não acúmulo de cargos e benefícios.",
+      "fonte": "PAG-pensao-por-morte",
+      "situacao": "aberta",
+      "criado_em": "2026-12-10T15:09:38.646520Z",
+      "resolvida_em": null
+    },
+    {
+      "id": "475ec2b2-99dd-4e4e-862a-d9a9db11b8e2",
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Comprovante de endereço residencial ou declaração de residência.",
+      "fonte": "DOC-checklist-pensao-ex-conjuge",
+      "situacao": "aberta",
+      "criado_em": "2026-12-10T15:09:38.646520Z",
+      "resolvida_em": null
+    },
+    {
+      "id": "3b867d4f-5b11-402d-95ae-a908bc90bbd8",
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Termo de ciência e consentimento de uso de dados pessoais.",
+      "fonte": "PAG-pensao-por-morte",
+      "situacao": "aberta",
+      "criado_em": "2026-12-10T15:09:38.646520Z",
+      "resolvida_em": null
+    }
+  ],
+  "pode_complementar": true,
+  "resposta_disponivel": false,
+  "possivel_duplicata": false,
+  "categoria_sugerida": null
+}

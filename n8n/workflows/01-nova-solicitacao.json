@@ -1,0 +1,44 @@
+{
+  "name": "01 — Nova solicitação (confirmação)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "solicitacao-criada",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "wf1-webhook",
+      "name": "Evento: solicitação criada",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [260, 300],
+      "webhookId": "mtprev-solicitacao-criada"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "acao", "type": "string", "value": "Enviar confirmação de registro ao cidadão" },
+            { "id": "a2", "name": "protocolo", "type": "string", "value": "={{ $json.body.protocolo }}" },
+            { "id": "a3", "name": "servico", "type": "string", "value": "={{ $json.body.servico }}" },
+            { "id": "a4", "name": "mensagem", "type": "string", "value": "=Recebemos sua solicitação {{ $json.body.protocolo }} ({{ $json.body.servico }}). Acompanhe em Minhas solicitações." }
+          ]
+        },
+        "options": {}
+      },
+      "id": "wf1-set",
+      "name": "Preparar confirmação",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [520, 300]
+    }
+  ],
+  "connections": {
+    "Evento: solicitação criada": {
+      "main": [[{ "node": "Preparar confirmação", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

@@ -1,0 +1,2669 @@
+arquivo: documentos_originais/mt-prev/manual_sigadoc_a9d58101.pdf
+
+[página 1]
+MANUAL SIGADOC 
+ 
+ 
+ 
+
+
+[página 2]
+Sumário 
+1 Siga- Documentos e Processos Administrativos ....................................................................... 4 
+1.1 Objetivo ........................................................................................................................ 4 
+1.2 Página de Login – Sou um novo usuário – Esqueci minha senha ........................................... 4 
+1.2.1 Sou um novo usuário .................................................................................................... 4 
+1.2.2 Esqueci minha senha .................................................................................................... 5 
+1.3 Página inicial – Controle de Documentos .................................................................... 7 
+1.4 Mesa Virtual- Controle de documentos ........................................................................ 8 
+1.4.1 Mesa virtual- Campos de informações ...................................................................... 8 
+2. Situação dos documentos .............................................................................................. 9 
+Situação dos documentos ................................................................................................. 9 
+2.1 Em Elaboração ........................................................................................................ 9 
+2.2 Revisar ..................................................................................................................... 9 
+2.3 Como Revisor ........................................................................................................ 10 
+2.4 Pronto para Assinar ............................................................................................... 10 
+2.5 Como Gestor .......................................................................................................... 10 
+2.6 Subscritor ............................................................................................................... 10 
+2.7 Pendente de Assinatura / Despacho Pendente de Assinatura ............................... 10 
+2.8 Caixa de Entrada (Digital) ...................................................................................... 10 
+2.9 A Devolver (Fora do Prazo) .................................................................................... 10 
+2.10 Aguardando Devolução (Fora do Prazo) .............................................................. 12 
+2.11 Aguardando Andamento ...................................................................................... 13 
+2.12 Como Interessado ................................................................................................ 14 
+2.13 Transferido / Transferido (Digital) ......................................................................... 14 
+2.14 Sobrestado........................................................................................................... 15 
+2.15 Arquivo Corrente .................................................................................................. 15 
+2.16 A Receber (Físico) ............................................................................................... 17 
+3. Criando um documento ................................................................................................ 19 
+Novo Documento (Elaboração) .................................................................................... 19 
+3.1 Criar .............................................................................................................................. 19 
+3.2 Finalizar ........................................................................................................................ 26 
+3.3 Assinar .......................................................................................................................... 27 
+3.4 Ordem de Assinatura .................................................................................................... 27 
+4. Origem do documento .................................................................................................. 29 
+4.1 Interno Produzido .......................................................................................................... 29 
+
+
+[página 3]
+4.2 Documento Capturado (Externo e Interno) .................................................................... 29 
+5. Movimentação de documentos .................................................................................... 30 
+Resumo do Processo de Criação e Movimentação de Documentos ............................ 30 
+5.1 Novo Documento .......................................................................................................... 30 
+5.2 Movimentação de Documentos ..................................................................................... 30 
+5.3 Fluxo básico de criação e movimentação dos documentos ........................................... 31 
+6. Processos ...................................................................................................................... 32 
+6.1 Autuação de Processos Administrativos ................................................................ 32 
+6.2 Subprocesso e Volume .......................................................................................... 33 
+7. Arquivos auxiliares ....................................................................................................... 34 
+Arquivos auxiliares ....................................................................................................... 34 
+8. Principais operações .................................................................................................... 35 
+Operações da Barra de Ferramenta ............................................................................. 35 
+8.1 Anotar .................................................................................................................... 35 
+8.2 Apensar ................................................................................................................. 36 
+8.3 Arquivo Corrente .................................................................................................... 36 
+8.4 Atribuir Prazo de Assinatura ................................................................................... 36 
+8.5 Autuar .................................................................................................................... 37 
+8.6 Cancelar ................................................................................................................ 37 
+8.7 Criar Via ................................................................................................................. 38 
+8.8 Definir Marcador .................................................................................................... 39 
+8.9 Definir Perfil ........................................................................................................... 40 
+8.10 Duplicar ................................................................................................................ 41 
+8.11 Editar ................................................................................................................... 41 
+8.12 Excluir .................................................................................................................. 42 
+8.13 Finalizar ............................................................................................................... 42 
+8.14 Incluir Cópia ......................................................................................................... 42 
+8.15 Incluir Cossignatário ............................................................................................. 43 
+8.16 Incluir Documento ................................................................................................ 44 
+8.17 Juntar ................................................................................................................... 45 
+8.18 Notificar ................................................................................................................ 46 
+8.19 Redefinir Acesso .................................................................................................. 50 
+8.20 Refazer ................................................................................................................ 51 
+8.21 Sobrestar ............................................................................................................. 51 
+8.22 Tramitar ............................................................................................................... 52 
+8.23 Tramitar em paralelo ............................................................................................ 52 
+
+
+[página 4]
+8.24 Tramitar Documentos Físicos............................................................................... 54 
+8.25 Ver Dossiê ........................................................................................................... 55 
+8.26 Ver Impressão ...................................................................................................... 56 
+8.27 Ver Mais ............................................................................................................... 56 
+8.28 Vincular ................................................................................................................ 57 
+8.29 Teclas de Atalho .................................................................................................. 59 
+9. Operações em lote ........................................................................................................ 60 
+9.1 Transferência em Lote ........................................................................................... 60 
+9.2 Receber em Lote ................................................................................................... 62 
+9.3 Anotar em Lote ...................................................................................................... 63 
+9.4 Assinar em Lote ..................................................................................................... 64 
+9.5 Arquivar em Lote .................................................................................................... 65 
+10. Pesquisa de documentos ........................................................................................... 67 
+Pesquisa de Documentos ............................................................................................ 67 
+10.1 Busca Rápida ....................................................................................................... 67 
+10.2 Busca Avançada .................................................................................................. 67 
+11. Acessar como substituto ........................................................................................... 71 
+11.1 Substituição ......................................................................................................... 71 
+11.1.1 Procedimento para atribuir permissão para substituição ................................... 71 
+12. Marcadores .................................................................................................................. 74 
+12.1 Objetivo ................................................................................................................ 74 
+12.2 Tipos de Marcadores ........................................................................................... 74 
+12.2.1 Marcador de Alertas e lembretes ...................................................................... 77 
+12.2.1.1 Registrar um alerta ou um lembrete ............................................................... 78 
+12.2.2 Listas de documentos ....................................................................................... 79 
+12.2.2.1 Criar um marcador do tipo Lista ..................................................................... 80 
+12.2.3 Pastas para organização ................................................................................... 83 
+12.2.3.1 Criar um marcador do tipo Pasta .................................................................... 84 
+12.3 Atribuir marcadores .............................................................................................. 86 
+13 Textos padrão .............................................................................................................. 89 
+13.1 Criar um texto padrão .......................................................................................... 89 
+13.2 Usar um texto padrão ........................................................................................... 90 
+13.3 Alterar um texto padrão ........................................................................................ 91 
+13.4 Excluir texto padrão ............................................................................................. 91 
+14 Visualização externa de documentos ......................................................................... 92 
+14.1 Procedimento para permitir a visualização externa de documentos ..................... 92 
+
+
+[página 5]
+14.2 Protocolo para Acompanhamento Externo de Documentos ................................. 93 
+14.3 Consulta Pública .................................................................................................. 94 
+15 Protocolo para acompanhamento externo ................................................................. 96 
+PERGUNTAS FREQUENTES ............................................................................................ 99 
+Arquivo auxiliar - para que serve? Como utilizar? .................................................. 99 
+Como acessar o sistema ........................................................................................... 99 
+Data e numeração dos documentos ......................................................................... 99 
+Documentos alterados/cancelados/revogados - como identificá-los no sistema100 
+Estagiários e contratados podem ter acesso ao SIGA-DOC? .............................. 100 
+Exclusão de documentos. Os documentos podem ser alterados ou excluídos 
+após a tramitação? .................................................................................................. 100 
+Impressão de processos. É possível realizar a impressão capa a capa do 
+processo (capa do processo, histórico de tramitação e anexos)? ...................... 100 
+O que é a Mesa Virtual? ........................................................................................... 100 
+Quais entes utilizam o sistema atualmente? ......................................................... 101 
+Tramitação de Documentos - Todo documento tramitado precisa ser assinado?
+ .................................................................................................................................. 101 
+Tramitação múltipla. O sistema permite múltipla tramitação, ou seja, tramitar para 
+vários usuários / áreas de uma só vez? ................................................................. 101 
+Visualização de processo como dossiê no formato PDF...................................... 101 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 6]
+4 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+1 Siga- Documentos e Processos Administrativos 
+1.1 Objetivo 
+Este manual tem por objetivo descrever as funcionalidades de produção, tramitação, 
+controle e busca de documentos (expedientes e processos administrativos) no SIGA-
+Doc. 
+1.2 Página de Login – Sou um novo usuário – Esqueci minha senha 
+Ao acessar o endereço do sistema, será exibida a página de login com informações 
+sobre atualizações ocorridas no SIGA, além do campo para identificação do usuário, 
+cadastro e recuperação de senha, consulta de autenticidade documental e link para 
+apostilas do SIGA-Doc. 
+ 
+Para identificação do usuário é necessário digitar a composição das letras referentes 
+ao órgão, seguida da matrícula do usuário: 
+Matrícula SEPLAG: SEPLAG+ matrícula do usuário: SEPLAG99999 
+Senha: preencher com a senha pessoal. 
+Usuários novos, que ainda não tenham acessado o SIGA devem, no primeiro acesso, 
+selecionar a opção: 
+ 
+1.2.1 Sou um novo usuário 
+ 
+ 
+ 
+ 
+ 
+ 
+Na janela exibida selecionar o Método 1. 
+Matrícula: preencher com a sigla do órgão + 
+matrícula. Ex.: SEPLAG99999, SEFAZ99999, 
+SEMA99999; 
+CPF: Preencher com o CPF. 
+Obs: a senha será enviada para o e-mail 
+cadastrado na matrícula informada. 
+
+
+[página 7]
+5 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+1.2.2 Esqueci minha senha 
+Caso o usuário já tenha um acesso criado no Siga Doc e queira recuperar uma senha, 
+deverá ser utilizado o procedimento “Esqueci Minha Senha”. 
+O procedimento gerará um código de alteração de senha. 
+Obs.: O e-mail que receberá o código é aquele que está registrado no Sigadoc: Para 
+servidores dos órgãos e entidades que estão integrados ao Sigadoc via SEAP 
+(Sistema Estadual de Administração de Pessoas), o e-mail é aquele cadastrado nesse 
+sistema. Caso seja necessária a alteração do e-mail, o usuário deverá entrar em 
+contato com o setor de gestão de pessoas do seu órgão de lotação. 
+ 
+1- Insira o CPF para geração do código de alteração de senha: 
+ 
+2- Clique em “Enviar Código”, para envio do código no e-mail. 
+ 
+2.1- Notificação de envio do código: 
+
+
+[página 8]
+6 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+2.2- Copie o código recebido no e-mail: 
+ 
+3- Cadastre uma nova senha: 
+ 
+
+
+[página 9]
+7 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+1.3 Página inicial – Controle de Documentos 
+Após efetuar o login no sistema, a página inicial será apresentada, identificando no 
+canto superior direito da tela o usuário e a lotação em que se encontra lotado ou 
+substituindo. 
+ 
+Na página inicial, serão exibidos, por situação em que se encontram, todos os 
+documentos relacionados ao atendente e à lotação na qual o usuário esteja logado 
+naquele momento. 
+Obs: no SIGA, um usuário pode atuar como substituto de várias lotações ou 
+matrículas (ver 11. Acessar como substituto). 
+Encontram-se na página inicial o Quadro de Expedientes e o Quadro de Processos 
+Administrativos. 
+Expediente: Entende-se por expediente todo documento único ou avulso que pode 
+tramitar sozinho ou vir a formar um dossiê, ser juntado ou dar origem a um processo. 
+Ex.: Carta, Comunicação Interna, Ofício, Parecer, etc. 
+Dossiê: Conjunto de documentos relacionados entre si por ação, evento, pessoa, 
+lugar, projeto, que constitui uma unidade. 
+Processo: Conjunto de documentos oficialmente reunidos no decurso de uma ação 
+administrativa ou judicial, que constitui uma unidade. 
+ 
+
+
+[página 10]
+8 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Atendente: esta coluna apresenta todos os documentos que estão diretamente 
+relacionados à matrícula do usuário logado. 
+No exemplo da imagem acima, existem 7 (sete) expedientes que estão sendo 
+elaborados sob uma determinada matrícula (Em Elaboração), 28 (vinte e oito) 
+expedientes Pendentes de Assinatura, entre outros. 
+Lotação: esta coluna apresenta todos os documentos que estão na lotação em que 
+o usuário se encontra logado, incluindo aqueles relacionados na coluna Atendente, já 
+que o atendente é uma das matrículas integrantes da lotação. 
+Ainda no exemplo da imagem acima, existem 06 (seis) processos AGUARDANDO 
+ANDAMENTO na lotação, 15 (quinze) processos transferidos, entre outros. 
+ 
+1.4 Mesa Virtual- Controle de documentos 
+A Mesa Virtual, ou mesa 2, é um segundo formato de visualização e controle de 
+documentos, apresentando informações detalhadas e podendo ser configurada para 
+exibição de quantidade de documentos a serem apresentados, e demais detalhes de 
+usuários, marcações, anotações etc. 
+ 
+ 
+1.4.1 Mesa virtual- Campos de informações 
+ 
+ 
+ 
+
+
+[página 11]
+9 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+2. Situação dos documentos 
+Situação dos documentos 
+ 
+2.1 Em Elaboração 
+Documentos ainda não finalizados. Nesta situação podem ser editados ou excluídos, 
+recebem uma numeração temporária, indicando sua condição de rascunho, ainda EM 
+ELABORAÇÃO. Na condição temporária, os documentos recebem uma numeração 
+TMP, por exemplo: TMP-3456781. 
+2.2 Revisar 
+Nesta situação, encontram-se os expedientes EM ELABORAÇÃO ou PENDENTE DE 
+ASSINATURA. 
+ 
+
+
+[página 12]
+10 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+2.3 Como Revisor 
+Nesta situação encontram-se os documentos nos quais a pessoa tem o perfil de 
+revisor definido. Após a assinatura do documento a definição de perfil é cancelada 
+automaticamente pelo sistema e a pessoa deixa de ser revisor. 
+2.4 Pronto para Assinar 
+Nesta situação encontram-se os documentos que foram solicitados para assinatura 
+por alguém. Tem como público alvo pessoas que assinam muitos documentos e que 
+não querem assinar documentos que ainda estão em elaboração ou que já foram 
+finalizados mas carecem de algum tipo de revisão. A pessoa que solicita assinatura 
+para ex. André precisa pedir a autorização para a movimentação “Solicitar Assinatura” 
+para documentos cujo subscritor é o André. 
+2.5 Como Gestor 
+Nesta situação encontram-se documentos nos quais a pessoa tem o perfil de gestor 
+definido. 
+2.6 Subscritor 
+A situação COMO SUBSCRITOR apresenta os documentos nos quais o usuário 
+esteja cadastrado como subscritor. 
+2.7 Pendente de Assinatura / Despacho Pendente de Assinatura 
+Documentos que foram finalizados e aguardam assinatura. Nessa situação, os 
+documentos digitais ainda podem ser editados. 
+2.8 Caixa de Entrada (Digital) 
+Documentos digitais transferidos para a matrícula ou lotação da qual o usuário faz 
+parte. Após serem recebidos, os documentos passarão para a situação 
+AGUARDANDO ANDAMENTO. Os documentos digitais, ao serem abertos no SIGA-
+Doc, tem o evento RECEBIMENTO realizado de forma automática, diferentemente 
+dos documentos físicos que, para que sejam recebidos, é necessário que se abra o 
+documento e selecione a opção RECEBER. 
+2.9 A Devolver (Fora do Prazo) 
+Indica a existência de documento a ser devolvido, além de sinalizar que este se 
+encontra fora do prazo de devolução estabelecido pelo remetente.  
+Funcionalidade extinta. Ver mais em: “Aguardando Devolução (Fora do Prazo)”. 
+No exemplo abaixo, existe 1(um) documento com o prazo de devolução expirado: 
+
+
+[página 13]
+11 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Ao clicar no indicador numérico na coluna ATENDENTE ou LOTAÇÃO, o usuário é 
+direcionado para a tela seguinte, que apresenta detalhes do documento: 
+ 
+Para visualizar o documento, basta clicar no seu número. 
+ 
+
+
+[página 14]
+12 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+2.10 Aguardando Devolução (Fora do Prazo) 
+Indica os documentos que não foram devolvidos dentro do prazo estabelecido. 
+Funcionalidade extinta, porém ainda existem documento antigos com essa marcação. 
+O desfazimento da ação é realizado devolvendo o documento ao setor que inseriu o 
+prazo. Na versão 11.2.0 do Sigadoc, para atribuir prazo sugere- se a criação de um 
+marcador “Geral com Prazos” ou “Geral Com Data Limite e Mutuamente Exclusiva”.  
+Ver: Tipos de marcadores em “Cadastro de Marcadores”. 
+O Sistema permitia (até a versão 10.2.0.0) que o usuário, ao criar ou tramitar um 
+documento, estabelecesse um prazo para sua devolução; e ao receber o documento, 
+o destinatário era informado que havia um prazo para devolver o documento. 
+Após indicar o prazo de devolução, era clicado em OK para gravar a informação: 
+ 
+Para verificar a situação em que se encontra o documento, o usuário deve clicar no 
+ícone VER MAIS, conforme imagem abaixo: 
+ 
+
+
+[página 15]
+13 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+O Sistema direciona, então, o usuário para a tela seguinte, onde é exibido o prazo 
+assinalado para devolução, bem como a quantidade de dias em que o documento se 
+encontra na situação AGUARDANDO ANDAMENTO: 
+ 
+2.11 Aguardando Andamento 
+Nesta situação, os documentos recebidos na lotação, ou pelo atendente, e os 
+documentos novos que já tenham sido assinados aguardam alguma ação por parte 
+do usuário. 
+Esses documentos não podem mais ser excluídos ou refeitos, e estão prontos para 
+serem transferidos, despachados ou arquivados. 
+Dependendo do nível de acesso, esses documentos ficam disponíveis para serem 
+visualizados por outras lotações. 
+ 
+ 
+ 
+ 
+
+
+[página 16]
+14 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+2.12 Como Interessado 
+Apresenta a relação de documentos em que o usuário tenha sido marcado como 
+Interessado. (Ver também item 8.8 – Definir Marcador) 
+ 
+2.13 Transferido / Transferido (Digital) 
+Documentos que foram transferidos e aguardam recebimento pela lotação de destino. 
+Para acessar o documento, o usuário deve clicar no indicador numérico na coluna 
+ATENDENTE ou LOTAÇÃO. 
+Após o recebimento pelo destinatário, a situação do documento não será mais exibida 
+para o remetente. 
+ 
+
+
+[página 17]
+15 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+2.14 Sobrestado 
+Nesta situação, encontra-se o documento que sofreu uma suspensão temporária, 
+aguardando uma ação que lhe dê continuidade. (Ver também item 8.21 Sobrestar) 
+ 
+ 
+2.15 Arquivo Corrente 
+Conjunto de documentos, em tramitação ou não, que, pelo seu valor primário, é objeto 
+de consultas frequentes pela entidade que o produziu, a quem compete a sua 
+administração. 
+No SIGA-Doc os documentos arquivados no arquivo corrente, via de regra, já 
+cumpriram sua função e a razão pela qual foram criados. Os documentos arquivados 
+no arquivo corrente podem ser desarquivados na lotação que os arquivou e podem 
+ganhar novos trâmites se necessário. Mantém-se no arquivo corrente os documentos 
+que precisam cumprir o prazo estabelecido pelo Plano de Classificação e Tabela de 
+Temporalidade na fase respectiva. Após o prazo legal de guarda deverá ser avaliado 
+para definir a sua destinação, guarda intermediária ou permanente. 
+São exibidos no Quadro de Expedientes e Processos Administrativos os documentos 
+que se encontram arquivados na matrícula do ATENDENTE ou na LOTAÇÃO. 
+
+
+[página 18]
+16 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+O quadro abaixo exibe a relação dos documentos que se encontram arquivados em 
+uma determinada lotação: 
+ 
+ 
+Os documentos, mesmo quando arquivados, continuam disponíveis para consulta. 
+Caso haja necessidade de movimentá-los novamente, será necessário solicitar o seu 
+desarquivamento na respectiva lotação. 
+ 
+Ver também item 8.3 Arquivo Corrente. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 19]
+17 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+2.16 A Receber (Físico) 
+ 
+ 
+ 
+Nesta situação encontram-se os documentos físicos que foram enviados para a 
+lotação do destinatário. Uma vez recebidos, os documentos passam para a situação 
+AGUARDANDO ANDAMENTO. 
+ 
+ 
+ 
+Observe que os dados referentes aos documentos físicos, bem como a tela do 
+sistema, são exibidos na cor laranja. 
+O sistema permite que o usuário visualize o documento físico sem recebê-lo. Para 
+confirmar o recebimento, basta clicar no ícone Receber. 
+O documento físico só deve ser recebido no sistema quando for entregue no setor de 
+destino com o respectivo protocolo emitido pelo SIGA-Doc. 
+
+
+[página 20]
+18 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+ 
+ 
+Ao Remetente é permitido desfazer a transferência do documento desde que o 
+destinatário ainda não tenha confirmado o seu recebimento. 
+ 
+Para mais informações sobre cadastro de documentos físicos e sua aplicabilidade no 
+Poder Executivo do Estado de Mato Grosso, consulte o orientativo “Termo de 
+Cadastramento de Anexo Físico no SIGADOC”, disponível no Portal do Sigadoc:  
+http://seplag.mt.gov.br/index.php?pg=ver&id=5847&c=189&sub=true 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 21]
+19 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+3. Criando um documento 
+Novo Documento (Elaboração) 
+3.1 Criar 
+Para criar ou capturar um documento, clique em CRIAR na página principal, conforme 
+imagem abaixo: 
+ 
+ 
+Selecione o tipo documental na caixa MODELO, ou digite o assunto do documento a 
+ser criado no campo PESQUISAR MODELO. 
+ 
+ 
+ 
+Cada tipo documental (aqui, denominado modelo) apresenta campos específicos para 
+a sua produção. 
+
+
+[página 22]
+20 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+O exemplo abaixo apresenta a tela de edição para produção do modelo OFÍCIO: 
+ 
+Modelo: caixa para seleção do tipo documental a ser produzido. 
+Acesso: determina critérios para acesso ao documento: 
+● Público – todos podem visualizar o conteúdo do documento. 
+● Limitado ao órgão – todos os usuários lotados no órgão específico 
+onde o documento foi criado podem visualizá-lo. 
+● Limitado de pessoa para divisão – somente o subscritor e a lotação 
+destinatária podem visualizar o documento. 
+● Limitado de divisão para pessoa – somente a lotação subscritora e a 
+pessoa destinatária podem visualizar o documento. 
+● Limitado entre lotações – somente as lotações do subscritor e do 
+destinatário podem visualizar o documento. 
+● Limitado entre pessoas – somente o subscritor e destinatário podem 
+visualizar o documento. 
+ 
+
+
+[página 23]
+21 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Se o nível de sigilo não for atribuído, o documento assumirá o padrão de acesso 
+PÚBLICO. 
+Subscritor: responsável pela assinatura do documento. O nome do usuário 
+informado neste campo será impresso ao final do documento. 
+Como padrão, o sistema apresenta o nome do cadastrante do documento como seu 
+subscritor, mas este campo pode ser alterado para contemplar os casos onde o 
+cadastrante esteja criando um documento que será assinado por outra pessoa. 
+ 
+ 
+O Siga permite que o documento seja assinado por mais de um subscritor. (Ver item 
+–Incluir Cossignatário). 
+Caso o usuário não saiba o número da matrícula do subscritor, basta clicar na 
+pequena caixa auxiliar ao lado da matrícula, como indicado na imagem abaixo, e 
+digitar o nome da pessoa ou parte de seu nome. O Sistema apresentará, então, uma 
+relação de usuários com o termo informado, bem como suas respectivas matrículas, 
+lotação e função ocupada. 
+ 
+
+
+[página 24]
+22 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+4a) Substituto: nos casos em que o subscritor esteja substituindo outro, ao marcar 
+esta opção, aparecerá um novo campo, onde poderá ser informado o nome do titular. 
+ 
+ 
+4b) Personalizar: permite alterar a Função; Lotação; Localidade e Nome do 
+subscritor. Este campo deve ser preenchido caso se deseje exibir a função, lotação, 
+localidade ou nome do subscritor de forma diferente daquela cadastrada no sistema. 
+Por padrão, o SIGA busca os dados cadastrados. Assim, se o campo não for 
+preenchido, serão exibidos os dados, conforme cadastrados. Esta opção é utilizada, 
+por exemplo, nos casos em que o subscritor atue também em outra função diferente 
+da cadastrada, ex.: Presidente da Comissão XXXXX. 
+Para omitir a informação referente à função, lotação, cidade ou nome, preencha o 
+respectivo campo com a expressão &nbsp. 
+ 
+ 
+5 – Destinatário: deve ser informado o nome do órgão ou nome/matrícula do 
+destinatário do documento. Por padrão, aparece LOTAÇÃO, mas existem também as 
+opções: MATRÍCULA, EXTERNO e CAMPO LIVRE. 
+
+
+[página 25]
+23 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+● Lotação: para selecionar uma lotação de um Órgão que esteja integrado ao 
+sistema; 
+● Matrícula: para selecionar uma matrícula de um usuário pertencente a um 
+Órgão integrado ao sistema; 
+● Externo: para selecionar um órgão cadastrado na tabela de órgãos externos; 
+● Campo Livre: para preenchimento quando o destinatário não constar em 
+nenhuma das outras opções. 
+Obs. Caso o usuário tenha a necessidade de cadastrar outro órgão não previsto no 
+Sistema, deverá entrar em contato com o Administrador do SIGA-DOC. 
+6. Texto Padrão: funcionalidade usada para salvar o modelo de um documento que 
+seja rotineiramente produzido e que o usuário queira manter para facilitar sua 
+reprodução. 
+Para utilizar esta funcionalidade, o usuário deve preencher e verificar todos os 
+campos da tela e, antes de clicar no botão OK, deve-se selecionar a opção 
+ADICIONAR. 
+O sistema solicitará um nome para o Texto Padrão e criará o modelo, que ficará 
+disponível para todos os usuários da mesma lotação. 
+Assim, sempre que o modelo for acessado, todos os campos do documento serão 
+recuperados automaticamente, cabendo ao usuário fazer os ajustes necessários para 
+o novo documento. Estão disponíveis, também, as opções: ALTERAR e REMOVER 
+o modelo de Texto Padrão. 
+Cabe ressaltar que o modelo do Texto Padrão fica disponível apenas para a lotação 
+do usuário que o criou. 
+Sugere-se avaliar a possibilidade de os modelos de Texto Padrão serem produzidos 
+efetivamente como tipo documental no Siga-Doc. 
+
+
+[página 26]
+24 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+7. Classificação: neste campo, deve ser informado obrigatoriamente o código da 
+classificação documental. A classificação tem a função de informar o assunto do 
+documento e o seu prazo de guarda. O Sistema disponibiliza a PESQUISA DE 
+CLASSIFICAÇÃO DOCUMENTAL, que permite ao usuário selecionar a classificação 
+mais adequada ao conteúdo do seu documento. 
+A pesquisa pode ser feita por PALAVRA-CHAVE, ASSUNTO, CLASSE, SUBCLASSE 
+e ATIVIDADE. Exemplo: para classificar um documento sobre férias, preencha o 
+campo de busca com a palavra “férias”. O sistema buscará todos os códigos 
+referentes a “férias”. Para concluir, basta selecionar o número do código da 
+classificação, conforme imagem abaixo. 
+ 
+ 
+
+
+[página 27]
+25 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+O quadro de PESQUISA DE CLASSIFICAÇÃO DOCUMENTAL apresenta uma 
+coluna com o CÓDIGO estabelecido no Plano de Classificação e Tabela de 
+Temporalidade da Documental do Poder Executivo do Estado de Mato Grosso e outra 
+com a DESCRIÇÃO, que é o assunto referente ao código numérico. 
+ 
+8. Descrição: Este campo, que não se confunde com a descrição do código do 
+PCTTD, de preenchimento obrigatório, se destina a informar o assunto principal do 
+documento. O usuário deve utilizar palavras-chave que facilitem a futura recuperação 
+do documento em um sistema de buscas. Ex: Férias do Servidor xxxx. 
+Obs. Embora sejam de preenchimento obrigatório, alguns modelos podem não 
+apresentar os campos CLASSIFICAÇÃO e DESCRIÇÃO habilitados para 
+preenchimento, uma vez que tais dados já foram atribuídos aos referidos modelos 
+quando de sua criação no SIGA-Doc. 
+Em caso de dúvidas quanto à CLASSIFICAÇÃO e/ou DESCRIÇÃO, contate o setor 
+responsável pela gestão documental no seu respectivo Órgão. 
+ 
+9. Entrevista (Elaboração do Documento): É o conteúdo do documento a ser 
+inserido. Ao se colar textos copiados diretamente do processador de texto, como 
+Word, alguns aspectos da formatação podem se perder. Caso o texto seja muito 
+extenso, o bloco de notas pode ser utilizado como intermediário. Para tanto, cole o 
+texto no bloco de notas e, em seguida, cole parágrafo por parágrafo no editor do SIGA. 
+Os campos a serem preenchidos pelo usuário na fase de elaboração de um novo 
+documento são específicos para cada tipo/modelo documental. 
+ 
+10. Tamanho da Letra: (Pequena; Normal; Grande). O tamanho selecionado será 
+adotado em todo o texto. Caso o documento seja criado em duas páginas, constando 
+apenas o nome do subscritor na segunda folha, este campo poderá ser alterado pelo 
+desenvolvedor do modelo a fim de se possibilitar o ajuste. Em alguns casos, as 
+configurações de segurança do navegador impedem que o editor de texto do SIGA-
+DOC acesse os dados da área de transferência de forma automática, sendo 
+necessário que o usuário utilize a caixa de transferência. 
+11. OK / Ver Documento / Ver Impressão: o botão OK permite ao usuário salvar a 
+edição de um documento. Após o OK, o documento ganhará um número provisório 
+TMP-99999 e, na condição de Temporário, ainda poderá ser editado ou excluído. A 
+opção VER DOCUMENTO exibe uma visualização prévia do documento de acordo 
+com o preenchimento dos campos estabelecidos na entrevista. Para visualizar o 
+documento gerado em formato PDF acesse a opção VER IMPRESSÃO: 
+
+
+[página 28]
+26 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+12. Formato Digital / Físico A versão 6.0 do SIGA-Doc, de abril de 2018, estabeleceu 
+o formato digital como padrão para a produção da maioria dos tipos documentais. 
+Excepcionalmente, alguns modelos ainda permitem a sua produção no formato físico. 
+Nesses casos, é necessário selecionar a opção Físico para a produção do 
+documento. Veja mais instruções em:  Orientativo: Termo de Cadastramento de Anexo 
+Físico no SIGADOC 
+ 
+3.2 Finalizar 
+ 
+Somente quando for finalizado, por meio da opção FINALIZAR, é que o documento 
+ganhará o número permanente composto por: 
+● Órgão (Iniciais que identificam o Órgão/Entidade produtor no sistema); 
+● Espécie (MEM, OFI, REQ, CAP, outros); 
+● Ano de criação (2020, 2021, 2023...); 
+
+
+[página 29]
+27 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+● Número sequencial relativo à espécie, ano e órgão. 
+Ex.: SEPLAG-PRO-2022/00120 (Ver item Finalizar) 
+3.3 Assinar 
+Para concluir a elaboração de um documento, o subscritor indicado deve assiná-lo 
+digitalmente. Após ser assinado, o documento poderá ser então movimentado. Obs. 
+O Siga permite que um documento EM ELABORAÇÃO (TMP) seja assinado sem que 
+o mesmo seja antes finalizado, bastando, para tanto, clicar no botão ASSINAR. 
+Assinar TMP: 
+ 
+Atenção: Caso o expediente seja elaborado, e inserido como subscritor um usuário 
+de uma terceira unidade, então é obrigatório a finalização pelo elaborador, antes da 
+assinatura. Caso contrário o documento será finalizado automaticamente, com a 
+assinatura, e permanecerá na unidade do subscritor. 
+3.4 Ordem de Assinatura 
+O elaborador, quando é o próprio subscritor, poderá alterar a ordem em que o 
+expediente deverá ser assinado, e isso é feito sem, contudo, alterar a sequência das 
+assinaturas impressas no rodapé do documento. Nesse sentido, o subscritor poderá 
+ser alterado para a posição de último a assinar. 
+ 
+1- Clique em “Ordem de Assinatura”: 
+ 
+ 
+
+
+[página 30]
+28 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+ 
+
+
+[página 31]
+29 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+4. Origem do documento 
+Atualmente, são utilizados no SIGA-Doc/MT 3 (três) tipos de origens para os 
+documentos, a saber: Interno Produzido, Interno Capturado e Externo 
+Capturado. 
+4.1 Interno Produzido 
+Documentos internos produzidos são os nato-digitais, ou seja, aqueles produzidos 
+diretamente no SIGA-Doc. 
+4.2 Documento Capturado (Externo e Interno) 
+A metodologia denominada CAPTURA DE DOCUMENTO foi originalmente 
+desenvolvida com o objetivo de individualizar, padronizar, identificar e descrever cada 
+documento inserido nos processos administrativos do tipo execução orçamentária e 
+financeira (EOF). Os documentos capturados estão divididos em dois grupos: 
+Capturados Externos, cuja sigla é CAP, e Capturados Internos, de sigla DIC. São 
+considerados CAPTURADOS EXTERNOS os documentos produzidos e assinados 
+externamente e, portanto, apenas autenticados pelo cadastrante no SIGA-doc, ao 
+passo que os CAPTURADOS INTERNOS são os documentos elaborados pelo 
+usuário em outras plataformas, por esta razão, são capturados e assinados no SIGA-
+Doc pelo seu redator. A captura de documento consiste em selecionar um modelo 
+previamente cadastrado no SIGA-doc, preencher os campos solicitados e inserir o 
+arquivo em PDF correspondente ao modelo selecionado. Os documentos capturados 
+são numerados sequencialmente, conforme sua origem, com a sigla CAP ou DIC, 
+podendo ser recuperados pelo número ou pelos campos que foram definidos para 
+cada modelo. São exemplos de documentos capturados externos as “notas fiscais”, 
+“cartas de contratadas” e “certificados de participação em evento externo”, além de 
+documentos capturados internos, as planilhas produzidas pelas unidades 
+administrativas, apostilas e relatórios. 
+ 
+ 
+
+
+[página 32]
+30 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+5. Movimentação de documentos 
+Resumo do Processo de Criação e Movimentação de Documentos 
+ 
+5.1 Novo Documento 
+Todo novo documento recebe inicialmente um número temporário (TMP) e, até que 
+seja finalizado, é exibido no quadro de documentos nas situações EM ELABORAÇÃO 
+e REVISAR. Documentos nessas situações permitem as seguintes ações: ANEXAR, 
+ASSINAR, DEFINIR MARCADOR, DEFINIR PERFIL, DUPLICAR, EDITAR, 
+EXCLUIR, 
+FINALIZAR, 
+INCLUIR 
+COSSIGNATÁRIO, 
+VER 
+DOSSIÊ, 
+VER 
+IMPRESSÃO e VER MAIS. Uma vez finalizados, os documentos ganham uma 
+numeração definitiva e passam para a situação PENDENTE DE ASSINATURA até 
+que sejam assinados. Nesta situação, são permitidas as seguintes ações: ANEXAR, 
+ANOTAR, ASSINAR, CRIAR VIA, DEFINIR MARCADOR, DEFINIR PERFIL, 
+DUPLICAR, EDITAR, INCLUIR COSSIGNATÁRIO, INCLUIR CÓPIA, INCLUIR 
+DOCUMENTO, REDEFINIR ACESSO, REFAZER, VER DOSSIÊ, VER IMPRESSÃO, 
+VER MAIS e VINCULAR. 
+● Nas vias adicionais que, porventura, tenham sido criadas, são permitidas as 
+seguintes ações: ANEXAR, ANOTAR, APENSAR, ARQUIVAR CORRENTE, 
+DEFINIR MARCADOR, DEFINIR PERFIL, DUPLICAR, INCLUIR CÓPIA, 
+INCLUIR DOCUMENTO, JUNTAR, REDEFINIR ACESSO, SOBRESTAR, 
+TRAMITAR, VER DOSSIÊ, VER IMPRESSÃO, VER MAIS e VINCULAR. 
+● A criação de vias só é recomendada nos casos em que esta seja considerada 
+extremamente necessária. Convém ressaltar que cada uma dessas vias 
+seguirá como um documento totalmente independente dos demais. 
+● Caso necessite encaminhar o mesmo documento para mais de uma lotação 
+ou usuário ao mesmo tempo, dê preferência ao Trâmite Paralelo, que evita a 
+criação de vias desnecessárias. 
+A numeração definitiva obedece ao padrão: SIGLA DO ÓRGÃO/ENTIDADE – SIGLA 
+DA ESPÉCIE DOCUMENTAL – ANO DE PRODUÇÃO/NUMERAÇÃO SEQUENCIAL 
+(Ex.: SEPLAG-PRO-2022/00120) 
+5.2 Movimentação de Documentos 
+Somente documentos assinados podem ser movimentados. Os arquivos anexados 
+aos documentos digitais também devem ser autenticados e, em alguns casos, 
+também assinados. Os documentos físicos pendentes de recebimento são 
+apresentados no Quadro de documentos na situação: A RECEBER (Físico) - do 
+destinatário; e TRANSFERIDO- do remetente. Os documentos eletrônicos, enquanto 
+não recebidos, encontram-se no Quadro de Documentos na situação: CAIXA DE 
+ENTRADA (Digital) – do destinatário; e TRANSFERIDO (Digital) – do remetente. Uma 
+
+
+[página 33]
+31 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+vez recebidos, os documentos físicos ou eletrônicos saem da situação A RECEBER 
+FÍSICO e CAIXA DE ENTRADA DIGITAL, respectivamente, e passam para a situação 
+AGUARDANDO ANDAMENTO, quando são possíveis as seguintes ações: ANEXAR, 
+ANOTAR, APENSAR, ARQUIVO CORRENTE, AUTUAR, CRIAR VIA, DEFINIR 
+MARCADOR, 
+DEFINIR 
+PERFIL, 
+DUPLICAR, 
+INCLUIR 
+CÓPIA, 
+INCLUIR 
+DOCUMENTO, JUNTAR, REDEFINIR ACESSO, SOBRESTAR, TRAMITAR, VER 
+DOSSIÊ, VER IMPRESSÃO, VER MAIS e VINCULAR. 
+ 
+5.3 Fluxo básico de criação e movimentação dos documentos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 34]
+32 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+6. Processos 
+6.1 Autuação de Processos Administrativos 
+ 
+Os processos são criados como documentos INTERNO PRODUZIDO. Para autuar 
+um processo deve-se identificar o subscritor, selecionar o tipo do processo, preencher 
+o campo DESCRIÇÃO, finalizar e assinar. Essa operação criará a capa do processo 
+na qual será juntado o documento gerador do processo, como, por exemplo, um 
+requerimento, uma solicitação, ou outros documentos necessários à sua formação. O 
+subscritor do processo deve ser a autoridade competente para instaurar os tipos 
+processuais do órgão/entidade. 
+ 
+ 
+(Ver também item: Autuar) 
+ 
+
+
+[página 35]
+33 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+6.2 Subprocesso e Volume 
+ 
+Subprocesso ou Documento Filho é considerado "filho" do processo principal. Os 
+subprocessos são adotados para dar celeridade às rotinas de pagamentos de notas 
+fiscais, aditamentos contratuais, etc. Por meio do subprocesso, é possível dividir o 
+conjunto principal (documento-pai), em subconjuntos com independência de 
+movimentação. Exemplo: um processo do tipo Execução Orçamentária e Financeira, 
+cujo objeto seja a contração de serviços a serem prestados de forma continuada. 
+Enquanto, no processo principal (Documento-Pai), ficam os contratos e os 
+aditamentos, no Subprocesso (Documento-Filho), ficam as notas fiscais e seus 
+pagamentos. Dessa forma, o processo principal (documento-pai) pode ser enviado, 
+por exemplo, para área de Contratos para trâmites de aditamento contratual, e o 
+subprocesso (documento-filho) para área responsável pelo pagamento de notas 
+fiscais. É importante lembrar que o subprocesso, apesar de ser parte integrante do 
+processo principal, é considerado um documento INDEPENDENTE, com tramitação 
+própria. Caso seja necessário, pode-se apensá-lo ao processo principal para que 
+tramitem juntos. Além disso, o processo principal e o subprocesso podem ter um ou 
+mais volumes.  
+Volume é um conjunto de documentos agrupados de acordo com a capacidade do 
+dispositivo disponível para sua formação. Em outras palavras, tão logo o volume atinja 
+um certo tamanho que dificulte a manipulação de seu conteúdo, este é encerrado, 
+ensejando a abertura de novo volume. No Siga-Doc, os volumes são encerrados 
+automaticamente quando atingem o número de 200 folhas. 
+Encerramento de volume manualmente: 
+ 
+Abertura de Volume: 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 36]
+34 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+7. Arquivos auxiliares 
+Arquivos auxiliares 
+ 
+Por meio da funcionalidade Arquivos Auxiliares, é possível inserir, no SIGA-Doc, 
+documento no formato original, equivalente ao que foi inserido em PDF, 
+possibilitando, assim, a edição do arquivo original pelo destinatário e a inserção de 
+nova versão, em PDF, no dossiê do documento. 
+O arquivo auxiliar tem por objetivo substituir o e-mail no trâmite de documentos do 
+SIGA-Doc, não fazendo, entretanto, parte do expediente ou processo. 
+Para que o documento anexado possa fazer parte do expediente ou processo, deve 
+ser utilizada a funcionalidade "Incluir Documento" 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 37]
+35 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+8. Principais operações 
+ 
+Operações da Barra de Ferramenta 
+8.1 Anotar 
+ 
+A ação Anotar permite inserir uma pequena observação ao documento. A anotação 
+será exibida nas movimentações do documento, podendo ser excluída a qualquer 
+tempo pela pessoa que a criou. 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 38]
+36 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+8.2 Apensar 
+ 
+Apensar é unir um processo ou documento a outro, sem que este, no entanto, seja 
+parte integrante dele, fazendo com que os dois processos tramitem juntos por um 
+determinado período. Sendo assim, o apensamento é a união de processos ou de 
+documentos em caráter temporário. O Apensamento de dois ou mais processos é 
+indicado quando a decisão a respeito de um requeira informações que estejam nos 
+documentos do outro processo. O ato de apensar promove uma união provisória entre 
+um ou mais processos, desde que possuam matérias semelhantes, mas mantendo 
+as características individuais de cada um. 
+8.3 Arquivo Corrente 
+BOTÃO- Arq. Corrente: Por meio da ação Arquivar Corrente, os documentos deixam 
+de tramitar e são arquivados na lotação ou na matrícula de quem o arquivou. (Ver 
+também item 2.15 Arquivo Corrente) 
+ 
+8.4 Atribuir Prazo de Assinatura 
+  
+Funcionalidade utilizada para limitar o prazo durante o qual um expediente 
+permanecerá disponível para o subscritor ou cossignatário assinar. 
+Para atribuir um prazo para assinatura o expediente deverá estar “Finalizado”. Após 
+expirado o prazo para assinatura, o documento deixará de ser exibido na situação 
+“Como Subscritor”, para o Subscritor/cossignatário, e para o elaborador ficará 
+marcado na situação “Prazo de Assinatura Expirado”.  
+O elaborador poderá, em relação ao expediente com prazo expirado: “Desfazer a 
+Atribuição de Prazo de Assinatura”, “Cancelar” ou “Refazer (função Refazer) o 
+expediente. 
+Mesa do Subscritor- Na lista de documentos “Como Subscritor”: 
+ 
+
+
+[página 39]
+37 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Mesa do elaborador- Prazo de Assinatura expirado: 
+ 
+Após expirado o prazo para assinatura, o elaborador do documento poderá “Desfazer 
+o Prazo”, disponibilizando novamente o expediente para assinatura, utilizando a 
+funcionalidade conforme a seguir: 
+ 
+8.5 Autuar 
+ 
+A ação Autuar permite reunir documentos em forma de processo. A partir da 
+autuação, é gerado um número de processo. (Ver também item Processos) 
+8.6 Cancelar 
+botão- cancelar: A ação Cancelar torna sem efeito o documento que já tenha sido 
+finalizado. Ao solicitar o cancelamento de um documento, o usuário deve informar o 
+motivo. A ação poderá ser desfeita a qualquer tempo pelo seu produtor por meio da 
+opção DESFAZER TORNAR SEM EFEITO. Esta operação tornará o documento 
+editável novamente.Quando um documento é cancelado, este só pode ser visualizado 
+por quem o produziu. Aos demais usuários que tentarem consulta-lo por meio do 
+buscador é apresentada a mensagem abaixo: 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 40]
+38 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+1- Cancelamento de documento “Pendente de Assinatura”: 
+ 
+ 
+2- Cancelamento de documento já assinado pelo elaborador, porém ainda não 
+tramitado: 
+ 
+ 
+3- Desfazer cancelamento: 
+ 
+ 
+8.7 Criar Via 
+ 
+O Sistema permite que sejam criadas até 24 (vinte e quatro) vias de um mesmo 
+documento. Entretanto, a criação de vias só é recomendada nos casos em que estas 
+sejam consideradas extremamente necessárias. É bom saber que cada uma das vias 
+criadas seguirá como um documento totalmente independente dos demais. Caso 
+sejam criadas vias adicionais, nestas é possível efetuar ações, tais como: Anexar, 
+Anotar, Arquivar Corrente, Definir Marcador, Duplicar, Incluir Cópia, Incluir 
+Documento, Tramitar e Juntar. Por meio da opção VER MAIS, o usuário obtém a visão 
+geral do andamento de cada via do documento que foi criada, bem como os 
+
+
+[página 41]
+39 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+respectivos recursos disponíveis para cada uma dessas vias, tais como: ANOTAR, 
+VER DOSSIÊ, INCLUIR DOCUMENTO, TRAMITAR e ARQUIVAR CORRENTE. 
+8.8 Definir Marcador 
+ 
+Botão- definir marcador: A ação Definir Marcador permite marcar expedientes e 
+processos administrativos, segundo a urgência, prioridade, tema, etc.  
+Existem os MARCADORES: 
+1- “GERAL”, inseridos pelos gestores do Sistema, e acessíveis por todos os usuários 
+e, 
+1- DO SETOR: Inseridos pelas chefias das unidades, para utilização do setor. 
+Para 
+orientação 
+sobre 
+“Cadastro 
+de 
+Marcadores”, 
+ver 
+também 
+(12. 
+Marcadores),(Atribuir Marcadores), ou acesse o orientativo “Cadastro de Marcadores 
+no Sigadoc” disponível no Portal do Sigadoc- SEPLAG/MT. 
+Exemplos de marcadores “Geral” existentes no Siga-Doc: Idoso, Retenção de ISS e 
+Urgente.  
+ 
+Os documentos com marcadores são apresentados no quadro de expedientes ou de 
+processos administrativos na respectiva situação:  
+
+
+[página 42]
+40 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Ao clicar no indicador numérico na coluna ATENDENTE ou LOTAÇÃO, o usuário é 
+direcionado para a tela seguinte, que apresenta detalhes do documento:  
+ 
+ 
+8.9 Definir Perfil 
+ 
+ 
+botão- definir perfil: O Sistema permite que o usuário se cadastre ou seja cadastrado 
+em diferentes perfis em relação a um expediente ou processo. Uma vez que tenha 
+sido cadastrado em um determinado perfil, o usuário passa a receber por e-mail 
+avisos sobre todas as movimentações do documento.Exemplos de perfis existentes 
+no Siga-Doc: 
+ 
+● Interessado – Para que o usuário possa acessar um documento cujo nível de 
+acesso seja restrito, por exemplo, o subscritor deverá cadastrá-lo como 
+interessado para que este possa também acompanhar o andamento do 
+processo. 
+● Gestor – marca o gestor do processo. 
+● Revisor – marca o revisor do documento. Este perfil é excluído no momento 
+da assinatura do documento. 
+● Liquidante – marca o liquidante de um processo (usado no workflow). 
+● Autorizador – marca o autorizador de um processo (usado no workflow). 
+
+
+[página 43]
+41 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+● Fiscal Adm. – marca os fiscais administrativos de um processo (usado no 
+workflow). 
+● Fiscal Téc. –marca os fiscais técnicos de um processo EOF. 
+ 
+ 
+ 
+Os documentos com definição de perfil são apresentados no quadro de expedientes 
+ou de processos administrativos na respectiva situação. (Ver também “Como 
+Interessado”) 
+8.10 Duplicar 
+A ação Duplicar permite que o conteúdo do documento seja duplicado para 
+elaboração de um novo documento, sem que o original seja modificado. O novo 
+documento recebe uma numeração temporária (TMP) e pode ser editado. Quando 
+um documento do tipo CAPTURADO é duplicado, é possível editar os dados de 
+descrição do TMP criado. Entretanto, o arquivo PDF não pode ser alterado. 
+ 
+ 
+ 
+8.11 Editar 
+ 
+
+
+[página 44]
+42 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Botão Editar: A ação Editar retorna para tela de edição do documento. Apenas 
+documentos temporários e documentos eletrônicos PENDENTES DE ASSINATURA 
+poderão ser editados. 
+8.12 Excluir 
+ 
+Botão excluir: A ação Excluir exclui o documento em questão. Apenas documentos 
+EM ELABORAÇÃO (TMP) poderão ser excluídos. 
+8.13 Finalizar 
+ 
+Finalizar: A ação Finalizar conclui a edição de um documento temporário. Após ser 
+finalizado, o documento recebe uma numeração sequencial e definitiva, e não pode 
+mais ser excluído. Nesta condição, diferentemente dos documentos físicos, os 
+documentos eletrônicos ainda podem ser editados, desde que ainda não tenham sido 
+assinados. 
+8.14 Incluir Cópia 
+ 
+A ação Incluir Cópia permite juntar uma cópia de outros documentos já existentes 
+no SIGA-Doc ao documento que está sendo produzido ou despachado, gerando a 
+movimentação Inclusão de cópia de documento. 
+Para efetuar a inclusão da cópia de um documento, acesse o documento principal no 
+qual a cópia deverá ser incluída e clique no botão "Incluir Cópia" 
+ 
+Na tela seguinte, informe no campo "documento" o número do documento cuja cópia 
+deve ser inserida e clique no botão "ok" 
+
+
+[página 45]
+43 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Após a inclusão da cópia, essa movimentação aparecerá no andamento do 
+documento e será possível visualizar a cópia do documento juntado ao expediente. 
+ 
+Ao clicar na opção "Ver mais", poderá ser visualizado o PDF do documento com a 
+tarja "CÓPIA" no centro do documento. 
+Pretende-se, por meio da INCLUSÃO DE CÓPIA, substituir a inserção de documentos 
+do SIGA-doc por meio da anexação de um mesmo documento em formato PDF ou a 
+criação de uma segunda via desse documento para juntá-lo a outro expediente ou 
+processo. 
+8.15 Incluir Cossignatário 
+ 
+A ação Incluir Cossignatário permite incluir um segundo subscritor, ou mais, ao 
+documento, desde que este ainda não tenha sido assinado, seja um documento 
+temporário (TMP) ou já finalizado. 
+ 
+Os cossignatários inseridos aparecerão ao final do documento, abaixo do subscritor 
+principal. Cabe ressaltar que o documento somente ficará disponível para assinatura 
+dos cossignatários após ter sido assinado pelo subscritor. Para excluir um 
+cossignatário inserido, deve-se clicar na opção EXCLUIR disponibilizada ao lado 
+direito da tela, na seção COSSIGNATÁRIOS. 
+
+
+[página 46]
+44 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+ 
+8.16 Incluir Documento 
+ 
+A ação Incluir Documento permite criar e juntar qualquer outro tipo documental ao 
+documento em andamento, tais como despacho, memorando e parecer. Ao 
+selecionar a opção INCLUIR DOCUMENTO, o sistema carregará a tela de criação de 
+um novo documento com o campo MODELO.  
+Na opção INCLUIR DOCUMENTO, o modelo selecionado herda a classificação e a 
+descrição do documento principal, quando esses campos não tenham sido 
+previamente definidos.  
+Obs.: Para remeter um expediente no processo, porém não incluso nele, e em 
+formato editável, poderá ser utilizada a funcionalidade Arquivos Auxiliares. 
+As figuras a seguir demonstram a ação de Incluir Documento:  
+
+
+[página 47]
+45 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Uma vez assinado, o novo documento será automaticamente juntado ao documento 
+principal, desde que a opção JUNTAR esteja marcada.  
+ 
+8.17 Juntar 
+ 
+A ação JUNTAR permite que um expediente seja juntado a outro, desde que ambos 
+estejam na mesma lotação e em andamento. Ao clicar na opção JUNTAR, o Sistema 
+apresentará a tela de Juntada de Documento, onde, na opção Documento Interno, 
+deve ser informado o número do documento ao qual o expediente em questão será 
+juntado. 
+ 
+No exemplo acima, o documento SEPLAG-OFI-2023/00111-A foi juntado ao Ofício 
+de número SEPLAG-OFI-202300133-A. Quando um documento é juntado a outro, 
+
+
+[página 48]
+46 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+passa, automaticamente, a ser movimentado a partir do documento ao qual foi 
+juntado, que assume a condição de documento principal. 
+ 
+8.18 Notificar 
+ 
+A funcionalidade "Notificar" permite manter o documento na unidade (mantém o 
+atendente) e apenas notificar o (s) destinatário (s), de forma simultânea, para que 
+tenham ciência de seu teor. 
+O documento aparecerá na Caixa de Entrada (Digital) e na mesa virtual do 
+destinatário 
+Essa funcionalidade só fica disponível para documentos eletrônicos. 
+O documento poderá ter mais de um atendente de forma simultânea, conforme 
+indicado no quadro de vias. Os atendentes também devem aparecer em destaque 
+(vermelho) no fluxo de tramitação, até que a notificação seja concluída pelo 
+destinatário, que deverá clicar no botão "Concluir" após receber o documento. 
+1 - Para notificar um ou mais destinatários, clique no botão "Notificar" 
+2 - Em seguida, selecione a opção de notificação a ser utilizada: para uma lotação ou 
+para uma matrícula (no caso de um servidor específico). 
+ 
+
+
+[página 49]
+47 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Obs.: A funcionalidade GRUPO DE DISTRIBUIÇÃO não está disponibilizada na 
+versão 11.2.0 do Sigadoc. 
+3 - Após selecionar a opção, preencha o campo com a respectiva lotação, 
+nome/matrícula do servidor a ser notificado. 
+ 
+4 - Após a notificação, o documento aparecerá na caixa de entrada de cada uma das 
+unidades notificadas. 
+4.1 No quadro de tramitação, as unidades notificadas aparecerão circuladas por uma 
+linha pontilhada vermelha e o setor que fez a notificação aparecerá circulado por uma 
+linha contínua. 
+4.2 No quadro de vias também será possível visualizar que a via do documento está 
+na caixa de entrada dos setores notificados. 
+ 
+4.4 No andamento do documento também é possível visualizar as notificações feitas: 
+
+
+[página 50]
+48 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+4.5 O documento aparecerá na caixa de entrada da unidade notificada: 
+ 
+4.6 Após o recebimento, o documento estará na situação “Aguardando Conclusão”, 
+na mesa do usuário: 
+ 
+4.7 No documento recebido aparecerá o botão "Concluir" para a lotação que o 
+recebeu. 
+ 
+4.6.1 O botão concluir deve ser acionado pelo atendente para que fique registrado 
+que tomou ciência do teor do documento. 
+ 
+4.7 Após ciência por um dos setores notificados, o documento deixará de aparecer 
+para o atendente/unidade na situação “Aguardando Conclusão”. No andamento 
+poderá ser visualizada a "Conclusão do Trâmite", e no histórico a tramitação. A 
+unidade que Concluiu a notificação (tomou ciência) aparecerá com o pontilhado preto, 
+conforme imagens abaixo: 
+
+
+[página 51]
+49 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+ 
+ 
+4.8 Após a conclusão da notificação (ciência) por todos os setores, os atendentes 
+passarão a aparecer com a linha pontilhada na cor preta no quadro de tramitação 
+
+
+[página 52]
+50 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+4.9 No andamento, poderá ser verificada a conclusão do trâmite por todos os setores 
+destinatários: 
+ 
+ 
+8.19 Redefinir Acesso 
+ 
+A ação REDEFINIR ACESSO permite alterar o nível de acesso ao documento. 
+ 
+
+
+[página 53]
+51 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+8.20 Refazer 
+ 
+A ação REFAZER permite cancelar um documento que ainda esteja PENDENTE DE 
+ASSINATURA. 
+Por meio desta ação, o documento é, então, cancelado, e seus dados são copiados 
+para um novo expediente em elaboração (TMP), que pode ser excluído ou finalizado, 
+recebendo nova numeração. 
+8.21 Sobrestar 
+ 
+A ação SOBRESTAR permite suspender, temporariamente, o andamento de um 
+documento que esteja na dependência de outro documento ou ação que lhe dê 
+continuidade. (Ver também item 2.14 Sobrestado). As regras para sobrestar são: 
+● O documento tem que estar assinado. 
+● Não pode estar arquivado. 
+● Não pode estar juntado ou apensado. 
+● Não pode estar em trânsito. 
+● Não pode estar sem efeito. 
+● O usuário tem que estar com o documento. 
+ 
+Os documentos sobrestados são apresentados no quadro de expedientes ou de 
+processos administrativos na respectiva situação: 
+Os documentos sobrestados são apresentados no quadro de expedientes ou de 
+processos administrativos na respectiva situação: 
+
+
+[página 54]
+52 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+8.22 Tramitar 
+ 
+Por meio da opção TRAMITAR os documentos produzidos e recebidos poderão ser 
+movimentados para outros destinatários: Lotação; Matrícula ou Externo. 
+Somente os documentos assinados podem ser movimentados. Esta regra se aplica, 
+também, aos seus anexos. 
+ 
+8.23 Tramitar em paralelo 
+ 
+Utilizado para tramitar um documento para diversas unidades simultaneamente. 
+Todas vão poder trabalhar no documento ao mesmo tempo, podendo realizar 
+qualquer operação permitida ao atendente do documento. 
+O funcionamento é análogo ao da operação "Tramitar", com a diferença de que o 
+documento permanece com o atendente após a tramitação, permitindo que sejam 
+realizadas outras tramitações em paralelo. 
+
+
+[página 55]
+53 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Todas as unidades que estão trabalhando com o documento no trâmite paralelo 
+aparecem no quadro de vias. Elas também ficam destacadas em vermelho no 
+diagrama de tramitação. 
+ 
+Se uma das unidades realizar um trâmite normal, o documento será tramitado 
+normalmente para a unidade destino. Nesse caso a unidade destino será a nova 
+atendente do documento, em substituição a unidade remetente. Essa operação não 
+afetará as demais unidades com trâmite paralelo. No exemplo abaixo, a GSEPG fez 
+um trâmite normal para a unidade CGD, deixando de constar em vermelho no 
+diagrama. 
+
+
+[página 56]
+54 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Também é possível que as unidades que receberam o documento em um trâmite 
+paralelo realizem outras tramitações paralelas, como no exemplo acima, onde a 
+unidade GSCCC realizou outro trâmite paralelo, para as unidades GSEPG. A GSEPG 
+fez um trâmite normal de volta para a CGD, deixando de constar como “atendente” 
+do documento. 
+ 
+ 
+O GABGOV despachou e concluiu. 
+Caso a unidade tenha concluído o seu trabalho e não haja necessidade de tramitar o 
+documento para outra unidade, deve utilizar o botão "Concluir". Essa operação 
+encerrará a tramitação paralela para a unidade. 
+8.24 Tramitar Documentos Físicos 
+Para tramitar um documento físico (caso o endereçado seja externo), é necessário 
+que o remetente imprima, por meio da opção “VER MAIS”, o PROTOCOLO DE 
+TRANSFERÊNCIA para assinatura do destinatário, confirmando, assim, o 
+recebimento do referido documento. 
+
+
+[página 57]
+55 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+8.25 Ver Dossiê 
+ 
+A ação VER DOSSIÊ permite visualizar todos os documentos que compõem o 
+dossiê do documento. É possível, também, escolher a forma como o arquivo 
+será visualizado, selecionando-se a preferência de visualização (HTML, PDF, 
+PDF sem marcas e PDF Tamanho Original): 
+● HTML: apresenta os documentos internos produzidos no formato html e 
+indica os links para os arquivos em PDF. 
+● PDF- abrir: gera um arquivo em PDF de todo o dossiê. 
+● PDF sem marcas – abrir: apresenta o mesmo arquivo em PDF, sem o 
+código de barra e carimbo de assinatura. Indicado para visualizar 
+documentos, originalmente, em grandes formatos (ex. Planilhas em 
+formato A3, plantas arquitetônicas). 
+● PDF Tamanho Original (Tela Cheia): abre o arquivo PDF do dossiê em 
+tela cheia. 
+Visualização do dossiê: 
+
+
+[página 58]
+56 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+8.26 Ver Impressão 
+ 
+A ação VER IMPRESSÃO exibe o formato de impressão do documento. Documentos 
+em elaboração (numeração TMP) e aqueles que se encontram pendentes de 
+assinatura apresentam a tarja MINUTA em marca d’água: 
+ 
+8.27 Ver Mais 
+ 
+
+
+[página 59]
+57 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+A ação VER MAIS exibe todas as informações referentes às movimentações do 
+documento, tais como, assinatura, exclusão de via, última movimentação etc. 
+visualização ver mais: 
+ 
+ 
+8.28 Vincular 
+ 
+A ação VINCULAR é utilizada para fazer referência cruzada entre documentos que 
+tratam do mesmo assunto ou se complementam. Diferentemente da função JUNTAR, 
+a função VINCULAR apenas disponibiliza um link para acesso ao outro documento. 
+O botão Vincular permite também informar os documentos que foram 
+alterados/revogados/cancelados por outro documento, além da opção “Veja também”. 
+ 
+ 
+ 
+Os vínculos criam uma movimentação no sistema e mostram, ao lado da visualização 
+de um documento, qual tipo de vínculo foi criado, além de exibir a vinculação 
+correspondente também na lista de movimentações do SIGA. 
+
+
+[página 60]
+58 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+1 - Para fazer a vinculação, basta clicar no botão "vincular" e, na tela seguinte, 
+selecionar o tipo de vínculo e informar o documento que está sendo vinculado, 
+conforme imagem abaixo: 
+ 
+2 - A vinculação aparecerá na lateral direita do sistema, ao lado do documento, em 
+Documentos Relacionados. 
+O vínculo pode ser visualizado tanto no documento que revoga/cancela/altera, quanto 
+no documento revogado/cancelado/alterado: 
+ 
+ 
+3 - A vinculação pode ser vista, também, na lista de movimentações (ver mais), tanto 
+no 
+documento 
+que 
+revoga/cancela/altera, 
+quanto 
+no 
+documento 
+revogado/cancelado/alterado: 
+
+
+[página 61]
+59 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+ 
+8.29 Teclas de Atalho 
+Teclas de atalho. O Sistema disponibiliza teclas de atalho para os principais botões 
+da barra de ferramentas dos documentos. Para acionar o atalho, deve-se acionar a 
+tecla “Alt” + a letra sublinhada em cada botão, conforme a seguir: Anexar, Anotar, 
+Arq. Corrente, Incluir Cópia, Incluir Documento, Juntar, Sobrestar, Tramitar, Ver 
+Dossiê, Ver Impressão, Ver Mais, Vincular Ex.: Para fazer uma anotação em um 
+expediente, o usuário pode clicar no botão Anotar ou simplesmente utilizar a operação 
+Alt A: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 62]
+60 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+9. Operações em lote 
+ 
+9.1 Transferência em Lote 
+Por meio desta opção é possível transferir mais de um documento ao mesmo tempo 
+para um novo destinatário. 
+Para executar a transferência em lote, acesse a funcionalidade em DOCUMENTOS 
+→ TRANSFERÊNCIA EM LOTE. 
+ 
+Ao selecionar esta opção, serão exibidos na tela de transferência todos os 
+documentos possíveis de serem transferidos, ou seja, todos os que estão na situação 
+AGUARDANDO ANDAMENTO e ASSINADOS. 
+Selecione, então, os documentos a serem transferidos e preencha o campo do quadro 
+Transferência: ATENDENTE (LOTAÇÃO, MATRÍCULA ou EXTERNO) para onde os 
+documentos serão transferidos. 
+
+
+[página 63]
+61 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Ao clicar no botão ‘Transferir’, será apresentado o protocolo de transferência: 
+ 
+ 
+ 
+
+
+[página 64]
+62 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+9.2 Receber em Lote 
+Para executar o recebimento de vários documentos ao mesmo tempo, o usuário deve 
+clicar na opção RECEBER EM LOTE na aba DOCUMENTOS:  
+ 
+Em seguida, na opção ATENDENTE selecione se deseja receber somente os 
+documentos da carga do usuário ou de toda a lotação, então clique em PESQUISAR 
+DOCUMENTOS: 
+ 
+Na tela de recebimento em lote, serão apresentados todos os documentos possíveis 
+de serem recebidos, ou seja, aqueles que se encontram na caixa de entrada (digital) 
+ou na situação “A Receber (físico) ”. Ao marcar o 1º campo, todos os documentos 
+são, automaticamente, selecionados para transferência. Caso não queira receber 
+todos os documentos de uma só vez, selecione somente aqueles desejados para o 
+recebimento. Finalize a operação acessando o botão RECEBER. Os documentos, 
+após serem recebidos, passam para a situação AGUARDANDO ANDAMENTO. 
+
+
+[página 65]
+63 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+9.3 Anotar em Lote 
+Para inserir uma mesma anotação em vários documentos ao mesmo tempo, acesse 
+a opção ANOTAR EM LOTE na aba DOCUMENTOS:  
+ 
+ 
+Na tela de anotação em lote, serão apresentados todos os documentos possíveis de 
+receberem anotações, ou seja, todos os que estão na situação AGUARDANDO 
+ANDAMENTO e/ou PENDENTE DE ASSINATURA. Ao marcar o 1º campo, todos os 
+documentos são selecionados automaticamente para anotação. Caso não queira 
+fazer anotação em todos os documentos, selecione apenas os desejados para a 
+anotação. Finalize a operação acessando o botão OK: 
+
+
+[página 66]
+64 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+9.4 Assinar em Lote 
+Permite que o usuário assine, de uma só vez, todos os documentos que se encontram 
+PENDENTES DE ASSINATURA na sua matrícula ou lotação. Para executar a 
+assinatura em lote, acesse a funcionalidade por meio da opção DOCUMENTOS → 
+ASSINAR EM LOTE. 
+ 
+Na tela de ASSINATURA EM LOTE, serão apresentados todos os documentos 
+possíveis de receberem assinatura, ou seja, aqueles que estão na situação 
+PENDENTE DE ASSINATURA e PRONTO PARA ASSINAR caso o subscritor puder 
+assinar sem a movimentação de “Solicitação de assinatura”. Caso contrário aparecerá 
+
+
+[página 67]
+65 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+somente os documentos que estão na situação PRONTO PARA ASSINAR. Além 
+disso, aparecerão todos os anexos não assinados. Selecione o “Tipo “ de documento 
+a ser assinado. Ao marcar o 1º campo, todos os documentos são automaticamente 
+selecionados para assinatura. Caso não queira assinar todos os documentos ao 
+mesmo tempo, selecione somente aqueles que serão assinados. Finalize a operação 
+acessando o botão ASSINAR. 
+ 
+9.5 Arquivar em Lote 
+Para arquivar os documentos em lote, acesse a funcionalidade por meio da opção 
+DOCUMENTOS → ARQUIVAR EM LOTE. 
+ 
+ 
+Selecione no campo Atendente, se deseja arquivar apenas documentos da carga do 
+Usuário ou também outros da Lotação: 
+
+
+[página 68]
+66 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Na tela de arquivamento em lote, serão exibidos todos os documentos possíveis de 
+serem arquivados, ou seja, aqueles que se encontrem na situação AGUARDANDO 
+ANDAMENTO e ASSINADOS. Ao marcar o 1º campo, todos os documentos são 
+automaticamente selecionados para arquivamento. Caso não queira arquivar todos 
+os documentos ao mesmo tempo, selecione aqueles desejados para arquivamento. 
+Finalize a operação acessando o botão ARQUIVAR: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 69]
+67 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+10. Pesquisa de documentos 
+Pesquisa de Documentos 
+10.1 Busca Rápida 
+Para pesquisar um documento de número conhecido, produzido no ano corrente e no 
+mesmo órgão de que o usuário faz parte, utilize o campo livre na página inicial do 
+SIGA e informe apenas a sigla da espécie documental + o número do documento. 
+Exemplo: Para pesquisar o processo nº SEPLAG-PRO-2023/00081, use PRO081; o 
+Sistema formatará o número fornecido para o padrão de numeração oficial: SEPLAG-
+PRO-2023/00081. Se o documento tiver sido produzido em outro órgão, será 
+necessário informar a sigla do respectivo órgão: CASACIVILPRO007, que será 
+formatado para CASACIVIL-PRO-2023/00007. O mesmo método funciona para 
+pesquisa de documentos produzidos em anos anteriores: OFC2021/011 e 
+SEPLAGCIC2020/026, que serão formatados, respectivamente, para SEPLAG-OFC-
+2021/00011 e SEPLAG-CIC-2020/00026. 
+ 
+ 
+10.2 Busca Avançada 
+Para consultar os documentos produzidos e/ou capturados no SIGA-DOC, acesse a 
+opção PESQUISAR no módulo DOCUMENTOS. A tela apresentada a seguir 
+representa o ambiente para pesquisa de documentos no SIGA-DOC. Campos 
+disponíveis para pesquisa: 
+ 
+
+
+[página 70]
+68 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+1. Situação: recupera os documentos de acordo com a situação em que se 
+encontram; 
+2. Pessoa/Lotação: recupera documentos que estejam com uma pessoa ou lotação 
+específica; 
+3. Órgão: recupera documentos produzidos por um órgão específico; 
+4. Origem: recupera documentos de acordo com a origem de produção (Externo 
+Capturado, Externo Folha de Rosto, Interno Produzido, Interno Folha de Rosto e 
+Interno Capturado); 
+5. Data inicial / Data final: recupera documentos produzidos em um determinado 
+período de tempo. 
+6. Espécie: recupera documentos segundo a espécie: (Ata, Memorando, 
+Requerimento, etc.); 
+7. Modelo: recupera os tipos documentais referentes a uma determinada espécie: 
+(Ata de Aposentadoria, Requerimento de averbação de tempo de contribuição); 
+8. Ano de Emissão: recupera documentos pelo ano em que foram produzidos; 
+9. Número: recupera todos os documentos produzidos sob o mesmo número, 
+independentemente da espécie; 
+10. Subscritor: recupera documentos produzidos por um determinado subscritor 
+11. Cadastrante: recupera documentos cadastrados por uma determinada matrícula 
+ou lotação. 
+12. Destinatário: recupera documentos encaminhados para uma determinada 
+matrícula, órgão integrado ou órgão externo (cadastrado ou não). 
+13. Descrição: recupera documentos por meio de palavras-chave constantes no 
+campo da Descrição. 
+14. Conteúdo: recupera documentos por meio de palavras existentes no conteúdo 
+do documento. 
+15. Classificação: recupera documentos segundo um código de classificação 
+específico. 
+A pesquisa pode ser refinada por meio da combinação dos campos disponíveis. 
+Quanto mais campos forem preenchidos pelo usuário, mais específico será o 
+resultado da pesquisa.  
+Após inserir os dados referentes aos documentos que se deseja localizar, clique no 
+botão BUSCAR. A combinação dos campos pode ser feita de diversas formas:  
+
+
+[página 71]
+69 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Ex. 1: Preencha os campos DATA INICIAL, DATA FINAL e CADASTRANTE para 
+recuperar todos os documentos produzidos (cadastrados) por uma determinada 
+matrícula em um período de tempo específico:  
+ 
+Ex. 2: Preencha os campos ESPÉCIE, ANO DE EMISSÃO e CADASTRANTE para 
+recuperar um tipo documental específico cadastrado por uma lotação em um 
+determinado ano:  
+ 
+Ex. 3: Preencha os campos ESPÉCIE, ANO DE EMISSÃO e DESCRIÇÃO para 
+buscar espécies documentais específicas (ex. Ofício) produzidos referentes a uma 
+pessoa em um determinado ano: 
+
+
+[página 72]
+70 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Para retornar as informações de ANOTAÇÕES nos documentos pesquisados, 
+selecione a opção em VISUALIZAÇÃO na pesquisa avançada: 
+ 
+Anotações dos documentos pesquisados: 
+ 
+ 
+
+
+[página 73]
+71 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+11. Acessar como substituto 
+11.1 Substituição 
+Por meio da Substituição, o sistema possibilita que um usuário cadastre, acesse e 
+movimente documentos que estejam em uma lotação ou matrícula distinta da sua. 
+São objetivos desta funcionalidade: 
+● Possibilitar aos gestores uma melhor organização interna de divisão e 
+distribuição de tarefas e atividades dentro da sua unidade; 
+● Possibilitar que um servidor, preferencialmente o chefe do setor, indique como 
+seu substituto outro servidor, lotado na mesma unidade ou em setor distinto. 
+11.1.1 Procedimento para atribuir permissão para substituição 
+A chefia da unidade deve realizar o seguinte procedimento para conceder aos seus 
+substitutos permissão de acesso à sua lotação: Clicar em SIGA → ADMINISTRAÇÃO 
+→ GERENCIAR POSSÍVEIS SUBSTITUTOS. 
+ 
+Serão exibidas, em seguida, as substituições que já tenham sido cadastradas: 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 74]
+72 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+1. Clique no botão INCLUIR: 
+ 
+ 
+ 
+1. No campo TITULAR selecione a opção ÓRGÃO INTEGRADO e na caixa de 
+diálogo digite a sigla do órgão e tecle ENTER. 
+2. No campo SUBSTITUTO: digite na caixa de diálogo a matrícula do usuário a 
+quem será dada a permissão e tecle ENTER. 
+3. Clique no botão OK para concluir a operação. 
+Obs: A substituição pode ser dada, também, de pessoa para pessoa (A chefia do 
+setor pode cadastrar uma substituição para sua própria matrícula, mas não para de 
+outros servidores da lotação). Neste caso, deve-se selecionar, no campo TITULAR, a 
+opção MATRÍCULA, e digitar a própria matrícula. Deve-se definir um período para 
+uso das permissões de substituição. O preenchimento dos campos DATA DE INÍCIO 
+e A DATA DE FIM é obrigatória e limitada a 2 anos a partir da data inicial. 
+As substituições cadastradas poderão ser alteradas por meio das opções 
+ALTERAR/EXCLUIR. 
+ 
+Para verificar as permissões de substituição que foram cadastradas para sua 
+matrícula, o usuário deve acessar o menu principal: MENU → SUBSTITUIR. 
+
+
+[página 75]
+73 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ Ao clicar no link de uma das lotações cadastradas, o Sistema carregará a tela inicial 
+da referida lotação e seus documentos. No canto superior à direita da tela, será 
+indicada a substituição que se encontra ativa. Para finalizar esta operação e retornar 
+para a lotação original, basta clicar na palavra FINALIZAR ao lado da indicação da 
+substituição.  
+ 
+O acesso aos documentos de uma lotação específica, e a respectiva permissão para 
+que sejam movimentados por um usuário de fora do setor, deve ser concedido pela 
+chefia da unidade cujos documentos se pretenda acessar. EX.: O usuário de matrícula 
+SEPLAG99999, cuja lotação original seja CGD, necessitará que a chefia da unidade 
+SAP autorize seu acesso para que este tenha acesso aos documentos dessa lotação, 
+seguindo o procedimento já mencionado acima. 
+Obs.: A permissão para cadastramento de substitutos se restringe à própria 
+lotação/matrícula da chefia, e a unidades subordinadas a até dois níveis na hierarquia. 
+ 
+
+
+[página 76]
+74 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+12. Marcadores 
+FUNCIONALIDADE PARA DEFINIR MARCADORES DO TIPO PASTA INTERNA 
+OU PARA MONITORAMENTO 
+12.1 Objetivo 
+Permitir uma organização melhor do acervo de documentos e comunicação entre as 
+unidades por meio da criação de marcadores personalizados, permitindo tanto o 
+agrupamento de documentos por marca dentro de uma lotação (como se estivessem 
+em pastas), como também o controle de prazos, mediante o registro de marcas com 
+datas de alerta. 
+MARCADOR GERAL: Marcador criado pelo órgão central gestor do Sigadoc e 
+acessível a todos os usuários do sistema; 
+MARCADOR LOCAL: Marcador criado pelas chefias das unidades e disponível para 
+utilização do respectivo setor. 
+12.2 Tipos de Marcadores 
+Geral- Marcador disponível para uso por todos os usuários, marcando a via geral do 
+documento. Aparece no quadro quantitativo e na mesa de quem está com alguma via 
+ou volume do documento, exceto no caso de “Tarja direcionada” que aparece apenas 
+no quadro quantitativo e na mesa da pessoa ou lotação que foi definida, estando ou 
+não com o documento. 
+Geral Direcionado e Local direcionado- podem ser excluídos pela respectiva 
+Pessoa ou Lotação para onde foi direcionada. 
+Geral agendado e Local agendado- São exibidos no quadro quantitativo e na mesa 
+de quem está com alguma via ou volume do documento apenas a partir da data 
+definida pelo usuário. 
+ 
+Local - Marcador disponível para uso apenas pela lotação que o criou, marcando a 
+via geral do documento. Também aparece no quadro quantitativo e na mesa de quem 
+está com alguma via ou volume do documento, exceto no caso de “Etiqueta 
+direcionada” que aparece apenas no quadro quantitativo e na mesa da pessoa ou 
+lotação que foi definida, estando ou não com o documento. 
+Lista - Marcador disponível para uso apenas pela lotação que o criou, marcando 
+a via/volume do documento. Destinado a agrupar documentos de interesse de uma 
+pessoa ou lotação, independentemente da localização do documento. A lista aparece 
+apenas para a pessoa ou lotação definida. 
+
+
+[página 77]
+75 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Marcador mutuamente exclusivo- Marcadores desse tipo são removidos 
+automaticamente do documento, caso seja definido outro marcador do mesmo tipo 
+para o documento. 
+Pasta- Marcador mutuamente exclusivo, disponível para uso apenas pela unidade 
+que o criou. Pode ser definido apenas para os documentos que se encontram na 
+lotação que o criou e é automaticamente excluído do documento caso seja tramitado 
+para outra lotação. 
+Pasta padrão- Marcador do tipo pasta, de uso opcional pela unidade, que é atribuído 
+ao documento automaticamente. Todo documento tramitado para a lotação da 
+unidade é automaticamente inserido em uma Pasta Padrão, caso tenha sido criada 
+pela unidade. Documentos excluídos de outra pasta também são automaticamente 
+inseridos na Pasta Padrão. 
+Obs.: Considerando que a mesa da unidade já possui suas “Situações” padrão 
+definidas, a criação do Marcador “Pasta Padrão” somente é recomendado se 
+estritamente necessário, uma vez que a desmarcação dos documentos somente pode 
+ser realizada individualmente. 
+Tipo 
+Descrição 
+Agrupamento Exemplos de uso 
+Geral 
+Marcador que pode ser 
+definido por qualquer pessoa e 
+estará visível para quem 
+receber o documento. 
+Geral 
+Lembrete 
+Geral agendado 
+Marcador que pode ser 
+definido por qualquer pessoa e 
+estará visível, a partir de uma 
+data definida, para quem 
+receber o documento. 
+Geral 
+Alerta 
+Geral com prazos 
+Marcador que pode ser 
+definido por qualquer pessoa e 
+estará visível, a partir de uma 
+data definida, para quem 
+receber o documento, 
+contendo a informação sobre a 
+proximidade de um prazo. 
+Geral 
+Alerta de prazo (Ver: 
+Aguardando Devolução (Fora 
+do Prazo) 
+
+
+[página 78]
+76 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Geral direcionado 
+Marcador que pode ser 
+definido por qualquer pessoa e 
+estará visível para uma 
+lotação ou pessoa definida, 
+independentemente da 
+localização do documento. 
+Geral 
+Lembrete direcionado 
+Geral agendado 
+direcionado 
+Marcador que pode ser 
+definido por qualquer pessoa e 
+estará visível, a partir de uma 
+data definida, para uma 
+lotação ou pessoa definida, 
+independentemente da 
+localização do documento. 
+Geral 
+Alerta direcionado 
+Geral com Data 
+Limite e 
+Mutuamente 
+Exclusiva 
+Marcador, mutuamente 
+exclusivo, que pode ser 
+definido por qualquer pessoa e 
+estará visível, com data limite, 
+para quem receber com o 
+documento. Apenas um 
+marcador desse tipo pode ser 
+definido para um mesmo 
+documento. 
+Geral 
+Prioridade Alta 
+Prioridade Média 
+Prioridade Baixa 
+Pasta 
+Organizar o acervo em 
+andamento na minha lotação. 
+Pasta 
+Aguardando publicação 
+Pasta padrão 
+Pasta atribuída 
+automaticamente ao 
+documento tramitado para a 
+minha lotação. 
+Pasta 
+Triagem 
+Local 
+Marcador que pode ser 
+definido por pessoa da minha 
+lotação e estará visível para 
+quem receber qualquer via do 
+documento. 
+Local 
+Prioridade da TI 
+Local agendado 
+Marcador que pode ser 
+definido por pessoa da minha 
+lotação e estará visível, a 
+partir de uma data definida, 
+para quem receber o 
+documento. 
+Local 
+Término contrato 
+
+
+[página 79]
+77 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Local direcionado Marcador que pode ser 
+definido por pessoa da minha 
+lotação e estará visível para 
+uma lotação ou pessoa 
+definida, independentemente 
+da localização do documento. 
+Local 
+Projeto XYZ 
+Lista 
+Marcador que pode ser 
+definido por pessoa da minha 
+lotação para agrupar 
+documentos de interesse de 
+Pessoa ou Lotação definida. 
+Lista 
+Acordos do SIGA 
+Lista agendada 
+Marcador que pode ser 
+definido por pessoa da minha 
+lotação para agrupar 
+documentos de interesse de 
+Pessoa ou Lotação definida, a 
+partir de uma data definida. 
+Lista 
+Vigência encerrada 
+ 
+ 
+ 
+12.2.1 Marcador de Alertas e lembretes 
+O SIGA-Doc agora permite a criação de marcadores de alertas e lembretes para 
+documentos, que aparecem no quadro quantitativo, conforme exemplo abaixo: 
+ 
+
+
+[página 80]
+78 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Tanto o Alerta, quanto o lembrete, permitem registrar uma observação para o 
+documento desejado. 
+A diferença entre eles é que o Alerta só é exibido no quadro quantitativo a partir de 
+uma data informada no momento da definição do alerta. Já o lembrete é exibido de 
+imediato. 
+ 
+Seguem as variações disponíveis desses marcadores: 
+Função do Marcador 
+Tipo do Marcador 
+Comportamento 
+Alerta 
+-Geral agendado 
+-Geral com prazos 
+É exibido no quadro quantitativo e na mesa 
+virtual de quem estiver com o documento 
+a partir da data informada. Também 
+aparece para quem consulta o documento.
+Alerta de prazo 
+-Geral com Prazos 
+-Geral Agendada 
+- Local agendado 
+Funciona como Alerta, mas além do texto, 
+é possível também definir um prazo final a 
+ser exibido para o usuário. 
+Alerta direcionado 
+-Geral Direcionada 
+-Geral Agendada 
+Direcionada 
+-Geral com data limite e 
+mutuamente exclusiva 
+-Local direcionada 
+Funciona como o alerta, mas ao invés de 
+aparecer 
+para 
+quem 
+está 
+com 
+o 
+documento, 
+aparece 
+no 
+quadro 
+quantitativo e na mesa virtual apenas para 
+o interessado informado no momento do 
+registro do alerta (pessoa ou unidade). 
+Lembrete 
+-Geral 
+-Geral direcionado 
+-Local 
+É exibido no quadro quantitativo e na mesa 
+virtual de quem estiver com o documento. 
+Também aparece para quem consulta o 
+documento. 
+Lembrete direcionado -Local direcionado 
+Funciona como o Lembrete, mas ao invés 
+de aparecer para quem está com o 
+documento, 
+é 
+exibido 
+no 
+quadro 
+quantitativo e na mesa virtual apenas do 
+interessado que foi definido no momento 
+do registro do lembrete (pessoa ou 
+unidade). 
+12.2.1.1 Registrar um alerta ou um lembrete 
+Para associar um documento a uma lista, utilize o botão "Definir marcador", conforme 
+procedimento detalhado no link Atribuir marcadores. 
+Os marcadores já definidos para o documento são exibidos no quadro de marcadores 
+ao consultar o documento. 
+
+
+[página 81]
+79 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+12.2.2 Listas de documentos 
+O SIGA-Doc permite a criação de listas personalizadas de documentos, possibilitando 
+o agrupamento de documentos de interesse. 
+As listas proporcionam maior facilidade e agilidade na localização e consulta de 
+documentos. 
+O nome, ícone e a cor da lista são definidos pelo usuário, conforme exemplo abaixo: 
+ 
+Também é possível criar listas com inserção de documentos de forma agendada, a 
+partir de uma data definida. No exemplo acima foi criada uma lista denominada 
+"LISTA-TÉRMINO PRÓXIMO", que vai acrescentando novos documentos em função 
+da proximidade do término de vigência de cada contrato. Para isso basta definir, para 
+cada documento, a data desejada de exibição do documento na lista. 
+Seguem as principais regras de funcionamento dos marcadores do tipo Lista: 
+1- Todos os usuários da mesma unidade podem utilizar as listas criadas pela unidade; 
+
+
+[página 82]
+80 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+2- As listas criadas por uma unidade não ficam disponíveis para uso por outras 
+unidades; 
+3- A lista é visível no quadro quantitativo para o interessado definido em cada 
+documento (pessoa ou unidade), de forma semelhante ao perfil interessado; 
+4- Qualquer documento pode ser inserido em uma lista, estando ou não na unidade 
+do usuário; 
+5- Qualquer pessoa ou unidade pode ser definido como interessado para um 
+documento, em uma determinada lista, ou seja, a lista pode aparecer no quadro 
+quantitativo de diferentes usuários ou unidades, porém relacionando documentos 
+distintos; 
+6 - Caso seja utilizada uma lista agendada, o documento só constará do quadro 
+quantitativo a partir da data definida pelo usuário. 
+12.2.2.1 Criar um marcador do tipo Lista 
+1.1 - No menu principal do SIGA, selecione o submenu Ferramentas e, em seguida, 
+a opção “Cadastro de marcadores” 
+ 
+1.2 - Após clicar em Ferramentas/Cadastros de Marcadores, o sistema exibirá a lista 
+de marcadores já cadastrados. Clique em incluir para cadastrar novos marcadores. 
+ 
+1.3 - Defina um nome para a sua lista e preencha o campo respectivo. 
+
+
+[página 83]
+81 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+1.4 - No campo Ícone, escolha um símbolo para representar a sua lista. 
+ 
+ 
+1.5 - Selecione uma cor para a sua lista. 
+ 
+1.6 - Selecione um grupo para o marcador. Essa opção define o grupo onde o 
+marcador deve aparecer na Mesa Virtual (Pode ignorar, caso o usuário não utilize o 
+recurso de Mesa Virtual). 
+ 
+1.7 - No campo “Finalidade do Marcador”, selecione a opção “Lista” ou "Lista 
+agendada", conforme o caso. 
+
+
+[página 84]
+82 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+1.8 - Após preenchidos todos os campos, clique em Ok para finalizar o cadastramento 
+do marcador: 
+ 
+1.9 - Depois de criado, o marcador aparecerá na lista de marcadores com todo o 
+detalhamento de seus campos: 
+ 
+Agora a lista está pronta para ser utilizada. 
+Repita o procedimento para criar outras listas de interesse. 
+Para associar um documento a uma lista, utilize o botão "Definir marcador". Os 
+marcadores já definidos para o documento são exibidos no quadro de marcadores. 
+ 
+
+
+[página 85]
+83 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Para se atribuir um marcador a um documento, utilize a opção Definir Marcador. Ao 
+clicar no ícone, será aberta uma outra janela para se atribuir o marcador desejado. 
+Escolha o marcador, preencha os campos disponíveis e clique em gravar. 
+O procedimento detalhado para definir um marcador para o documento pode ser 
+acessado pelo link abaixo: 
+Atribuir marcadores 
+ 
+ 
+12.2.3 Pastas para organização 
+O SIGA-Doc permite a criação de pastas personalizadas para uma melhor 
+organização do acervo de documentos da unidade, utilizando o recurso de 
+marcadores. 
+O nome, ícone e a cor da pasta são definidos pelo usuário, conforme exemplo abaixo: 
+ 
+Também é possível criar uma pasta padrão. Nesse caso todos os documentos 
+tramitados para a unidade serão automaticamente colocados na pasta padrão. 
+Seguem as principais regras de funcionamento dos marcadores do tipo Pasta: 
+1- Todos os usuários da mesma unidade podem visualizar e utilizar as pastas criadas 
+pela unidade; 
+2- As pastas criadas por uma unidade não ficam disponíveis para uso por outras 
+unidades; 
+3- Ao inserir um documento em uma pasta, ele é automaticamente retirado da pasta 
+em que estava; 
+4- Todo documento tramitado para uma unidade é automaticamente inserido em uma 
+pasta padrão, caso tenha sido criada uma; 
+
+
+[página 86]
+84 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+5- Todo documento retirado de uma pasta é automaticamente inserido na pasta 
+padrão, caso tenha sido criada uma; 
+6- Quando um documento é arquivado ou sobrestado, também é automaticamente 
+retirado da pasta em que estava; 
+7 - Apenas documentos que estejam na unidade do usuário podem ser vinculados a 
+uma pasta (caso tenha interesse em agrupar documentos que não estejam na 
+unidade, utilize marcadores do tipo "Lista"); 
+8 - Quando um documento é tramitado para fora da unidade, ele é automaticamente 
+removido da pasta em que estava. 
+12.2.3.1 Criar um marcador do tipo Pasta 
+1.1 - No menu principal do SIGA, selecione o submenu Ferramentas e, em seguida, 
+a opção “Cadastro de marcadores”: 
+ 
+1.2 - Após clicar em Ferramentas/Cadastros de Marcadores, o sistema exibirá a lista 
+de marcadores já cadastrados. Clique em incluir para cadastrar novos marcadores: 
+ 
+1.3 - Defina um nome para a sua pasta e preencha o campo respectivo: 
+ 
+
+
+[página 87]
+85 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+1.4 - No campo Ícone, escolha um símbolo para representar a sua pasta: 
+ 
+1.5 - Selecione uma cor para a sua pasta: 
+ 
+1.6 - Selecione um grupo para o marcador. Essa opção define o grupo onde o 
+marcador deve aparecer na Mesa Virtual (Pode ignorar, caso o usuário não utilize o 
+recurso de Mesa Virtual): 
+ 
+1.7 - No campo “Finalidade do Marcador", selecione a opção “Pasta” ou "Pasta 
+padrão", conforme o caso: 
+
+
+[página 88]
+86 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+1.8 - Após preenchidos todos os campos, clique em Ok para finalizar o 
+cadastramento do marcador: 
+ 
+1.9 - Depois de criado, o marcador aparecerá na lista de marcadores com todo o 
+detalhamento de seus campos: 
+ 
+Agora a pasta está pronta para ser utilizada. Repita o procedimento para criar outras 
+pastas de interesse. 
+Para associar um documento a uma pasta, acesse o documento e utilize o botão 
+"Definir marcador", conforme procedimento detalhado no item 12.3 Atribuir 
+Marcadores, próximo. 
+12.3 Atribuir marcadores 
+Para se atribuir um marcador a um documento, utilize a opção Definir Marcador: 
+ 
+
+
+[página 89]
+87 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Ao clicar no ícone, será aberta uma outra janela para se atribuir o marcador desejado. 
+Escolha o marcador, preencha os campos disponíveis e clique em gravar: 
+ 
+Cada tipo de marcador pode ter campos diferentes a serem preenchidos, dependendo 
+da sua finalidade. 
+Os marcadores do tipo Tarja já virão pré-cadastrados no sistema, bastando selecionar 
+o marcador desejado, conforme exemplos abaixo: 
+ 
+ 
+Caso a lotação necessite de novos marcadores, basta criá-los, conforme passo a 
+passo abaixo, para que apareçam na lista a ser apresentada: 
+
+
+[página 90]
+88 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Criar alertas e lembretes 
+Criar pastas para organização 
+Criar listas de documentos 
+ 
+Formas de cancelamento de atribuição de um marcador: 
+1. A primeira forma de cancelar a atribuição de um marcador é feita por meio 
+da opção Desfazer marcação                                   . 
+2. Caso a opção “Desfazer Marcação” não esteja disponível clique no ícone 
+(excluir marcador) ao lado do marcador que se quer cancelar. Nesse caso, 
+após o clique na lixeira e o recarregamento da tela de vias clique também 
+no ícone        (atualizar marcas) ao lado do label Vias: 
+ 
+Visualizando seu marcador no quadro quantitativo 
+ 
+ 
+(Ver também item 8.8- Definir Marcador). 
+ 
+ 
+
+
+[página 91]
+89 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+13 Textos padrão 
+Quando um determinado texto é usado com frequência, o SIGA permite que a unidade 
+possa gravar um modelo de texto padrão, para que possa ser utilizado sempre que 
+necessário. 
+13.1 Criar um texto padrão 
+A opção está disponível na tela de edição de documentos, podendo estar posicionada 
+logo no início da página ou no meio, dependendo da versão do SIGA. 
+ 
+Para salvar um texto padrão, basta seguir os seguintes passos: 
+1- iniciar a criação de um novo documento no sistema; 
+2- Preencher normalmente as informações desejadas (modelo, subscritor, texto, etc); 
+3- Ao final, ao invés de clicar no botão "OK", criando o respectivo documento 
+temporário, clique no botão "+" (Criar um novo), e na janela que se abrirá em seguida, 
+informe o nome que deverá ser atribuído ao texto padrão. 
+ 
+
+
+[página 92]
+90 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+O texto padrão fica disponível para todos os usuários da mesma unidade de quem 
+criou o texto padrão, mas não pode ser visualizado/utilizado por outras unidades. 
+A função "Duplicar" também pode ser utilizada como um tipo de texto padrão, pois 
+permite iniciar a criação de um documento novo a partir de um documento já existente 
+no sistema. 
+13.2 Usar um texto padrão 
+Sempre que for necessário elaborar um documento que já tenha um texto padrão 
+salvo, siga os seguintes passos: 
+1 - Inicie a elaboração de um novo documento, em ‘Criar”; 
+2 - Selecione o modelo do documento que será elaborado (memorando, ofício, 
+formulário, etc). 
+3 - Após escolher o modelo, selecione o texto padrão desejado, dentre aqueles 
+salvos, clicando na respectiva caixa de seleção: 
+ 
+O texto padrão salvo será automaticamente recuperado e inserido no documento que 
+está sendo criado. 
+4 - Continue a edição do documento normalmente, caso ainda seja necessário algum 
+ajuste. 
+5 - Clique no botão "OK" para concluir a criação do documento. 
+ 
+ 
+ 
+
+
+[página 93]
+91 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+13.3 Alterar um texto padrão 
+Para alterar um texto padrão já criado, selecione o texto padrão que deseja alterar e 
+faça as atualizações necessárias. Ao final, clique no botão "Gravar alterações" 
+ 
+13.4 Excluir texto padrão 
+Caso o texto padrão armazenado não seja mais necessário, siga os seguintes passos: 
+1 - Inicie um novo documento; 
+2 - Selecione o modelo em que o texto padrão foi criado (memorando, ofício, 
+formulário, etc); 
+3 - Selecione o texto padrão desejado, na respectiva caixa de seleção; 
+3 - Clique no botão "Remover este item", para excluir o texto padrão. 
+ 
+O texto padrão será removido (a operação não poderá ser desfeita). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 94]
+92 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+14 Visualização externa de documentos 
+Objetivo: Enviar um link para a visualização de expedientes para pessoa interessada. 
+14.1 Procedimento para permitir a visualização externa de 
+documentos 
+1) Acessar a página do documento e clicar no botão "Enviar para Visualização 
+Externa": 
+ 
+2) Na página seguinte, preencha o nome e o e-mail do usuário externo a quem você 
+deseja permitir a visualização do documento e clique em "Enviar": 
+ 
+3) Orientar o usuário para clicar no link recebido no e-mail informado para ter acesso 
+à visualização do documento. 
+Obs.: A “visualização externa” não disponibiliza o processo inteiro para consulta. 
+ 
+ 
+ 
+
+
+[página 95]
+93 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+14.2 Protocolo para Acompanhamento Externo de Documentos 
+O interessado que pretenda consultar o andamento de um processo administrativo ou 
+de um documento específico, deverá ter em posse o Protocolo de Acompanhamento 
+Externo de Processo, disponibilizado pelo órgão/entidade cadastrante. 
+Para gerar o protocolo, o servidor deverá entrar no documento em questão e clicar no 
+botão “Gerar Protocolo”, na barra de ferramentas: 
+ 
+O sistema abrirá, em seguida, uma página com número de protocolo e um link para 
+acesso ao documento requerido: 
+ 
+Ao acessar o endereço do link, será aberta uma nova página na qual o usuário deverá 
+marcar a caixa de verificação (reCAPCTHA) e clicar no botão “Autenticar”: 
+ 
+
+
+[página 96]
+94 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+Será apresentada uma tela de acompanhamento com as movimentações do 
+processo/documento, indicando as unidades por onde o documento consultado já 
+tramitou e a localização atual: 
+ 
+ 
+14.3 Consulta Pública 
+A Consulta pública disponibiliza a visualização dos trâmites dos documentos pelas 
+unidades do órgão/entidade, os eventos, datas e usuários cadastrantes. Também a 
+consulta pública, ou o link do protocolo, possibilitam a visualização do conteúdo dos 
+expedientes juntados, desde que tenha sido previamente disponibilizada a 
+“Visualização Externa” pelos usuários responsáveis pelas ações. 
+Para consultar o conteúdo de documentos, o usuário deverá acessar o link: 
+https://www.sigadoc.mt.gov.br/sigaex/public/app/processoautenticar?n=  
+Ao acessar o endereço do link, será aberta uma nova página na qual o usuário deverá 
+preencher o campo Código do Protocolo que deseja consultar e em seguida, marcar 
+a caixa de verificação (reCAPCTHA) e clicar no botão “Consultar”: 
+ 
+O número do protocolo a ser informado na consulta pública está conforme o print: 
+
+
+[página 97]
+95 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Será apresentada uma tela de acompanhamento com as movimentações e 
+documentos que foram juntados ao processo/expediente: Clique no documento para 
+ter acesso ao seu conteúdo, caso tenha sido Disponibilizado para Visualização 
+Externa, pelos usuários. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 98]
+96 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+15 Protocolo para acompanhamento externo 
+Objetivo: Permite a geração de um link para que os usuários externos possam 
+acompanhar o andamento de expedientes/processos do SIGA. 
+1) Botão "Gerar Protocolo": 
+Esta funcionalidade permite que um usuário externo consiga acompanhar o 
+andamento de um documento/processo por meio da visualização das peças ou 
+documentos juntados ao mesmo. 
+Este botão estará disponível na tela de consulta do documento/processo, caso o 
+mesmo esteja em andamento: 
+ 
+Ao se clicar no botão "Gerar Protocolo", aparecerá a tela abaixo, com o link para 
+consulta ao andamento do documento: 
+ 
+ 
+Ao clicar, ou copiar o endereço do link e colá-lo no navegador, o usuário externo 
+passa a ter acesso aos andamentos do documento/processo: 
+
+
+[página 99]
+97 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Ao se clicar em "Autenticar" é mostrada a movimentação do expediente, bem como 
+são listados os documentos juntados ao expediente/processo principal, conforme 
+demonstrado abaixo: 
+ 
+ 
+2) Link "Disponibilizar no Acompanhamento do Protocolo": 
+Este link, para o usuário do órgão/entidade, localiza-se ao lado da descrição dos 
+expedientes juntados ao documento/processo principal que se quer liberar para 
+acompanhamento externo: 
+
+
+[página 100]
+98 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+O link "Disponibilizar no Acompanhamento do Protocolo" possibilita que o 
+conteúdo de um documento seja disponibilizado na tela da lista de movimentações 
+por meio do botão "Ver", conforme figura abaixo. Inicialmente, ao colocar o mouse 
+sobre o botão "Ver", é aberta uma janela modal com o teor reduzido do documento. 
+ 
+O mesmo botão "Ver", quando clicado novamente, abre uma nova janela mostrando 
+o teor completo do documento. 
+ 
+ 
+
+
+[página 101]
+99 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+PERGUNTAS FREQUENTES 
+Arquivo auxiliar - para que serve? Como utilizar? 
+O arquivo auxiliar tem por objetivo substituir o e-mail no trâmite de documentos do 
+SIGA-Doc, não fazendo, entretanto, parte do expediente ou processo. 
+Por meio da funcionalidade Arquivos Auxiliares, é possível inserir, no SIGA-Doc, 
+documento no formato original, equivalente ao que foi inserido em PDF, 
+possibilitando, assim, a edição do arquivo original pelo destinatário e a inserção de 
+nova versão, em PDF, no dossiê do documento. 
+O arquivo auxiliar poderá ser retirado pelo botão “Desfazer Anexação de Arquivo 
+Auxiliar” ou “Cancelar” a qualquer momento. No entanto, somente o usuário que 
+incluiu ou os colegas da mesma lotação conseguirão realizar a ação. 
+ATENÇÃO: essa funcionalidade não deve ser utilizada para instrução de processos 
+ou documentos, visto que o arquivo auxiliar não faz parte do documento ou processo 
+e pode ser excluído a qualquer tempo e, por isso, os arquivos auxiliares não aparecem 
+na visualização do processo como dossiê. 
+Como acessar o sistema 
+Para acessar o sistema, abra o navegador de internet e digite o endereço do sistema. 
+No campo “Usuário”, digite o login (sigla do órgão/entidade + matrícula) e, no campo 
+“Senha”, a senha. Clique no botão “Entrar”. 
+Recomenda-se a utilização do navegador Google Chrome. 
+Como se dá o acesso aos documentos quando o usuário muda 
+de lotação? 
+Assim que for efetuada a alteração de lotação do usuário no sistema, o sistema será 
+atualizado e o usuário terá acesso aos documentos de sua nova lotação e, 
+consequentemente, perderá acesso aos documentos de sua lotação anterior, exceto 
+aos documentos pessoais. As unidades superiores até 2 níveis acima da unidade que 
+se pretende ter acesso poderão prover o cadastro de substituição. Aplica-se a 
+unidades já extintas e novas unidades. 
+Data e numeração dos documentos 
+A fim de evitar dúvidas ou inconsistências quanto à vigência dos documentos, o 
+sistema passou a reprocessar as datas dos documentos já finalizados, no momento 
+em que estes são assinados, de forma que a data exibida no documento passe a ser 
+a mesma data da efetivação da assinatura. 
+
+
+[página 102]
+100 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+No entanto, o ano e a numeração sequencial do documento, composta de SIGLA DO 
+ÓRGÃO-SIGLA 
+DO 
+DOCUMENTO-ANO/NÚMERO 
+SEQUENCIAL 
+(Exemplo 
+SEPLAG-OFI-2023/00025) permanecem os mesmos, ainda que o documento seja 
+finalizado em um ano e assinado no ano seguinte; somente a data de assinatura e 
+data do documento serão do ano subsequente. 
+Dessa forma, a fim de manter a coerência entre a numeração e a data de assinatura, 
+é adequado que o documento já finalizado em um ano e que não tenha sido assinado 
+até o último dia do ano, seja refeito, utilizando-se o botão “Refazer”, para que o 
+documento ainda pendente de assinatura seja cancelado e seja gerado um novo 
+documento, no qual constará numeração equivalente ao ano em que será assinado 
+Documentos alterados/cancelados/revogados - como 
+identificá-los no sistema 
+É possível informar os documentos que foram alterados / revogados / cancelados por 
+outro documento dentro do sistema, utilizando-se a funcionalidade "Vincular". 
+Os três vínculos criam uma movimentação no sistema e mostram, ao lado da 
+visualização de um documento, qual tipo de vínculo foi criado, além de exibir a 
+vinculação correspondente também na lista de movimentações do SIGA. Veja como 
+criar a vinculação no Manual do Sigadoc. 
+Estagiários e contratados podem ter acesso ao SIGA-DOC? 
+Para ter acesso ao Sigadoc, os estagiários e contratados deverão estar cadastrados 
+no SEAP (Sistema Estadual de Administração de Pessoal). 
+Exclusão de documentos. Os documentos podem ser alterados 
+ou excluídos após a tramitação? 
+Nenhum documento pode ser alterado ou excluído após assinatura. Somente pode 
+ser cancelado, mantendo-se o registro no sistema. 
+Impressão de processos. É possível realizar a impressão capa 
+a capa do processo (capa do processo, histórico de tramitação 
+e anexos)? 
+Sim. O sistema permite a impressão de todo o processo. 
+O que é a Mesa Virtual? 
+A mesa virtual exibe os documentos que o usuário recebe e produz. Esses 
+documentos estão separados por seções, como: caixa de entrada, aguardando 
+andamento, pendente de assinatura etc. Os detalhes do documento aparecem em 
+cinco colunas: o tempo decorrido desde sua criação, seu número, sua descrição, sua 
+
+
+[página 103]
+101 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+origem e sua situação. No topo da tela, está o logo “           ”, que possibilita voltar 
+para a Tela Inicial. 
+É nesta tela que você pode criar documentos, realizar pesquisas, acessar o manual, 
+e demais funcionalidades do sistema. 
+Quais entes utilizam o sistema atualmente? 
+Dentre os Órgãos que já utilizam ou estão de processo de implantação do sistema 
+estão: Governo do Estado do Mato Grosso, Telebrás, Infraero, FINEP, SERPRO, 
+Prefeitura do Rio de Janeiro, Estado Maior do Exército, Prefeitura de Rio Branco-AC, 
+Câmara Municipal de São Paulo, Câmara Municipal de Bauru, Conselho Nacional de 
+Radiologia, Câmara Municipal de Cubatão, Câmara Municipal do Rio de Janeiro, 
+Governo do Estado de São Paulo, Câmara Municipal de Bento Gonçalves, Prefeitura 
+de Bento Gonçalves, Câmara Municipal de São Bernardo do Campo, Câmara 
+Municipal de Campinas, TJPA - Tribunal de Justiça do Pará, TJBA - Tribunal de 
+Justiça da Bahia. 
+Tramitação de Documentos - Todo documento tramitado 
+precisa ser assinado? 
+Sim, exceto documentos capturados (que foram produzidos fora do sistema e 
+importados para o mesmo). Nesse caso o sistema exige autenticação (com senha ou 
+certificado digital). 
+Tramitação múltipla. O sistema permite múltipla tramitação, ou 
+seja, tramitar para vários usuários / áreas de uma só vez? 
+Sim. É possível realizar tramitação concomitante para vários usuários/várias áreas de 
+uma só vez. 
+Vide orientação no manual Tramitar em Paralelo. 
+Visualização de processo como dossiê no formato PDF 
+Para visualizar o dossiê de um processo, basta clicar no comando "Ver dossiê"
+. Em seguida, selecione a opção "PDF"> “Abrir” ou PDF> Tamanho 
+Original “Abrir” para visualizar na integra ou baixar o PDF do processo: 
+
+
+[página 104]
+102 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+Caso o dossiê demore muito a carregar, experimente limpar os dados de navegação 
+do Google Chrome (Cookies e outros dados do site e Imagens e arquivos 
+armazenados em cache), clicando nos três pontos no canto superior direito do 
+navegador e selecionando a opção Mais Ferramentas / Limpar dados de navegação. 
+Esse procedimento deve solucionar o problema. Caso continue com problemas para 
+baixar o dossiê do processo, entre em contato com o Suporte do Sigadoc. 
+ 
+ 
+
+
+[página 105]
+103 
+Para voltar ao sumário, clique aqui ou sobre os títulos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Superintendência de Arquivo Público Av. Getúlio Vargas, nº 451, Centro - Cuiabá – MT  
+ 
+Contatos: 
+suportesigadoc@seplag.mt.gov.br 
+cgd@seplag.mt.gov.br 
+ 
+Para mais informações, e orientativos, visite também o Portal do Sigadoc. 

@@ -1,0 +1,8 @@
+...................................                                      [100%]
+============================== warnings summary ===============================
+tests/test_inteligencia.py::test_cada_ferramenta_especializada_tem_contrato_e_resultado_verificavel[MTP01]
+  C:\Users\Diego\Downloads\prev\.venv\Lib\site-packages\alembic\config.py:604: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces, commas, and colons for prepend_sys_path.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+35 passed, 1 warning in 32.12s

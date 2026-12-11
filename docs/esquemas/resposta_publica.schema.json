@@ -1,0 +1,103 @@
+{
+  "$defs": {
+    "FontePublica": {
+      "additionalProperties": false,
+      "properties": {
+        "titulo": {
+          "title": "Titulo",
+          "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "pagina": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pagina"
+        }
+      },
+      "required": [
+        "titulo"
+      ],
+      "title": "FontePublica",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Somente campos autorizados ao cidadão. Sem verificações internas, trechos, modelo ou ids de revisor.",
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "protocolo": {
+      "title": "Protocolo",
+      "type": "string"
+    },
+    "servico": {
+      "title": "Servico",
+      "type": "string"
+    },
+    "resposta": {
+      "title": "Resposta",
+      "type": "string"
+    },
+    "pendencias": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Pendencias",
+      "type": "array"
+    },
+    "fontes": {
+      "items": {
+        "$ref": "#/$defs/FontePublica"
+      },
+      "title": "Fontes",
+      "type": "array"
+    },
+    "versao": {
+      "title": "Versao",
+      "type": "integer"
+    },
+    "aprovada_em": {
+      "format": "date-time",
+      "title": "Aprovada Em",
+      "type": "string"
+    },
+    "aviso": {
+      "title": "Aviso",
+      "type": "string"
+    }
+  },
+  "required": [
+    "protocolo",
+    "servico",
+    "resposta",
+    "pendencias",
+    "fontes",
+    "versao",
+    "aprovada_em",
+    "aviso"
+  ],
+  "title": "RespostaPublica",
+  "type": "object"
+}

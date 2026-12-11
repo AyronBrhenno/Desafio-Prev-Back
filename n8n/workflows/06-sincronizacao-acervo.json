@@ -1,0 +1,36 @@
+{
+  "name": "06 — Sincronização do acervo (cron)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "days", "daysInterval": 1, "triggerAtHour": 3 }] }
+      },
+      "id": "wf6-cron",
+      "name": "Diariamente (03h)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.MTPREV_API_BASE }}/integracoes/n8n/sincronizar-acervo",
+        "sendHeaders": true,
+        "headerParameters": { "parameters": [{ "name": "X-MTPrev-Secret", "value": "={{ $env.MTPREV_SECRET }}" }] },
+        "options": {}
+      },
+      "id": "wf6-http",
+      "name": "Sinalizar reindexação",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {
+    "Diariamente (03h)": {
+      "main": [[{ "node": "Sinalizar reindexação", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

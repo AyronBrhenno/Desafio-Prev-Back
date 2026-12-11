@@ -1,0 +1,34 @@
+---
+url: https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/77768283
+titulo: MT PREV
+---
+
+# MT PREV
+
+- Conselho de Previdência
+
+- Conselho Fiscal
+
+O Conselho de Previdência é o órgão de deliberação superior da Previdência Estadual, tendo por finalidade assegurar o regime de previdência de caráter contributivo e solidário, garantindo o equilíbrio financeiro e atuarial.
+
+Clique nos 3 pontos para baixar a pasta ou documento.
+
+# 06 - ATA DA 37ª REUNIÃO ORDINÁRIA DO CONSELHO DE PREVIDÊNCIA 11.12.2025
+
+09 03 2026 ATA DA 37ª REUNIÃO ORDINÁRIA CP 11.12.2025.pdf
+
+- Detalhes
+
+- Versões
+
+[Baixar](https://www.mtprev.mt.gov.br/documents/d/mt-prev/09-03-2026-ata-da-37-reuniao-ordinaria-cp-11-12-2025?download=true)
+
+[Leia mais.]({0})
+
+[Reunião Ordinária](https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view/70848543?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_eB58gd4txfd8_redirect=https%3A%2F%2Fwww.mtprev.mt.gov.br%2Fconselho-de-previdencia%2F-%2Fdocument_library%2FeB58gd4txfd8%2Fview_file%2F77768283)
+
+- pt-BR Padrão
+
+- Versão 1.0 Por Joycy Ambrósio da Silva, em 09/03/26 08:20 Nenhum registro de alterações
+
+### 06 - ATA DA 37ª REUNIÃO ORDINÁRIA DO CONSELHO DE PREVIDÊNCIA 11.12.2025

@@ -1,0 +1,26 @@
+{
+  "verificado_em": "2026-12-11T12:20:02.679374+00:00",
+  "api": "HTTP real no Docker local",
+  "execucao": {
+    "executando": false,
+    "iniciado_em": "2026-12-11T12:19:50.540179+00:00",
+    "terminado_em": "2026-12-11T12:20:01.067213+00:00",
+    "erro": null
+  },
+  "duracao_observada_s": 12.15,
+  "data_base": "06/2026",
+  "bancos": 122,
+  "origem": "bcb",
+  "canal_coleta": "portal_ifdata",
+  "ranking_gerado_em": "2026-12-11T12:20:01.061844+00:00",
+  "fontes": [
+    {
+      "nome": "IF.data — Banco Central do Brasil",
+      "url": "https://www3.bcb.gov.br/ifdata/"
+    },
+    {
+      "nome": "SGS — Banco Central do Brasil",
+      "url": "https://www3.bcb.gov.br/sgspub/"
+    }
+  ]
+}

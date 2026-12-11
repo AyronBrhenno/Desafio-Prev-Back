@@ -1,0 +1,26 @@
+---
+url: https://www.mtprev.mt.gov.br/comite-de-investimentos/-/document_library/DiNJ73q64eDm/view_file/68082669
+titulo: MT PREV
+---
+
+# MT PREV
+
+# Carlos Alexandre Pereira - TOTUM
+
+Carlos Alexandre Pereira - TOTUM.pdf
+
+- Detalhes
+
+- Versões
+
+[Baixar](https://www.mtprev.mt.gov.br/documents/d/mt-prev/carlos-alexandre-pereira-totum?download=true)
+
+[Leia mais.]({0})
+
+[CERTIFICADOS](https://www.mtprev.mt.gov.br/comite-de-investimentos/-/document_library/DiNJ73q64eDm/view/70917861?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_DiNJ73q64eDm_redirect=https%3A%2F%2Fwww.mtprev.mt.gov.br%2Fcomite-de-investimentos%2F-%2Fdocument_library%2FDiNJ73q64eDm%2Fview_file%2F68082669)
+
+- pt-BR Padrão
+
+- Versão 1.0 Por Mariana Oliveira de Campos, em 11/10/24 15:52 Nenhum registro de alterações
+
+### Carlos Alexandre Pereira - TOTUM

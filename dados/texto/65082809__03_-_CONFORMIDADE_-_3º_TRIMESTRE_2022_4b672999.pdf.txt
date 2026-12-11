@@ -1,0 +1,2999 @@
+arquivo: documentos_originais/65082809/03_-_CONFORMIDADE_-_3º_TRIMESTRE_2022_4b672999.pdf
+
+[página 1]
+ 
+1 
+ 
+
+
+[página 2]
+                                                                                                                                    
+ 
+ 
+APRESENTAÇÃO 
+ 
+UNIDADE DE CONFORMIDADE PREVIDENCIÁRIA 
+⮚ Juliana Martins da Rocha 
+ 
+EQUIPE TÉCNICA  
+⮚ Processos Diretoria de Previdência: Danielle Silva Castro  
+⮚ Processos Diretoria de Receitas Previdenciárias:  Rilton Cassio de Almeida  
+⮚ Processos Diretoria de Administração Sistêmica: Aline Mezzomo Vasconcelos  
+⮚ Processos Assessoria Jurídica: Daniela Bissoli dos Santos 
+ 
+DIRETORIA DO MTPrev 
+⮚ Diretoria de Previdência: Érico Pereira de Almeida  
+⮚ Diretoria de Receitas Previdenciárias: Epaminondas Antônio de Castro 
+⮚ Diretoria de Administração Sistêmica: Paola Correia Sanches 
+ 
+EQUIPE CONTROLE INTERNO:  
+⮚ Unidade Controle Interno Setorial - UNISECI: Marta Magali do Prado Ribeiro  
+⮚ Controladoria Geral do Estado - CGE - Auditoria e Controle: 
+● Superintendente de Controle: Breno Camargo Santiago    
+● Superintendente de Atos e Auditoria de Pessoal:  Gilmar Souza da Silva  
+● Superintendente de Desenvolvimento do Controle:  Norton Glay Sales Santos  
+● Superintendente de Auditoria: Joelcio Caires da Silva Ormond  
+● Superintendente de Inteligência: Aprígio Guilherme Miranda de Freitas  
+ 
+SUPERVISÃO FINAL E VALIDAÇÃO:  
+⮚ Presidência do MTPrev: Elliton Oliveira de Souza  
+ 
+ 
+
+[página 3]
+ 
+3 
+ 
+ 
+SUMÁRIO 
+ 
+1. CONSIDERAÇÕES INICIAIS ................................ ................................ ....4 
+2. PROCESSOS MAPEADOS ................................ ................................ .......5 
+3. DIRETORIA DE PREVIDÊNCIA ................................ ................................ 6 
+3.1. Benefícios Previdenciários ................................ ................................ .....6 
+3.2. Averbação ................................ ................................ ................................ .27 
+3.3. Revisão de Benefícios Previdenciários ................................ ..............28 
+3.4. Atendimento ................................ ................................ ............................. 36 
+4. DIRETORIA DE RECEITAS PREVIDENCIÁRIAS ................................ 43 
+4.1. Arrecadação ................................ ................................ ............................. 43 
+4.2. Gestão de Resultados ................................ ................................ ............46 
+4.3. Compensação Previdenciária ................................ ............................... 48 
+4.4. Investimento e Atuária ................................ ................................ ...........53 
+5. UNIDADE DE NORMAS E APOIO JURÍDICO ................................ ......58 
+5.1. Processos Judiciais ................................ ................................ ...............58 
+5.1.1. Processos Judiciais Movimentados por Assunto ............................ 58 
+5.1.2. Processos Judiciais com Decisões Proferidas por Assunto .........60 
+5.1.3. Processos Judiciais com Providências e Encaminhamentos........62 
+5.1.4. Processos Judiciais Devolvidos à Assessoria Jurídica ..................65 
+5.1.5. Processos Devolvidos pelo TCE com Relatório Técnico ................66 
+6. TECNOLOGIA DA INFORMAÇÃO ................................ ......................... 70 
+6.1. Cópia de Segurança ................................ ................................ ...............70 
+6.2. Controle de Acesso (Físico e Lógico) ................................ .................72 
+6.2.1. Segurança Física ................................ ................................ ..................... 72 
+6.2.2. Segurança Lógica ................................ ................................ ................... 73 
+6.3. Política Corporativa de Segurança da Informação ........................... 74 
+7. CONCLUSÃO................................ ................................ ............................ 75 
+ 
+  
+
+[página 4]
+                                                                                                                                    
+ 
+ 
+ 
+1. CONSIDERAÇÕES INICIAIS 
+Este Relatório de Conformidade Previdenciária apresenta avaliação do 3º 
+trimestre de 2022  dos processos mapeados e manualizados das áreas de atuação do 
+Mato Grosso Previdência-MTPrev1. 
+O objetivo da verificação da conformidade dos processos é identificar, avaliar, 
+controlar e monitorar potenciais riscos ao bom funcionamento do RPPS.  
+Os processos analisados estão de acordo com as prerrogativas do Pró-Gestão 
+RPPS2 do Ministério do Trabalho e Previdência, compreendendo as seguintes áreas: 
+● Benefícios (concessão e revisão de aposentadorias e pensões e gestão 
+da folha de pagamento de benefícios);  
+● Arrecadação (cobrança de débitos de contribuições em atraso do ente 
+federativo e dos servidores licenciados e cedidos);  
+● Compensação Previdenciária  (envio e análise de requerimentos de 
+compensação previdenciária);  
+● Investimentos (elaboração e aprovação da política de investimentos, 
+credenciamento de instituições financeiras e análise de riscos da carteira de investimentos 
+e de autorização para aplicação ou resgate);  
+● Tecnologia da Informação – TI (procedimentos de contingência que 
+determinem a existência de cópias de segurança dos sistemas informatizados e dos 
+bancos de dados, o controle de acesso - físico e lógico e  
+● Análises Jurídicas  (acompanhamento e atuação nas ações judiciais 
+relativas a benefícios). 
+ 
+Além de atestar a conformidade dos processos mapeados e manualizados 
+este relatório colabora com a transparência da gestão desta Autarquia. 
+                                                           
+1 Mato Grosso Previdência é uma autarquia de Natureza Especial, dotada de autonomia administrativa, 
+financeira e patrimonial, com sede e foro na cidade de Cuiabá - MT, instituída pela Lei Complementar nº 
+560/2014, de 31/12/2014, entidade Gestora Única do Regime Próprio de Previdência Social do Estado de Mato 
+Grosso. 
+2 Link do Pró-Gestão RPPS: https://www.gov.br/trabalho-e-previdencia/pt-br/assuntos/previdencia-no-servico-
+publico/pro-gestao-rpps-certificacao-institucional  
+
+[página 5]
+ 
+5 
+ 
+2. PROCESSOS MAPEADOS  
+O mapeamento e a manualização dos processos que compõem a Cadeia 
+de Valores do MTPrev, estão em conformidade com as normativas do Estado de Mato 
+Grosso e com o programa Pró -Gestão RPPS e estão disponíveis no site do MTPrev, 
+na aba Instit ucional – Gestão de Processos, ou diretamente no site do Escritório de 
+Processos do Estado de Mato Grosso:  
+● http://www.mtprev.mt.gov.br/  
+● http://egprocessos.seplag.mt.gov.br/orgao/3   
+Toda a parte documental desses processos (POPs, Instruções de Trabalho 
+- IT, checks list ) está sendo revista e/ou elaborada conforme o novo desenho 
+estabelecido.  
+A seguir a situação dos processos por eixo da Cadeia de Valores: 
+Tabela 1 - Cadeia de Valores 
+ 
+ 
+ 
+
+
+[página 6]
+                                                                                                                                    
+ 
+ 
+ 
+3. DIRETORIA DE PREVIDÊNCIA  
+3.1. Benefícios Previdenciários 
+3.1.1.  Concessão de Benefícios Previdenciários 
+As concessões de benefícios previdenciários englobam a aposentadoria 
+voluntária (incluindo especial), a aposentadoria compulsória, aposentadoria por 
+incapacidade permanente, reserva remunerada, reforma por invalidez  e a pensão por 
+morte. 
+Esta seção foi subdividida nos seguintes temas:  
+1. Aposentadoria voluntária e reserva remunerada; 
+2. Aposentadoria e reserva remunerada compulsórias ; 
+3. Aposentadoria por incapacidade permanente (invalidez) e reforma por 
+invalidez;  
+4. Pensão por Morte; 
+5. Isenção de Imposto de renda e Contribuição previdenciária.   
+ 
+3.1.1.1. Aposentadoria e Reserva Remunerada (Voluntária) 
+No terceiro trimestre de 2022 foram concedidas 68 aposentadorias 
+voluntárias (civis). 
+No mês de julho de 2022, foram concedidas 13 aposentadorias voluntárias, 
+conforme tabela abaixo, segregada por categoria e órgão.  Não houve concessão de 
+reserva remunerada neste período. 
+ 
+ 
+ 
+ 
+
+[página 7]
+ 
+7 
+ 
+Tabela 1 – Relação das Aposentadorias  Voluntárias Concedidas Por Categoria 
+e Órgão – Julho 
+ 
+ 
+     Fonte: Gerência de Concessão 
+Gráfico 1 – Aposentadorias Voluntárias Concedidas Por Órgão  
+ 
+DATA DA 
+APOSENTADORIA CATEGORIA ÓRGÃO
+28/07/2022 PROFES EDUC SUPERIOR FUNDACAO UNIVERSIDADE DO ESTADO DE MT
+07/07/2022 POLICIA CIVIL POLICIA JUDICIARIA CIVIL
+07/07/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCACAO
+07/07/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCACAO
+14/07/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCACAO
+14/07/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCACAO
+21/07/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCACAO
+07/07/2022 GRUPO TAF SECRETARIA DE ESTADO DE FAZENDA
+14/07/2022 PROF DESENV ECO SOCI SECRETARIA DE ESTADO DE INFRAESTRUTURA E LOGISTICA
+07/07/2022 PROF.DA AREA MEIO SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO
+07/07/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAUDE
+21/07/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAUDE
+21/07/2022 PROF. M. AMBIENTE SECRETARIA DE ESTADO DO MEIO AMBIENTE
+
+
+[página 8]
+                                                                                                                                    
+ 
+ 
+No mês de agosto de 2022, foram concedidas 27 aposentadorias 
+voluntárias e reservas remuneradas, conforme tabela abaixo, segregada por categoria 
+e órgão.  
+Tabela 2 – Relação das Aposentadorias e Reservas Remuneradas Voluntárias 
+Concedidas por Categoria e Órgão - Agosto 
+ 
+ 
+  Fonte: Gerência de Concessão 
+DATA DA 
+APOSENTADORIA CATEGORIA ÓRGÃO
+04/08/2022 POLICIA CIVIL POLICIA JUDICIARIA CIVIL
+11/08/2022 POLICIA CIVIL POLICIA JUDICIARIA CIVIL
+11/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+11/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+18/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+22/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+25/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+04/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+04/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+04/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+04/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+11/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+11/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+11/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+18/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+18/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+18/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+25/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+25/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+29/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+29/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+25/08/2022 PROF.DA AREA MEIO SECRETARIA DE ESTADO DE FAZENDA
+04/08/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+11/08/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+11/08/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+25/08/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+25/08/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+
+[página 9]
+ 
+9 
+ 
+Gráfico 2 – Aposentadorias Voluntárias e Reservas Remuneradas Concedidas Por 
+Órgão 
+ 
+Por fim, n o mês de setembro, foram concedidas 28 aposentadorias 
+voluntárias e reservas remuneradas, conforme tabela abaixo . 
+Tabela 3 – Relação das Aposentadorias e Reservas Remuneradas Voluntárias 
+Concedidas por Categoria e Órgão - Setembro 
+ 
+          Fonte: Gerência de Concessão 
+DATA DA APOSENTADORIA CATEGORIA ÓRGÃO
+22/09/2022 CARREIRA MILITAR CORPO DE BOMBEIRO MILITAR
+29/09/2022 CARREIRA MILITAR CORPO DE BOMBEIRO MILITAR
+15/09/2022 PROF. SIST. NAC.TRAN DEPARTAMENTO ESTADUAL DE TRÂNSITO
+15/09/2022 PROF. SIST. NAC.TRAN DEPARTAMENTO ESTADUAL DE TRÂNSITO
+05/09/2022 PROFES EDUC SUPERIOR FUNDAÇÃO UNIVERSIDADE DO ESTADO DE MT
+05/09/2022 PROF. INDEA INSTITUTO DE DEFESA AGROPECUÁRIA DO ESTADO DE MT
+15/09/2022 POLICIA CIVIL POLICIA JUDICIARIA CIVIL
+15/09/2022 POLICIA CIVIL POLICIA JUDICIARIA CIVIL
+15/09/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+15/09/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+29/09/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+05/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+15/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+15/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+15/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+22/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+22/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+22/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+22/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+22/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+01/09/2022 GRUPO TAF SECRETARIA DE ESTADO DE FAZENDA
+22/09/2022 PROF DESENV ECO SOCIAL SECRETARIA DE ESTADO DE INFRAESTRUTURA E LOGíSTICA
+05/09/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+05/09/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+15/09/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+22/09/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+29/09/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+01/09/2022 PROF. S. PENITENCIARIO SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA
+
+[página 10]
+                                                                                                                                    
+ 
+ 
+Gráfico 3 – Aposentadorias Voluntárias e Reservas Remuneradas Concedidas 
+Por Órgão 
+ 
+Neste trimestre n ão houve concessões de aposentadorias voluntárias 
+especiais de PCD, bem como decorrente de exposição a agentes nocivos.  
+ 
+3.1.1.2. Aposentadoria e Reserva Remunerada Compulsórias 
+As aposentadorias compulsórias são inativações obrigatórias pelo alcance 
+da idade limite laborativa legal no serviço público.  
+O §1º do art. 4º do Decreto Estadual nº 1.201/2021 determina que compete 
+ao órgão setorial de recursos humanos cientificar o servidor e realizar a instrução 
+processual para a inativação compulsória. Após, o processo é continuado no MTPrev.  
+No período analisado, foram concedidas 14 entre reservas remuneradas e 
+aposentadorias compulsórias.  
+No mês de julho, totalizaram 07 concessões. 
+ 
+ 
+ 
+ 
+
+
+[página 11]
+ 
+11 
+ 
+ 
+Tabela 4 – Relação das Reservas Remuneradas e Aposentadorias Compulsórias 
+Concedidas - Julho 
+ 
+ 
+        Fonte: Gerência de Concessão 
+No mês de agosto, foram 02 concessões. 
+Tabela 5 – Relação das Reservas Remuneradas e Aposentadorias Compulsórias 
+Concedidas – Agosto 
+ 
+        Fonte: Gerência de Concessão 
+Por fim, no mês de setembro, totalizaram 05 concessões. 
+Tabela 6 – Relação das Reservas Remuneradas e Aposentadorias Compulsórias 
+Concedidas – Setembro 
+ 
+        Fonte: Gerência de Concessão 
+DATA DA APOSENTADORIA CATEGORIA ÓRGÃO
+07/07/2022 CARREIRA MILITAR POLICIA MILITAR
+14/07/2022 CARREIRA MILITAR POLICIA MILITAR
+21/07/2022 CARREIRA MILITAR POLICIA MILITAR
+25/07/2022 CARREIRA MILITAR POLICIA MILITAR
+28/07/2022 CARREIRA MILITAR POLICIA MILITAR
+25/07/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAUDE
+25/07/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAUDE
+DATA DA APOSENTADORIA CATEGORIA ÓRGÃO
+04/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+29/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+DATA DA APOSENTADORIA CATEGORIA ÓRGÃO
+01/09/2022 CARREIRA MILITAR CORPO DE BOMBEIRO MILITAR
+15/09/2022 CARREIRA MILITAR CORPO DE BOMBEIRO MILITAR
+22/09/2022 CARREIRA MILITAR CORPO DE BOMBEIRO MILITAR
+29/09/2022 CARREIRA MILITAR CORPO DE BOMBEIRO MILITAR
+05/09/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+
+[página 12]
+                                                                                                                                    
+ 
+ 
+ 
+Gráfico 4 – Aposentadorias e Reservas Remuneradas Compulsórias 
+Concedidas - TOTAL 
+ 
+ 
+ 
+3.1.1.3. Aposentadoria por Incapacidade Permanente e 
+Reforma por Invalidez 
+A aposentadoria por incapacidade permanente é um benefício devido ao 
+servidor permanentemente incapaz de  exercer qualquer atividade laborativa, de 
+acordo com a avaliação da perícia médica estadual.  
+Foram concedidas 24 aposentadorias por incapacidade permanente  e 
+reforma por invalidez no terceiro trimestre.  
+Houve a redução gradativa das concessões neste período, conforme serão 
+demonstrados os números a seguir. 
+No mês de julho, foram concedidas 09 aposentadorias por incapacidade 
+permanente. 
+ 
+ 
+ 
+
+
+[página 13]
+ 
+13 
+ 
+ 
+Tabela 7 – Relação das Aposentadorias por Incapacidade Permanente  
+ 
+ 
+Fonte: Gerência de Concessão 
+No mês de agosto, foram concedidas 08 aposentadorias por incapacidade 
+permanente e reformas por Invalidez. 
+Tabela 8 – Relação das Aposentadorias por Incapacidade Permanente e Reforma 
+por Invalidez 
+ 
+ 
+          Fonte: Gerência de Concessão 
+ 
+DATA DA APOSENTADORIA CATEGORIA ÓRGÃO
+28/07/2022 PROF. SIST. NAC.TRAN DEPARTAMENTO ESTADUAL DE TRÂNSITO
+28/07/2022 PROF. SIST. NAC.TRAN DEPARTAMENTO ESTADUAL DE TRÂNSITO
+28/07/2022 PROF. SIST. NAC.TRAN DEPARTAMENTO ESTADUAL DE TRÂNSITO
+28/07/2022 POLICIA CIVIL POLICIA JUDICIÁRIA CIVIL
+28/07/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+28/07/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+28/07/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+28/07/2022 PROF. S. PENITENCIAR SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA
+28/07/2022 PROF. M. AMBIENTE SECRETARIA DE ESTADO DO MEIO AMBIENTE
+DATA DE APOSENTADORIA CATEGPORIA ÓRGÃO
+30/08/2022 POLICIA TECNICA PERICIA OFICIAL E IDENTIFICAÇÃO TÉCNICA
+15/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+15/08/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+30/08/2022 PROF DESENV ECO SOCISECRETARIA DE ESTADO DE COMUNICAÇÃO
+30/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+30/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+30/08/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+30/08/2022 PROF. DO SUS SECRETARIA DE ESTADO DE SAÚDE
+
+[página 14]
+                                                                                                                                    
+ 
+ 
+Para o mês de setembro, foram computadas 07 novas aposentadorias por 
+incapacidade permanente e reformas por Invalidez.  
+Tabela 9 – Relação das Aposentadorias por Incapacidade Permanente e Reforma 
+por Invalidez 
+ 
+ 
+          Fonte: Gerência de Concessão 
+ 
+Gráfico 5 – Aposentadorias por Incapacidade Permanente e Reforma por 
+Invalidez – TOTAL 
+ 
+ 
+ 
+DATA DA APOSENTADORIA CATEGORIA ÓRGÃO
+29/09/2022 PROF. INDEA INSTITUTO DE DEFESA AGROPECUARIA DO ESTADO DE MT
+29/09/2022 POLICIA CIVIL POLICIA JUDICIARIA CIVIL
+01/09/2022 CARREIRA MILITAR POLICIA MILITAR DO ESTADO DE MATO GROSSO
+29/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+29/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+29/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+29/09/2022 PROF. EDUC. BASICA SECRETARIA DE ESTADO DE EDUCAÇÃO
+
+
+[página 15]
+ 
+15 
+ 
+ 
+3.1.1.4. Pensão por Morte 
+É o benefício previdenciário concedido aos dependentes do servidor 
+falecido, previsto nas legislações e normas constitucionais vigentes na  data do óbito 
+do servidor. 
+Os processos de pensão por morte seguem um fluxo de prioridades e a fim 
+de proporcionar maior celeridade, foram feitas adequações para que após as 
+publicações das concessões, fossem imediatamente implantados em folha de 
+pagamento. Assim, as minutas de ato, atualmente são confeccionadas antes da 
+elaboração das planilhas de cálculo, para que sejam imediatamente encaminhadas 
+para assinatura do Comandante Geral no caso dos militares e pelo presidente do 
+MTPrev no caso dos civis. 
+Ao fim do mês de julho, foram publicadas 51 novas pensões, sendo 29 no 
+plano previdenciário, 17 no plano financeiro, 04 militares e 01 na saneprevi conforme 
+relação abaixo. 
+ 
+Tabela 10 – Relação das Pensões por Morte - Julho 
+ 
+ 
+DATA DA IMPLANTAÇÃO DATA DA CESSAÇÃO BENEFICIÁRIO ÓRGÃO
+01/07/2022 01/07/2022 PAI/MÃE CIVIL PODER EXEC. P.PREVID
+01/07/2022 31/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 31/12/2023 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 31/12/2023 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 20/10/2026 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 31/12/2020 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 01/03/2037 CONJUG CIVIL PODER EXEC. P.PREVID
+01/07/2022 09/10/2034 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 FILHO(A CIVIL PODER EXEC. P.PREVID
+
+[página 16]
+                                                                                                                                    
+ 
+ 
+ 
+           Fonte: Sistema SEAP - Gerência de Cadastro do MTPREV 
+ 
+ 
+DATA DA IMPLANTAÇÃO DATA DA CESSAÇÃO BENEFICIÁRIO ÓRGÃO
+01/07/2022 31/12/2023 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 COMPANHEIRO CIVIL PODER EXEC. P.PREVID
+01/07/2022 28/09/2041 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 23/04/2041 COMPANHEIRO CIVIL PODER EXEC. P.PREVID
+01/07/2022 17/10/2028 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 COMPANHEIRO CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 COMPANHEIRO CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 12/08/2024 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 25/04/2041 COMPANHEIRO CIVIL PODER EXEC. P.PREVID
+01/07/2022 06/04/2036 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/07/2022 01/05/2036 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 25/03/2023 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 OUTROS CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 01/10/2028 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 COMPANHEIRO CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 PAI/MÃE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 COMPANHEIRA CIVIL PODER EXEC. PL FINANCEIRO
+01/07/2022 CONJUGE MILITAR PODER EXEC
+01/07/2022 COMPANHEIRO MILITAR PODER EXEC
+01/07/2022 CONJUGE MILITAR PODER EXEC
+01/07/2022 CONJUGE MILITAR PODER EXEC
+01/07/2022 CONJUGE SANEPREVI EGE SAD
+
+[página 17]
+ 
+17 
+ 
+ 
+No mês de agosto, foram publicadas 114 novas pensões, sendo 50 no 
+plano previdenciário, 38 no plano financeiro, 19 militares, 04 Convênio MS/78 e 03 na 
+Seduc, conforme relação abaixo.  
+Tabela 11 – Relação das Pensões por Morte - Agosto 
+ 
+ 
+ 
+DATA DA IMPLANTAÇÃO DATA DA CESSAÇÃO BENEFICIÁRIO ÓRGÃO
+01/08/2022 31/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 31/08/2022 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 31/08/2022 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 31/08/2022 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 PAI/MA E  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 11/09/2022 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 PAI/MA E  CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPA NHEIRO  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 30/11/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 16/03/2030 NETO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 11/04/2041 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 24/07/2028 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 17/06/2034 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 10/01/2029 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPANHEIRO  CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPA NHEIRA  CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPA NHEIRA  CIVIL PODER EXEC. P.PREVID
+01/08/2022 13/05/2026 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 12/03/2037 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 16/03/2027 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 06/04/2040 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPA NHEIRA  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPA NHEIRO  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPA NHEIRA  CIVIL PODER EXEC. P.PREVID
+01/08/2022 11/12/2035 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 16/04/2037 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 06/07/2029 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 01/10/2031 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 28/11/2037 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 17/05/2037 CONJUGE  CIVIL PODER EXEC. P.PREVID
+01/08/2022 02/01/2041 FILHO(A)  CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPA NHEIRA CIVIL PODER EXEC. P.PREVID
+01/08/2022 31/12/2023 FILHO(A) CIVIL PODER EXEC. P.PREVID
+01/08/2022 COMPA NHEIRA CIVIL PODER EXEC. P.PREVID
+01/08/2022 18/03/2034 FILHO(A) CIVIL PODER EXEC. P.PREVID
+01/08/2022 10/02/2032 FILHO(A) CIVIL PODER EXEC. P.PREVID
+01/08/2022 31/03/2023 FILHO(A) CIVIL PODER EXEC. P.PREVID
+01/08/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+
+[página 18]
+                                                                                                                                    
+ 
+ 
+ 
+           Fonte: Sistema SEAP - Gerência de Cadastro do MTPREV 
+ 
+DATA DA IMPLANTAÇÃO DATA DA CESSAÇÃO BENEFICIÁRIO ÓRGÃO
+01/08/2022 31/08/2022 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 31/08/2022 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 31/08/2002 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 31/08/2022 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 31/08/2022 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 31/08/2022 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 31/08/2002 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 COMPA NHEIRO CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 03/09/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 30/09/2022 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 COMPA NHEIRA CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 COMPA NHEIRO CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 28/04/2033 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 05/01/2027 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 14/06/2034 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 09/08/2026 FILHO(A) CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 COMPA NHEIRO CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 18/11/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/08/2022 CONJUGE INATIVO E PENSIONISTA - E.U. MS/78
+01/08/2022 CONJUGE INATIVO E PENSIONISTA - E.U. MS/78
+01/08/2022 31/12/2002 FILHO(A) INATIVO E PENSIONISTA - E.U. MS/78
+01/08/2022 CONJUG INATIVO E PENSIONISTA - E.U. MS/78
+01/08/2022 COMPANHEIRA MILITAR PODER EXEC
+01/08/2022 30/09/2035 FILHO(A) MILITAR PODER EXEC
+01/08/2022 CONJUG MILITAR PODER EXEC
+01/08/2022 18/04/2029 FILHO(A) MILITAR PODER EXEC
+01/08/2022 CONJUG MILITAR PODER EXEC
+01/08/2022 CONJUG MILITAR PODER EXEC
+01/08/2022 CONJUG MILITAR PODER EXEC
+01/08/2022 25/06/2030 FILHO(A) MILITAR PODER EXEC
+01/08/2022 COMPANHEIRA MILITAR PODER EXEC
+01/08/2022 CONJUG MILITAR PODER EXEC
+01/08/2022 30/11/2022 FILHO(A) MILITAR PODER EXEC
+01/08/2022 05/01/2023 FILHO(A) MILITAR PODER EXEC
+01/08/2022 FILHO(A) MILITAR PODER EXEC
+01/08/2022 COMPANHEIRO MILITAR PODER EXEC
+01/08/2022 COMPANHEIRA MILITAR PODER EXEC
+01/08/2022 CONJUG MILITAR PODER EXEC
+01/08/2022 CONJUG MILITAR PODER EXEC
+01/08/2022 09/07/2023 FILHO(A) MILITAR PODER EXEC
+01/08/2022 24/08/2037 FILHO(A) MILITAR PODER EXEC
+01/08/2022 31/08/2022 FILHO(A) SECRETARIA DE ESTADO DE EDUCACAO
+01/08/2022 31/08/2022 FILHO(A) SECRETARIA DE ESTADO DE EDUCACAO
+01/08/2022 31/08/2022 FILHO(A) SECRETARIA DE ESTADO DE EDUCACAO
+
+[página 19]
+ 
+19 
+ 
+Finalizando o trimestre, no mês de setembro, foram publicadas 68 novas 
+pensões por morte, sendo 19 no plano previdenciário, 31 no plano financeiro, 17 
+militares e 01 Convênio MS/78, conforme relação abaixo.  
+ 
+Tabela 12 – Relação das Pensões por Morte – Setembro 
+ 
+ 
+ 
+ 
+DATA DA IMPLANTAÇÃO DATA DA CESSAÇÃO BENEFICIÁRIO ÓRGÃO
+01/09/202 30/09/2022 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 30/09/2022 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 30/09/2022 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 30/09/2020 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 31/12/2023 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 COMPANHEIRO CIVIL PODER EXEC. P.PREVID
+01/09/202 23/12/2023 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/09/202 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/09/202 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/09/202 30/09/2022 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 31/10/2022 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/09/202 16/03/2027 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 18/03/2034 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 06/04/2040 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/09/202 CONJUGE CIVIL PODER EXEC. P.PREVID
+01/09/202 13/08/2023 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 21/01/2028 FILHO(A CIVIL PODER EXEC. P.PREVID
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 COMPANHEIRA CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+
+[página 20]
+                                                                                                                                    
+ 
+ 
+ 
+             Fonte: Sistema SEAP - Gerência de Cadastro do MTPREV 
+ 
+DATA DA IMPLANTAÇÃO DATA DA CESSAÇÃO BENEFICIÁRIO ÓRGÃO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 31/10/2022 IRMAO( CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 31/10/2022 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 31/10/2020 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 COMPANHEIRO CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 11/06/2020 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 27/10/2020 COMPANHEIRA CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 30/09/2020 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 COMPA CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 17/12/2025 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 15/10/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 10/09/2022 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 13/11/2024 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 31/10/2022 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 25/10/2027 FILHO(A CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 18/11/2022 CONJUGE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGEE CIVIL PODER EXEC. PL FINANCEIRO
+01/09/202 CONJUGE INATIVO E PENSIONISTA - E.U. MT/78
+01/09/202 CONJUGE MILITAR PODER EXEC
+01/09/202 CONJUGE MILITAR PODER EXEC
+01/09/202 13/10/2020 FILHO(A MILITAR PODER EXEC
+01/09/202 31/12/2023 FILHO(A MILITAR PODER EXEC
+01/09/202 COMPANHEIRA MILITAR PODER EXEC
+01/09/202 CONJUGE MILITAR PODER EXEC
+01/09/202 CONJUGE MILITAR PODER EXEC
+01/09/202 01/04/2020 FILHO(A MILITAR PODER EXEC
+01/09/202 20/02/2020 FILHO(A MILITAR PODER EXEC
+01/09/202 28/05/2031 FILHO(A MILITAR PODER EXEC
+01/09/202 28/05/2024 FILHO(A MILITAR PODER EXEC
+01/09/202 CONJUGE MILITAR PODER EXEC
+01/09/202 28/10/2022 FILHO(A MILITAR PODER EXEC
+01/09/202 20/06/2025 FILHO(A MILITAR PODER EXEC
+01/09/202 CONJUGE MILITAR PODER EXEC
+01/09/202 02/02/2038 FILHO(A MILITAR PODER EXEC
+01/09/202 17/05/2035 FILHO(A MILITAR PODER EXEC
+
+[página 21]
+ 
+21 
+ 
+Gráfico 6 – Quantidade de Pensão por Morte  Concedida  
+ 
+ 
+ 
+Gráfico 7 – Quantidade de Pensão por Morte Concedida – TOTAL MENSAL 
+ 
+ 
+ 
+ 
+O terceiro trimestre fechou com a concessão de 233 novas pensões por 
+morte. 
+3.1.1.5. Isenção de Imposto de Renda e Imunidade da 
+Contribuição Previdenciária 
+ Trata-se de situação prevista em lei na qual os rendimentos relativos à 
+aposentadoria e pensão de pessoas portadoras de doenças graves,  legalmente 
+listadas, ficam isentos de Imposto de Renda.  
+
+
+[página 22]
+                                                                                                                                    
+ 
+ 
+ 
+         A Reforma da Previdência Nacional (Emenda Constitucional 103/2019) 
+revogou o  parágrafo 21  do artigo  40 da Constituição Federal que estabelecia a 
+incidência de contribuição previdenciária apenas sobre as parcelas de proventos de 
+aposentadoria e de pensão que superem o dobro do limite máximo estabelecido para 
+os b enefícios do regime geral de previdência social. À época, esta revogação foi 
+aplicada somente aos servidores públicos federais.  
+                  Desde junho de 2020, a nova regra entrou em vigor para os inativos e 
+pensionistas militares, uma vez que passa ram a fazer parte do Sistema de Proteção 
+Social dos Militares, seguindo legislação federal.  
+                  Posteriormente, a Emenda Constitucional Estadual nº 92/2020 referendou 
+as regras da Emenda Constitucional 103/19. Assim, para os aposentados e 
+pensionistas civis do Estado de Mato Grosso, a nova regra passou a valer, revogando 
+o benefício da imunidade sobre as parcelas de proventos de aposentadoria e de 
+pensão inferiores ao dobro do limite máximo estabelecido para os benefícios do 
+regime geral de pr evidência social. A revogação passou a contar a partir de 20 de 
+novembro de 2020, 90 dias após a publicação da Emenda Constitucional Estadual 
+92/2020. 
+Abaixo estão dispostos o quantitativo de processos recebidos pelo MTprev 
+relativos aos meses de julho, agosto e setembro. 
+Tabela 13 – Relação dos Processos Recebidos  Assunto – Julho 
+ 
+Fonte: Gerência de Concessão 
+ 
+ 
+MOTIVO DA SOLICITAÇÃO QUANTIDADE
+Ambos os pedidos. 26
+Isenção da contribuição previdenciária, somente. 42
+Isenção de imposto de renda, somente. 38
+Manutenção da contribuição previdenciária, somente. 11
+TOTAL 117
+
+[página 23]
+ 
+23 
+ 
+Tabela 14 – Relação dos Processos Recebidos  por Assunto – Agosto 
+ 
+ 
+  Fonte: Gerência de Concessão 
+Tabela 15 – Relação dos Processos Recebidos por  Assunto – Agosto 
+ 
+ 
+    Fonte: Gerência de Concessão 
+              No fechamento do trimestre fo i contabilizado o recebimento de 355 
+processos solicitando a isenção do imposto de renda e da contribuição previdenciária. 
+ 
+Inconformidade detectada: 
+1. Atualmente o sistema E -turmalina não dispõe de relatório 
+contendo dados sobre os processos de solicitação da isenção de imposto 
+de renda e da contribuição previdenciária. Os controles são feitos de forma 
+manual e o registro dos dados em documento específico, o que causa 
+MOTIVO DA SOLICITAÇÃO QUANTIDADE
+Alteração da data de doença do laudo de isenção de imposto de renda. 1
+Ambos os pedidos. 34
+Isenção da contribuição previdenciária, somente. 28
+Isenção de imposto de renda e manutenção da imunidade da contribuição previdenciária. 1
+Isenção de imposto de renda, somente. 29
+Manutenção da contribuição previdenciária, somente. 24
+Manutenção da isenção de imposto de renda e da imunidade da contribuição previdenciária. 1
+TOTAL 118
+MOTIVO DA SOLICITAÇÃO QUANTIDADE
+Ambos os pedidos. 31
+Imunidade da contribuição previdenciária, somente. 38
+Isenção de imposto de renda, somente. 31
+Manutenção da imunidade da contribuição previdenciária. 18
+Manutenção da isenção de imposto de renda e imunidade da contribuição previdenciária. 1
+Retificação da data início da doença 1
+TOTAL 120
+
+[página 24]
+                                                                                                                                    
+ 
+ 
+insegurança para o segurado, no sentido de prosseguimento e celeridade 
+processual. 
+ 
+3.1.1.6. Confecção da Vida Funcional na Concessão de 
+Benefícios 
+A concessão de benefícios previdenciários tem como etapa prévia à análise 
+a confecção da vida funcional. No caso da aposentadoria voluntária, a solicitação de 
+agendamento é realizada pelo Portal de Servidor e, ato contínuo, o processo é 
+encaminhado ao órgão de origem do servidor3 para confecção da vida funcional. 
+Posteriormente, o processo segue para o MTPrev para continuidade.  
+As concessões de pensão, visando a celeridade destes processos, foi 
+estabelecido que as vidas funcionais serão confeccionadas no Mato Grosso 
+Previdência. 
+No terceiro trimestre foram analisados 719 processos conforme são 
+apresentados abaixo, por tipo de evento: 
+● CUMPRIMENTO DE ORDEM JUDICIAL  - 3 processos analisados. 
+ 
+● PENSÃO POR MORTE - 17 processos analisados, sendo: 08 em julho e 
+09 em agosto. 
+● RELATÓRIOS TÉCNICOS DO TRIBUNAL DE CONTAS DO ESTADO DE 
+MATO GROSSO  – 93 relatórios analisados, entre processos físicos e 
+digitais, sendo: 31 em julho, 35 em agosto e 24 em setembro. 
+● PROCESSOS DE APOSENTADORIA POR INCAPACIDADE 
+PERMANENTE DIGITAL  - 42 processos analisados, sendo: 10 em julho, 
+22 em agosto e 17 em setembro. 
+                                                           
+3 Mais de 80% das solicitações de agendamento possuem a Vida Funcional confeccionada pelo órgão de origem. 
+Por conveniência administrativa, o MTPrev elabora a Vida Funcional das secretarias que possuem poucos 
+servidores. Secretarias/Órgãos que  elaboram a vida funcional: Secretaria de Saúde, Secretaria de Fazenda, 
+Secretaria de Segurança Pública, Secretaria de Educação e Secretaria de Administração e Planejamento. Para o 
+Sistema de Proteção Social, elaboram as vidas funcionais o Corpo de Bombeiros Militar e a Polícia Militar. 
+
+[página 25]
+ 
+25 
+ 
+● AGENDAMENTO DE CONCESSÃO DE APOSENTADORIA  - 564 processos 
+analisados, sendo: 138 em julho, 119 em agosto e 307 em setembro. 
+ 
+Gráfico 8 – % de Processos analisados de Concessões   
+ 
+ 
+Dos 564 processos de agendamento de aposentadoria, 72 foram 
+arquivados na etapa de triagem e 148 analisados pela Gerência de Vida Funcional e 
+devolvidos ao órgão de origem ou setorial.  
+Os processos de agendamento de concessão de aposentadoria  que 
+aportaram na Gerência de Vida Funcional,  em sua maioria,  são provenientes da 
+SEDUC, contudo ocorreram algumas devoluções para o Órgão a fim de corrigir vícios 
+de lançamentos ou eventos que não foram lançados na Certidão de Vida Funcional, 
+quais sejam: 
+ Ausência de lançamentos de informações do servidor;  
+ Informação lançada na Certidão de Vida Funcional que encontra-se 
+divergente da publicação do Diário Oficial;  
+ Documentos ilegíveis; 
+ Eventos de prorrogações que foram lançados de forma indevida; 
+
+
+[página 26]
+                                                                                                                                    
+ 
+ 
+ Ausência de documentos que servem como comprovação na Certidão de 
+Vida Funcional; 
+ Irregularidades na vida funcional do servidor. 
+ 
+3.1.1.7. Estoque de Processos 
+No trimestre analisado , do total de processos, 22 processos não foram 
+finalizados devido a não regularização da publicações no Diário Oficial ou por falta de 
+informações do órgão de origem do servidor.  
+Tabela 16 – Relação de Processos Paralisados  
+ 
+ 
+Inconformidades detectadas: 
+2. Necessidade na realização de treinamento com as setoriais a fim de agilizar 
+a confecção da vida funcional do servidor pelo órgão de origem, o que tem 
+ocasionado morosidade na devolução ao MTPrev;  
+Nº PROCESSO INTERESSADO TIPO DE PROCESSO SITUAÇÃO
+2022.3.01528 MARIOZAN NASCIMENTO SILVA
+APOSENTADORIA POR 
+INCAPACIDADE - 
+DIGITAL
+PARALISADO
+2022.3.01643 JUDINEY DA COSTA CUNHA
+APOSENTADORIA POR 
+INCAPACIDADE - 
+DIGITAL
+PARALISADO
+435/2022-133 JOSE AUGUSTO SILVA NUNES DA MATTA APOSENTADORIA VOLUNTÁRIA PARALISADO
+589/2022-133 EULENE ROSA DOS SANTOS APOSENTADORIA VOLUNTÁRIA PARALISADO
+963/2022-133 ELOIDI FALCHETTI APOSENTADORIA VOLUNTÁRIA PARALISADO
+1258/2021-133 CLEUSA JOSE MINGOTI APOSENTADORIA VOLUNTÁRIA PARALISADO
+487/2022-133 JOSUE DIAS DANTAS APOSENTADORIA VOLUNTÁRIA PARALISADO
+2022.12.02006 LUBIA NOGUEIRA GONZAGA
+REVISÃO DE 
+APOSENTADORIA - 
+T.E.D.
+PARALISADO
+2022.12.01116 JAIR JOSE RODRIGUES
+REVISÃO DE 
+APOSENTADORIA - 
+T.E.D.
+PARALISADO
+805/2022-133 ADENAIR DE LOURDES ALVES DE OLIVEIRA AGENDAMENTO PARA CONCESSÃO DE APOSENTADORIA PARALISADO
+2022.53.01868 PASCOAL RIBEIRO ALMEIDA REVISÃO DE PENSÃO POR MORTE - T.E.D. PARALISADO
+2022.3.01255 MARCIA BATISTA SIQUEIRA
+APOSENTADORIA POR 
+INCAPACIDADE - 
+DIGITAL
+PARALISADO
+2022.12.01860 MARIA BENEDITA DE JESUS
+REVISÃO DE 
+APOSENTADORIA - 
+T.E.D.
+PARALISADO
+2022.12.02238 JOSE EDITE DE CAMPOS
+REVISÃO DE 
+APOSENTADORIA - 
+T.E.D.
+PARALISADO
+1014/2022-133 JOSE MARIA DE MORAES
+AGENDAMENTO PARA 
+CONCESSÃO DE 
+APOSENTADORIA
+PARALISADO
+743/2022-133 JURANDI BENEDITO DE ARRUDA AGENDAMENTO PARA CONCESSÃO DE PARALISADO
+2022.12.00867 ANNE ROSE DE SOUZA OLIVEIRA E SILVA REVISÃO DE APOSENTADORIA - PARALISADO
+2021.0.02862 LUIZ GABRIEL LEITE DA SILVA PENSÃO POR MORTE - DIGITAL PARALISADO
+1192/2022-133 HERONIDES MARTINS DE SOUZA AGENDAMENTO DE APOSENTADORIA PARALISADO
+2021.3.03036 VANDERLEIA SILVA DE ALMEIDA
+APOSENTADORIA POR 
+INCAPACIDADE - 
+DIGITAL
+PARALISADO
+1018/2022-133 IVETE CEVALLOS AGENDAMENTO DE APOSENTADORIA PARALISADO
+952/2022-133 OLINDA BARBOSA DANTAS AGENDAMENTO DE APOSENTADORIA PARALISADO
+
+[página 27]
+ 
+27 
+ 
+3. Priorizar a alteração da Instrução Normativa n.º 
+01/2021/DIPREV/MTPREV, que trata dos procedimentos e documentos 
+necessários para instrução dos processos de concessão de pensão por 
+morte no âmbito dos órgãos e entidades d a Administração Pública do 
+Estado de Mato Grosso, posto que estão ocorrendo devoluções de 
+processos ao MTPrev, pela PGE, para complementação de documentos;  
+4. Processos de concessão de aposentadoria oriundos da SEDUC, parte 
+deles foram devolvidos para correção de vícios de lançamentos ou eventos 
+que não foram lançados na Certidão de Vida Funcional, sendo 
+imprescindível e urgente a revisão dos procedimentos naquela Secretaria 
+para que não haja morosidade no processo de concessão.  
+ 
+3.2. Averbação 
+Averbação de Tempo de Contribuição/Serviço é o registro na vida funcional 
+do servidor, do tempo de contribuição decorrente de vínculo de trabalho prestado a 
+outras instituições, públicas ou privadas, desde que este período não tenha sido 
+aproveitado para outro qualquer benef ício de natureza previdenciária, em qualquer 
+outra entidade, pública ou privada.  
+A Gerência de Vida Funcional, responsável pela realização de registro de 
+todas as informações relacionadas a eventos que compreendem a vida do servidor, 
+também responde pelo produto Averbação de Tempo de Contribuição.  
+Foram analisados 1.308 processos de AVERBAÇÃO DIGITAL no período 
+de 01/07/2022 a 30/09/2022, sendo:  
+ Julho: 362 processos  
+ Agosto: 491processos 
+ Setembro: 455 processos 
+Do total destes processos, 116 foram INDEFERIDOS e 1.192 DEFERIDOS, 
+sendo que os processos indeferidos continham Certidões de Tempo de Contribuiç ão 
+
+[página 28]
+                                                                                                                                    
+ 
+ 
+que estavam em desconformidade com o artigo 6º da Portaria MPS nº. 154, de 15 de 
+Maio de 2008. 
+No terceiro trimestre foram arquivados 129 processos físicos de Averbação 
+de Tempo de Contribuição, tendo  em vista que a maioria foi c oncluído, ou seja, foi 
+realizada a publicação no Diário Oficial da Averbação,  Retificação da Averbação, 
+desaverbação (Tornar sem efeito), restando 3 processos que ainda  não foram 
+concluídos. H ouve também , processos em que o servidor foi notificado a fim de  
+apresentar novas  documentações para dar andamento do processo de averbação, 
+entretanto, como ultrapassou o prazo de  30 dias, consequentemente foram  
+arquivados. 
+3.3. Revisão de Benefícios Previdenciários  
+Neste tópico será apresentado o quantitativo de  processos referentes à 
+revisão de benefício de pensão e aposentadoria analisados no segundo trimestre de 
+2022, totalizando 1.096 processos. 
+Tabela 17 – Relação de Processos de Revisão de Benefícios  
+ 
+ 
+ 
+ 
+
+
+[página 29]
+ 
+29 
+ 
+ 
+Gráfico 9 – Quantidade de Processos de Revisão  
+ 
+ 
+Do total de processos analisados, 754 tiveram seu benefício implantado em 
+folha de pagamento, conforme disposto na tabela abaixo segregada por assunto:  
+Tabela 18 – Quantidade de Processos Implantados em Folha de Pagamento  
+ 
+ 
+MÊS BENEFÍCIO IMPLANTADO QTDE
+PENSÃO POR MORTE 52
+BENEFÍCIO CONT. PREV. LC 700/2021 - APOSENTADO 22
+BENEFÍCIO CONT. PREV. LC 700/2021 - PENSIONISTA 9
+BENEFÍCIO CONT. PREV. DESC PREV EC 47/05 - APOSENTADO 5
+BENEFÍCIO CONT. PREV. DESC PREV EC 47/05 - PENSIONISTA 0
+IMPLANTAÇÕES JUDICIAIS 22
+ISENÇÃO IMPOSTO DE RENDA 38
+BLOQUEIOS/DESBLOQUEIOS/VACÂNCIA 72
+SUBTOTAL 220
+PENSÃO POR MORTE 107
+BENEFÍCIO CONT. PREV. LC 700/2021 - APOSENTADO 54
+BENEFÍCIO CONT. PREV. LC 700/2021 - PENSIONISTA 0
+BENEFÍCIO CONT. PREV. DESC PREV EC 47/05 - APOSENTADO 1
+BENEFÍCIO CONT. PREV. DESC PREV EC 47/05 - PENSIONISTA 0
+IMPLANTAÇÕES JUDICIAIS 29
+ISENÇÃO IMPOSTO DE RENDA 47
+BLOQUEIOS/DESBLOQUEIOS/VACÂNCIA 59
+SUBTOTAL 297
+PENSÃO POR MORTE 60
+BENEFÍCIO CONT. PREV. LC 700/2021 - APOSENTADO 31
+BENEFÍCIO CONT. PREV. LC 700/2021 - PENSIONISTA 0
+BENEFÍCIO CONT. PREV. DESC PREV EC 47/05 - APOSENTADO 3
+BENEFÍCIO CONT. PREV. DESC PREV EC 47/05 - PENSIONISTA 0
+IMPLANTAÇÕES JUDICIAIS 39
+ISENÇÃO IMPOSTO DE RENDA 39
+BLOQUEIOS/DESBLOQUEIOS/VACÂNCIA 65
+SUBTOTAL 237
+PENSÃO POR MORTE 219
+BENEFÍCIO CONT. PREV. LC 700/2021 - APOSENTADO 107
+BENEFÍCIO CONT. PREV. LC 700/2021 - PENSIONISTA 9
+BENEFÍCIO CONT. PREV. DESC PREV EC 47/05 - APOSENTADO 9
+BENEFÍCIO CONT. PREV. DESC PREV EC 47/05 - PENSIONISTA 0
+BENEFÍCIO CONT. PREV. MILITAR - MAN JUD ALÍQUOTA PM 90
+ISENÇÃO IMPOSTO DE RENDA 124
+BLOQUEIOS/DESBLOQUEIOS/VACÂNCIA 196
+TOTAL 754
+TEMPO MÉDIO DE DURAÇÃO DOS PROCESSOS NO SETOR 2
+JULHO
+AGOSTO
+SETEMBRO
+TOTAL DE 
+PROCESSOS 
+ANALISADOS NO 
+3° TRIMESTRE
+DEMONSTRATIVO DE PROCESSOS ANALISADOS - 3º TRIMESTRE
+
+[página 30]
+                                                                                                                                    
+ 
+ 
+Inconformidades detectadas: 
+ 
+1. Elevado número de processos em estoque há mais de 30 dias. Os motivos 
+detectados que aumentam o tempo de conclusão dos processos são: as 
+aberturas de ordem de serviço em que é necessária a notificação por 
+correspondência; fatos novos que precisam de alinhamento jurídico com 
+Procuradoria Geral do Estado; instrução processual com documentos que 
+estão no arquivo público; tempo de averiguação por outros órg ãos (PM, 
+BM, SEDUC, CGE, PGE, etc); 
+2. Falta de definição de prazo para conclusão dos processos relativos a 
+pagamentos retroativos, os quais não dependem de decisão judicial e sim 
+administrativa. 
+3.3.1. Remessas ao TCE  
+ 
+Nos meses de julho, agosto e setembro foram executados 304 envios de 
+benefícios ao TCE, descritos a seguir: 
+ 110 Aposentadorias, incluindo 25 de militares; 
+ 98 Pensões, sendo 6 militares;  
+ 90 Revisões de benefícios, sendo 24 militares;  
+ 02 Reversões; 
+ 2021.12.02849   Readaptação do servidor à atividade, conforme laudo 
+pericial; 
+ 04 cancelamentos, sendo 1 militar;  
+ 2021.53.01647 – Constituiu novo matrimônio;  
+ 2021.53.00852 – Constituiu novo matrimônio;  
+ 2021.12.00580 – Constituiu novo matrimônio;  
+ 2021.53.00784 – Constituiu novo matrimônio.  
+ 
+As informações referentes aos processos enviados estão descritas nas 
+tabelas abaixo. No mês de julho foram enviados 90 processos  ao Tribunal de Contas 
+
+[página 31]
+ 
+31 
+ 
+do Estado de Mato Grosso – TCE, sendo eles: 29 aposentadorias, 3 cancelamentos, 
+29 pensões, 1 reversão e 28 revisões. 
+Tabela 19 – Quantidade de Processos Enviados ao TCE por Órgão e Tipo de 
+Evento – Julho 
+ 
+ 
+               Fonte: E-Turmalina, 2022 
+Gráfico 10 – % de Processos Enviados ao TCE – Julho 
+ 
+ 
+ 
+ÓRGÃO DE ORIGEM APOSENTADORIA CANCELAMENTO PENSÃO REVERSÃO REVISÃO TOTAL 
+CGE                               -                               -                1                  -                     -                    1 
+C. BOMBEIROS                               -                               -               -                    -                      2                  2 
+DETRAN                                 3                             -               -                    -                      1                  4 
+FUND PROM. SOC                               -                               -                1                  -                     -                    1 
+IPEMAT                               -                               -                1                  -                     -                    1 
+JUCEMAT                               -                               -                1                  -                     -                    1 
+PJC                                 2                             -                3                  -                      2                  7 
+PM                                 5                             -                1                  -                      6                 12 
+POLITEC                               -                               -                1                  -                     -                    1 
+SEDUC                                 8                              1            10                   2                    7                 27 
+SEFAZ                                 1                             -               -                    -                     -                    1 
+SEJUDH                               -                               -                    -                      1                  1 
+SEJUSP                               -                               -                2                  -                      2                  4 
+SEMA                                 2                             -               -                    -                     -                    2 
+SEPLAG                                 1                             -               -                    -                     -                    1 
+SEPLAN                               -                               -                1                  -                     -                    1 
+SES                                 4                              1              1                  -                      3                  9 
+SESP                                 1                             -                3                  -                      1                  5 
+SETASC                               -                                1             -                    -                     -                    1 
+SINFRA                                 1                             -                2                  -                      1                  4 
+UNEMAT                                 1                             -                1                  -                      2                  4 
+TOTAL                               29                              3            29                   2                  28                 90 
+APOSENTADORIA
+33%
+CANCELAMENTO
+3%
+PENSÃO
+33%
+REVERSÃO
+0%
+REVISÃO
+31%
+
+[página 32]
+                                                                                                                                    
+ 
+ 
+Para o mês de agosto o número de processos aumentou em 33% se 
+comparado ao mês anterior, sendo: 40 aposentador ias, 1 cancelamento, 44 pensões  
+e 35 revisões, totalizando 120 processos conforme tabela a seguir: 
+Tabela 20 – Quantidade de Processos Enviados ao TCE por Órgão e Tipo de 
+Evento – Agosto 
+ 
+ 
+              Fonte: E-Turmalina, 2022 
+ 
+Gráfico 11 – % de Processos Enviados ao TCE – Agosto 
+ 
+ 
+ 
+ÓRGÃO DE 
+ORIGEM APOSENTADORIA CANCELAMENTO PENSÃO REVISÃO TOTAL
+C. DE BOMBEIROS                              -                              -                             -                        1                     1 
+DETRAN                              -                              -                            1                         -                     1 
+IPEMAT                              -                              -                            1                         -                     1 
+PJC                             2                              -                            3                        4                     9 
+PM                             9                             1                            7                      10                    27 
+POLITEC                             1                              -                             -                         -                     1 
+SECOM                             1                              -                             -                         -                     1 
+SEDUC                            19                              -                          19                        9                    47 
+SEFAZ                             1                              -                            2                        3                     6 
+SEJUDH                              -                              -                            1                        2                     3 
+SEJUSP                              -                              -                            3                        1                     4 
+SEPLAG                             1                              -                             -                         -                     1 
+SES                             6                              -                            3                        2                    11 
+SESP                              -                              -                            2                        2                     4 
+SINFRA                              -                              -                            2                        1                     3 
+TOTAL                            40                             1                          44                      35                  120 
+
+
+[página 33]
+ 
+33 
+ 
+Já no mês de setembro, o número de processos totalizou 93, sendo: 41 
+aposentadorias, 25 pensões, e 27 revisões.  
+Tabela 21 – Quantidade de Processos Enviados ao TCE por Órgão e Tipo de 
+Evento – Setembro 
+ 
+ 
+             Fonte: E-Turmalina, 2022  
+ 
+Gráfico 12– % de Processos Enviados ao TCE  – Setembro 2022 
+ 
+Abaixo, de forma resumida, são apresentados os números de processos 
+mensais, relativos ao terceiro trimestre,  enviados ao TCE-MT.  
+ÓRGÃO DE 
+ORIGEM APOSENTADORIA PENSÃO REVISÃO TOTAL
+C. DE BOMBEIROS                             6                              -                                 -                                          6 
+DETRAN                             2                              -                                 -                                          2 
+INDEA                             2                              -                                 -                                          2 
+IPEMAT                              -                             1                                 -                                          1 
+PJC                             2                             2                                4                                          8 
+PM                             5                             5                                5                                        15 
+POLITEC                             1                              -                                1                                          2 
+SEDUC                            14                            14                              10                                        38 
+SEFAZ                             1                             2                                 -                                          3 
+SEJUSP                              -                              -                                1                                          1 
+SEPLAG                              -                              -                                1                                          1 
+SES                             4                              -                                4                                          8 
+SESP                             2                             1                                1                                          4 
+SINFRA                             1                              -                                1                                          2 
+UNEMAT                             1                              -                                 -                                          1 
+TOTAL                            41                            25                              28                                        94 
+
+
+[página 34]
+                                                                                                                                    
+ 
+ 
+Tabela 22 – Consolidação Trimestral de Processos Enviados ao TCE por Órgão – Total 
+ 
+ 
+ 
+                Fonte: E-Turmalina, 2022 
+ 
+Gráfico 13 – % de Processos Enviados ao TCE – Total 
+ 
+ 
+ 
+ 
+ 
+ 
+ÓRGÃO DE ORIGEM JULHO AGOSTO SETEMBRO TOTAL
+C. BOMBEIROS                              2                              1                              6                              9 
+CGE                              1                               -                               -                              1 
+DETRAN                              4                              1                              2                              7 
+FUNDO DE PROM. SOCIAL                              1                               -                               -                              1 
+INDEA                               -                               -                              2                              2 
+IPEMAT                              1                              1                              1                              3 
+JUCEMAT                              1                               -                               -                              1 
+PJC                              7                              9                              8                            24 
+PM                            12                            27                            15                            54 
+POLITEC                              1                              1                              2                              4 
+SECOM                               -                               -                              2                              2 
+SEDUC                            27                            47                            38                         112 
+SEFAZ                              1                              6                              3                            10 
+SEJUDH                              1                              3                               -                              4 
+SEJUSP                              4                              4                              1                              9 
+SEMA                              2                               -                               -                              2 
+SEPLAG                              1                              1                              1                              3 
+SEPLAN                              1                               -                               -                              1 
+SES                              9                            11                              8                            28 
+SESP                              5                              4                              4                            13 
+SETASC                              1                               -                               -                              1 
+SINFRA                              4                              3                              2                              9 
+UNEMAT                              4                               -                              1                              5 
+Total                            90                         120                            94                         304 
+
+
+[página 35]
+ 
+35 
+ 
+ 
+Gráfico 14 – Quantidade de Processos Enviados ao TCE por Órg ão – Total 
+ 
+ 
+ 
+Consolidação do segundo trimestre relativa aos processos enviados ao 
+TCE-MT por tipo de evento.  
+ 
+Tabela 23 – Consolidação Trimestral de Processos Enviados ao TCE por Tipo de 
+Evento – Total 
+ 
+ 
+               Fonte: E-Turmalina, 2022 
+ 
+ 
+TIPO DE EVENTO JULHO AGOSTO SETEMBRO TOTAL
+APOSENTADORIA                            29 40           41                 110               
+CANCELAMENTO                              3 1             -                   4                   
+PENSÃO                            29 44           25                 98                 
+REVERSÃO                               - -              2                  2                   
+REVISÃO                            28 35           28                 91                 
+TOTAL 90                                    120            94                     304                    
+
+[página 36]
+                                                                                                                                    
+ 
+ 
+Gráfico 15 – % de Processos Enviados ao TCE por tipo de Evento no Trimestre– 
+Total 
+ 
+ 
+ 
+Inconformidade detectada: 
+1. Foram verificadas diversas anomalias nos processos devolvidos pelo TCE, 
+dentre elas: Falta de documentos válidos, Planilhas de cálculos, vínculos 
+não visíveis e XML não disponível para geração.  
+3.4. Atendimento 
+O terceiro tri mestre teve como foco a consolidação das ações já 
+implantadas, a capacitação da equipe, atuação corretiva dos processos e a aplicação 
+de evolutivas. 
+3.4.1. Atendimento Presencial 
+3.4.1.1. Agendamento de Atendimento Específico 
+ 
+No terceiro trimestre, com os fluxos já mapeados e de posse das 
+informações fornecidas  pelo Sistema SGA (Gerenciador de Senhas), foi identificado 
+que alguns atendimentos específicos deveriam ser realizados apenas com 
+agendamento. 
+
+
+[página 37]
+ 
+37 
+ 
+Diante desta constatação, os atendimentos realizados pelas Gerências de 
+Concessão, Vida Funcional e Análise, qua ndo das demandas não solucionadas pela 
+Coordenadoria de Atendimento Previdenciário, passaram a ser realizados somente 
+mediante agendamento, que pode ser realizado pelo cliente por meio do telefone, 
+MKTzap e presencialmente. 
+Como a Autarquia ainda não dispõ e de um Sistema específico para 
+agendamento, adotou-se para esta finalidade uma planilha compartilhada, com dia e 
+horários estabelecidos pelos setores.  
+Esta ação gerou previsibilidade para os setores demandados e organização 
+para o Setor de Atendimento, q ue consegue prever a demanda de segurados. 
+Outra mudança ocorrida c om esta implantação, do sistema de 
+agendamento de atendimentos específicos, foi a disponibilização de um local mais 
+reservado contando com uma mesa exclusiva para os atendimentos realizados pelas 
+Gerências de Concessão, Vida Funcional e Análise, proporcionando assim, mais 
+privacidade e conforto para o segurado atendido.  
+Inconformidade detectada: 
+1. Ausência na Autarquia de um sistema visando a emissão de senha para 
+agendamento de atendimentos espec íficos. A tualmente esse controle é 
+feito manualmente  em planilha Excel , aumentando o risco de 
+desorganização proporcionalmente com o volume de informações.  
+ 
+3.4.1.2. Implantação de Parceria com MT Saúde  
+No terceiro trimestre foi iniciad a uma parceria com o MT Saúde , sendo a 
+implantação na Autarquia, do projeto Posto Itinerante que visa o cuidado com a Saúde 
+e a melhoria da qualidade de vida do Segurado e seus dependentes.  
+As ações estão sendo realizadas bimestralmente na Coordenadoria de 
+Atendimento Previdenciário e trazem de forma gratuita palestras, workshops e 
+serviços de saúde, tais como aferição de pressão, teste de glicemia, exame do fundo 
+
+[página 38]
+                                                                                                                                    
+ 
+ 
+do olho, dentre outros. No p rimeiro evento realizado em Setembro/2022, foram 
+atendidos 34 segurados que elogiaram a ação (fig.1). 
+ 
+ 
+3.4.1.3. Capacitação, Troca de Informações e Melhorias 
+Dando continuidade ao Cronograma de Capacitação e de reuniões 
+semanais de alinhamento, no terceiro trimestre a equipe de atendimento 
+Previdenciário foi capacitada nos temas de Previdência Geral, Vida Funcional, 
+Certidão e Declaração de tempo de contribuição e  ainda sobre as  Regras de 
+aposentadoria e pensão. 
+O alinhamento com outros setores também continuou sendo realizado, com 
+destaque no 3º trimestre , para a Ger ência de Cadastro, que em conjunto com a 
+Coordenadoria de Atendimento definiu que, todos os clientes atendidos 
+presencialmente passarão por uma triagem cadastral e, se houver divergência, terão 
+seus cadastros atualizados.  
+Esta ação resultou no aumento de 64% no número de atualizações 
+cadastrais no 3º trimestre e continuará sendo realizada de forma continua nos demais 
+trimestres. O objetivo da atualização é manter o cadastro do segurado sempre 
+atualizado, facilitando assim, a comunicação com este, quando necessário.  
+
+
+[página 39]
+ 
+39 
+ 
+ 
+3.4.2. Atendimento Telefônico  
+3.4.2.1. Consolidação do Fluxo de Atendimento Telefônico 
+O período de consolidação do mapeamento do fluxo de Atendimento 
+Telefônico foi realizado no terceiro trimestre, com a necessidade de ações corretivas.  
+ 
+3.4.2.2. Central Telefônica 
+A central telefônica foi criada com o objetivo de facilitar a comunicação 
+entre os aposentados e pensionistas com o MTPrev.  
+O atendimento da central funciona por meio do telefone (65) 3363-5300, e 
+atende de segunda a sexta-feira, das 08 às 17h.  
+No terceiro Trimestre de 2022 ainda persistiram o s problemas na Central 
+telefônica, destaque para instabilidade no recebimento de ligações interurbanas. 
+Como forma de dimensionar o problema a partir do mês de Agosto/2023 a 
+Coordenadoria começou a medir o número de ligações impossibilitadas de 
+atendimento (telefone mudo), fig. 3.  
+ 
+ 
+
+
+[página 40]
+                                                                                                                                    
+ 
+ 
+O termo de referência iniciado no 2º trimestre continuou sendo construído 
+no 3º trimestre com busca pelas melhores especificações, cotações e envio da minuta 
+ao Setor de Aquisições para análise e considerações. A estimativa é que o novo 
+Sistema esteja implantando no 1º trimestre de 2023.  
+ 
+3.4.2.2.1. Atendimentos Telefônicos  
+Apresentamos a tabela e o gráfico relativos  ao números de atendimentos 
+telefônicos no período de 01/07/2022 a 30/09/2022. 
+Tabela 24 – Relação de Atendimentos por tipo de Serviço  
+ 
+ 
+ 
+ 
+
+
+[página 41]
+ 
+41 
+ 
+ 
+Gráfico 16 – Quantidade de Atendimentos por Assunto  
+ 
+ 
+ 
+Inconformidades detectadas: 
+1. Ainda no terceiro trimestre persistiram os problemas relacionados a 
+instabilidade no recebimento de ligações interurbanas, interferindo na 
+qualidade de atendimento aos segurados e seus dependentes, além de 
+comprometer a contabilização fidedigna do número de atendimentos 
+realizados pelo canal, ocasionando sua indisponibilidade temporária;  
+2. O termo de referência que visa a contratação de empresa/sistema de 
+central telefônica que teve início no segundo trimestre não foi finalizado.  
+ 
+3.4.3.  Atendimento Digital 
+3.4.3.1. Atendimento via Whatsapp 
+No terceiro trimestre foi realizada uma reavaliação do atendimento prestado 
+via MKTzap o que culminou na implementação de novas Tags (respostas prontas) que 
+tem por objetivo melhorar a padronização do atendimento.  
+215
+10
+49
+4
+719
+66
+50
+9
+27
+428
+460
+312
+76
+7
+476
+32
+0 100 200 300 400 500 600 700 800
+ATERAÇÃO CADASTRAL
+APOSENTADORIA
+AVERBAÇÃO
+CÉDULA C
+CERTIDÃO DE TEMPO DE CONTRIBUIÇÃO
+CERTIDÃO PARA IPTU
+CONCESSÃO DE APOSENTADORIA
+CONFERÊNCIA DE DOCUMENTOS
+CONSULTA APOSENTADORIA
+CONSULTA DE PROCESSOS 
+FICHA FINANCEIRA
+OUTROS
+PENSÃO
+PROTOCOLO CTC
+PROTOCOLO GERAL
+VIDA FUNCIONAL
+
+[página 42]
+                                                                                                                                    
+ 
+ 
+No mês de setembro foi providenciada a renovação do contrato com a 
+empresa New Way responsável pelo fornecimento da ferramenta de atendimento 
+MKTzap. A renovação se mostrou vantajosa para a Administração  e culminou na 
+redução do valor mensal pago, no aumento do número de licenças que passou de 15 
+para 24 e na implantação da funcionalidade de contatos ativos.  
+A nova funcionalidade permite que após o término do primeiro atendimento, 
+caso necessário, o MTPre v abra um segundo atendimento e retorne com uma 
+resposta validada. 
+Além disso, com a nova funcionalidade, será possível o contato ativo com 
+o segurado, quando necessário (solicitação de novos documentos, notificação de OS, 
+dentre outras), por meio das mais diversas mídias, permitindo a Autarquia atender ao 
+que dispõe a Portaria 079/2020/MTPREV.  
+Art. 2º Sempre que possível, a intimação ocorrerá por meio eletrônico, 
+utilizando-se os dados registrados no cadastro do inativo ou 
+pensionista e/ou respectivos representantes legais vinculados ao Mato 
+Grosso Previdência. 
+3.4.3.1.1. Atendimentos Digitais Realizados 
+Abaixo estão dispostos os  números d os atendimentos digitais realizados 
+via MKTzap, Fale Conosco e E-mail, com base nos relatórios fornecidos pelo sistema 
+no período 01/07/2022 a 30/09/2022. 
+Tabela 25 – Atendimentos via MKTzap 
+ 
+ 
+                  Fonte: Fechamento Trimestral Coordenadoria de Atendimento Previdenciário  
+ 
+
+
+[página 43]
+ 
+43 
+ 
+ 
+Tabela 26 – Atendimentos via E-mail e Fale Conosco 
+ 
+ 
+                              Fonte: Fechamento Trimestral Coordenadoria de Atendimento Previdenciário       
+ 
+4. DIRETORIA DE RECEITAS PREVIDENCIÁRIAS  
+4.1. Arrecadação 
+É a arrecadação da contribuição previdenciária realizada por meio de 
+desconto de um determinado percentual sobre a remuneração dos servidores, para 
+custear o regime de previdência ao qual estão vinculados. 
+É realizada de forma compulsória, mensalmente, a partir da aplicação do 
+percentual previsto para o respectivo regime sobre o salário de contribuição.  
+ 
+4.1.1. Cálculo, Cobrança e Controle dos Valores das 
+Contribuições Previdenciárias dos Servidores do 
+Poder Executivo do Estado de Mato Grosso 
+4.1.1.1. Servidores Cedidos 
+O servidor poderá ser colocado à disposição de qualquer órgão da União, 
+Estado e Município, administração direta e indireta, com ou sem ônus para o órgão 
+cedente. 
+Durante a cessão, os servidores podem manter o vínculo com o MTPrev, 
+desde que mantida a contribuição previdenciária mensal.  
+Atualmente os servidores cedidos não impactam na arrecadação 
+previdenciária.  
+
+
+[página 44]
+                                                                                                                                    
+ 
+ 
+ 
+4.1.1.2. Servidores em Mandatos Eletivos 
+O servidor que estiver em mandato eletivo tem a obrigação de continuar 
+contribuindo com o Regime Próprio de Previdência Social do Estado de Mato Grosso, 
+o órgão cessionário faz o repasse ao MTPrev dos 42% (14% do servidor e 28% do 
+patronal). 
+Nos meses de julho a setembro,  dos 20 (vinte) servidores em mandato 
+eletivo, 17 fizeram o repasse previdenciário ao MTPrev, totalizando o montante no 
+trimestre de R$ 243.108,31 (Duzentos e quarenta e três mil, cento oito reais e trinta e 
+um centavos) e 03 (três) estão inadimplentes, sendo que para estes foram efetuadas 
+cobranças administrativas via AR.  
+Tabela 27– Demonstrativo do Valor Arrecadado  
+ 
+ 
+ 
+*O controle de servidores por secretaria em mandato eletivo é feito pela SEPLAG. 
+ 
+4.1.1.3. Servidores Licenciados 
+ 
+Nos meses de julho a setembro, 02 (dois) servidores se encontrava m em 
+licença de interesse particular fazendo a contribuição para o Fundo de Previdência do 
+Estado de Mato Grosso – FUNPREV/MT e que fizeram o repasse previdenciário ao 
+MTPrev, totalizando o montante no trimestre de  R$ 21.692,31 (vinte e um mil 
+seiscentos e noventa e dois reais e trinta e um centavos ).  
+ 
+Quadro 28 – Demonstrativo do Valor Arrecadado 
+ 
+ 
+ 
+ *O controle de servidores licenciados por secretaria é feito pela SEPLAG. 
+SECRETARIA ADIMPLENTES VALOR ARRECADADO
+ESTADO DE MATO GROSSO 17 R$ 243.108,31
+SECRETARIA INADIMPLENTES VALOR TOTAL INADIMPLENTE
+ESTADO DE MATO GROSSO 3 R$ 30.574,90
+
+
+[página 45]
+ 
+45 
+ 
+ 
+4.1.2. Cobrança e Controle dos Processo de Óbitos 
+(aposentados e pensionistas falecidos) 
+São valores recebidos após o falecimento  do segurado ou pensionistas  e 
+sacados indevidamente por terceiros, des sa forma, a Gerência inicia o processo de 
+ressarcimento junto a Instituição Financeira  e não havendo saldo, faz -se cobrança 
+administrativa. Em casos de não ressarcimento, formaliza-se o processo e encaminha 
+para Procuradoria Geral do Estado a fim de realizar a  cobrança judicial e a devida 
+inscrição em Dívida Ativa, conforme a Lei Complementar 659 de abril de 2020.  
+No trimestre, de julho a setembr o, foram ressarcidos junto ao Banco do 
+Brasil e via cobranças administrativas o valor de  R$ 30.865,12 (trinta mil, oitocentos 
+e sessenta e cinco reais e doze centavos).  
+ 
+Tabela 29 – Demonstrativo do Valor Arrecadado 
+ 
+ 
+Fonte: FIPLAN - FIP 729  
+Gerência de Arrecadação - MTPREV 
+ 
+4.1.3. Informações Previdenciárias e Repasses - DIPR 
+Demonstrativo que consolida os repasses de receitas previdenciárias, 
+contendo informações das contribuições de ativos e inativos, ressarcimento dos 
+óbitos, COMPREV, indenizações e outras receitas previdenciárias. 
+Os dados são lançados bimestralmente no sistema CADPREV 
+https://cadprev.previdencia.gov.br/Cadprev/pages/index.xhtml , da Secretaria de 
+Previdência, até o último dia do mês seguinte ao encerrament o de cada bimestre do 
+ano civil, conforme tela abaixo:  
+VA LORES A  RECEBER VA LORES RECEBIDOS DIFERENÇA
+R$ 55.724,64 R$ 30.865,12 R$ 24.859,52
+
+[página 46]
+                                                                                                                                    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.2. Gestão de Resultados 
+Para uma melhor gestão e acompanhamento dos resultados alcançados, 
+são elaborados relatórios referentes aos valores realizados no mês, contendo 
+informações acerca de: ressarcimento de óbitos, contribuição previdenciária dos 
+servidores cedidos, em mandato eletivo e licenciados.  
+As informações de receitas e despesas oriundas de contribuição dos 
+segurados e inativos, são publicadas mensalmente no site do MTPREV 
+http://www.mtprev.mt.gov.br/receitas -e-despesas, conforme tele abaixo: 
+ 
+
+
+[página 47]
+ 
+47 
+ 
+ 
+4.2.1. Demonstrativo dos Valores Arrecadados  
+A arrecadação para o custeio do regime próprio de previdência social do 
+Estado de Mato Grosso são oriundas das receitas das contribuições dos servidores 
+ativos, inativos e pensionistas e ainda do ent e federativo provedor, comumente 
+chamadas de contribuições patronais.  
+As arrecadações são registradas segregadas pelos planos de custeio 
+Previdenciário e Financeiro. 
+O Plano Previdenciário  foi estruturado com finalidade de acumulação de 
+recursos para pagamento dos compromissos definidos no plano de benefícios do 
+RPPS, sendo o seu plano de custeio calculado atuarialmente segundo os conceitos 
+dos regimes financeiros de Capitalização, Repartição d e Capitais de Cobertura e 
+Repartição Simples. É destinado aos segurados do Regime Próprio de Mato Grosso 
+de todos os Poderes e órgãos autônomos que ingressaram no serviço público a partir 
+de 01 de janeiro de 2014, assim como os aposentados e pensionistas c om benefícios 
+concedidos a partir de 01 de janeiro de 2018 . 
+Já o Plano Financeiro  foi um  sistema estruturado somente no caso de 
+segregação da massa, no qual as contribuições a serem pagas pelo ente federativo, 
+pelos servidores ativos e inativos e pelos pensionistas vinculados são fixadas sem 
+objetivo de acumulação de recursos, sendo as insufi ciências aportadas pelo ente 
+federativo, admitida a constituição de fundo financeiro . É destinado aos segurados do 
+Regime Próprio de Mato Grosso de todos os Poderes e órgãos autônomos que 
+ingressaram no serviço público até a data 31 de dezembro de 2013, as sim como os 
+aposentados e pensionistas com benefícios concedidos até 31 de dezembro de 2017. 
+Abaixo estão dispostos os valores arrecadados no terceiro trimestre 
+segregado por plano de custeio.  
+ 
+ 
+ 
+
+[página 48]
+                                                                                                                                    
+ 
+ 
+ 
+Tabela 30 – Valores Arrecadados – Plano financeiro 
+ 
+ 
+Fonte: Relatório SEAP 1402,1406, 1416  
+FIPLAN - FIP 729 
+Extrato conta 1042705-8 
+Gerência de Arrecadação - MTPREV 
+ 
+Tabela 31– Valores Arrecadados – Plano Previdenciário 
+ 
+ 
+Fonte: Relatório SEAP 1402,1406, 1416  
+FIPLAN - FIP 729 
+Extrato conta 1042705-8 
+Gerência de Arrecadação - MTPREV 
+ 
+Tabela 32 – Valores Arrecadados – Militar 
+ 
+ 
+Fonte: Relatório SEAP 1402,1406, 1416  
+FIPLAN - FIP 729 
+Extrato conta 1042705-8 
+Gerência de Arrecadação – MTPREV 
+ 
+ 
+ 
+ 
+4.3. Compensação Previdenciária  
+A Compensação Previdenciária  é um acerto de contas entre os Regimes 
+de Previdência Social (RGPS e RPPS / RPPS e RPPS). Ao instituírem o RPPS, os 
+DESCRIÇÃO DA ARRECADAÇÃO JULHO AGOSTO SETEMBRO TOTAL
+RECEITA PLANO FINANCEIRO R$ 56.259.175,90 R$ 56.267.033,95 R$ 73.059.304,67 R$ 185.585.514,52
+PATRONAL R$ 112.238.439,70 R$ 112.220.255,70 R$ 112.605.079,72 R$ 337.063.775,12
+RATEIO R$ 37.914.810,35 R$ 39.400.021,06 R$ 17.770.933,82 R$ 95.085.765,23
+TAXA ADMINISTRATIVA R$ 2.393.718,25 R$ 2.393.718,25 R$ 2.393.718,25 R$ 7.181.154,75
+DESCRIÇÃO DA ARRECADAÇÃO JULHO AGOSTO SETEMBRO TOTAL
+RECEITA PLANO PREVIDENCIÁRIO R$ 15.336.887,50 R$ 15.607.297,76 R$ 15.628.452,67 R$ 46.572.637,93
+PATRONAL R$ 30.673.775,00 R$ 31.212.733,88 R$ 31.251.408,50 R$ 93.137.917,38
+TAXA ADMINISTRATIVA R$ 0,00 R$ 0,00 R$ 0,00 R$ 0,00
+DESCRIÇÃO DA ARRECADAÇÃO JULHO AGOSTO SETEMBRO TOTAL
+RECEITA MILITAR R$ 16.084.639,86 R$ 16.047.973,65 R$ 16.140.350,99 R$ 48.272.964,50
+PATRONAL R$ 0,00 R$ 0,00 R$ 0,00 R$ 0,00
+RATEIO R$ 42.745.814,07 R$ 43.705.658,32 R$ 42.729.121,35 R$ 129.180.593,74
+TAXA ADMINISTRATIVA R$ 550.012,70 R$ 550.012,70 R$ 550.012,70 R$ 1.650.038,10
+
+[página 49]
+ 
+49 
+ 
+entes federativos geram o direito de se compensarem financeiramente com o RGPS 
+(INSS) e com outros RPPS, uma vez que servidores eram segurad os destes outros 
+Regimes e, portanto, contribuíram por algum tempo para aquele regime. Por essa 
+razão, os RPPS ficam responsáveis pelo pagamento integral dos benefícios de 
+aposentadoria e, posteriormente, das pensões por morte dela decorrentes e também 
+se tornam titulares do direito de se compensar com outros Regimes relativamente aos 
+períodos de contribuição a ele vertidos . 
+Abaixo estão descritos os procedimentos adotados para o levantamento de 
+dados e apuração da Compensação Previdenciária entre os Regimes de Previdência, 
+sendo respectivamente: Requerimentos de Compensação, Análise de Requerimentos 
+do RGPS, Ajuste de Contas. 
+ 
+4.3.1. Requerimento de Compensação 
+É o meio pelo qual o Regime Próprio de Previdência (RPPS) requer ao 
+Regime Geral de Previdência Social (RGPS) a compensação previdenciária de um 
+benefício de aposentadoria concedido com cômputo de tempo de contribuição ao 
+RGPS e as pensões por morte que de les decorrerem. 
+ 
+4.3.1.1 Requerimento de Aposentadoria 
+Para o requerimento de compensação de aposentadoria foram realizadas 
+triagem dos processos de concessão do benefício do período entre 05/10/1988 (data 
+da Constituição Federal) a 2021 nos sistemas Gdprev e E -Turmalina, onde foram 
+identificadas as averbações com Certidão de Tempo de Contribuição (CTC) emitida 
+pelo RGPS e pelos demais RPPS e se o benefício foi homologado pelo Tribunal de 
+Contas do Estado de Mato Grosso (TCE/MT). Em caso positivo, verifica-se no sistema 
+Comprev se o requerimento já foi realizado e informa o status na planilha de controle. 
+Caso ainda não esteja solicitado, cria -se uma pasta contendo os documentos que 
+deverão ser postados juntamente com o requerimento, são eles:  
+ 
+
+[página 50]
+                                                                                                                                    
+ 
+ 
+ CTC averbada;  
+ Ato de aposentadoria publicado e  
+ Homologação do Tribunal de Contas publicada.  
+Em situações em que o servidor teve vínculo no Estado de Mato Grosso com 
+contribuições ao RGPS e que foi aproveitado na aposentadoria com averbação 
+automática, é necessário salvar também um documento que comprove a vinculação com 
+o RGPS para atestar a Certidão Específica. 
+Na fase de análise, acessa -se o espelho e a Vida Funcional no processo de 
+concessão de aposentadoria para elaborar o Mapa da Compensação onde são descritos 
+todos os períodos e contagem do tempo utilizado no benefício, bem como, o tempo de 
+contribuição ao Regime de Origem que será solicitado na compensação, nessa fase 
+elabora-se também a Certidão Específica, quando for o caso. 
+Feito isso, o Mapa e Certidão Específ ica elaborados são encaminhados aos 
+conferentes, que fazem a conferência na íntegra da triagem e análise realizada. Se 
+confirmarem a análise, encaminha-se o mapa e CTC do Ente para assinatura do Gerente 
+e do Coordenador que depois retornam ao analista para postagem no sistema Comprev. 
+No terceiro trimestre de 2022 (julho, agosto e setembro) foram requeridas 222 
+novas compensações de aposentadoria, quais sejam:  181 destinados ao RGPS e 41 
+destinados a outros RPPS. A relação é apresentada no quadro a seguir: 
+Tabela 33 – Quantidade de Requerimentos para Novas Compensações 
+ 
+ 
+                                                         Fonte: sistema BG Comprev. 
+DESTINATÁRIO QUANTIDADE
+ÁGUAS BELAS 1
+BAHIA 1
+BARÃO DE MELGAÇO 1
+BARRA DO GARÇAS 1
+CIDADE GAÚCHA 1
+CUIABÁ 4
+DEP. INATIVOS 1
+DOM AQUINO 1
+FUNDAÇÃO DE SAÚDE 1
+GOIÁS 1
+JUSCIMEIRA 1
+MATO GROSSO SUL 1
+MINAS GERAIS 4
+NOSSA S. LIVRAME 1
+POCONÉ 1
+POXORÉO 2
+RONDONÓPOLIS 1
+SANTA CATARINA 4
+SANTO A. LEVERGER 1
+SANTO ANGELO 1
+SÃO PAULO (CAPITAL) 1
+SÃO PAULO (ESTADO) 8
+TAPIRA 1
+TORIXORÉU 1
+RGPS 181
+TOTAL 222
+
+[página 51]
+ 
+51 
+ 
+ 
+4.3.2. Requerimentos de Pensão 
+A triagem de Pensão por Morte é realizada a partir das compensações de 
+aposentadoria no sistema Comprev. Se a compensação foi cessada por óbito e o 
+benefício de aposentadoria gerou uma pensão, terá direito a compensação 
+previdenciária, essa identificação é feita na fase de triagem.  
+Ainda na triagem é verificado se a pensão fo i homologada pelo TCE/MT e 
+em caso positivo, salva-se a publicação do Acordão, publicação do ato de concessão, 
+certidão de óbito e certidão de casamento, nascimento ou de união estável. Se a 
+homologação/acórdão ainda não foi publicada, apenas identifica -se na planilha de 
+controle. 
+Na análise de pensão não há necessidade de elaboração de documento 
+complementar, portanto a conferência consiste em confirmar o direito a compensação 
+e os documentos levantados. Após a conferência, efetiva -se o requerimento no 
+sistema Comprev. 
+Nesse 3º trimestre foram realizados 24 requerimentos de compensação 
+previdenciária de pensão por morte ao INSS . 
+Ainda não foram identificados benefícios de Pensão por Morte passíveis de 
+compensação com RPPS. 
+4.3.3. Requerimentos do RGPS 
+Os requerimentos de compensação previdenciária são feitas pelo INSS e 
+demais RPPS’s, cujo benefício tenha sido concedido por eles com tempo de 
+contribuição e CTC emitida pelo RPPS do Estado de Mato Grosso.  
+Para isto os requerimentos são analisados  na ordem cronológica em que 
+aparece no sistema Comprev e realiza-se a conferência de todos as informações e 
+documentos apresentados, ao final poderá deferir, indeferir ou abrir exigência.  
+No terceiro trimestre de 2022 nenhum requerimento emitido pelo INSS  foi 
+aprovado, sendo abertas abertas 372 exigências relativas às análises . Estas 
+
+[página 52]
+                                                                                                                                    
+ 
+ 
+exigências, em sua maioria , se referem a pendência de documentos e 
+divergência entre o documento apresentado e o requerido no Sistema Comprev.  
+Quanto aos requerimentos realizados pelos RPPS, constam na base do 
+sistema Comprev 377 requerimentos a serem analisados.  Tratam-se de 
+requerimentos que estão aguardando para serem analisados , aguardando em fila de 
+espera única, conforme ordem de postagem no Sistema Comprev.  
+Inconformidade detectada: 
+1. Elevado número de requerimentos que ainda aguardam análise para novas 
+compensações de aposentadoria  no trimestre , dependendo de avaliação 
+quanto aos procedim entos e tempestividade de inclusão no Sistema 
+Comprev. 
+ 
+4.1.1. Ajuste de Contas 
+Ao término de cada competência e posteriormente a liberação da prévia da 
+folha de pagamento no sistema Comprev conforme cronograma disponibilizado 
+mensalmente pela Secretaria de Previdência – SPREV, é gerado o relatório de ajustes 
+de contas da competência onde são levantados os valores de receitas e de spesas do 
+RPPS do estado de Mato Grosso relativo a compensação com o RGPS e demais 
+regimes de previdência, para controle e elaboração de relatórios que são enviados 
+mensalmente à Coordenadoria de Receitas Previdenciárias.  
+Após a consolidação da folha de pa gamento do Comprev são remetidos 
+Processos Administrativos via Sigadoc para a Coordenadoria Financeira e Contábil 
+informando sobre os valores que deverão ser pagos aos regimes de previdência 
+credores até o quinto dia útil do mês seguinte. Encaminha-se tamb ém comunicação 
+Interna para a Gerência de Arrecadação informando sobre os valores que deverão ser 
+creditados pelos regimes de previdência devedores.  
+Por fim, ocorre a  confirmação pela Gerência de Arrecadação do valor 
+creditado referente ao saldo de compens ação previdenciária em conta própria do 
+Comprev, e confirmação da Gerência Financeira de pagamento dos valores devidos, 
+confere-se com o valor informado no relatório do sistema Comprev para informar via 
+
+[página 53]
+ 
+53 
+ 
+Comunicação Interna - CI a ambas as áreas os valores de receitas e despesas 
+apuradas para a competência, bem como, o saldo líquido creditado.  
+ 
+4.4. Investimento e Atuária 
+Objetiva-se com esse relatório aferir o cumprimento do conjunto de 
+atividades das áreas de investimentos e atuária de maneira a possibilitar que as ações 
+sejam desenvolvidas dentro dos padrões de legalidade.  
+4.4.1. Gestão dos Investimentos 
+4.4.1.1. Política de Investimentos 
+ 
+A política de investimentos 2022 foi elaborada pelo Comitê de 
+Investimentos e devidamente aprovada pelo Conselho de Previdência, encontra -se 
+publicada no sítio do MTPrev, http://www.mtprev.mt.gov.br/politica -anual-de-
+investimentos, bem como a publicação do Demonstrativo da Política de Investimentos 
+(DPIN) 2022 se encontra devidamente publicado no 
+(https://cadprev.previdencia.gov.br/Cadprev/pages/modulos/dpinV2/consultarDemon
+strativos.xhtml). Ressalta-se que a meta atuarial para o a no de 2022 aprovada pelo 
+Conselho de Previdência foi de 5,00%.  
+4.1.1.2. Credenciamento da Instituição Financeira 
+Seguindo os padrões regulamentares e legais foi efetuado o 
+credenciamento do Banco do Brasil no prazo regulamentar, como o Banco do Brasil 
+possui contrato com o Estado de Mato Grosso de exclusividade para a gestão do caixa 
+estadual, é feito ainda assim o levantamento dos indicadores de solvência do Banco 
+a fim de permitir que os recursos previdenciários sejam alocados em uma instituição 
+financeira s olvente. A documentação do credenciamento se encontra publicada no 
+sítio do MTPrev (http://www.mtprev.mt.gov.br/credenciamento -das-instituicoes-
+financeiras). 
+ 
+
+[página 54]
+                                                                                                                                    
+ 
+ 
+4.1.1.3. Aplicações ou Resgate 
+As Autorizações de Aplicações e Resgates (APRS) utilizadas para a 
+movimentação financeira do recursos previdenciários  foram devidamente elaboradas 
+para cada movimento de  aplicação e resgate e encontra-se devidamente registrada 
+no Demonstrativo das Aplicações e Investimentos dos Recursos (DAIR) no sistema 
+do Ministério da Previdência e Trabalho, o CADPREV, além das publicações no sítio 
+do MTPrev (http://www.mtprev.mt.gov.br/apr ) . 
+Os ajustes para enquadramento das aplicações foram efetuados com 
+sucesso a fim de respeitar a legislação vigente sobre a matéria, a saber a Resolução 
+do Conselho Monetário Nacional 3922, prova disso é a aprovação sem ressalvas pelo 
+Comitê de Investimentos con forme atas publicadas no sítio do MTPrev 
+(http://www.mtprev.mt.gov.br/comite-de-investimentos), além da ausência de 
+notificações do CADPREV sobre possíveis desenquadramento s das aplicações. 
+Os Demonstrativos das Aplicações e Investimentos dos Recursos - DAIR 
+do MTPrev encontram -se devidamente publicados no sítio do CADPREV e dessa 
+maneira tem-se cumprido o envio mensal e no prazo regulamentar dos demonstrativos 
+DAIR, os quais podem ser ace ssados por meio do site a seguir, 
+https://cadprev.previdencia.gov.br/Cadprev/pages/modulos/dair/consultarDemonstrat
+ivos.xhtml. 
+ 
+4.1.1.4. Gestão de Investimentos 
+ 
+Os padrões normativos e legais estão devidamente alcançados e desta 
+maneira, a seguir , apresentaremos os resultados gerenciais da excelência de 
+atendimento normativo/legal das aplicações de recursos previdenciários do MTPrev, 
+considerando os recursos de fluxo de caixa e os aportes mensais do Tesouro Estadual 
+
+
+[página 55]
+ 
+55 
+ 
+ao Plano Previdenciário conforme cronograma de desembolsos estabelecido pelo 
+anexo I Lei nº 11643/2021, ocorridos a partir da competência 06/2022.  
+Consequência da minúcia da observância normativa e do foco em 
+resultados, a seguir apresentamos os resultados alcançados:  
+ 
+4.1.1.4.1. Alocações das Contas em seus Respectivos 
+Fundos de Investimentos 
+ 
+Tabela 33 -  Alocações das Contas em seus respectivos Fundos de 
+Investimentos 
+ 
+ 
+ 
+Observa-se que os recursos estão alocados em fundos do Banco do Brasil 
+específicos para atender carteiras previdenciárias e na conta benefícios estão 
+alocados R$ 91,7 milhões, na conta taxa administrativa R$ 29,05 milhões, na conta 
+de Comprev R$ 724,9 mil e por fim na conta  específica dos militares o montante 
+aplicado é de R$ 37,9 milhões, totalizando R$ 159,4 milhões. 4 
+No quadro abaixo estão apresentados os valores alocados na Conta do 
+Plano Previdenciário criada em junho de 2022 para atender a segregação de massas 
+                                                           
+4 Posições consolidadas referentes ao fechamento do mês de setembro/2022. 
+1042705-8 1042699-X 1042707-4 1042811-9
+Plano Financeiro TX administrativa COMPREV MT Militares
+FI RF IRF-M1 TPF R$ 20.613.483,10 R$ 13.010.840,75 R$ 725.678,93 R$ 15.257.080,24 R$ 49.607.083,02
+BB IMA-B5 R$ 2.354.735,40 R$ 9.000,54 R$ 2.363.735,94
+Renda fixa fluxo R$ 68.895.226,72 R$ 11.893.870,73 R$ 20.942.051,89 R$ 101.731.149,34
+Renda fixa perfil R$ 32.203,68 R$ 72.297,89 R$ 104.501,57
+FI RF IRF-M1 TPF R$ 90.861.725,10 R$ 23.167.526,40 R$ 717.117,66 R$ 30.440.816,68 R$ 145.187.185,84
+BB IMA-B5 R$ 2.534.963,26 R$ 9.001,09 R$ 2.543.964,35
+Renda fixa fluxo R$ 1.544.346,65 R$ 2.893.222,24 R$ 5.963.551,21 R$ 10.401.120,10
+Renda fixa perfil
+FI RF IRF-M1 TPF R$ 86.994.541,49 R$ 23.451.983,50 R$ 724.904,26 R$ 32.691.111,70 R$ 143.862.540,95
+BB IMA-B5 R$ 2.485.478,28 R$ 0,00 R$ 2.485.478,28
+Renda fixa fluxo R$ 4.723.622,44 R$ 3.121.668,91 R$ 5.253.469,02 R$ 13.098.760,37
+Renda fixa perfil
+ R$ 91. 718.163,93 R$ 29.059.130,69 R$ 724.904,26 R$ 37.944.580,72 R$ 159.446.779,60
+Mês Fundos Total
+JulhoAgostoSetembro
+
+[página 56]
+                                                                                                                                    
+ 
+ 
+prevista pela Lei nº 11 .643/2021, e que passou desde então a receber aportes do 
+Tesouro Estadual. 
+ 
+Tabela 34 - Valores alocados na Conta do Plano Previdenciário  
+ 
+ 
+ 
+4.1.1.4.2. Enquadramentos das Posições   
+ 
+Os recursos estão alocados da seguinte forma: 90,23% em FI RFIRF -M1, 
+o máximo permitido é 100%, e 8,22% FI RF FLUXO, máximo permitido pela Resolução 
+do CMN é 40%. Dessa maneira se evidencia o enquadramento da carteira, conforme 
+demostrado abaixo. 
+Tabela 35 – Enquadramento da Carteira  
+ 
+ 
+ 
+ 
+Mês Fundos 1042855-0
+Junho BB RF Fluxo R$ 143.028.524,37
+Julho BB RF Fluxo R$ 178.634.398,31
+BB RF Fluxo R$ 5.593.106,46
+BB RF IRF-M1 R$ 210.000.000,00
+BB RF Fluxo R$ 28.483,73
+BB RF IRF-M1 R$ 252.912.900,66
+Agosto
+Setembro
+FUNDO SALDO COTA (R$) QTD COTAS (% )
+BB Fluxo R$ 13.127.244,10 2,359 5.563.312,17 3,18%
+BB Perfil
+BB IRF-M1 R$ 396.775.441,61 3,031 130.877.614,08 96,21%
+BB IMA-B5 R$ 2.485.478,28 23,012 108.005,55 0,60%
+Total R$ 412.388.163,99
+
+[página 57]
+ 
+57 
+ 
+ 
+Gráfico 17 – Enquadramento da Carteira  
+ 
+4.1.1.4.3. Rentabilidade 
+No período de julho a setembro aferiu um montante de R$ 4,3 milhões de 
+rendimento líquido, conforme mostra o quadro abaixo. Já no acumulado do ano o 
+rendimento foi superior a 7,3 milhões, observa-se um crescimento da rentabilidade em 
+função do aumento da SELIC.  
+Tabela 36 – Rentabilidade 
+ 
+Gráfico 18 – Comparativo da Rentabilidade no Trimestre de 2022/2021  
+ 
+ 
+699-X - Taxa Adm. 705-8 - Benefícios 707-4 – Comprev 811-9 Militares Total mês
+Julho R$ 235.892,96 R$ 565.082,98 R$ 8.226,01 R$ 305.842,14 R$ 1.115.044,09
+Agosto R$ 280.910,73 R$ 1.039.087,45 R$ 11.352,95 R$ 400.560,64 R$ 1.731.911,77
+Setembro R$ 285.481,60 R$ 883.911,66 R$ 7.786,60 R$ 366.606,55 R$ 1.543,786,41
+TOTAL R$ 802.285.29 R$ 2.488.082,09 R$ 27.365,56 R$ 1.073.009,33 R$ 4.390.742,27
+Rendimento líquido das aplicações – 3º trimestre de 2022
+1º Trimestre 2º Trimestre 3º Trimestre
+2021 R$ 147,860.67 R$ 481,712.36 R$ 585,427.85
+2022 R$ 2,447,316.70 R$ 3,383,549.61 R$ 4,390,742.27
+R$ 147,860.67
+R$ 481,712.36 R$ 585,427.85
+R$ 2,447,316.70
+R$ 3,383,549.61
+R$ 4,390,742.27
+
+[página 58]
+                                                                                                                                    
+ 
+ 
+4.1.1.4.4. Resultado da Avaliação Atuarial 
+O demonstrativo de resultado da avaliação atuarial de 2022 se encontra 
+devidamente publicado no CADPREV, conforme pode ser acessado por meio do link:                                  
+https://cadprev.previdencia.gov.br/Cadprev/pages/modulos/draa/consultar/Demonstrativos.xhtml. O 
+prazo para publicação foi devidamente respeitado, 30 de abril de 2022. É importante 
+ressaltar que se aguarda a aprovação pelo Conselho de Previdência para ser 
+devidamente publicado no sítio do MTPrev, http://www.mtprev.mt.gov.br/calculo -
+atuarial. 
+5. UNIDADE DE NORMAS E APOIO JURÍDICO  
+5.1. Processos Judiciais  
+5.1.1. Processos Judiciais Movimentados por Assunto 
+A Unidade de Normas e Apoio Jurídico do MTPREV, no terceiro trimestre, 
+recebeu, analisou e encaminhou para providências 445 novos processos judiciais, 
+conforme pode ser observado na tabela e gráfico abaixo, segregados por assunto:  
+Tabela 37 – Processos Judiciais Movimentados  por Assunto 
+ 
+
+[página 59]
+ 
+59 
+ 
+ 
+                Fonte: Unidade de Normas e Apoio Jurídico - MTPrev 
+Gráfico 19 – Processos Judiciais Movimentados  por Assunto 
+ 
+ 
+           Fonte: Unidade de Normas e Apoio  Jurídico - MTPrev 
+ 
+PODER
+JUDICIÁRIO PGE PARTE OUTROS ORGÃOS
+ABONO PERMANÊNCIA 02 - 2 - -
+ADICIONAL DE INSALUBRIDADE 02 - 2 - -
+ADICIONAL NOTURNO 09 2 6 - 1
+APOSENTADORIA 10 5 4 1 -
+AUDIÊNCIA 05 5 - - -
+AUXÍLIO INVALIDEZ 02 - - - 2
+BLOQUEIO DE APOSENTADORIA 01 - 1 - -
+CARGO COMISSIONADO 08 - 6 - 2
+CASSAÇÃO DE APOSENTADORIA 01 - - - 1
+CIÊNCIA DE DECISÃO JUDICIAL 02 - 2 - -
+CONTRIBUIÇÃO PREVIDENCIÁRIA 44 8 29 1 6
+CERTIDÃO DE TEMPO DE CONTRIBUIÇÃO 10 5 4 - 1
+DESCONTO EM FOLHA DE
+ PAGAMENTO 33 13 10 - 10
+EXCLUSÃO DE BENEFICIÁRIA 01 1 - - -
+FÉRIAS 01 - 1 - -
+GRATIFICAÇÃO INCORPORADA A APOSENTADORIA 01 - 1 - -
+INDENIZAÇÃO 02 - 2 - -
+INFORMAÇÃO À PGE 13 - 13 - -
+INFORMAÇÃO AO JUIZO 10 7 1 - 2
+ISENÇÃO DE 
+ IMPOSTO DE RENDA 39 3 31 3 2
+LEVANTAMENTO DE VALORES 01 - 1 - -
+LICENÇA PRÊMIO 01 1 - - -
+LICENÇA SAÚDE 02 - 2 - -
+PARIDADE 08 1 6 - 1
+PENSÃO ALIMENTÍCIA 05 3 - 1 1
+PENSÃO INDENIZATÓRIA 04 - 4 - -
+PENSÃO POR MORTE 29 4 25 - -
+PERICIA MÉDICA 04 1 3 - -
+RESSARCIMENTO AO ERÁRIO 02 - 2 - -
+RESTABELECIMEN
+ TO DE PENSÃO POR MORTE 16 3 13 - -
+RETROATIVOS 16 2 12 1 1
+REVERSÃO DE
+ APOSENTADORIA 01 - 1 - -
+REVISÃO DE APOSENTADORIA 12 - 10 1 1
+REVISÃO DE
+ PENSAO POR MORTE 01 - 1 - -
+REQUISIÇÃO DE PEQUENO VALOR 145 - 145 - -
+SUSPENSÃO DE DESCONTO EM FOLHA 02 1 1 - -
+TOTAL 445 65 341 8 31
+ASSUNTO QUANT.
+ORIGEM
+
+
+[página 60]
+                                                                                                                                    
+ 
+ 
+ 
+Gráfico 20 – Processos Judiciais Movimentados – Total 
+ 
+ 
+                Fonte: Unidade de Normas e Apoio Jurídico - MTPrev 
+ 
+Os processos judiciais relativos a OUTROS ÓRGÃOS são provenientes da 
+SEPLAG, PM, SEFAZ e SEDUC.  
+Os processos ficam em média 10 (dez) dias na Unidade de Normas e Apoio 
+Jurídico. Esse tempo contempla o recebimento dos processos, análise, resposta e a 
+elaboração do despacho. 
+ 
+5.1.2. Processos Judiciais com Decisões Proferidas  por 
+Assunto 
+Houve no  trimestre 326 decisões judiciais proferidas, dentre elas 33 
+liminares, 248 sentenças e 45 acórdãos. 
+ 
+ 
+ 
+ 
+
+
+[página 61]
+ 
+61 
+ 
+ 
+Tabela 38 - Processos Judiciais com Decisões Proferidas por Assunto  
+ 
+ 
+             Fonte: Unidade de Normas e Apoio Jurídico  - MTPrev 
+ 
+Os processos com maior quantitativo de decisões proferidas neste trimestre 
+foram os relativos à Requisição de Pequeno Valor  totalizando 145 processos no 
+valor total de R$ 1.403.580,78 (um milhão quatrocentos e três mil, quinhentos e oitenta 
+reais e setenta e oito centavos) que tratam de uma espécie de requisição de 
+pagamento de quantia em que o ente público foi condenado por meio de processo 
+judicial, estando os procedimentos amparados pela Lei nº 10.656/2017 . A seguir, os 
+Descontos em Folha de Pagamento totalizaram 33 processos e são oriundos de ações 
+judiciais relativos ao desconto de até 30% dos proventos do servidor em razão de 
+empréstimos contraídos junto à instituições financeiras.  Já os processos relativos à 
+Isenção de Imposto de Renda que totalizaram 22 também no terceiro trimestre, são 
+processos no qual se pleiteia a isenção do imposto de renda na fonte em decorrência 
+de enfermidades constantes da Lei n.º 7.713/88.  
+ASSUNTO TOTAL LIMINAR SENTENÇA ACÓRDÃO
+ABONO PERMANÊNCIA 01 1 - -
+ADICIONAL DE INSALUBRIDADE 01 - 1
+ADICIONAL NOTURNO 06 1 5 -
+APOSENTADORIA 03 2 1 -
+AUDIÊNCIA 00 - - -
+AUXILIO INVALIDEZ 02 - 1 1
+BLOQUEIO DE APOSENTADORIA - - - -
+CARGO COMISSIONADO 05 - 5 -
+CASSAÇÃO DE APOSENTADORIA 01 - 1 -
+CIÊNCIA DE DECISÃO JUDICIAL 01 - 1 -
+CONTRIBUIÇÃO PREVIDENCIÁRIA 35 4 9 22
+CERTIDÃO DE TEMPO DE CONTRIBUIÇÃO 05 1 3 1
+DESCONTO EM FOLHA DE PAGAMENTO 33 - 32 1
+EXCLUSÃO DE BENEFICIÁRIA 01 - 1 -
+FÉRIAS - - - -
+GRATIFICAÇÃO INCORPORADA A APOSENTADORIA - - - -
+INDENIZAÇÃO - - - -
+INFORMAÇÃO À PGE 02 - 2 -
+INFORMAÇÃO AO JUIZO - - - -
+ISENÇÃO DE IMPOSTO DE RENDA 22 8 10 4
+LEVANTAMENTO  DE VALORES - - - -
+LICENÇA PRÊMIO - - - -
+LICENÇA SAUDE 02 2 - -
+PARIDADE 04 - - 4
+PENSÃO ALIMENTÍCIA 04 - 4 -
+PENSÃO INDENIZATÓRIA 04 - 4 -
+PENSÃO POR MORTE 17 5 8 4
+PERICIA MÉDICA 01 1 - -
+RESSARCIMENTO  AO ERÁRIO 02 - 1 1
+RESTABELECIMENTO DE PENSÃO POR MORTE 12 7 1 4
+RETROATIVOS 05 - 5 -
+REVERSÃO DE APOSENTADORIA 01 - 1 -
+REVISÃO DE APOSENTADORIA 09 1 6 2
+REVISÃO DE PENSÃO POR MORTE - - - -
+REQUISIÇÃO DE PEQUENO VALOR 145 - 145 -
+SUSPENSÃO DE DESCONTO EM FOLHA 02 - 2 -
+TOTAL 326 33 248 45
+
+[página 62]
+                                                                                                                                    
+ 
+ 
+Gráfico 21 – Processos Judiciais com Decisões Proferidas por Assunto  
+ 
+  
+                  Fonte: Unidade de Normas e Apoio Jurídico – MTPrev 
+ 
+Gráfico 22 – Processos Judiciais com Decisões Proferidas  – Total 
+ 
+ 
+                         Fonte: Unidade de Normas e Apoio Jurídico - MTPrev 
+ 
+5.1.3. Processos Judiciais com Providências e  
+Encaminhamentos 
+Ao todo  foram registradas 445 providências e encaminhamentos nos 
+meses de julho, agosto e setembro de 2022. 
+
+
+[página 63]
+ 
+63 
+ 
+ 
+Tabela 39 - Processos Judiciais com Providências e Encaminhamentos por 
+Assunto 
+ 
+ 
+                  Fonte: Unidade de Normas e Apoio Jurídico - MTPrev 
+ 
+Neste item foram apresentados os processos com provid ências e 
+encaminhamentos do terceiro trimestre, sendo que os assuntos mais demandados 
+foram: Requisição de Pequeno  Valor com 145 processos, Contribuição 
+Previdenciária com 41 processos, os quais tratam da incidência da contribuição 
+previdenciária sobre as parcelas que superem o teto do Regime Geral de Previdência 
+Social para aposentados e pensionistas portadores de doença incapacitante, prevista 
+na Lei Complementar n.º 700/2021, Isenção de Imposto de Renda  com 39 
+processos, Restabelecimento de Pensão  por Morte com 16 processos, sendo eles 
+determinações judiciais para cumprimento ou solicitação de informações para 
+subsídios de defesa da Autarquia relacionados a pedidos de  restabelecimento de 
+ASSUNTO TOTAL
+ELABORAÇÃO DE 
+SUBSÍDIOS P/ 
+DEFESA DA 
+AUTARQUIA
+ENCAMINHADOS 
+PARA CUMPRIMENTO 
+NO MTPREV
+ENCAMINHADOS
+P/ CUMPRIMENTO EM 
+OUTROS
+ORGAOS
+ABONO PERMANÊNCIA                    2 - - 2 
+ADICIONAL DE INSALUBRIDADE                    2 - - 2 
+ADICIONAL NOTURNO                    9 - - 9 
+APOSENTADORIA                  10 3 5 2 
+AUDIÊNCIA                    5 - - 5 
+AUXILIO INVALIDEZ                    2 - 2 - 
+BLOQUEIO DE APOSENTADORIA                    1 - 1 - 
+CARGO COMISSIONADO                    8 - - 8 
+CASSAÇÃO DE APOSENTADORIA                     - - -                                          - 
+CIENCIA DE DECISÃO JUDICIAL                    2 - - 2 
+CONTRIBUIÇÃO PREVIDENCIÁRIA                  41 2 35 4 
+CERTIDÃO DE TEMPO DE CONTRIBUIÇÃO                  10 3 7 - 
+DESCONTO EM FOLHA DE PAGAMENTO                  33 - 31 2 
+EXCLUSÃO DE BENEFICIÁRIA                    1 - 1 - 
+FERIAS                    1 - - 1 
+GRATIFICAÇÃO INCORPORADA A APOSENTADORIA                    1 1 - - 
+INDENIZAÇÃO                    2 2 - - 
+INFORMAÇÃO A PGE                  12 2 10 - 
+INFORMAÇÃO AO JUIZO                  10 - 10 - 
+ISENÇÃO DE IMPOSTO DE RENDA                  39 16 22 1 
+LEVANTAMENTO  DE VALORES                    1 1 - - 
+LICENÇA PRÊMIO                    2 - - 2 
+LICENÇA SAUDE                    2 2 - - 
+PARIDADE                    9 5 4 - 
+PENSÃO ALIMENTÍCIA                    5 - 1 4 
+PENSÃO INDENIZATÓRIA                    4 - - 4 
+PENSÃO POR MORTE                  33 9 20 4 
+PERICIA MÉDICA                    4 - - 4 
+RESSARCIMENTO  AO ERÁRIO                    2 - 1 1 
+RESTABELECIMENTO DE PENSÃO POR MORTE                  16 5 11 - 
+RETROATIVOS                  15 6 5 4 
+REVERSÃO DE APOSENTADORIA                    1 - 1 - 
+REVISÃO DE APOSENTADORIA                  12 2 8                                         2 
+REVISÃO DE PENSÃO POR MORTE                    1 - - 1 
+REQUISIÇÃO DE PEQUENO VALOR                145 - 145 - 
+SUSPENSÃO DE DESCONTO EM FOLHA                    2 - 2 - 
+TOTAL 445 59 322 64
+
+[página 64]
+                                                                                                                                    
+ 
+ 
+pensão por morte, ou seja, beneficiários de pensão por morte ao atingir a maioridade 
+civil ou beneficiários de pensão por morte quando constatado alguma irregularidade 
+na concessão da pensão, por fim, Retroativos com 15 processos, em q ue os 
+interessados solicitam pagamento de valores retroativos, desde a data do 
+requerimento administrativo na autarquia de processos de pensão por morte.  
+Gráfico 23 – Processos Judiciais com Providências e Encaminhamentos por 
+Assunto 
+ 
+ 
+                Fonte: Unidade de Normas e Apoio Jurídico – MTPrev 
+ 
+Gráfico 24 – Processos Judiciais com Providências e Encaminhamentos – Total 
+ 
+ 
+ 
+                                       Fonte: Unidade de Normas e Apoio Jurídico – MTPrev 
+ 
+ 
+
+
+[página 65]
+ 
+65 
+ 
+ 
+5.1.4. Processos Judiciais Devolvidos à Assessoria Jurídica 
+No Trimestre analisado foi verificado que foram devolvidos à Assessoria 
+Jurídica 263 processos para diversos encaminhamentos e informações 
+complementares.  
+Tabela 40 - Processos Judiciais Devolvidos à Assessoria Jurídica por Assunto  
+ 
+ 
+                        Fonte: Unidade de Normas e Apoio Jurídico - MTPrev 
+Gráfico 22 – Processos Judiciais Devolvidos à Assessoria Jurídica por Assunto  
+ 
+                        
+ASSUNTO TOTAL
+ENCAMINHADOS PARA 
+CUMPRIMENTO NO 
+MTPREV
+PROCESSOS DEVOLVIDOS A 
+UNIDADE DE NORMAS
+E APOIO JURIDICO
+ABONO PERMANÊNCIA                                  - - - 
+ADICIONAL DE INSALUBRIDADE                                  - - - 
+ADICIONAL NOTURNO                                  - - - 
+APOSENTADORIA                               10 5 5 
+AUDIÊNCIA                                  - - - 
+AUXILIO INVALIDEZ                                 4 2 2 
+BLOQUEIO DE APOSENTADORIA                                 2 1 1 
+CARGO COMISSIONADO                                  - - - 
+CASSAÇÃO DE APOSENTADORIA                                  - -                                                    - 
+CIENCIA DE DECISÃO JUDICIAL                                  - - - 
+CONTRIBUIÇÃO PREVIDENCIÁRIA                               70 35 35 
+CERTIDÃO DE TEMPO DE CONTRIBUIÇÃO                               14 7 7 
+DESCONTO   EM   FOLHA DE PAGAMENTO                               62 31 31 
+EXCLUSÃO DE BENEFICIÁRIA                                 2 1 1 
+FERIAS                                  - - - 
+GRATIFICAÇÃO INCORPORADA A APOSENTADORIA                                  - - - 
+INDENIZAÇÃO                                  - - - 
+INFORMAÇÃO A PGE                               20 10 10 
+INFORMAÇÃO AO JUIZO                               20 10 10 
+ISENÇÃO DE IMPOSTO DE RENDA                               34 17 17 
+LEVANTAMENTO DE VALORES                                  - - - 
+LICENÇA PRÊMIO                                  - - - 
+LICENÇA SAUDE                                  - - - 
+PARIDADE                                 6 3 3 
+PENSÃO ALIMENTÍCIA                                 2 1 1 
+PENSÃO INDENIZATÓRIA                                  - - - 
+PENSÃO POR MORTE                               34 17 17 
+PERICIA MÉDICA                                  - - - 
+RESSARCIMENTO AO ERÁRIO                                 2 1 1 
+RESTABELECIMENTO DE PENSÃO POR MORTE                               22 11 11 
+RETROATIVOS                               10 5 5 
+REVERSÃO DE APOSENTADORIA                                 1 1 - 
+REVISÃO DE APOSENTADORIA                               15 8 7 
+REVISÃO DE PENSÃO POR MORTE                                  - - - 
+REQUISIÇÃO DE PEQUENO VALOR                            242 145 97 
+SUSPENSÃO DE DESCONTO EM FOLHA                                 4 2 2 
+TOTAL                            576 313 263 
+
+
+[página 66]
+                                                                                                                                    
+ 
+ 
+Gráfico 23 – Processos Judiciais Devolvidos à Assessoria Jurídica – Total 
+ 
+ 
+                               Fonte: Unidade de Normas e Apoio Jurídico - MTPrev 
+ 
+5.1.5. Processos Devolvidos pelo TCE com Relatório Técnico 
+ 
+Atendendo ao disposto no Manual de Orientação para Remessa de 
+Documentos ao TCE/MT – Anexo Único – 5º Versão, atualizada até a Resolução 
+Normativa n.º 9/2014, em seu CAPÍTULO IV que trata do prazo para envio de 
+processos de aposentadoria, reforma e reserva remunerada, o MTprev tem até o 
+último dia do segundo mês subsequente ao da publicação do ato concessório para  
+cumprimento disposto. 
+Após análise por parte do TCE, os processos são homologados ou retornam 
+ao MTprev para correção. 
+Abaixo estão dispostos mensalmente os processos que retornaram por tipo 
+de motivos de irregularidades detectadas:  
+ 
+ 
+ 
+ 
+
+
+[página 67]
+ 
+67 
+ 
+ 
+Tabela 41 - Processos devolvidos pelo TCE por Tipo de Irregularidade – Julho 
+ 
+ 
+                  Fonte: Unidade de Normas e Apoio Jurídico – MTPrev 
+ 
+52
+Reserva remunerada 1
+4
+11
+68
+1
+1
+1
+1
+1
+1
+1
+1
+4
+18
+1
+1
+1
+1
+3
+1
+1
+1
+1
+2
+2
+1
+2
+1
+1
+1
+1
+2
+6
+4
+1
+1
+1
+1
+68
+40
+40
+62
+1
+63TOTAL DE PROCESSOS 
+DIPREV
+ESTOQUE ANALISTAS 
+TOTAL 
+DIPREV
+JURÍDICO
+TOTAL DE PROCESSOS
+PROCESSOS DEVOLVIDOS APÓS CORREÇÃO AO TCE -  JULHO.2022
+Retificar Ato e Assinatura
+Retificar planilha e Contracheque
+Retificar certidão de tempo de serviço
+Rg
+Tipo de Processo
+Lista de contribuições, Ato, Declaração de não acúmulo de cargo e Relatório de Vida 
+Funcional
+Planilha
+Retificar Ato
+Retificar planilha
+CTC
+CTC + Retificação de Ato
+Decisão Final  que trata da acumulação de cargos da servidora
+denegação acórdão
+Inaplicabilidade
+Lista de Remuneração
+ENTRADA DE PROCESSOS TCE -  JULHO.2022
+Irregularidades dos Processos
+Aposentadoria 
+Pensão
+TOTAL DE PROCESSOS
+Oficios diversos
+Demonstrar matematicamente o porque chegou no valor do beneficio
+Acordão
+Certidão de obito
+Comprovar Vínculo e Termo de Posse
+Concessão Irregular
+Apresentar Manifestação e Retificar Certidão de Vida Funcional
+Ato e Planilha
+Capacitação do novo Sistema GEO-OBRAS TCE/MT
+Comprovar Tempo
+Comprovar Vínculo
+Comprovar Tempo e Declaração de ciencia
+Comprovar vinculo e estabilização
+Assinatura do Governador, comprovar vinculo, ficha financeira e retificação de ato
+Assinatura e retificação do ato, documentação complementar e ficha financeira
+Certidão de Nascimento ou documento de identidade, representante legal dos 
+menores e seus documentos, decisão judicial
+Documentação
+Documentação e Planilha
+Documentações e Retificar declaração de não acumulo
+Esclarecimentos
+Mudança no acesso ao Sistema GEO-OBRAS TCE/MT
+
+[página 68]
+                                                                                                                                    
+ 
+ 
+Tabela 42 - Processos devolvidos pelo TCE por Tipo de Irregularidade – Agosto 
+ 
+ 
+                 Fonte: Unidade de Normas e Apoio Jurídico – MTPrev 
+ 
+ 
+ 
+ 
+ 
+49
+18
+67
+1
+1
+1
+1
+2
+4
+1
+10
+1
+1
+1
+2
+1
+1
+3
+1
+1
+1
+1
+3
+5
+3
+1
+4
+1
+1
+3
+1
+1
+1
+1
+1
+1
+3
+1
+1
+67
+1
+32
+32
+80
+2
+82
+Retificar ato, rg e cpf e assinatura na planilha de proventos
+Defesa fase a irregularidade
+Denegação
+Divergências e falta do numero da matricula no ato
+Documentação, retificar ato, assinar documentos
+Doc. Pessoais
+Apontamentos na decisão
+Convite reunião
+Declarações de junta média oficial e eventuais pareceres dos demais setores que 
+embasaram o Ato
+Declaração de acúmulo de benefícios
+Atualização dos salários de contribuição
+Cópia Requerimento
+Ato
+Assinatura gov. e retific. ato
+Comprovar tempo, planilha e retificar ato
+Comprovar Vínculo
+Comprovar Tempo
+Copias de decisões judiciais e retificação de ato
+Adesão a ata
+CTC
+Declaração e formulário assinado
+Tipo de Processo
+ENTRADA DE PROCESSOS TCE -  AGOSTO.2022
+Irregularidades dos Processos
+Aposentadoria 
+Pensão
+TOTAL DE PROCESSOS
+PROCESSOS DEVOLVIDOS APÓS CORREÇÃO AO TCE -  AGOSTO 2022
+RG e retificar ato
+Retificar planilha
+Revisão de aposentadoria
+Documentação
+Esclarecimentos
+Parecer assinado
+Planilha
+Retificar vida funcional, elaborara fichas financeiras e retificar ato
+Retificar ato e assinatura de declaração
+Laudo médico
+Publicação ato
+Retificar ato e planilha
+Retificar ato, esclarecer cargo
+Retificar ato, retificar certidão e retificar lista de remunerações
+Retificar ato e assinatura parecer
+TOTAL DE PROCESSOS 
+DIPREV
+ESTOQUE ANALISTAS 
+TOTAL 
+DIPREV
+JURÍDICO
+JURÍDICO
+TOTAL DE PROCESSOS
+
+[página 69]
+ 
+69 
+ 
+ 
+Tabela 43 - Processos devolvidos pelo TCE por Tipo de Irregularidade – Setembro 
+ 
+ 
+                    Fonte: Assessoria de Normas e Apoio Jurídico  
+ 
+48
+12
+60
+2
+1
+1
+2
+1
+1
+1
+13
+1
+1
+1
+1
+2
+1
+1
+1
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+2
+1
+1
+1
+3
+5
+2
+1
+1
+1
+60
+22
+22
+60
+1
+61
+Retificar ato
+Reanalisar averbação
+Retificação de fundamentação
+Retificação de vida funcional e ato
+Cópia requerimento
+CTC
+Documentação complementar
+Doumentação pessoal e planilha
+Estabilidade
+Esclarecimento e retificar ato
+Esclarecer ato
+Esclarecer planilha 
+TOTAL DE PROCESSOS 
+DIPREV
+ESTOQUE ANALISTAS 
+TOTAL 
+DIPREV
+JURÍDICO
+TOTAL DE PROCESSOS
+PROCESSOS DEVOLVIDOS APÓS CORREÇÃO AO TCE -  SETEMBRO 2022
+Sentença
+Retificar portaria
+Termo de posse
+Tipo de Processo
+ENTRADA DE PROCESSOS TCE -  SETEMBRO.2022
+Irregularidades dos Processos
+Aposentadoria 
+Pensão
+TOTAL DE PROCESSOS
+Retificar Planilha
+Divergências
+Apontamentos na decisão
+Comprovar tempo, CTC e retificar ato
+Divergência entre o ato e a certidão de vida funcional
+Divergências e falta do numero da matricula no ato
+Esclarecer divergências
+Comprovação de acidente de trabalho e retificação de ato
+Concessão irregular e comprovar tempo
+Acórdão
+Ato e planilha
+Comprovar tempo e esclarecer planilha
+Ato
+Alteração de vida funcional
+Comprovação de vinculo familiar e declaração de acúmulo de benefício
+Comprovar Tempo
+Planilha
+Irregularidade do beneficio
+Publicações portaria e ficha financeira
+ofício e redução de proventos
+Retificar vida funcioonal
+
+[página 70]
+                                                                                                                                    
+ 
+ 
+No trimestre, que compreende os meses de julho, agosto e setembro foi 
+totalizado o quantitativo de 195 processos devolvidos ao MTprev pelo TCE e 206 
+remetidos ao TCE corrigidos.  
+Inconformidade detectada: 
+1. Publicação de atos de aposentadoria, reserva remunerada e pensão, 
+sem que o processo esteja instruído com todos os 
+requisitos/documentos necessários para sua concessão  conforme 
+relação de irregularidades apresentadas acima . 
+ 
+6. TECNOLOGIA DA INFORMAÇÃO  
+Em atendimento ao Programa de Certificação Institucional e Modernização da 
+Gestão dos Regimes Próprios de Previdência Social da União e normativas, a Política 
+de Segurança da Informação está disponibilizada no site da autarquia por meio dos 
+regulamentos e fluxos inerentes as atividades relativas ao s procedimentos de 
+contingência para realização de cópias e segurança dos sistemas informatizados e 
+dos bancos de dados, controle de acesso – físico e lógico, conforme a seguir:  
+ 
+6.1. Cópia de Segurança 
+O Manual de Cópia de Segurança tem por objetivo estabelece r uma política 
+de backup de dados estruturados e não estruturados a fim de evitar que os arquivos 
+sejam permanentemente perdidos ou danificados em caso de algum incidente, seja 
+ele físico, lógico, ambiental, ou como na maioria dos casos, uma falha humana. Os 
+arquivos de backup ajudam a evitar ou minimizar as perdas de trabalho executado 
+caso algo indesejado aconteça, e por isso deve -se gerá-los regularmente.  
+Para que isto ocorra, utilizamos os recursos adequados para a geração de 
+cópias de segurança para garantir que toda informação e sistemas essenciais possam 
+ser recuperados após a perda de dados devida a desastres, erros, falhas de mídias 
+ou outros fatores, além de registrar informações completas e exatas das cópias de 
+
+[página 71]
+ 
+71 
+ 
+segurança em documentação apropria da. Todas as aplicações corporativas ou 
+setoriais devem armazenar os dados nos servidores de arquivos e nos servidores de 
+bancos de dados, para os quais será assegurada a execução de rotina de backup, de 
+acordo com esta política, entretanto, esta norma não  se aplica aos backups de dados 
+de dados locais, cabendo essa responsabilidade ao seu usuário de TIC.  
+A Empresa Mato-grossense de Tecnologia da Informação – MTI é a empresa 
+responsável por assegurar a execução das rotinas de backup no âmbito do MT Prev 
+através da determinação da Coordenadoria de Tecnologia da Informação – CTI do MT 
+Prev. 
+A rotina de backup de dados estruturados compreende:  
+I. Backup diário: Processado de segunda a sexta -feira, com retenção dos últimos 
+sete dias de backups;  
+II. Backup semanal: Backup diário processado às sextas -feiras, incluindo o backup 
+diário com retenção de um mês;  
+III. Backup mensal: backup semanal processado na primeira sexta -feira do mês 
+subsequente com retenção dos últimos doze meses;  
+IV. Backup anual: backup mensal processado na primeira sexta -feira do ano 
+subsequente, com retenção dos últimos seis anos.  
+A rotina de backup de dados não estruturados compreende:  
+I. Backup diário : processado de segunda a sexta -feira, com retenção dos últimos 
+trinta dias (dias corridos).  
+Ambiente de processamento de backup:  
+I. O backup deve ser processado em equipamento específico (Mídia de Backup / 
+storage / servidor de backup / cloud datacenter), sob controle do software de backup 
+homologado pela MTI.  
+II. Qualquer solicitação de serviços que envolva outros equipamentos, software de 
+backup, local de armazenamento de mídias, alteração na frequência de geração ou 
+
+[página 72]
+                                                                                                                                    
+ 
+ 
+no tempo de retenção do backup deverá ser analisada previamente pela CTI, quanto 
+à sua viabilidade, em prazo negociado entre as partes;  
+III. O backup deverá ser processado, preferencialmente, durante a noite, em horário 
+que gere menor impacto nas demais rotinas e serviços do datacenter do MTPrev; 
+IV. Os procedimentos de backup de servidores e storage hospedados na Empresa 
+Mato-grossense de Tecnologia da Informação – MTI ou em outros sites serão de 
+responsabilidade dessas entidades.  
+Neste sentido, a fim de comprovar a efetividade da atividade de cópia de 
+segurança do MTPrev, foram analisados os relatórios dos backups realizados no 2º 
+trimestre de 2022, que demonstraram não ter havido intercorrências capazes de 
+comprometer a integridade das informações, bem como o cumprimento da 
+periodicidade no backup das informações. Tais informações provêm do MTI, 
+responsável pelo processamento e armazenamento da guarda das informações desta 
+Autarquia. 
+6.2. Controle de Acesso (Físico e Lógico) 
+6.2.1. Segurança Física 
+A segurança física de instalações  é parte da  segurança, que por meio 
+de barreiras físicas, projetadas para dissuadir, impedir, dificultar, detectar e responder 
+a acessos não autorizados e indícios de sinistros, busca promover e manter a 
+segurança física das pessoas, instalações, equipamentos e demais ativos da 
+organização. 
+Atualmente o acesso físico do datacenter, onde se encontram ativos de 
+informação que podem ser alvo de ameaças, assim como outras salas que tenham 
+equipamento tais como a dispositivos de redes, roteadores, switches, hubs, 
+servidores, é controlado pelo Coordenador de TI por meio de chave/fechadura 
+comum. Sendo assim, a entrada de pessoas é limitada apenas com sua autorização 
+para que se tenha o acesso restrito às  instalações. 
+ 
+ 
+
+[página 73]
+ 
+73 
+ 
+ 
+Inconformidade detectada: 
+1. Alterar o modo de controle de acesso à área do datacenter, pois a utilizada 
+atualmente é muito frágil, isso inclui a proteção contra incêndio, roubo e 
+outros. Para que de fato somente as pessoas autorizadas tenham acesso 
+físico ao datacenter, devem ser implementados sistemas de controles de 
+acesso físico ao local, visando a autenticação que validem esses acessos, 
+sendo que essa autorização só deve ser concedida a quem realmente 
+necessita dela para o desempenho de suas funções profissionais. Para fins 
+de auditoria e de rastreabilidade, todo acesso a essa área deve ser sempre 
+registrado, com data e hora de entrada e saída, assim como responsável 
+pela autorização e motivo. 
+ 
+6.2.2. Segurança Lógica 
+Esse tipo de proteção controla o acesso a aplicativos, dados, sistemas 
+operacionais, senhas e arquivos de log por meio de firewalls de hardwares e 
+softwares, criptografia,  antivírus e outras aplicações contra hackers e possíveis 
+invasões às fontes internas. 
+Atualmente os computadores presentes no MTPREV estão conectados ao 
+servidor por meio de um serviço de diretório conhecido como Active Directory . Esse 
+serviço de diretório permite a gestão centralizada e padronizada  de usuários e 
+computadores.  
+Todas as solicitações são tratadas de acordo com um procedimento formal 
+que garanta que as verificações de segurança sejam realizadas e que a autorização 
+seja obtida antes da criação da conta de usuário. Cada conta de usuário tem um nome 
+de usuário exclusivo que não é compartilhado.  
+Quando o servidor é desligado do MTPREV, em circunstâncias comuns, 
+seu acesso aos sistemas e dados é suspenso no último dia de trabalho. Em 
+
+[página 74]
+                                                                                                                                    
+ 
+ 
+circunstâncias excepcionais, em que haja um risco do servi dor tomar atitudes que 
+possam prejudicar a MTPREV antes da rescisão, uma solicitação para remover o 
+acesso pode ser aprovada e executada antes do desligamento oficial.  
+As contas de usuário são inicialmente suspensas, e não excluídas. Cada 
+usuário tem o direito de acesso e permissões a sistemas de computador e dados que 
+sejam compatíveis com as tarefas que deve executar. Em geral, isso será baseado na 
+função, ou seja, uma conta de usuário será adicionada de acordo com o 
+preenchimento do Formulário de Perfil que contém as permissões de acesso exigidas 
+para função designada pelo chefe imediato.  
+Atualmente, os Gestores de Sistemas são obrigados a analisar quem tem 
+acesso às suas áreas de responsabilidade e o nível de autorização é baseado no 
+Formulário de Perfil. Identificando: 
+• Pessoas que não devem ter acesso;  
+• Contas de usuário com mais acesso do que o exigido pela função;  
+• Contas de usuário com alocações de função incorretas;  
+• Contas de usuário que não fornecem identificação adequada, por exemplo 
+contas genéricas ou compartilhadas.  
+Inconformidade detectada: 
+1. Ao analisar o fluxo de Controle de Acesso disponível no site do MTPrev, foi 
+verificado que se trata do antigo fluxo, não correspondendo ao 
+procedimento adotado atualmente.  
+ 
+6.3. Política Corporativa de Segurança da Informação  
+Política de segurança da informação é um conjunto de princípios, objetivos 
+e diretrizes que norteiam a gestão de segurança da informação e que deve ser 
+observado por todos os agentes públicos, independentes do cargo ou função que  
+ocupam, e por terceiros que, porventura, venham a ter acesso às informações da 
+organização. 
+
+[página 75]
+ 
+75 
+ 
+Esta política de segurança da informação é aderente aos princípios e 
+diretrizes da segurança da informação instituídas pela administração pública estadual 
+do poder executivo. 
+São objetivos dessa política: 
+● Preservar a confidencialidade, a integridade e a disponibilidade das 
+informações sob responsabilidade da organização;  
+● Criar, manter e aperfeiçoar conhecimento de segurança da informação em 
+todos os níveis; 
+● Aumentar o nível de conscientização dos agentes públicos e prestadores 
+de serviços da organização em relação a adoção de pol íticas, 
+regulamentos, normas técnicas e procedimentos de segurança da 
+informação; 
+● Assegurar a proporcionalidade na adoção de soluções de segurança da 
+informação. 
+ 
+7. CONCLUSÃO 
+O papel da Unidade de Conformidade P revidenciária é de extrema 
+importância para a Instituição, devido a responsabilidade de resguardar, identificar e 
+alertar as possíveis irregularidades nos processos  de trabalho. 
+Este Relatório de Conformidade de Processos  Previdenciários tem como 
+objetivos: apresentar as informações fornecidas pelas áreas alcançadas pelo 
+Programa de Certificação , demonstrar a regularidade e legalidade de 
+operacionalização das atividades e ainda atender  ao disposto no  Manual do Pró -
+Gestão durante a vigência da certificação. 
+Diante do exposto, depreende-se que o procedimento de conformidade dos 
+processos se coloca de forma relevante para o efetivo controle, pois preconiza acima 
+de tudo, a verificação e possibilidade de correção do procedimentos.  
+ 
+
+[página 76]
+                                                                                                                                    
+ 
+ 
+Por fim, analisadas as informações disponibilizadas pelas áreas, opinamos 
+pela conformidade parcial das atividades apresentadas no período analisado ( 3º 
+trimestre/2022), pela evidenciação dos registros de inconformidades detectadas. 

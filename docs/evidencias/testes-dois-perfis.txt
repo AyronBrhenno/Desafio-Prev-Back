@@ -1,0 +1,32 @@
+Validacao da simplificacao academica: Cidadao e Gestor (painel).
+
+Backend (PostgreSQL + pgvector reais; banco exclusivo mtprev_teste):
+  ../.venv/Scripts/python.exe -m pytest --no-cov --basetemp=../tmp/pytest-perfis
+  151 passed, 1 warning in 64.78s
+  Aviso existente: Alembic sem path_separator na configuracao.
+
+Inclui migracao dos perfis legados, preservacao das contas, um perfil por usuario,
+cadastro publico sempre Cidadao, isolamento entre cidadaos, acesso completo do Gestor,
+nova aprovacao apos edicao e bloqueio de publicacao antes da aprovacao humana.
+
+Frontend:
+  npm test
+  Test Files 3 passed (3)
+  Tests 6 passed (6)
+  npm run build: aprovado.
+  Aviso existente de tamanho do bundle JavaScript (nao bloqueante).
+
+Qualidade:
+  ruff check app scripts tests alembic/versions/0004_dois_perfis_academicos.py
+  All checks passed!
+  mypy
+  Success: no issues found in 19 source files
+
+Esta execucao nao mediu cobertura.
+
+Conferencia da versao local em execucao:
+  API /health/ready e portal /entrar: HTTP 200.
+  Diego: perfil CIDADAO, 4 permissoes; acesso aos pedidos e HTTP 403 nas rotas internas.
+  Gestor: perfil GESTOR, 24 permissoes; HTTP 200 em usuarios, aprovacoes, relatorios,
+  dashboard, acervo, monitoramento, auditoria e parametros.
+  Banco migrado: somente CIDADAO e GESTOR; nenhuma conta sem um perfil unico.

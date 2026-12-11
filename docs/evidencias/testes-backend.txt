@@ -1,0 +1,104 @@
+# Execução da suíte de testes do backend
+# Data: 2026-12-10T11:14:55-04:00  |  Python 3.12.10  |  PostgreSQL+pgvector real (container pgvector/pgvector:0.8.1-pg17)
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\Diego\Desktop\mtprev\backend
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, cov-7.1.0
+collected 150 items
+
+tests\test_admin.py ..........                                           [  6%]
+tests\test_api.py ..............................                         [ 26%]
+tests\test_dominio.py ................                                   [ 37%]
+tests\test_guardrails_llm.py ..........                                  [ 44%]
+tests\test_processadores.py .......................                      [ 59%]
+tests\test_rag.py ...........                                            [ 66%]
+tests\test_regras.py .............                                       [ 75%]
+tests\test_resiliencia.py ........                                       [ 80%]
+tests\test_robo_bancos.py ....                                           [ 83%]
+tests\test_seguranca.py .........................                        [100%]
+
+============================== warnings summary ===============================
+tests/test_admin.py::test_admin_gerencia_usuarios_sem_poder_decidir
+  C:\Users\Diego\Desktop\mtprev\.venv\Lib\site-packages\alembic\config.py:604: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces, commas, and colons for prepend_sys_path.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name                                 Stmts   Miss  Cover
+--------------------------------------------------------
+app\__init__.py                          0      0   100%
+app\agents\__init__.py                   0      0   100%
+app\agents\orquestrador.py             100     10    90%
+app\agents\previa_chat.py               96      6    94%
+app\ai\__init__.py                       0      0   100%
+app\ai\embeddings.py                    49     15    69%
+app\ai\llm.py                           46     20    57%
+app\ai\transcricao.py                   51     38    25%
+app\api\deps.py                         34      2    94%
+app\api\v1\auth.py                      70      6    91%
+app\api\v1\gestao.py                   280     30    89%
+app\api\v1\outros.py                   179      9    95%
+app\api\v1\solicitacoes.py             154     41    73%
+app\core\__init__.py                     0      0   100%
+app\core\config.py                      57      2    96%
+app\core\database.py                    27      3    89%
+app\core\errors.py                      52      3    94%
+app\core\logging.py                     26      0   100%
+app\domain\__init__.py                   0      0   100%
+app\domain\dicionario.py               107      1    99%
+app\domain\estados.py                   22      0   100%
+app\main.py                             42      0   100%
+app\models\__init__.py                   8      0   100%
+app\models\acervo.py                    73      0   100%
+app\models\auditoria.py                 63      0   100%
+app\models\base.py                      16      0   100%
+app\models\chat.py                      31      0   100%
+app\models\gestao.py                    54      0   100%
+app\models\operacional.py              170      0   100%
+app\models\revisao.py                   53      0   100%
+app\models\usuarios.py                  53      0   100%
+app\processors\__init__.py               0      0   100%
+app\processors\extracao.py             201     46    77%
+app\processors\normalizacao.py          65     23    65%
+app\processors\validacao.py             87     11    87%
+app\rag\__init__.py                      0      0   100%
+app\rag\chunking.py                     52      5    90%
+app\rag\geracao.py                      75      2    97%
+app\rag\indexador.py                    89      4    96%
+app\rag\recuperacao.py                  93      5    95%
+app\repositories\__init__.py             0      0   100%
+app\repositories\solicitacoes.py        53      8    85%
+app\rules\__init__.py                    0      0   100%
+app\rules\aposentadoria.py             168      7    96%
+app\rules\catalogo.py                   56      2    96%
+app\schemas\comum.py                   255      0   100%
+app\security\__init__.py                 0      0   100%
+app\security\contexto.py                33      0   100%
+app\security\injecao.py                 15      0   100%
+app\security\pii.py                     49      1    98%
+app\security\ratelimit.py               46     13    72%
+app\security\rbac.py                    45      0   100%
+app\security\senhas.py                  23      0   100%
+app\security\tokens.py                  26      1    96%
+app\services\__init__.py                 0      0   100%
+app\services\auditoria.py               33      1    97%
+app\services\autenticacao.py           100     15    85%
+app\services\dashboard.py               63      4    94%
+app\services\notificacoes.py            12      0   100%
+app\services\processamento.py          216     49    77%
+app\services\relatorios.py             202     47    77%
+app\services\revisao_individual.py     129     25    81%
+app\services\robo_bancos.py            183     59    68%
+app\services\solicitacoes.py           163     21    87%
+app\services\storage.py                 27      3    89%
+app\tools\__init__.py                    0      0   100%
+app\tools\ferramentas.py               191      7    96%
+app\tools\registry.py                  119     18    85%
+--------------------------------------------------------
+TOTAL                                 4782    563    88%
+======================= 150 passed, 1 warning in 38.69s =======================

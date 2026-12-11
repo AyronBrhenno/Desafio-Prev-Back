@@ -1,0 +1,14 @@
+{
+  "perfil": "curado",
+  "selecionados": 146,
+  "documentos": 138,
+  "versoes_novas": 138,
+  "indexados": 135,
+  "bloqueados_dados_pessoais": 5,
+  "ignorados_curtos": 6,
+  "falhas": 0,
+  "desativados_fora_do_perfil": 6,
+  "total_documentos_acervo": 146,
+  "total_chunks": 1365,
+  "duracao_s": 30.8
+}

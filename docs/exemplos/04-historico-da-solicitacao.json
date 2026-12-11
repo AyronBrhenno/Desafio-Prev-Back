@@ -1,0 +1,110 @@
+[
+  {
+    "id": "24f55dff-26b9-4af4-889d-b9f7fb176e69",
+    "de_situacao": null,
+    "para_situacao": "RECEBIDA",
+    "evento": "registro",
+    "descricao": "Solicitação registrada — protocolo MTP-2026-000001.",
+    "ator": "cidadao",
+    "criado_em": "2026-12-10T15:09:36.149305Z"
+  },
+  {
+    "id": "de630e38-a203-47df-92eb-1c508d3fedc8",
+    "de_situacao": null,
+    "para_situacao": "RECEBIDA",
+    "evento": "documento_recebido",
+    "descricao": "Documento recebido: certidao_obito.txt.",
+    "ator": "cidadao",
+    "criado_em": "2026-12-10T15:09:36.149305Z"
+  },
+  {
+    "id": "795ace51-8887-4c5a-9605-158c20540e4c",
+    "de_situacao": null,
+    "para_situacao": "RECEBIDA",
+    "evento": "documento_recebido",
+    "descricao": "Documento recebido: documento_identificacao_falecido.txt.",
+    "ator": "cidadao",
+    "criado_em": "2026-12-10T15:09:36.149305Z"
+  },
+  {
+    "id": "a4f6e784-cee5-415c-9720-00609aadd757",
+    "de_situacao": null,
+    "para_situacao": "RECEBIDA",
+    "evento": "documento_recebido",
+    "descricao": "Documento recebido: requerimento_pensao.txt.",
+    "ator": "cidadao",
+    "criado_em": "2026-12-10T15:09:36.149305Z"
+  },
+  {
+    "id": "34c5b61c-70d8-401f-86aa-43172b743063",
+    "de_situacao": null,
+    "para_situacao": "RECEBIDA",
+    "evento": "documento_recebido",
+    "descricao": "Documento recebido: documento_identificacao.txt.",
+    "ator": "cidadao",
+    "criado_em": "2026-12-10T15:09:36.149305Z"
+  },
+  {
+    "id": "3ca75b89-7b44-4955-a1ce-79482868dbfc",
+    "de_situacao": null,
+    "para_situacao": "RECEBIDA",
+    "evento": "documento_recebido",
+    "descricao": "Documento recebido: declaracao_nao_acumulo.txt.",
+    "ator": "cidadao",
+    "criado_em": "2026-12-10T15:09:36.149305Z"
+  },
+  {
+    "id": "b3573934-c826-4c45-974e-cabd6f034399",
+    "de_situacao": null,
+    "para_situacao": "RECEBIDA",
+    "evento": "documento_recebido",
+    "descricao": "Documento recebido: comprovante_endereco.txt.",
+    "ator": "cidadao",
+    "criado_em": "2026-12-10T15:09:36.149305Z"
+  },
+  {
+    "id": "037530be-25c4-40ee-a9fe-cf1b7928e820",
+    "de_situacao": null,
+    "para_situacao": "RECEBIDA",
+    "evento": "documento_recebido",
+    "descricao": "Documento recebido: termo_consentimento_dados.txt.",
+    "ator": "cidadao",
+    "criado_em": "2026-12-10T15:09:36.149305Z"
+  },
+  {
+    "id": "f3d553ee-9c46-4e67-90b3-3f9a1b382d5b",
+    "de_situacao": "RECEBIDA",
+    "para_situacao": "EM_PROCESSAMENTO",
+    "evento": "processamento_iniciado",
+    "descricao": "Sua solicitação está sendo analisada.",
+    "ator": "agente",
+    "criado_em": "2026-12-10T15:09:36.565545Z"
+  },
+  {
+    "id": "c6194b20-2e3a-4882-b2c5-67581f56a0ea",
+    "de_situacao": "EM_PROCESSAMENTO",
+    "para_situacao": "AGUARDANDO_REVISAO",
+    "evento": "encaminhada_revisao",
+    "descricao": "Análise preliminar concluída. Aguardando revisão por servidor responsável.",
+    "ator": "agente",
+    "criado_em": "2026-12-10T15:09:36.967098Z"
+  },
+  {
+    "id": "f601620d-f256-4ed4-80e8-38bcd3048f63",
+    "de_situacao": "AGUARDANDO_REVISAO",
+    "para_situacao": "APROVADA",
+    "evento": "aprovada",
+    "descricao": "Resposta aprovada por servidor responsável.",
+    "ator": "revisor",
+    "criado_em": "2026-12-10T15:09:37.924683Z"
+  },
+  {
+    "id": "2339151e-634e-4cda-9979-58ca12db2322",
+    "de_situacao": "APROVADA",
+    "para_situacao": "RESPONDIDA",
+    "evento": "respondida",
+    "descricao": "Resposta disponível para consulta.",
+    "ator": "revisor",
+    "criado_em": "2026-12-10T15:09:37.924683Z"
+  }
+]

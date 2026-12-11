@@ -1,0 +1,64 @@
+{
+  "name": "02 — Mudança de situação (notificação)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "solicitacao-situacao",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "wf2-webhook",
+      "name": "Evento: mudança de situação",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [260, 300],
+      "webhookId": "mtprev-solicitacao-situacao"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true, "typeValidation": "loose", "version": 2 },
+          "combinator": "or",
+          "conditions": [
+            { "id": "c1", "leftValue": "={{ $json.body.situacao }}", "rightValue": "RESPONDIDA", "operator": { "type": "string", "operation": "equals" } },
+            { "id": "c2", "leftValue": "={{ $json.body.situacao }}", "rightValue": "AGUARDANDO_COMPLEMENTACAO", "operator": { "type": "string", "operation": "equals" } }
+          ]
+        },
+        "options": {}
+      },
+      "id": "wf2-if",
+      "name": "Situação relevante ao cidadão?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "acao", "type": "string", "value": "Notificar cidadão sobre mudança de situação" },
+            { "id": "a2", "name": "protocolo", "type": "string", "value": "={{ $json.body.protocolo }}" },
+            { "id": "a3", "name": "situacao", "type": "string", "value": "={{ $json.body.situacao }}" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "wf2-set",
+      "name": "Preparar notificação",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [760, 220]
+    }
+  ],
+  "connections": {
+    "Evento: mudança de situação": {
+      "main": [[{ "node": "Situação relevante ao cidadão?", "type": "main", "index": 0 }]]
+    },
+    "Situação relevante ao cidadão?": {
+      "main": [[{ "node": "Preparar notificação", "type": "main", "index": 0 }], []]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

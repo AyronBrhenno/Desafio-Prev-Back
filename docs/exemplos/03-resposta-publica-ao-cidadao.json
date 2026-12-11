@@ -1,0 +1,41 @@
+{
+  "protocolo": "MTP-2026-000001",
+  "servico": "Pensão por morte",
+  "resposta": "Prezado(a) solicitante,\n\nEm atenção ao protocolo MTP-2026-000001 (Pensão por morte), informamos o resultado da análise preliminar:\n\nDocumentação exigida identificada e orientação fundamentada nas fontes.\n\nOrientações com base nas fontes institucionais:\nSou o TchapIA, assistente virtual. Encontrei estas orientações nas fontes oficiais do MTPrev (trechos reproduzidos literalmente):\n• 1 - REQUERIMENTO DE PENSÃO POR MORTE - Requerimento de Pensão Online Novo [Fonte: Regras de Pensão por Morte]\n• POP - Revisão de Pensão por Morte REVISÃO DE BENEFÍCIO – PENSÃO POR MORTE [Fonte: Manual de Revisão do Benefício Pensão por Morte, p. 4]\n• Qual a documentação necessária? [Fonte: Auxílio Pensão por Morte — portal MTPrev]\nEsta é uma orientação geral; decisões sobre casos individuais dependem de análise humana.\n\nEsta resposta não constitui decisão de concessão de benefício. Protótipo acadêmico não oficial.\nAtenciosamente, equipe MTPrev Digital.",
+  "pendencias": [],
+  "fontes": [
+    {
+      "url": "https://www.mtprev.mt.gov.br/-/pensao-por-mor-1",
+      "pagina": null,
+      "titulo": "Regras de Pensão por Morte"
+    },
+    {
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio++Pens%C3%A3o+por+Morte.pdf/4719407f-5dd1-6e71-100a-4d300eb4b8e2?t=1786029226710",
+      "pagina": 4,
+      "titulo": "Manual de Revisão do Benefício Pensão por Morte"
+    },
+    {
+      "url": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "pagina": null,
+      "titulo": "Auxílio Pensão por Morte — portal MTPrev"
+    },
+    {
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio++Pens%C3%A3o+por+Morte.pdf/4719407f-5dd1-6e71-100a-4d300eb4b8e2?t=1786029226710",
+      "pagina": 104,
+      "titulo": "Manual de Revisão do Benefício Pensão por Morte"
+    },
+    {
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-12-02-2026-pdf",
+      "pagina": 36,
+      "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)"
+    },
+    {
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/10288457/Termo+de+Ci%C3%AAncia+Pens%C3%A3o.pdf/d4363285-1980-0fa9-9510-1b2ab70128f3?t=1786028621952",
+      "pagina": 1,
+      "titulo": "Termo de Ciência Pensão"
+    }
+  ],
+  "versao": 1,
+  "aprovada_em": "2026-12-10T15:09:37.924683Z",
+  "aviso": "Resposta elaborada com apoio de inteligência artificial em protótipo acadêmico não oficial e liberada somente após revisão humana."
+}

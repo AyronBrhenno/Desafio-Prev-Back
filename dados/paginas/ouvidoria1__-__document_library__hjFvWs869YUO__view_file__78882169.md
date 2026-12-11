@@ -1,0 +1,30 @@
+---
+url: https://www.mtprev.mt.gov.br/ouvidoria1/-/document_library/hjFvWs869YUO/view_file/78882169
+titulo: MT PREV
+---
+
+# MT PREV
+
+Clique nos 3 pontos para baixar a pasta ou documento.
+
+# 06 - Relatório Ouvidoria - 2025
+
+Relatório Gerencial Anual 2025.pdf
+
+- Detalhes
+
+- Versões
+
+[Baixar](https://www.mtprev.mt.gov.br/documents/d/mt-prev/relatorio-gerencial-anual-2025?download=true)
+
+[Leia mais.]({0})
+
+[OUVIDORIA](https://www.mtprev.mt.gov.br/ouvidoria1/-/document_library/hjFvWs869YUO/view/18866375?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_hjFvWs869YUO_redirect=https%3A%2F%2Fwww.mtprev.mt.gov.br%2Fouvidoria1%2F-%2Fdocument_library%2FhjFvWs869YUO%2Fview_file%2F78882169)
+
+- pt-BR Padrão
+
+- Versão 1.1 Por Mariana Oliveira de Campos, em 02/09/26 15:01 Nenhum registro de alterações
+
+- Versão 1.0 Por Mariana Oliveira de Campos, em 16/04/26 15:46 Nenhum registro de alterações
+
+### 06 - Relatório Ouvidoria - 2025

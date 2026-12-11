@@ -1,0 +1,44 @@
+{
+  "name": "03 — Encaminhamento humano (chat)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "chat-encaminhamento",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "wf3-webhook",
+      "name": "Evento: encaminhamento ao humano",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [260, 300],
+      "webhookId": "mtprev-chat-encaminhamento"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "acao", "type": "string", "value": "Abrir tarefa/alerta para a equipe de atendimento" },
+            { "id": "a2", "name": "conversa_id", "type": "string", "value": "={{ $json.body.conversa_id }}" },
+            { "id": "a3", "name": "servico", "type": "string", "value": "={{ $json.body.servico }}" },
+            { "id": "a4", "name": "intencao", "type": "string", "value": "={{ $json.body.intencao }}" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "wf3-set",
+      "name": "Preparar alerta à equipe",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [520, 300]
+    }
+  ],
+  "connections": {
+    "Evento: encaminhamento ao humano": {
+      "main": [[{ "node": "Preparar alerta à equipe", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

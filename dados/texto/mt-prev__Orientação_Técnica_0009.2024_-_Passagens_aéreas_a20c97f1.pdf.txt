@@ -1,0 +1,739 @@
+arquivo: documentos_originais/mt-prev/Orientação_Técnica_0009.2024_-_Passagens_aéreas_a20c97f1.pdf
+
+[página 1]
+1 de 16
+Orientação Técnica 0009/2024
+UNIDADE ORÇAMENTÁRIA:
+Todas Unidades Orçamentárias
+INTERESSADO:
+SECRETÁRIOS DE ESTADO E PRESIDENTES DE
+AUTARQUIAS,FUNDAÇÕES, EMPRESAS E DEMAIS
+ENTIDADES DO PODER EXECUTIVO
+C/ CÓPIA:
+UNIDADE SETORIAL DE CONTROLE INTERNO DAS
+UNIDADES ORÇAMENTÁRIAS
+ASSUNTO:
+Passagens aéreas
+ 
+OS n. 118/2023; Licitações e Contratos; Prestação
+de Serviços; Fornecimento de passagens aéreas
+Cuiabá - MT
+Julho/2024
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 2]
+2 de 16
+SUMÁRIO
+1. INTRODUÇÃO
+1.1. Objetivo
+1.2. Público-alvo
+1.3. Importância
+2. CONTEXTUALIZAÇÃO
+2.1. Contexto  
+2.2. Definições  
+3. PRINCÍPIOS BÁSICOS
+3.1. Fundamentos
+3.2. Normas e regulamentações
+4. ORIENTAÇÕES
+4.1. Quem é o responsável pela ARP para contratação de agências de viagens?
+4.2. É possível a utilização de outras formas de contratação?
+4.3. O que deve conter a ferramenta utilizada para solicitação de passagens
+aéreas?
+4.4. Quais relatórios devem ser fornecidos pelo sistema de agendamento
+on-line?
+4.5. Forma de remuneração da contratada
+4.6. Como calcular na licitação o desconto ofertado pela agência de viagem?
+4.7. O que não é permitido se pagar às agências?
+4.8. Para realização de pagamentos à agência contratada, o que precisa ser
+apresentado?
+4.9. Fiscalização contratual
+4.10. Classificação orçamentária da despesa
+4.11. Fluxo/procedimento de aquisição de passagens aéreas
+4.12. Existe prazo para emissão das passagens aéreas?
+4.13. Necessidade de se usar a ferramenta de auto agendamento
+4.14. Referências e Links Úteis
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 3]
+3 de 16
+1 INTRODUÇÃO
+1.1 OBJETIVO
+1. Consoante a missão institucional da Controladoria Geral do Estado (CGE) de contribuir
+para a melhoria dos serviços públicos prestados pelo poder executivo do estado de Mato
+Grosso, por meio do aperfeiçoamento dos sistemas de controles, da conduta dos servidores
+e dos fornecedores, ampliando a transparência e fomentando o controle social, o presente
+trabalho tem por objetivo fornecer orientações sobre o processo de aquisição de passagens
+aéreas.
+1.2 PÚBLICO-ALVO
+2. As orientações têm como público-alvo os servidores e gestores do Poder Executivo
+estadual que participem do processo de aquisição de passagens aéreas, seja como
+solicitante, seja como autorizador ou responsáveis pelos procedimentos a ele inerentes.
+1.3 IMPORTÂNCIA
+3. Por meio das orientações aqui feitas, pretende-se melhorar a eficiência do processo, bem
+como a comunicação entre os diversos agentes envolvidos, conseguindo passagens aéreas
+a preços vantajosos, permitindo aos servidores e gestores participarem de agendas em
+outras localidades, garantindo que a comunicação seja adequada entre os agentes
+envolvidos, a partir da padronização dos procedimentos.
+2 CONTEXTUALIZAÇÃO
+2.1 CONTEXTO  
+4. A partir de trabalhos anteriormente realizados pela CGE, foram verificadas oportunidades
+para aperfeiçoamento dos procedimentos de inerentes ao fornecimento de passagens
+aéreas, a exemplo da solicitação, autorização e aquisição das passagens, bem como na
+execução e fiscalização dos contratos celebrados para esse fim.
+5. No período compreendido entre os anos de 2022 e 2024 (até 25/04/2024), foi liquidado o
+total de R$ 95.603.342,21 em despesas com passagens aéreas.
+6. Cabe destacar que o atual modelo utilizado para esse objetivo não prevê a possibilidade
+de aquisição de passagens diretamente com as companhias aéreas, mas sim por meio de
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 4]
+4 de 16
+intermédio de agências de viagens, vencedoras de processos licitatórios para registro de
+preços, em regra, conduzidos pela Secretaria de Estado de Planejamento e Gestão
+(SEPLAG).
+2.2 DEFINIÇÕES  
+7. Sistema de Registro de Preços (SRP): Cadastro de preços válidos por um determinado
+período, resultante de uma licitação, realizado para formalização de preços e não para
+compra imediata;
+8. Ata de registro de preços (ARP): Documento formal que resulta do processo licitatório,
+contendo os preços, validade, fornecedores e condições de fornecimento;
+9. Serviço comum: serviços que podem ser definidos e padronizados de forma clara no
+edital, permitindo a comparação justa e objetiva das propostas apresentadas.
+10. Sistema de agendamento on-line: Sistema que será utilizado no processo de solicitação,
+autorização e concessão de passagens aéreas;
+11. Global Distribution System (GDS): Rede informatizada utilizada por empresas de viagens
+para realizar transações como reserva de passagens aéreas, hotéis, aluguel de carros e
+outros serviços de turismo. Esses sistemas são utilizados principalmente por agências de
+viagens e operadoras de turismo para acessar informações sobre disponibilidade e preços
+em tempo real, fazer reservas e emitir bilhetes;
+12. Central Reservation System (CRS): Plataforma de software utilizada por hotéis e outras
+acomodações para gerenciar suas reservas de quartos. O CRS centraliza e automatiza o
+processo de reservas, permitindo que hotéis acompanhem e controlem a disponibilidade de
+quartos, tarifas e inventário em tempo real.
+13. Serviços correlatos aos de agenciamento de viagens: serviços prestados pelas agências
+de turismo que se interligam com a prestação de serviços de agenciamento de viagens
+como, por exemplo, transportes terrestres e aquaviários, aluguel de veículos, seguro de
+viagem, dentre outros.
+14. Taxa DU, Remuneração da Agência de Viagens (RAV), Repasse a Terceiros (RAT):
+Taxas que costumam ser cobradas pelas agências de viagens, pela intermediação para
+aquisição de passagens, e que impactam o valor final cobrado pelas emissões.
+3 PRINCÍPIOS BÁSICOS
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 5]
+5 de 16
+3.1 FUNDAMENTOS
+15. A utilização de procedimentos padronizados para fornecimento de passagens aéreas é
+importante, dentre outras coisas, para melhorar a eficiência, transparência, economicidade,
+controle e conformidade dos processos.
+16. Nesse sentido, um procedimento padronizado permite ter agilidade no processo,
+acelerando a solicitação, aprovação e emissão de passagens, além de reduzir erros
+operacionais e administrativos, facilitando o trabalho dos envolvidos.
+17. Da mesma forma, proporciona clareza e acesso à informação, uma vez que todos os
+servidores e interessados entendem os critérios e as etapas necessárias para a concessão
+de passagens, facilitando o rastreamento e controle dos gastos, promovendo, dessa forma,
+accountability. Ainda, também traz como benefício a asseguração da conformidade com as
+normas vigentes.
+18. Além de tudo, por meio da padronização de procedimentos, obtém-se critérios uniformes,
+garantido que todos sejam tratados de forma isonômica, bem como facilita a capacitação dos
+servidores responsáveis pela condução dos procedimentos.
+3.2 NORMAS E REGULAMENTAÇÕES
+19. O processo de fornecimento de passagens aéreas no âmbito dos órgãos e entidades do
+Poder Executivo do Estado de Mato Grosso é regulamentado por meio da Instrução
+Normativa (IN) n. 12/2020/SEPLAG. É por meio dela que se definiu o modelo atualmente
+adotado, no qual é necessária a intermediação de agências de viagens e, por esse motivo, a
+necessidade de se contratar essas empresas, seguindo os procedimentos definidos na Lei
+de Licitação.
+4 ORIENTAÇÕES
+4.1 QUEM É O RESPONSÁVEL PELA ARP PARA CONTRATAÇÃO DE AGÊNCIAS DE
+VIAGENS?
+20. Conforme já foi dito, no poder executivo estadual, quando se precisa adquirir passagens
+aéreas para servidores que terão que se deslocar para outras localidades de forma a
+cumprirem agendas externas, não é possível se adquirir diretamente, por meio das próprias
+companhias aéreas. É necessário que uma agência de viagem intermedeie esse processo
+entre a administração pública e as companhias aéreas.
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 6]
+6 de 16
+21. Sendo assim, é necessário que, primeiramente, exista um contrato vigente com uma
+agência de viagens. Como é um serviço considerado comum e que todos os órgãos e
+entidades pode, eventualmente, precisar utilizar, realiza-se, antes de tudo, um procedimento
+licitatório, com o objetivo de se realizar registro de preços, que ficará válido por determinado
+período.
+22. É responsabilidade da SEPLAG realizar esse procedimento e disponibilizar a ARP para
+os demais órgãos e entidades do poder executivo estadual, que, dentro da vigência da ARP,
+poderão celebrar contratos para, quando necessário, solicitara a emissão de passagens para
+utilização por seus servidores.
+4.2 É POSSÍVEL A UTILIZAÇÃO DE OUTRAS FORMAS DE CONTRATAÇÃO?
+23. Sim, é possível. No entanto, caso seja utilizada outras formas de contratação das
+agências de viagens, devem ser observados os requisitos estabelecidos na IN n.
+12/2020/SEPLAG. Outra exigência, para isso, é que a contratação deve ser
+validada/autorizada pela Secretaria Adjunta de Patrimônio e Serviços da SEPLAG,
+especificamente quanto ao sistema de agendamento on-line.
+4.3 O QUE DEVE CONTER A FERRAMENTA UTILIZADA PARA SOLICITAÇÃO DE
+PASSAGENS AÉREAS?
+24. A própria agência contratada deve disponibilizar, sem ônus, uma ferramenta com acesso
+on-line, para auto agendamento, abrangendo os procedimentos de solicitação, reserva,
+autorização e emissão das passagens aéreas.
+25. Esse sistema deve possuir as seguintes funcionalidades:
+a) Acesso e interligação: deve ser acessível pela web, com interligação direta aos sites das
+companhias aéreas brasileiras, bem como aos das principais empresas aéreas
+internacionais, assim como aos principais sistemas GDS e CRS;
+b) Consulta de voos: deve ter uma tela única, a partir da qual se possa realizar consulta
+simultânea de todos os voos das principais companhias aéreas nacionais, contendo
+informações sobre trechos, horários, aeronaves, classes de bilhete, tarifas e valores;
+c) Detalhamento de preços: é preciso que se disponibilize visualização detalhada e
+individualizada dos valores da tarifa, da taxa de embarque e do desconto, além do montante
+total;
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 7]
+7 de 16
+d) Detalhamento de tarifas: informações se a tarifa é promocional ou não, bem como os
+descontos incidentes, tanto na consulta quanto no bilhete;
+e) Relatórios: relatórios gerenciais e financeiros dos bilhetes autorizados e cancelados,
+customizáveis de acordo com a necessidade da contratante.
+4.4 QUAIS RELATÓRIOS DEVEM SER FORNECIDOS PELO SISTEMA DE
+AGENDAMENTO ON-LINE?
+26. O sistema de auto agendamento deve oferecer relatórios detalhados dos bilhetes
+autorizados e cancelados e, além disso, eles precisam ser exportáveis em formatos
+eletrônicos como XLS, XML, CSV e PDF, contendo, no mínimo, as seguintes informações:
+1.Filtros:
+a) Filtro por órgão/entidade do poder executivo estadual;
+b) Filtro por períodos (diário, mensal e anual);
+c) Filtro por destinos nacionais e internacionais.
+2. Detalhes de bilhetes emitidos:
+a) Quantidade de bilhetes emitidos, com os correspondentes valores pagos, organizados por
+companhia aérea e destino;
+b) Comparação entre as tarifas emitidas e as mínimas disponíveis no dia da solicitação;
+c) Discriminação dos trechos, incluindo dados dos passageiros, valor da passagem,
+descontos e taxa de embarque;
+d) Quantidade de bilhetes emitidos, com os correspondentes valores pagos, categorizados
+por pessoa, órgão/entidade, destino e classe.
+3. Relações de bilhetes:
+a) Relação detalhada e resumida de bilhetes pagos ou não, por Fatura/Nota Fiscal,
+órgão/entidade e companhia aérea;
+b) Relação dos bilhetes autorizados e/ou cancelados, incluindo, no mínimo, os dados do
+bilhete, valor total dos bilhetes filtrados, nome do usuário solicitante e nome do usuário da
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 8]
+8 de 16
+contratada envolvido no processo de emissão do bilhete;
+c) Relação detalhada dos bilhetes emitidos com tarifa acima da menor tarifa do dia, incluindo
+a justificativa utilizada para isso;
+d) Relação dos bilhetes autorizados, por Nota Fiscal/Fatura.
+4.5 FORMA DE REMUNERAÇÃO DA CONTRATADA
+27. Pelo atual modelo adotado para a contração, o critério de julgamento das empresas
+interessadas em prestar o serviço de agência de viagens, para o fim de emissão de
+passagens aéreas, deve ser o do menor preço, apurado com base no maior desconto
+incidente sobre o preço da passagem aérea.
+28. A remuneração total a ser paga à agência, dessa forma, deve ser apurada a partir do
+valor total adquirido em passagens aéreas no período, com a aplicação do desconto obtido
+na licitação, acrescido dos valores referentes às taxas de emparque e serviços correlatos.
+29. Por outro lado, o instrumento convocatório poderá prever outros serviços correlatos ao
+agenciamento de viagens, que poderão ser remunerados a partir do percentual incidente
+sobre os preços dos serviços de agenciamento de viagens, desde eu previsto no instrumento
+convocatório, necessitando de comprovação mediante recibo, nota fiscal ou outro
+documento oficial.
+4.6 COMO CALCULAR NA LICITAÇÃO O DESCONTO OFERTADO PELA AGÊNCIA DE
+VIAGEM?
+30. A contratação de agências de viagens deve ser precedida de procedimento licitatório.
+Por ser considerado um serviço de natureza comum, o procedimento a ser utilizado é o
+pregão e, portanto, o critério a ser adotado para julgamento das propostas o do menor preço.
+No caso da contratação de agências de viagens, especificamente, o julgamento do preço
+ofertado deve se basear na análise do desconto sobre o preço da passagem aérea, sendo
+considerada vencedora, portanto, a empresa que oferecer o maior desconto sobre o preço
+das passagens.
+31. Deve-se enfatizar que, na base de cálculo utilizada para o desconto, não deve ser
+considerada o valor da taxa de embarque. Dessa forma, o cálculo deve ser efetuado
+conforme exemplo abaixo:
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 9]
+9 de 16
+32. No exemplo acima, o preço da passagem aérea é R$ 1.000,00 e a taxa de embarque R$
+200,00. Quando se calcula o valor do desconto, considera-se somente o valor da passagem,
+motivo pelo qual o desconto, nesse caso, é de R$ 100,10, considerando o desconto de
+10,01%. Por outro lado, o preço a ser, efetivamente, pago à agência, seria de R$ 1.099,90,
+que é decorrente da soma do preço após o desconto (R$ 899,90) e da taxa de embarque
+(R$ 200,00).
+4.7 O QUE NÃO É PERMITIDO SE PAGAR ÀS AGÊNCIAS?
+33. O valor a ser cobrado pela agência deve corresponder ao preço da passagem aérea,
+após o desconto ofertado na licitação, acrescido da taxa de embarque.
+34. Não poderão ser cobradas ou pagas taxas de agenciamento, como DU, RAV ou RAT.
+Isso vale, inclusive, para os casos em que os contratos celebrados pela unidade não sejam
+decorrentes da ARP gerida pela SEPLAG/MT, como preceitua a IN n. 12/2020/SEPLAG.
+35. Ademais, qualquer taxa que seja cobrada, como, por exemplo, referente a cancelamento,
+remarcação, reembolso, deve ser detalhada na Nota Fiscal/Fatura apresentada pela agência
+de viagem.
+36. Para adesão à ARP relacionada às agências de viagens, gerida pela SEPLAG, é
+necessário que os contratos possuam previsão da não cobrança das taxas de
+agenciamento, caso contrário não poderá ser admitida a adesão pelo Órgão Central (art. 11,
+§ 1º, da IN n. 12/2020/SEPLAG/MT).
+4.8 PARA REALIZAÇÃO DE PAGAMENTOS À AGÊNCIA CONTRATADA, O QUE
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 10]
+10 de 16
+PRECISA SER APRESENTADO?
+37. Para a realização do pagamento à contratada, é necessário demonstrar a liquidação da
+despesa, por meio da verificação da efetiva prestação do serviço, com a qualidade
+esperada, de forma a determinar o valor a ela devido. Para efeitos de pagamento à agência
+de viagens contratada, é preciso que ela apresente a fatura detalhada da prestação de
+serviços, juntando também os bilhetes emitidos pelas companhias aéreas no período
+faturado, constando, de forma individualizada, os valores das tarifas, taxas de embarque e
+desconto ofertado na licitação.
+38. Na emissão das passagens deve ser feita a retenção de Imposto de Renda na Fonte
+sobre as passagens e taxas de embarque, devendo a agência apresentar as faturas
+separadas por prestador de serviços, constando as informações descritas no art. 12, inciso
+II, da Instrução Normativa RFB n. 1.234, de 11 de janeiro de 2012.
+4.9 FISCALIZAÇÃO CONTRATUAL
+39. A fiscalização dos contratos celebrados com agências de viagens deve ser feita por
+servidor formalmente designado, competindo-lhe a adoção de medidas que garantam que o
+serviço está sendo prestado de acordo com o que foi contratado. Exemplos de ações que
+devem ser conduzidas pelo fiscal no desenvolvimento dessa atribuição são descritos no art.
+8º da IN n.12/2020/SEPLAG.
+40. De forma prática, o fiscal é responsável por verificar:
+a) Se a agência de viagens está aplicando o desconto ofertado na licitação;
+b) Se há cobrança de taxa vedada pela IN n. 12/2020/SEPLAG (DU, RAT e RAV);
+c) Se a emissão do bilhete foi realizada com antecedência mínima de 30 dias da data de
+embarque;
+d) Se há justificativa e autorização do dirigente do órgão, nos casos em que a emissão do
+bilhete não foi feita com a antecedência mínima de 30 dias da data de embarque;
+e) Se o processo de emissão da passagem foi conduzido por servidor autorizado para isso
+da unidade;
+f) Se os preços cobrados pela agência estão de acordo com os praticados no mercado.
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 11]
+11 de 16
+41. Em caso de serem verificados indícios de fraude ou falhas na execução contratual, a
+Administração deverá instaurar procedimento adequado para a aplicação, se for o caso, das
+sanções previstas em lei. Hoje o procedimento utilizado para isso é o Procedimento de
+Apuração de Irregularidade Contratual (PAIC), conforme previsto no art. 313, § 6º do Decreto
+Estadual n. 1.525/2022.
+42. Já as sanções, conforme o caso, são aquelas previstas no art. 7º da Lei n. 10.520/2002;
+art. 87, incisos III e IV, da Lei n. 8.666/1993; bem como aquelas do art. 156 da Lei n.
+14.133/2021; sem prejuízo das ações penais cabíveis.
+43. Procedimento importante que deve ser realizado pelo fiscal do contrato, de forma a
+garantir que os preços praticados pela agência estão de acordo com aqueles ofertados pela
+companhia aérea, é verificar se consta no processo de aquisição da passagem, a cotação,
+reserva, bilhete, bem como print da tela do site da companhia no mesmo dia e horário em
+que foi realizada a cotação, por meio da ferramenta de auto agendamento.
+44. O fiscal do contrato deve prestar informações sobre a execução contratual, sempre que
+solicitado, à Secretaria Adjunta de Patrimônio e Serviços da SEPLAG.
+4.10 CLASSIFICAÇÃO ORÇAMENTÁRIA DA DESPESA
+45. Para efeito do registro das despesas com passagens aéreas, orienta-se a adoção do
+elemento de despesas “33 – Passagens e Despesas com Locomoção”, isso porque é essa a
+classificação estabelecida no Manual Técnico do Planejamento e Orçamento (MTPO),
+publicado conjuntamente pela SEPLAG/MT e SEFAZ/MT, com relação às despesas com
+aquisição de passagens (aéreas, terrestres, fluviais ou marítimas), bem como taxas de
+embarque, seguros, fretamento, pedágios, locação ou uso de veículos para transporte de
+pessoas e suas respectivas bagagens em decorrência de mudanças de domicílio no
+interesse da administração.
+4.11 FLUXO/PROCEDIMENTO DE AQUISIÇÃO DE PASSAGENS AÉREAS
+46. O modelo adotado atualmente pelo Poder Executivo Estadual para aquisição e
+fornecimento de passagens aéreas a servidores públicos, para o desenvolvimento de
+atividades em outras localidades, não contempla um fluxo processual único, variando em
+função de fatores como tamanho da unidade, quantidade de servidores, número de unidades
+desconcentradas etc.
+47. Isso faz, por exemplo, com que em unidades menores a solicitação vá do solicitante
+diretamente ao dirigente máximo da instituição. O que não ocorre em unidades maiores, nas
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 12]
+12 de 16
+quais a solicitação pode passar ainda por setores intermediários.
+48. Por outro lado, o trâmite do processo de solicitação, reserva e aquisição de passagens
+aéreas por vezes é realizado próximo à data de embarque, fazendo com que o preço das
+passagens adquiridas seja superior ao que seria possível, caso isso tivesse sido feito com
+antecedência mínima de 30 dias.
+49. Impactando a tramitação do processo, também ocorrem muitas devoluções entre setores
+devido à falta ou incompletude das informações, como nos dados pessoais do passageiro,
+trecho de ida e volta incorretos, não encaminhamento da programação completa de eventos
+etc.
+50. Consideradas essas questões, o cerne do processo seria:
+1 – Solicitação da viagem pelo servidor;
+2 – Aprovação da viagem pelo gestor;
+3 – Emissão do bilhete de passagem aérea;
+51. Na solicitação, o servidor, colaborador, passageiro, ou o setor onde esteja lotado, solicita
+a passagem aérea ao chefe imediato, que, posteriormente, encaminha a solicitação ao
+dirigente ou ordenador de despesas da instituição, que aprovará ou não a viagem do
+servidor.
+52. Tendo o dirigente aprovado a viagem, deverá ser dado andamento ao procedimento de
+cotação das passagens, que é feito por meio da ferramenta de auto agendamento,
+verificando-se a disponibilidade dos voos, considerando o horário e período solicitados, bem
+como o tempo de translado, de forma a otimizar o trabalho, visando garantir condição
+laborativa produtiva. O responsável por essa atividade deve ser aquele devidamente
+autorizado pela contratante.
+53. No procedimento de cotação, é preciso garantir que se esteja praticando os preços de
+mercado. Isso deve ser feito por meio de acesso aos sites das companhias aéreas,
+comparando os preços encontrados com aqueles disponíveis na ferramenta de self-booking
+disponibilizado pela contratada. O procedimento executado deve fazer parte do processo de
+concessão da passagem ao servidor, de modo a comprovar a efetiva realização dessa
+análise, podendo-se utilizar para isso a captura da tela de pesquisa (print da tela).
+54. A cotação realizada deve ser, então, encaminhada ao solicitante da passagem aérea,
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 13]
+13 de 16
+para escolha/confirmação das opções disponíveis (horários, companhias aéreas). Isso, no
+entanto, não precisa ser feito, necessariamente, por meio de documentos formais. De forma
+a dar maior celeridade, pode ser utilizado outros meios de comunicação oficiais como e-mail
+o u 
+a p l i c a t i v o s 
+d e 
+m e n s a g e m . 
+55. Tendo o solicitante confirmado a opção que mais se adequam às necessidades, o
+responsável pela cotação realiza a reserva e autorização das passagens no sistema de
+self-booking, que devem ser feitas com antecedência mínima de 30 dias, contados do dia de
+embarque. Só depois disso a agência de viagem emite o bilhete correspondente.
+4.12 EXISTE PRAZO PARA EMISSÃO DAS PASSAGENS AÉREAS?
+56. Quando se trata de utilização de recursos públicos, é necessário que se busque atender
+aos princípios que regem a administração pública, dentre eles a eficiência e economicidade.
+Em se tratando de aquisição de passagens aéreas, podem ser determinantes para o
+estabelecimento do preço o momento da aquisição e a data de embarque.
+57. Levantamento realizado pela Onfly, que é uma plataforma de gestão de viagens para
+empresas, a aquisição de passagens nacionais com antecedência entre 30 e 40 dias pode
+gerar economia de aproximadamente 90%.
+58. Nesse sentido, no Poder Executivo Estadual deve-se fazer a solicitação de passagens
+aéreas com antecedência que seja suficiente para que se consiga emitir a passagem, no
+mínimo, 30 dias antes da data de embarque, devendo constar todos os
+documentos/informações relacionados no Anexo I – Requisição de Passagem Aérea, da IN
+n. 12/2020/SEPLAG, bem como a programação do evento, de modo a evitar a devolução da
+requisição.
+59. Caso essas diretrizes não sejam seguidas e o bilhete tenha que ser emitido com prazo
+inferior ao definido na citada IN, essa situação deverá ser justificada e autorizada pelo
+dirigente da instituição.
+4.13 NECESSIDADE DE SE USAR A FERRAMENTA DE AUTO AGENDAMENTO
+60. A Instrução Normativa que regula a matéria estabelece que os procedimentos para a
+aquisição de passagens aéreas devem ser realizados por meio do sistema de self-booking,
+que deve ser fornecido pela empresa contratada.
+61. Dessa forma, quando se contrata uma empresa para fazer a intermediação para
+aquisição de passagens aéreas ela já tem o dever de fornecer esse sistema para utilização
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 14]
+14 de 16
+pelos 
+servidores 
+autorizados 
+pela 
+contratante. 
+62. A utilização desse sistema é essencial para mitigar o risco, por exemplo, de não se ter
+acesso, quando da realização do procedimento de cotação, a todos os voos disponíveis,
+limitando-se as possibilidades de embarques, bem como aumentando as chances de se
+adquirir passagens com tarifas mais altas.
+63. Outro fator que aumenta a relevância da utilização do sistema é o registro das
+informações do processo. Todas as transações realizadas por meio do sistema ficam
+registradas e passíveis de consulta e verificação, bem como de análises que,
+eventualmente, venham a ser necessárias.
+64. Assim, é desaconselhável a utilização de outros meios de comunicação para esses
+procedimentos, ainda que por meios oficiais (como e-mail), tendo em vista que não há
+estruturação das informações, dificultando a sua localização e disponibilidade quando sejam
+necessárias.
+4.14 REFERÊNCIAS E LINKS ÚTEIS
+BRASIL. 
+ . Dispõe sobre a
+Instrução Normativa RFB n. 1.234, de 11 de janeiro de 2012
+retenção de tributos incidentes sobre pagamentos efetuados a pessoas jurídicas pelo
+fornecimento de bens ou prestação de serviços pelos órgãos da administração pública
+federal direta, autarquias, fundações, empresas públicas federais, sociedades de economia
+mista e demais entidades que menciona, e pelos órgãos da administração pública direta dos
+estados, do Distrito Federal e dos municípios, inclusive suas autarquias e fundações.
+Disponível em: https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=37200 .
+ 18 jun. 2024.
+Acesso em:
+ 
+BRASIL. 
+ Regulamenta o art. 37, XXI, da Constituição
+Lei n. 8.666, de 21 de junho de 1993.
+Federal, institui normas para licitações e contratos da Administração pública e dá outras
+providências. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l8666cons.htm. 
+ 18 jun. 2024.
+Acesso em:
+ 
+BRASIL. 
+ . Institui, no âmbito da União, Estados,
+Lei n. 10.520, de 17 de julho de 2002
+Distrito Federal e Municípios, nos termos do art. 37, inciso XXI, da Constituição Federal,
+modalidade de licitação denominada pregão, para aquisição de bens comuns, e dá outras
+providências. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/2002/l10520.htm. 
+ 18 jun. 2024.
+Acesso em:
+ 
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 15]
+15 de 16
+BRASIL. 
+ . Lei de Licitações e Contratos
+Lei n. 14.133, de 1º de abril de 2021
+A d m i n i s t r a t i v o s . 
+D i s p o n í v e l 
+e m :
+https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm. 
+ 13
+Acesso em:
+jun. 2024.
+ 
+MATO GROSSO. 
+ . Regulamenta a Lei
+Decreto n. 1.525, de 23 de novembro de 2022
+Federal n. 14.133, de 1º de abril de 2021, no âmbito da Administração Pública estadual
+direta, autárquica e fundacional do Estado de Mato Grosso. Disponível em:
+https://app1.sefaz.mt.gov.br/0325677500623408/7C7B6A9347C50F55032569140065EBBF/ 
+1BDF5CF9533C7C2F84257F9900442345. 
+ 18 jun. 2024.
+Acesso em:
+ 
+MATO GROSSO. 
+ . Dispõe sobre os
+Instrução Normativa n. 12/2020/SEPLAG
+procedimentos para contratação de serviços de fornecimento de passagens aéreas pelos
+órgãos e entidades da Administração Pública Direta, Autárquica e Fundacional do Poder
+Executivo 
+do 
+Estado 
+de 
+Mato 
+Grosso. 
+Disponível 
+em:
+https://www.seplag.mt.gov.br/images/files/responsive/Coordenadoria_de_Transporte/ 
+IN_PASSAGENS__012-2020.pdf. 
+ 13 jun. 2024.
+Acesso em:
+ 
+MATO GROSSO. 
+ . Publicado pela
+Manual Técnico de Planejamento e Orçamento 2023
+Sefaz 
+e 
+Seplag 
+em 
+junho/2022. 
+Disponível 
+em:
+https://www5.sefaz.mt.gov.br/documents/6071037/11462153/MTPO+2023+%281%29.pdf 
+/d20abb71-c69d-aa14-8cfe-e3cfb1e9554d?t=1694450136073 . 
+ 18 jun. 2024.
+Acesso em:
+ 
+MATO GROSSO. Pregão Eletrônico n. 001/2023/SEPLAG e ARP 002/2023/SEPLAG.
+ 
+MATO GROSSO. 
+ Relatório de Auditoria
+Relatório de Auditoria n. 006/2024/CGE-MT.
+referente à execução dos contratos de prestação de serviços de fornecimento de passagens
+aéreas aos órgãos e entidades do Poder Executivo do Estado de mato Grosso de acordo
+com a Instrução Normativa n. 007/2023/SEPLAG. Abr./2024.
+ 
+ONFLY. [Exclusivo] 
+ . Disponível
+Entenda o impacto da antecedência na passagem aérea
+em: https://www.onfly.com.br/blog/antecedencia-na-passagem-aerea-melhor-preco. Acesso
+em: 17 jun. 2024.
+ 
+SEBRAE. 
+ Brasília: Sebrae, 2017. Disponível em:
+Sistema de Registro de Preços – SRP.
+https://www.gov.br/compras/pt-br/fornecedor/midia/sistema-de-registro-de-preos-srp.pdf. 
+ 13 jun. 2024.
+Acesso em:
+ 
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 16]
+16 de 16
+VALOR INVESTE. Passagens aéreas: quanto de antecedência é melhor para aproveitar
+ 
+São 
+Paulo, 
+20 
+ago. 
+2023. 
+Disponível 
+em:
+preços 
+mais 
+baixos?
+https://valorinveste.globo.com/objetivo/organize-as-contas/noticia/2023/08/20/passagens- 
+aereas-quanto-de-antecedencia-e-melhor-para-aproveitar-precos-mais-baixos.ghtml 
+. 
+ 17 jun. 2024.
+Acesso em:
+À apreciação superior.
+Cuiabá, 5 de Julho de 2024
+_______________________________
+Clenio Paes Landim Ferreira
+Auditor do Estado
+_______________________________
+Anderson Andrey Paes Escobar
+Auditor do Estado
+_______________________________
+Breno Camargo Santiago
+Superintendente de Avaliação e Consultoria de Gestão Sistêmica
+CGESCI202401100A
+Assinado com senha por BRENO CAMARGO SANTIAGO - SUPERINTENDENTE / SACGS - 08/07/2024 às 09:44:19.
+Documento Nº: 18762616-367 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762616-367
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 17]
+1 de 1
+PAINT 2024
+Processo Nº: 
+Todas as Unidades
+Interessado: 
+Licitações e contratos
+Assunto: 
+DESPACHO
+1- Após analisar o processo supracitado, aprovo e recomendo a homologação do(a)
+Orientação Técnica nº. 0009/2024 , que trata de "fornecimento de passagem aérea" ,
+elaborado pelos(as) auditores do Estado, Clenio Paes Landim Ferreira, Anderson Andrey
+Paes Escobar, validado pelo(a) Superintendente de Avaliação e Consultoria de Gestão
+Sistêmica 
+Breno 
+Camargo 
+Santiago, 
+por 
+seus 
+próprios 
+fundamentos. 
+2- Encaminha-se ao Secretário Controlador Geral para os devidos fins.
+Cuiabá, 5 de Julho de 2024
+_______________________________
+Joelcio Caires da Silva Ormond
+Secretário Adjunto de Auditoria e Controle
+CGESCI202401101A
+Assinado com senha por JOELCIO CAIRES DA SILVA ORMOND - SECRETARIO ADJUNTO / GSAAC - 08/07/2024 às 09:57:19.
+Documento Nº: 18762576-4988 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762576-4988
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO
+
+
+[página 18]
+1 de 1
+Todas as unidades orçamentárias
+Interessado: 
+Passagens aéreas
+Assunto: 
+DESPACHO
+1- Homologo, por seus próprios fundamentos a Orientação Técnica nº 9/2024, que trata de
+procedimentos para a contratação e operacionalização de compra de passagens aéreas,
+elaborada pelos auditores do Estado, Clenio Paes Landim Ferreira e Anderson Andrey Paes
+Escobar, validada pelo Superintendente de Avaliação e Consultoria de Gestão Sistêmica,
+Breno Camargo Santiago e aprovada pelo Secretário Adjunto de Auditoria e Controle,
+J o e l c i o 
+C a i r e s 
+d a 
+S i l v a 
+O r m o n d . 
+2- Encaminha-se a Todas as unidades orçamentárias para conhecimento e demais
+providencias cabíveis.
+Cuiabá, 5 de Julho de 2024
+_______________________________
+Paulo Farias Nazareth Netto
+Secretário-Controlador Geral do Estado
+CGESCI202401102A
+Assinado com senha por PAULO FARIAS NAZARETH NETTO - SEC.CONTROLAD-GERAL / GSCGE - 05/07/2024 às 12:35:49.
+Documento Nº: 18762618-1426 - consulta à autenticidade em
+https://www.sigadoc.mt.gov.br/sigaex/public/app/autenticar?n=18762618-1426
+Governo de Mato Grosso
+CONTROLADORIA GERAL DO ESTADO

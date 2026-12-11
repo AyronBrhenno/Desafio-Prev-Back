@@ -1,0 +1,1276 @@
+arquivo: documentos_originais/21761834/09_-_FIP_215-_SET_2022_5163262e.pdf
+
+[página 1]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+1.0.0.0.0.00.00.00 Ativo 571.221.591,94 D 3.772.572.905,92 3.762.057.583,35 581.736.914,51 D
+1.1.0.0.0.00.00.00 Ativo Circulante 569.776.542,97 D 3.772.312.890,42 3.762.041.116,12 580.048.317,27 D
+1.1.1.0.0.00.00.00 Caixa e Equivalentes de Caixa 360.755.146,77 D 1.047.718.154,12 1.039.131.462,80 369.341.838,09 D
+1.1.1.1.0.00.00.00 Caixa e Equivalentes de Caixa em Moeda nacional 360.755.146,77 D 1.047.718.154,12 1.039.131.462,80 369.341.838,09 D
+1.1.1.1.1.00.00.00 Caixa e Equivalentes de Caixa em Moeda nacional - 360.755.146,77 D 786.429.175,81 777.842.484,49 369.341.838,09 D
+1.1.1.1.1.19.00.00 Bancos Conta Movimento - Demais Contas 360.755.146,77 D 786.429.175,81 777.842.484,49 369.341.838,09 D
+1.1.1.1.1.19.04.00 Contas Especiais 360.755.146,77 D 786.429.175,81 777.842.484,49 369.341.838,09 D
+1.1.1.1.1.19.04.01 Conta Especial - Banco do  Brasil (F) 360.755.146,77 D 786.429.175,81 777.842.484,49 369.341.838,09 D
+1.1.1.1.2.00.00.00 Caixa e Equivalentes de Caixa em Moeda nacional - 0,00 261.288.978,31 261.288.978,31 0,00
+1.1.1.1.2.19.00.00 Bancos Conta Movimento 0,00 261.288.978,31 261.288.978,31 0,00
+1.1.1.1.2.19.99.00 Valores IntraFIPLAN 0,00 261.288.978,31 261.288.978,31 0,00
+1.1.1.1.2.19.99.01 Arr a Compensar (F) 0,00 261.288.978,31 261.288.978,31 0,00
+1.1.2.0.0.00.00.00 Créditos a Curto Prazo 120.560.029,88 D 0,00 0,00 120.560.029,88 D
+1.1.2.3.0.00.00.00 Créditos de Transferências a Receber 120.560.029,88 D 0,00 0,00 120.560.029,88 D
+1.1.2.3.3.00.00.00 Créditos de Transferências a Receber - Inter OFSS - 64.084.973,66 D 0,00 0,00 64.084.973,66 D
+1.1.2.3.3.99.00.00 Créditos Decorrentes de outras Transferências 64.084.973,66 D 0,00 0,00 64.084.973,66 D
+1.1.2.3.4.00.00.00 Créditos de Transferências a Receber - Inter OFSS - 56.475.056,22 D 0,00 0,00 56.475.056,22 D
+1.1.2.3.4.99.00.00 Outros Créditos de Transferências a Receber 56.475.056,22 D 0,00 0,00 56.475.056,22 D
+1.1.3.0.0.00.00.00 Demais Créditos e Valores a Curto Prazo 88.388.482,18 D 2.724.593.448,50 2.722.907.639,70 90.074.290,98 D
+1.1.3.1.0.00.00.00 Adiantamentos Concedidos 5.859.342,53 D 1.349.128,18 93.739,63 7.114.731,08 D
+1.1.3.1.1.00.00.00 Adiantamentos Concedidos - Consolidação 5.859.342,53 D 1.349.128,18 93.739,63 7.114.731,08 D
+1.1.3.1.1.01.00.00 Adiantamentos Concedidos a Pessoal 5.857.142,53 D 1.349.128,18 93.739,63 7.112.531,08 D
+1.1.3.1.1.01.99.00 Outros Adiantamentos a Pessoal 5.857.142,53 D 1.349.128,18 93.739,63 7.112.531,08 D
+1.1.3.1.1.02.00.00 Suprimento de Fundos 2.200,00 D 0,00 0,00 2.200,00 D
+1.1.3.1.1.02.02.00 Suprimento de Fundos (P) 2.200,00 D 0,00 0,00 2.200,00 D
+1.1.3.5.0.00.00.00 Depósitos Restituíveis e Valores Vinculados - a Receber 622.219,68 D 389.530,02 389.530,02 622.219,68 D
+1.1.3.5.1.00.00.00 Depósitos Restituíveis e Valores Vinculados - 1.199,10 D 0,00 0,00 1.199,10 D
+1.1.3.5.1.99.00.00 Outros Depósitos Restituíveis e Valores Vinculados 1.199,10 D 0,00 0,00 1.199,10 D
+1.1.3.5.1.99.99.00 Outros Depósitos (F) 1.199,10 D 0,00 0,00 1.199,10 D
+1.1.3.5.2.00.00.00 Depósitos Restituíveis e Valores Vinculados - Intra 621.020,58 D 389.530,02 389.530,02 621.020,58 D
+1.1.3.5.2.02.00.00 Depósitos Judiciais 0,00 389.530,02 389.530,02 0,00
+1.1.3.5.2.02.02.00 Depósitos Judiciais (F) 0,00 389.530,02 389.530,02 0,00
+1.1.3.5.2.99.00.00 Outros Depósitos Restituíveis e Valores Vinculados 621.020,58 D 0,00 0,00 621.020,58 D
+1.1.3.5.2.99.99.00 Outros Depósitos Intraorçamentários (F) 621.020,58 D 0,00 0,00 621.020,58 D
+1.1.3.6.0.00.00.00 Créditos Previdenciários a Receber a Curto Prazo 75.242.089,27 D 2.259.547.809,16 2.259.099.231,57 75.690.666,86 D
+1.1.3.6.1.00.00.00 Créditos Previdenciários a Receber a Curto Prazo - 131.947,49 D 0,00 0,00 131.947,49 D
+1.1.3.6.1.01.00.00 Contribuições Previdenciárias a Receber 131.947,49 D 0,00 0,00 131.947,49 D
+1.1.3.6.1.01.01.00 Contribuições do  RPPS  a Receber - Servidor, 131.947,49 D 0,00 0,00 131.947,49 D
+1.1.3.6.1.01.01.01 Contribuições do  RPPS  a Receber Servidor (P) 131.947,49 D 0,00 0,00 131.947,49 D
+1.1.3.6.2.00.00.00 Créditos Previdenciários a Receber a Curto Prazo - Intra 71.800.073,84 D 233.935.676,15 233.487.451,47 72.248.298,52 D
+1.1.3.6.2.01.00.00 Contribuições Previdenciárias a Receber - 71.800.073,84 D 233.935.676,15 233.487.451,47 72.248.298,52 D
+1.1.3.6.2.01.01.00 Contribuições do  RPPS  a Receber - Patronal 1.212.428,37 D 144.018.761,76 143.835.754,23 1.395.435,90 D
+1.1.3.6.2.01.01.01 Contribuições do  RPPS  a Receber - Patronal (P) 1.212.428,37 D 144.018.761,76 143.835.754,23 1.395.435,90 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 1 de 
+23
+
+[página 2]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+1.1.3.6.2.01.02.00 Contribuições do  RPPS  a Receber - Servidor, 70.587.645,47 D 89.916.914,39 89.651.697,24 70.852.862,62 D
+1.1.3.6.2.01.02.01 Contribuições do  RPPS  a Receber - Servidor, 70.587.645,47 D 89.916.914,39 89.651.697,24 70.852.862,62 D
+1.1.3.6.3.00.00.00 Créditos Previdenciários a Receber a Curto Prazo - Inter 3.309.947,64 D 3.454.119,50 3.454.119,50 3.309.947,64 D
+1.1.3.6.3.03.00.00 Compensação Financeira Entre Regimes 3.309.947,64 D 3.454.119,50 3.454.119,50 3.309.947,64 D
+1.1.3.6.3.03.01.00 Créditos do  RPPS  Junto ao  RGPS 3.309.947,64 D 3.454.119,50 3.454.119,50 3.309.947,64 D
+1.1.3.6.4.00.00.00 CRÉDITOS PREVIDENCIÁRIOS A RECEBER A 0,00 51.084,52 51.084,52 0,00
+1.1.3.6.4.03.00.00 COMPENSAÇÃO FINANCEIRA ENTRE REGIMES 0,00 51.084,52 51.084,52 0,00
+1.1.3.6.4.03.01.00 CRÉDITOS DO RPPS JUNTO AO RPPS DE ESTADO 0,00 51.084,52 51.084,52 0,00
+1.1.3.6.5.00.00.00 CRÉDITOS PREVIDENCIÁRIOS A RECEBER A 120,30 D 2.022.106.928,99 2.022.106.576,08 473,21 D
+1.1.3.6.5.03.00.00 COMPENSAÇÃO FINANCEIRA ENTRE REGIMES 120,30 D 2.022.106.928,99 2.022.106.576,08 473,21 D
+1.1.3.6.5.03.01.00 CRÉDITOS DO RPPS JUNTO AO RPPS DE 120,30 D 2.022.106.928,99 2.022.106.576,08 473,21 D
+1.1.3.8.0.00.00.00 Outros Créditos a Receber e Valores a Curto Prazo 6.664.830,70 D 463.306.981,14 463.325.138,48 6.646.673,36 D
+1.1.3.8.1.00.00.00 Outros Créditos a Receber e Valores a Curto Prazo - 2.999.555,19 D 107.324,66 78.366,64 3.028.513,21 D
+1.1.3.8.1.17.00.00 Créditos a Receber Decorrentes de Folha de Pagamento 2.652.449,95 D 107.324,66 78.366,64 2.681.407,97 D
+1.1.3.8.1.17.01.00 Consignações a Compensar 1.480.989,58 D 107.324,66 51.133,73 1.537.180,51 D
+1.1.3.8.1.17.01.06 Créditos a Receber de Consignatárias - Folha de 89.044,17 D 51.451,86 51.133,73 89.362,30 D
+1.1.3.8.1.17.01.07 Créditos a Receber de Consignatárias - Devolução de 1.375.808,34 D 55.872,80 0,00 1.431.681,14 D
+1.1.3.8.1.17.01.08 Créditos a Regularizar de Consignatárias (P) 16.137,07 D 0,00 0,00 16.137,07 D
+1.1.3.8.1.17.02.00 Outros Créditos a Receber Folha de Pagamento 1.171.460,37 D 0,00 27.232,91 1.144.227,46 D
+1.1.3.8.1.17.02.01 Crédito a Receber Ref. Folha de Estorno Consig. Bco. 5.635,47 D 0,00 0,00 5.635,47 D
+1.1.3.8.1.17.02.99 Outros Créditos a Receber Folha de Pagamento (P) 1.165.824,90 D 0,00 27.232,91 1.138.591,99 D
+1.1.3.8.1.99.00.00 Outros Créditos a Receber e Valores de Curto Prazo 347.105,24 D 0,00 0,00 347.105,24 D
+1.1.3.8.1.99.99.00 Outros Créditos a Receber e Valores de Curto Prazo (P) 347.105,24 D 0,00 0,00 347.105,24 D
+1.1.3.8.2.00.00.00 Outros Créditos a Receber e Valores a Curto Prazo - 3.665.275,51 D 463.199.656,48 463.246.771,84 3.618.160,15 D
+1.1.3.8.2.99.00.00 Outros Créditos a Receber e Valores de  Curto Prazo 3.665.275,51 D 463.199.656,48 463.246.771,84 3.618.160,15 D
+1.1.3.8.2.99.13.00 Conta Única - Capacidade Financeira Recebida (F) 0,00 260.400.000,00 260.400.000,00 0,00
+1.1.3.8.2.99.15.00 Créditos Intra-orçamentários a Receber (P) 427.024,96 D 0,00 0,00 427.024,96 D
+1.1.3.8.2.99.99.00 Outras Receitas Próprias a Receber (F) 3.238.250,55 D 202.799.656,48 202.846.771,84 3.191.135,19 D
+1.1.5.0.0.00.00.00 Estoques 72.884,14 D 1.287,80 2.013,62 72.158,32 D
+1.1.5.6.0.00.00.00 Almoxarifado 72.884,14 D 1.287,80 2.013,62 72.158,32 D
+1.1.5.6.1.00.00.00 Almoxarifado - Consolidação 72.884,14 D 1.287,80 2.013,62 72.158,32 D
+1.1.5.6.1.01.00.00 Material de Consumo 10.494,75 D 1.287,80 1.684,32 10.098,23 D
+1.1.5.6.1.01.58.00 Equipamentos de ComÚnicações, Deteção e Radiação 1.872,00 D 0,00 0,00 1.872,00 D
+1.1.5.6.1.01.59.00 Componentes de Equipamentos Elétricos e Eletrônicos 229,64 D 0,00 0,00 229,64 D
+1.1.5.6.1.01.70.00 Equipamentos de Processamento Automático de dados 48,83 D 0,00 0,98 47,85 D
+1.1.5.6.1.01.89.00 Subsistência (P) 8.344,28 D 0,00 395,54 7.948,74 D
+1.1.5.6.1.01.91.00 Combustíveis, Lubrificantes, Óleos e Ceras (P) 0,00 1.287,80 1.287,80 0,00
+1.1.5.6.1.03.00.00 Materiais de Construção 25,72 D 0,00 0,00 25,72 D
+1.1.5.6.1.03.56.00 Materiais para Construção (P) 25,72 D 0,00 0,00 25,72 D
+1.1.5.6.1.07.00.00 Material de Expediente 62.363,67 D 0,00 329,30 62.034,37 D
+1.1.5.6.1.07.75.00 Utensílios de Escritório e Material de Expediente (P) 62.363,67 D 0,00 329,30 62.034,37 D
+1.2.0.0.0.00.00.00 Ativo Não Circulante 1.445.048,97 D 260.015,50 16.467,23 1.688.597,24 D
+1.2.3.0.0.00.00.00 Imobilizado 1.445.048,97 D 260.015,50 16.467,23 1.688.597,24 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 2 de 
+23
+
+[página 3]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+1.2.3.1.0.00.00.00 Bens Móveis 2.086.685,89 D 260.000,00 0,00 2.346.685,89 D
+1.2.3.1.1.00.00.00 Bens Móveis - Consolidação 2.086.685,89 D 260.000,00 0,00 2.346.685,89 D
+1.2.3.1.1.01.00.00 Máquinas, Aparelhos, Equipamentos e Ferramentas 170.452,42 D 0,00 0,00 170.452,42 D
+1.2.3.1.1.01.02.00 Aparelhos e Equipamentos de ComÚnicação 23.125,12 D 0,00 0,00 23.125,12 D
+1.2.3.1.1.01.02.58 Equipamentos de ComÚnicações, Deteção e Radiação 23.125,12 D 0,00 0,00 23.125,12 D
+1.2.3.1.1.01.03.00 Aparelhos, Equipamentos e Utensílios Médicos, 1.316,90 D 0,00 0,00 1.316,90 D
+1.2.3.1.1.01.03.65 Equipamentos e Artigos para Uso Médico, Dentário e 1.316,90 D 0,00 0,00 1.316,90 D
+1.2.3.1.1.01.06.00 Máquinas e Equipamentos Industriais 15.800,00 D 0,00 0,00 15.800,00 D
+1.2.3.1.1.01.06.36 Máquinas para Indústrias Especializadas (P) 15.800,00 D 0,00 0,00 15.800,00 D
+1.2.3.1.1.01.07.00 Máquinas e Equipamentos Energéticos 860,00 D 0,00 0,00 860,00 D
+1.2.3.1.1.01.07.61 Condutores Elétricos e Equipamentos de Força e 860,00 D 0,00 0,00 860,00 D
+1.2.3.1.1.01.21.00 Equipamentos Hidráulicos e Elétricos 129.350,40 D 0,00 0,00 129.350,40 D
+1.2.3.1.1.01.21.41 Equipamentos para Refrigeração, Circulação e 129.350,40 D 0,00 0,00 129.350,40 D
+1.2.3.1.1.02.00.00 Bens de Informática 1.181.093,69 D 218.250,00 0,00 1.399.343,69 D
+1.2.3.1.1.02.01.00 Equipamentos de Processamento de dados 1.181.093,69 D 218.250,00 0,00 1.399.343,69 D
+1.2.3.1.1.02.01.70 Equip Processamento Automático de dados Uso 1.181.093,69 D 218.250,00 0,00 1.399.343,69 D
+1.2.3.1.1.03.00.00 Móveis e Utensílios 735.139,78 D 41.750,00 0,00 776.889,78 D
+1.2.3.1.1.03.01.00 Aparelhos e Utensílios domésticos 124.984,00 D 0,00 0,00 124.984,00 D
+1.2.3.1.1.03.01.72 Utensílios e Utilidades de Uso doméstico e Comercial 124.984,00 D 0,00 0,00 124.984,00 D
+1.2.3.1.1.03.02.00 Máquinas e Utensílios de Escritório 10.000,00 D 0,00 0,00 10.000,00 D
+1.2.3.1.1.03.02.74 Máquinas Para Escritório e Arquivos Visuais (P) 2.200,00 D 0,00 0,00 2.200,00 D
+1.2.3.1.1.03.02.75 Utensílios de Escritório e Material de Expediente (P) 7.800,00 D 0,00 0,00 7.800,00 D
+1.2.3.1.1.03.03.00 Mobiliário em Geral 600.155,78 D 41.750,00 0,00 641.905,78 D
+1.2.3.1.1.03.03.71 Mobiliários (P) 600.155,78 D 41.750,00 0,00 641.905,78 D
+1.2.3.8.0.00.00.00 (-) Depreciação, Exaustão e Amortização Acumuladas 641.636,92 C 15,50 16.467,23 658.088,65 C
+1.2.3.8.1.00.00.00 (-) Depreciação, Exaustão e Amortização Acumuladas - 641.636,92 C 15,50 16.467,23 658.088,65 C
+1.2.3.8.1.01.00.00 (-) Depreciação Acumulada - Bens Móveis 641.636,92 C 15,50 16.467,23 658.088,65 C
+1.2.3.8.1.01.01.00 (-) Depreciação Acumulada de Máquinas, Aparelhos, 79.053,93 C 0,00 1.892,24 80.946,17 C
+1.2.3.8.1.01.02.00 (-) Depreciação Acumulada de Bens de Informática 311.913,78 C 0,00 9.635,84 321.549,62 C
+1.2.3.8.1.01.03.00 (-) Depreciação Acumulada de Móveis e Utensílios 250.121,78 C 15,50 4.939,15 255.045,43 C
+1.2.3.8.1.01.06.00 (-) Depreciação Acumulada de Peças e Conjuntos de 547,43 C 0,00 0,00 547,43 C
+2.0.0.0.0.00.00.00 Passivo e Patrimônio Liquido 407.257.447,17 C 577.561.508,00 613.331.492,94 443.027.432,11 C
+2.1.0.0.0.00.00.00 Passivo Circulante 515.360.505,88 C 577.561.508,00 613.331.492,94 551.130.490,82 C
+2.1.1.0.0.00.00.00 Obrigações Trabalhistas, Previdenciárias e Assistênciais 77.066.333,02 C 322.481.496,08 353.636.584,01 108.221.420,95 C
+2.1.1.1.0.00.00.00 Pessoal a Pagar 75.502.916,20 C 312.699.182,94 343.852.660,52 106.656.393,78 C
+2.1.1.1.1.00.00.00 Pessoal a Pagar - Consolidação 75.502.916,20 C 312.699.182,94 343.852.660,52 106.656.393,78 C
+2.1.1.1.1.01.00.00 Pessoal a Pagar 75.069.747,36 C 312.699.182,94 343.852.660,52 106.223.224,94 C
+2.1.1.1.1.01.01.00 Salários, Remunerações e Benefícios 351.987,87 C 312.560.918,20 312.358.911,14 149.980,81 C
+2.1.1.1.1.01.01.02 Salários, Remunerações e Benefícios (F) 351.987,87 C 312.560.918,20 312.358.911,14 149.980,81 C
+2.1.1.1.1.01.02.00 Décimo Terceiro Salário 73.261.122,18 C 0,00 30.981.260,31 104.242.382,49 C
+2.1.1.1.1.01.02.01 Décimo Terceiro Salário - (P) 73.261.122,18 C 0,00 30.981.260,31 104.242.382,49 C
+2.1.1.1.1.01.03.00 Férias 1.456.637,31 C 138.264,74 512.489,07 1.830.861,64 C
+2.1.1.1.1.01.03.01 Férias (P) 1.456.637,31 C 138.264,74 512.489,07 1.830.861,64 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 3 de 
+23
+
+[página 4]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+2.1.1.1.1.04.00.00 Precatórios de Pessoal - Regime Especial 433.168,84 C 0,00 0,00 433.168,84 C
+2.1.1.1.1.04.03.00 Precatórios de Pessoal - Regime Especial - a Partir de 433.168,84 C 0,00 0,00 433.168,84 C
+2.1.1.1.1.04.03.01 Precatórios de Pessoal - Regime Especial - a Partir de 433.168,84 C 0,00 0,00 433.168,84 C
+2.1.1.2.0.00.00.00 Benefícios Previdenciários a Pagar 1.345.504,08 C 3.104.984,96 3.104.984,96 1.345.504,08 C
+2.1.1.2.3.00.00.00 Benefícios Previdenciários a Pagar - Inter OFSS - União 1.343.943,45 C 3.104.984,96 3.104.984,96 1.343.943,45 C
+2.1.1.2.3.05.00.00 Compensação Financeira Entre Regimes 1.343.943,45 C 3.104.984,96 3.104.984,96 1.343.943,45 C
+2.1.1.2.3.05.01.00 Compensação Financeira Entre Regimes 1.343.943,45 C 3.104.984,96 3.104.984,96 1.343.943,45 C
+2.1.1.2.3.05.01.01 Obrigações do  RPPS  Junto ao  RGPS  (P) 1.343.943,45 C 3.104.984,96 3.104.984,96 1.343.943,45 C
+2.1.1.2.5.00.00.00 BENEFÍCIOS PREVIDENCIÁRIOS A PAGAR- INTER 1.560,63 C 0,00 0,00 1.560,63 C
+2.1.1.2.5.05.00.00 COMPENSAÇÃO FINANCEIRA ENTRE REGIMES 1.560,63 C 0,00 0,00 1.560,63 C
+2.1.1.2.5.05.01.00 Créditos do RPPS junto ao RPPS de Municipio (P) 1.560,63 C 0,00 0,00 1.560,63 C
+2.1.1.4.0.00.00.00 Encargos Sociais a Pagar 217.912,74 C 6.677.328,18 6.678.938,53 219.523,09 C
+2.1.1.4.2.00.00.00 Encargos Sociais a Pagar-Intra OFSS 178.054,10 C 6.576.331,26 6.600.956,64 202.679,48 C
+2.1.1.4.2.01.00.00 Contribuição a Regime Próprio de Previdência (RPPS ) 178.054,10 C 6.576.331,26 6.600.956,64 202.679,48 C
+2.1.1.4.2.01.01.00 Contribuição a Regime Próprio de Previdência (RPPS ) 176.431,86 C 3.287.354,51 3.313.602,13 202.679,48 C
+2.1.1.4.2.01.02.00 Contribuição a Regime Próprio de Previdência (RPPS 1.622,24 C 3.288.976,75 3.287.354,51 0,00
+2.1.1.4.3.00.00.00 Encargos Sociais a Pagar-Inter OFSS - União 39.858,64 C 100.996,92 77.981,89 16.843,61 C
+2.1.1.4.3.01.00.00 Contribuições ao  RGPS  a Pagar 39.858,64 C 100.996,92 77.981,89 16.843,61 C
+2.1.1.4.3.01.01.00 Contribuições ao  RGPS 39.858,64 C 100.996,92 77.981,89 16.843,61 C
+2.1.1.4.3.01.01.01 Contribuições ao  RGPS  Sobre Salários e 14.655,80 C 51.008,06 53.195,87 16.843,61 C
+2.1.1.4.3.01.01.02 Contribuições ao  RGPS  Sobre Salários e 25.202,84 C 49.988,86 24.786,02 0,00
+2.1.3.0.0.00.00.00 Fornecedores e Contas a Pagar a Curto Prazo 763.628,75 C 1.177.906,09 1.262.866,14 848.588,80 C
+2.1.3.1.0.00.00.00 Fornecedores e Contas a Pagar Nacionais a Curto Prazo 763.628,75 C 1.177.906,09 1.262.866,14 848.588,80 C
+2.1.3.1.1.00.00.00 Fornecedores e Contas a Pagar Nacionais a Curto Prazo 763.628,75 C 917.156,32 917.156,32 763.628,75 C
+2.1.3.1.1.01.00.00 Fornecedores Nacionais 448.291,60 C 825.494,80 825.494,80 448.291,60 C
+2.1.3.1.1.01.01.00 Fornecedores Não Parcelados a Pagar 448.291,60 C 825.494,80 825.494,80 448.291,60 C
+2.1.3.1.1.01.01.02 Fornecedores Nacionais (F) 448.291,60 C 825.494,80 825.494,80 448.291,60 C
+2.1.3.1.1.05.00.00 Precatórios de Fornecedores Nacionais - Regime 315.337,15 C 0,00 0,00 315.337,15 C
+2.1.3.1.1.05.03.00 Precatórios de Fornecedores Nacionais - Regime 315.337,15 C 0,00 0,00 315.337,15 C
+2.1.3.1.1.05.03.01 Precatórios de Regime Especial-A Partir de 05/05/2000 - 315.337,15 C 0,00 0,00 315.337,15 C
+2.1.3.1.1.06.00.00 Precatórios de Fornecedores Nacionais - Regime 0,00 91.661,52 91.661,52 0,00
+2.1.3.1.1.06.03.00 Precatórios de Fornecedores Nacionais - Regime 0,00 91.661,52 91.661,52 0,00
+2.1.3.1.1.06.03.02 Precatórios de Fornecedores Regime Ordinário Não 0,00 91.661,52 91.661,52 0,00
+2.1.3.1.2.00.00.00 Fornecedores e Contas a Pagar Nacionais a Curto Prazo 0,00 231.312,46 316.272,51 84.960,05 C
+2.1.3.1.2.01.00.00 Fornecedores Nacionais a Curto Prazo 0,00 120.782,46 205.742,51 84.960,05 C
+2.1.3.1.2.01.01.00 Fornecedores Nacionais a Curto Prazo Intra 0,00 120.782,46 205.742,51 84.960,05 C
+2.1.3.1.2.01.01.02 Fornecedores Nacionais (F) 0,00 120.782,46 205.742,51 84.960,05 C
+2.1.3.1.2.06.00.00 Precatórios de Fornecedores Nacionais - Regime 0,00 110.530,00 110.530,00 0,00
+2.1.3.1.2.06.03.00 Precatórios de Fornecedores nacionais - Regime 0,00 110.530,00 110.530,00 0,00
+2.1.3.1.2.06.03.02 Precatórios e Sentenças Judiciais a Pagar (F) 0,00 110.530,00 110.530,00 0,00
+2.1.3.1.3.00.00.00 Fornecedores e Contas a Pagar  Nacionais a Curto 0,00 29.437,31 29.437,31 0,00
+2.1.3.1.3.01.00.00 Fornecedores Nacionais a Curto Prazo 0,00 29.437,31 29.437,31 0,00
+2.1.3.1.3.01.01.00 Fornecedores Nacionais a Curto Prazo Inter 0,00 29.437,31 29.437,31 0,00
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 4 de 
+23
+
+[página 5]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+2.1.3.1.3.01.01.02 Fornecedores Nacionais (F) 0,00 29.437,31 29.437,31 0,00
+2.1.5.0.0.00.00.00 TRANSFERÊNCIAS FISCAIS A CURTO PRAZO 0,00 130.200.000,00 130.200.000,00 0,00
+2.1.5.4.0.00.00.00 TRANSFERÊNCIAS DE RECURSOS PARA 0,00 130.200.000,00 130.200.000,00 0,00
+2.1.5.4.2.00.00.00 TRANSFERÊNCIAS DE RECURSOS PARA 0,00 130.200.000,00 130.200.000,00 0,00
+2.1.5.4.2.11.00.00 Repasses com  Ônus a Pagar - Conta Única (F) 0,00 130.200.000,00 130.200.000,00 0,00
+2.1.8.0.0.00.00.00 Demais Obrigações a Curto Prazo 437.530.544,11 C 123.702.105,83 128.232.042,79 442.060.481,07 C
+2.1.8.8.0.00.00.00 Valores Restituíveis 437.530.544,11 C 123.702.105,83 128.232.042,79 442.060.481,07 C
+2.1.8.8.1.00.00.00 Valores Restituíveis - Consolidação 45.394.044,36 C 50.375.283,08 50.184.439,95 45.203.201,23 C
+2.1.8.8.1.01.00.00 Consignações 44.281.408,74 C 49.651.014,72 49.497.672,79 44.128.066,81 C
+2.1.8.8.1.01.99.00 Outros Consignatários (F) 44.281.408,74 C 49.651.014,72 49.497.672,79 44.128.066,81 C
+2.1.8.8.1.03.00.00 Depósitos Judiciais 74.854,84 C 0,00 0,00 74.854,84 C
+2.1.8.8.1.03.01.00 Depósitos Judiciais Consolidação 74.854,84 C 0,00 0,00 74.854,84 C
+2.1.8.8.1.03.01.02 Depósitos Judiciais (F) 74.854,84 C 0,00 0,00 74.854,84 C
+2.1.8.8.1.04.00.00 Depósitos não Judiciais 1.037.780,78 C 724.268,36 686.767,16 1.000.279,58 C
+2.1.8.8.1.04.01.00 Depósitos Não Judiciais Consolidação 39.192,31 C 0,00 0,00 39.192,31 C
+2.1.8.8.1.04.01.01 Depósitos e Cauções (F) 39.192,31 C 0,00 0,00 39.192,31 C
+2.1.8.8.1.04.99.00 Outros Depósitos de Diversas Origens 998.588,47 C 724.268,36 686.767,16 961.087,27 C
+2.1.8.8.1.04.99.35 Devolução de Desconto em Folha a Pagar (F) 69.024,20 C 55.872,80 55.872,80 69.024,20 C
+2.1.8.8.1.04.99.43 Consignações a Pagar Decorrentes da  Folha de 116.294,38 C 0,00 0,00 116.294,38 C
+2.1.8.8.1.04.99.45 Pensão Alimentícia e Decisão Judicial (F) 580.592,23 C 233.649,24 233.649,24 580.592,23 C
+2.1.8.8.1.04.99.86 Depósitos Judiciais-Folha de Pagamento Rubrica 8014 141.565,83 C 434.746,32 397.245,12 104.064,63 C
+2.1.8.8.1.04.99.99 Outros Depósitos (F) 91.111,83 C 0,00 0,00 91.111,83 C
+2.1.8.8.2.00.00.00 Valores Restituíveis-Intra OFSS 391.908.541,71 C 73.035.463,53 77.752.067,62 396.625.145,80 C
+2.1.8.8.2.01.00.00 Consignações 67.300.916,89 C 71.697.042,77 73.028.913,41 68.632.787,53 C
+2.1.8.8.2.01.01.00 RPPS  - Retenções Sobre Vencimentos e Vantagens (F) 26.504,02 C 29.742.393,03 29.731.751,76 15.862,75 C
+2.1.8.8.2.01.04.00 IRRF-Imposto Sobre a Renda Retido na  Fonte-Devido 62.461.606,66 C 34.095.021,48 35.501.060,79 63.867.645,97 C
+2.1.8.8.2.01.99.00 Outros Consignatários (F) 4.812.806,21 C 7.859.628,26 7.796.100,86 4.749.278,81 C
+2.1.8.8.2.04.00.00 Depósitos Não Judiciais 324.607.624,82 C 1.338.420,76 4.723.154,21 327.992.358,27 C
+2.1.8.8.2.04.99.00 Outros Depósitos de Diversas Origens 324.607.624,82 C 1.338.420,76 4.723.154,21 327.992.358,27 C
+2.1.8.8.2.04.99.04 Depósitos a Identificar (F) 10.232,93 C 5.795,57 0,00 4.437,36 C
+2.1.8.8.2.04.99.62 Empréstimos Conta Única-Conta Especial (F) 290.411.980,26 C 1.239.041,88 4.723.154,21 293.896.092,59 C
+2.1.8.8.2.04.99.99 Outros Depósitos (F) 34.185.411,63 C 93.583,31 0,00 34.091.828,32 C
+2.1.8.8.3.00.00.00 Valores Restituíveis-Inter OFSS 38.432,35 C 66.248,54 67.181,40 39.365,21 C
+2.1.8.8.3.01.00.00 Consignações 38.432,35 C 28.217,04 29.149,90 39.365,21 C
+2.1.8.8.3.01.02.00 Inss-Consignações do  Exercício (F) 37.778,02 C 28.122,64 28.778,30 38.433,68 C
+2.1.8.8.3.01.99.00 Outros Consignatários (F) 654,33 C 94,40 371,60 931,53 C
+2.1.8.8.3.04.00.00 Depósitos Não Judiciais 0,00 38.031,50 38.031,50 0,00
+2.1.8.8.3.04.99.00 Outros Depósitos de Diversas Origens 0,00 38.031,50 38.031,50 0,00
+2.1.8.8.3.04.99.54 Pagamento de Fatura Referente Nob de Regularização 0,00 38.031,50 38.031,50 0,00
+2.1.8.8.4.00.00.00 VALORES RESTITUÍVEIS - INTER OFSS ESTADOS 164.374,49 C 206.945,01 210.188,15 167.617,63 C
+2.1.8.8.4.01.00.00 OUTRAS CONSIGNAÇÕES 164.374,49 C 206.945,01 210.188,15 167.617,63 C
+2.1.8.8.4.01.99.00 Outros Consignatários (F) 164.374,49 C 206.945,01 210.188,15 167.617,63 C
+2.1.8.8.5.00.00.00 VALORES RESTITUÍVEIS INTER OFSS - Municípios 25.151,20 C 18.165,67 18.165,67 25.151,20 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 5 de 
+23
+
+[página 6]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+2.1.8.8.5.01.00.00 CONSIGNAÇÕES INTER OFSS - MUNICÍPIOS 24.920,00 C 18.165,67 18.165,67 24.920,00 C
+2.1.8.8.5.01.08.00 ISSQN-Consignações (F) 24.920,00 C 18.165,67 18.165,67 24.920,00 C
+2.1.8.8.5.03.00.00 DEPÓSITOS JUDICIAIS 187,00 C 0,00 0,00 187,00 C
+2.1.8.8.5.03.01.00 DEPÓSITOS JUDICIAIS INTER MUNICIPIO 187,00 C 0,00 0,00 187,00 C
+2.1.8.8.5.03.01.02 Depósitos Recebidos por  Decisões Judiciais (F) 187,00 C 0,00 0,00 187,00 C
+2.1.8.8.5.04.00.00 DEPÓSITOS NÃO JUDICIAIS 44,20 C 0,00 0,00 44,20 C
+2.1.8.8.5.04.99.00 OUTROS DEPÓSITOS DIVERSAS ORIGENS 44,20 C 0,00 0,00 44,20 C
+2.1.8.8.5.04.99.99 Outros Depósitos (F) 44,20 C 0,00 0,00 44,20 C
+2.2.0.0.0.00.00.00 Passivo Não-Circulante 125.175.325,17 C 0,00 0,00 125.175.325,17 C
+2.2.1.0.0.00.00.00 Obrigações Trabalhistas, Previdenciárias e Assistênciais 320.339,37 C 0,00 0,00 320.339,37 C
+2.2.1.1.0.00.00.00 Pessoal a Pagar 320.339,37 C 0,00 0,00 320.339,37 C
+2.2.1.1.1.00.00.00 Pessoal a Pagar-Consolidação 320.339,37 C 0,00 0,00 320.339,37 C
+2.2.1.1.1.04.00.00 Precatórios de Pessoal - Regime Ordinário 320.339,37 C 0,00 0,00 320.339,37 C
+2.2.1.1.1.04.03.00 Precatórios de Pessoal - Regime Ordinário - a Partir de 320.339,37 C 0,00 0,00 320.339,37 C
+2.2.1.1.1.04.03.02 Precatórios de Pessoal nat. Alimentar Não Vencidos a 320.339,37 C 0,00 0,00 320.339,37 C
+2.2.3.0.0.00.00.00 Fornecedores a Longo Prazo 36.447,30 C 0,00 0,00 36.447,30 C
+2.2.3.1.0.00.00.00 Fornecedores e Contas a Pagar Nacionais a Longo 36.447,30 C 0,00 0,00 36.447,30 C
+2.2.3.1.1.00.00.00 Fornecedores e Contas a Pagar Nacionais a Longo 36.447,30 C 0,00 0,00 36.447,30 C
+2.2.3.1.1.04.00.00 Precatórios de Fornecedores Nacionais Longo Prazo - 36.447,30 C 0,00 0,00 36.447,30 C
+2.2.3.1.1.04.03.00 Precatórios de Fornecedores Nacionais - Regime 36.447,30 C 0,00 0,00 36.447,30 C
+2.2.3.1.1.04.03.03 Precatórios na t. Comum Não Vencidos Longo Pr.(P) 36.447,30 C 0,00 0,00 36.447,30 C
+2.2.7.0.0.00.00.00 Provisões a Longo Prazo 124.818.538,50 C 0,00 0,00 124.818.538,50 C
+2.2.7.2.0.00.00.00 Provisões Matemáticas Previdênciárias a Longo Prazo 124.818.538,50 C 0,00 0,00 124.818.538,50 C
+2.2.7.2.1.00.00.00 Provisões Matemáticas Previdênciárias a Longo Prazo - 124.818.538,50 C 0,00 0,00 124.818.538,50 C
+2.2.7.2.1.01.00.00 FUNDO EM REPARTIÇÃO - PROVISOES DE 0,00 0,00 0,00 0,00
+2.2.7.2.1.01.01.00 Aposentadorias/Pensões/Outros Benefícios a 32.689.292.775,04 C 0,00 0,00 32.689.292.775,04 C
+2.2.7.2.1.01.02.00 (-) Contribuições do Ente Para o Fundo em Repartição 6.381.703.765,49 D 0,00 0,00 6.381.703.765,49 D
+2.2.7.2.1.01.03.00 (-) Contribuições do Aposentado Para o Fundo em 2.952.354.512,82 D 0,00 0,00 2.952.354.512,82 D
+2.2.7.2.1.01.04.00 (-) Contribuições do Pensionista Para o Fundo em 238.497.369,93 D 0,00 0,00 238.497.369,93 D
+2.2.7.2.1.01.07.00 (-) Cobertura de Insuficiência Financeira dos Benefícios 23.116.737.126,80 D 0,00 0,00 23.116.737.126,80 D
+2.2.7.2.1.02.00.00 FUNDO EM REPARTIÇÃO - PROVISOES DE 0,00 0,00 0,00 0,00
+2.2.7.2.1.02.01.00 Aposentadorias/Pensões/Outros Benefícios a Conceder 22.149.356.808,75 C 0,00 0,00 22.149.356.808,75 C
+2.2.7.2.1.02.02.00 (-) Contribuições do Ente Para o Fundo em Repartição 13.404.206.109,97 D 0,00 0,00 13.404.206.109,97 D
+2.2.7.2.1.02.03.00 (-) Contribuições do Ativo Para o Fundo em Repartição 6.702.103.055,01 D 0,00 0,00 6.702.103.055,01 D
+2.2.7.2.1.02.04.00 (-) Compensação Previdenciária do Fundo Em 1.550.454.976,63 D 0,00 0,00 1.550.454.976,63 D
+2.2.7.2.1.02.06.00 (-) Cobertura de Insuficiência Financeira dos Benefícios 492.592.667,14 D 0,00 0,00 492.592.667,14 D
+2.2.7.2.1.03.00.00 Plano Previdenciário - Provisões de Benefícios 4.726.170.012,59 C 0,00 0,00 4.726.170.012,59 C
+2.2.7.2.1.03.01.00 Aposentadorias/Pensões/Outros Benef. Conc. Plano 6.939.706.714,58 C 0,00 0,00 6.939.706.714,58 C
+2.2.7.2.1.03.02.00 (-)Contribuições do  Ente Para O Plano Previdenciário 1.475.691.134,66 D 0,00 0,00 1.475.691.134,66 D
+2.2.7.2.1.03.03.00 (-)Contribuições do  Aposentado Para Plano 658.813.251,82 D 0,00 0,00 658.813.251,82 D
+2.2.7.2.1.03.04.00 (-)Contribuições do  Pensionista Para O Plano 79.032.315,51 D 0,00 0,00 79.032.315,51 D
+2.2.7.2.1.04.00.00 Plano Previdenciário - Provisões de Benefícios a 2.356.999.682,01 D 0,00 0,00 2.356.999.682,01 D
+2.2.7.2.1.04.01.00 Aposentadorias/Pensões/Outros Benefícios a Conceder 4.376.831.702,16 C 0,00 0,00 4.376.831.702,16 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 6 de 
+23
+
+[página 7]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+2.2.7.2.1.04.02.00 (-)Contribuições do  Ente Para o Plano Previdenciário 6.427.453.165,01 D 0,00 0,00 6.427.453.165,01 D
+2.2.7.2.1.04.04.00 (-)Compensação Previdenciária do  RPPS  (P) 306.378.219,16 D 0,00 0,00 306.378.219,16 D
+2.2.7.2.1.05.00.00 FUNDO EM CAPITALIZAÇÃO - PLANO DE 2.244.351.792,08 D 0,00 0,00 2.244.351.792,08 D
+2.2.7.2.1.05.98.00 (-) Outros Créditos do Plano de Amortização 2.244.351.792,08 D 0,00 0,00 2.244.351.792,08 D
+2.3.0.0.0.00.00.00 Patrimônio Líquido 233.278.383,88 D 0,00 0,00 233.278.383,88 D
+2.3.7.0.0.00.00.00 Resultados Acumulados 233.278.383,88 D 0,00 0,00 233.278.383,88 D
+2.3.7.1.0.00.00.00 Superávits ou  Déficits Acumulados 233.416.558,02 D 0,00 0,00 233.416.558,02 D
+2.3.7.1.1.00.00.00 Superávits ou  Déficits Acumulados - Consolidação 233.416.558,02 D 0,00 0,00 233.416.558,02 D
+2.3.7.1.1.02.00.00 Superavits ou  Déficits de Exercícios Anteriores 233.416.558,02 D 0,00 0,00 233.416.558,02 D
+2.3.7.1.1.02.01.00 Superávits ou  Déficits Acumulados de Exercícios 233.416.558,02 D 0,00 0,00 233.416.558,02 D
+2.3.7.1.1.02.01.01 Superávit/Déficit Acumulado de Exercícios Anteriores (P) 233.416.558,02 D 0,00 0,00 233.416.558,02 D
+2.3.7.2.0.00.00.00 Lucros/Prejuízos Acumulados das Empresas Públicas 138.174,14 C 0,00 0,00 138.174,14 C
+2.3.7.2.1.00.00.00 Lucros e Prejuízos Acumulados - Consolidação 138.174,14 C 0,00 0,00 138.174,14 C
+2.3.7.2.1.02.00.00 Lucros e Prejuízos Acumulados de Exercícios Anteriores 138.174,14 C 0,00 0,00 138.174,14 C
+2.3.7.2.1.02.01.00 Lucros e Prejuízos Acumulados Nos Exercícios 138.174,14 C 0,00 0,00 138.174,14 C
+2.3.7.2.1.02.01.01 Lucro/Prejuizo Acumulados de Exercícios Anteriores (P) 138.174,14 C 0,00 0,00 138.174,14 C
+3.0.0.0.0.00.00.00 Variação Patrimonial Diminutiva 5.667.970.413,39 D 933.397.643,43 260.926.584,56 6.340.441.472,26 D
+3.1.0.0.0.00.00.00 Pessoal e Encargos 252.870.205,69 D 36.474.075,62 168.457,64 289.175.823,67 D
+3.1.1.0.0.00.00.00 Remuneração a Pessoal 224.345.830,14 D 33.032.828,01 142.235,60 257.236.422,55 D
+3.1.1.1.0.00.00.00 Remuneração a Pessoal Ativo Civil - Abrangidos Pelo 224.345.830,14 D 33.032.828,01 142.235,60 257.236.422,55 D
+3.1.1.1.1.00.00.00 Remuneração a Pessoal Ativo Civil - Abrangidos Pelo 224.345.830,14 D 33.032.828,01 142.235,60 257.236.422,55 D
+3.1.1.1.1.01.00.00 Vencimentos e Vantagens Fixas - Pessoal Civil - RPPS 221.495.859,54 D 32.803.636,49 142.235,60 254.157.260,43 D
+3.1.1.1.1.01.01.00 Vencimentos e Salários 9.313.304,77 D 1.309.887,11 142.235,60 10.480.956,28 D
+3.1.1.1.1.01.21.00 Férias Vencidas e Proporcionais 1.916.033,02 D 512.489,07 0,00 2.428.522,09 D
+3.1.1.1.1.01.22.00 13º  Salário 210.266.521,75 D 30.981.260,31 0,00 241.247.782,06 D
+3.1.1.1.1.02.00.00 Outras Despesas Variáveis - Pessoal Civil - RPPS 318.219,07 D 27.000,00 0,00 345.219,07 D
+3.1.1.1.1.02.99.00 Outros Vencimentos e Vantagens Variáveis - Pessoal 318.219,07 D 27.000,00 0,00 345.219,07 D
+3.1.1.1.1.03.00.00 Sentencas Judiciais 2.531.751,53 D 202.191,52 0,00 2.733.943,05 D
+3.1.1.1.1.03.01.00 Sentenças Judiciais  - Tesouro Estadual 184.309,55 D 0,00 0,00 184.309,55 D
+3.1.1.1.1.03.02.00 Sentenças Judiciais  - RPPS 2.347.441,98 D 202.191,52 0,00 2.549.633,50 D
+3.1.2.0.0.00.00.00 Encargos Patronais 28.260.449,67 D 3.344.097,77 26.222,04 31.578.325,40 D
+3.1.2.1.0.00.00.00 Encargos Patronais - RPPS 28.064.750,13 D 3.313.602,13 0,00 31.378.352,26 D
+3.1.2.1.2.00.00.00 Encargos Patronais - RPPS  - Intra OFSS 28.064.750,13 D 3.313.602,13 0,00 31.378.352,26 D
+3.1.2.1.2.01.00.00 Contribuição Patronal Para O RPPS 28.064.750,13 D 3.313.602,13 0,00 31.378.352,26 D
+3.1.2.1.2.01.01.00 Contribuição Patronal Para O RPPS 28.064.750,13 D 3.313.602,13 0,00 31.378.352,26 D
+3.1.2.2.0.00.00.00 Encargos Patronais - RGPS 193.030,74 D 29.161,64 26.222,04 195.970,34 D
+3.1.2.2.3.00.00.00 Encargos Patronais - RGPS  - Inter OFSS - União 193.030,74 D 29.161,64 26.222,04 195.970,34 D
+3.1.2.2.3.01.00.00 Contribuições Previdenciárias - RGPS 193.030,74 D 29.161,64 26.222,04 195.970,34 D
+3.1.2.5.0.00.00.00 Contribuições a Entidades Fechadas de Previdência 2.668,80 D 1.334,00 0,00 4.002,80 D
+3.1.2.5.1.00.00.00 Contribuições a Entidades Fechadas de Previdência - 2.668,80 D 1.334,00 0,00 4.002,80 D
+3.1.2.5.1.01.00.00 Complementação de Previdência 2.668,80 D 1.334,00 0,00 4.002,80 D
+3.1.2.5.1.01.01.00 Complementação de Previdência 2.668,80 D 1.334,00 0,00 4.002,80 D
+3.1.3.0.0.00.00.00 Benefícios a Pessoal 191.550,00 D 67.880,05 0,00 259.430,05 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 7 de 
+23
+
+[página 8]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+3.1.3.1.0.00.00.00 Benefícios a Pessoal - RPPS 191.550,00 D 67.880,05 0,00 259.430,05 D
+3.1.3.1.1.00.00.00 Benefícios a Pessoal - RPPS  - Consolidação 191.550,00 D 67.880,05 0,00 259.430,05 D
+3.1.3.1.1.02.00.00 Auxílio Transporte - RPPS 0,00 10.253,34 0,00 10.253,34 D
+3.1.3.1.1.04.00.00 Verbas Indenizatórias 191.550,00 D 57.626,71 0,00 249.176,71 D
+3.1.9.0.0.00.00.00 Outras Variações Patrimoniais Diminutivas - Pessoal e 72.375,88 D 29.269,79 0,00 101.645,67 D
+3.1.9.1.0.00.00.00 Indenizações e Restituições Trabalhistas 12.861,53 D 6.296,83 0,00 19.158,36 D
+3.1.9.1.1.00.00.00 Indenizações e Restituições Trabalhistas - Consolidação 12.861,53 D 6.296,83 0,00 19.158,36 D
+3.1.9.1.1.01.00.00 Indenizações  e Restituições Trabalhistas 12.861,53 D 6.296,83 0,00 19.158,36 D
+3.1.9.2.0.00.00.00 Pessoal Requisitado de outros Orgãos e Entes 59.514,35 D 22.972,96 0,00 82.487,31 D
+3.1.9.2.1.00.00.00 Pessoal Requisitado de outros Orgãos e Entes - 51.729,19 D 22.972,96 0,00 74.702,15 D
+3.1.9.2.1.01.00.00 Pessoal Requisitado de outros Orgãos e Entes - 51.729,19 D 22.972,96 0,00 74.702,15 D
+3.1.9.2.5.00.00.00 Pessoal Requisitado de outros Orgãos e Entes - Inter 7.785,16 D 0,00 0,00 7.785,16 D
+3.1.9.2.5.01.00.00 Pessoal Requisitado de outros Orgãos e Entes - Inter 7.785,16 D 0,00 0,00 7.785,16 D
+3.2.0.0.0.00.00.00 Benefícios Previdenciários e Assistênciais 2.491.229.818,81 D 310.791.317,90 271.276,73 2.801.749.859,98 D
+3.2.1.0.0.00.00.00 Aposentadorias e Reformas 2.100.644.871,66 D 264.277.386,30 142.254,42 2.364.780.003,54 D
+3.2.1.1.0.00.00.00 Aposentadorias - RPPS 2.100.644.871,66 D 264.277.386,30 142.254,42 2.364.780.003,54 D
+3.2.1.1.1.00.00.00 Aposentadorias - RPPS  - Consolidação 2.100.644.871,66 D 264.277.386,30 142.254,42 2.364.780.003,54 D
+3.2.1.1.1.01.00.00 Proventos - Pessoal Civil 2.100.644.871,66 D 264.277.386,30 142.254,42 2.364.780.003,54 D
+3.2.1.1.1.01.01.00 Aposentadorias por  Tempo de Contribuição 2.100.644.871,66 D 264.277.386,30 142.254,42 2.364.780.003,54 D
+3.2.2.0.0.00.00.00 Pensões 390.584.947,15 D 46.513.931,60 129.022,31 436.969.856,44 D
+3.2.2.1.0.00.00.00 Pensões - RPPS 390.584.947,15 D 46.513.931,60 129.022,31 436.969.856,44 D
+3.2.2.1.1.00.00.00 Pensões - RPPS  - Consolidação 390.584.947,15 D 46.513.931,60 129.022,31 436.969.856,44 D
+3.2.2.1.1.01.00.00 Proventos de Pensões 390.584.947,15 D 46.513.931,60 129.022,31 436.969.856,44 D
+3.3.0.0.0.00.00.00 Uso de Bens, Serviços e Consumo de Capital Fixo 3.909.353,16 D 715.250,31 14.207,59 4.610.395,88 D
+3.3.1.0.0.00.00.00 Uso de Material de Consumo 46.037,03 D 2.013,62 0,00 48.050,65 D
+3.3.1.1.0.00.00.00 Consumo de Material 46.037,03 D 2.013,62 0,00 48.050,65 D
+3.3.1.1.1.00.00.00 Consumo de Material - Consolidação 46.037,03 D 2.013,62 0,00 48.050,65 D
+3.3.1.1.1.01.00.00 Combustíveis e Lubrificantes Automotivos 8.872,69 D 1.287,80 0,00 10.160,49 D
+3.3.1.1.1.06.00.00 Generos Alimentação 2.690,97 D 395,54 0,00 3.086,51 D
+3.3.1.1.1.16.00.00 Material de Expediente 5.010,96 D 329,30 0,00 5.340,26 D
+3.3.1.1.1.17.00.00 Material de Processamento de dados 21.987,37 D 0,98 0,00 21.988,35 D
+3.3.1.1.1.22.00.00 Material de Limpeza e Produtos de Higienização 1.890,00 D 0,00 0,00 1.890,00 D
+3.3.1.1.1.26.00.00 Material Elétrico e Eletrônico 3.350,95 D 0,00 0,00 3.350,95 D
+3.3.1.1.1.42.00.00 Ferramentas 402,38 D 0,00 0,00 402,38 D
+3.3.1.1.1.99.00.00 Outros Materiais de Consumo 1.831,71 D 0,00 0,00 1.831,71 D
+3.3.2.0.0.00.00.00 Serviços 3.753.180,54 D 696.769,46 14.192,09 4.435.757,91 D
+3.3.2.1.0.00.00.00 Diárias 73.260,00 D 14.355,00 6.000,00 81.615,00 D
+3.3.2.1.1.00.00.00 Diárias - Consolidação 73.260,00 D 14.355,00 6.000,00 81.615,00 D
+3.3.2.1.1.01.00.00 Diárias  Pessoal Civil 73.260,00 D 14.355,00 6.000,00 81.615,00 D
+3.3.2.2.0.00.00.00 Serviços Terceiros - PF 11.520,00 D 64.980,00 5.300,00 71.200,00 D
+3.3.2.2.1.00.00.00 Serviços Terceiros - PF - Consolidação 11.520,00 D 64.980,00 5.300,00 71.200,00 D
+3.3.2.2.1.01.00.00 Consultoria e Assessoria 11.520,00 D 0,00 0,00 11.520,00 D
+3.3.2.2.1.16.00.00 Estagiarios 0,00 64.980,00 5.300,00 59.680,00 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 8 de 
+23
+
+[página 9]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+3.3.2.3.0.00.00.00 Serviços Terceiros - PJ 3.668.400,54 D 617.434,46 2.892,09 4.282.942,91 D
+3.3.2.3.1.00.00.00 Serviços Terceiros - PJ - Consolidação 3.342.860,98 D 549.852,00 2.892,09 3.889.820,89 D
+3.3.2.3.1.06.00.00 Manutenção E Conservação 108.560,56 D 6.253,08 0,00 114.813,64 D
+3.3.2.3.1.08.00.00 Serviços De Agua E Esgoto, Energia Eletrica, Gas E 104.466,09 D 15.908,89 0,00 120.374,98 D
+3.3.2.3.1.10.00.00 Locações 691.701,56 D 86.584,54 0,00 778.286,10 D
+3.3.2.3.1.11.00.00 Serviços Relacionados a Tecnologia da  Informação 383.279,50 D 65.013,60 0,00 448.293,10 D
+3.3.2.3.1.12.00.00 Serviços de Transporte 21.572,14 D 2.448,86 0,00 24.021,00 D
+3.3.2.3.1.14.00.00 Assinaturas de Periodicos e Anuidades 6.010,00 D 0,00 0,00 6.010,00 D
+3.3.2.3.1.18.00.00 Condomínios 64.201,44 D 8.025,18 0,00 72.226,62 D
+3.3.2.3.1.30.00.00 Seleção e Treinamento 57.685,50 D 5.607,50 0,00 63.293,00 D
+3.3.2.3.1.40.00.00 Serviços de Copias e Reprodução de Documentos 25.380,34 D 0,00 0,00 25.380,34 D
+3.3.2.3.1.46.00.00 Serviços Gráficos e Editoriais 1.778,98 D 0,00 0,00 1.778,98 D
+3.3.2.3.1.52.00.00 Taxa de Administração 240.914,60 D 48.182,92 0,00 289.097,52 D
+3.3.2.3.1.54.00.00 Locação de Mão-de-Obra 1.555.650,25 D 298.182,42 0,00 1.853.832,67 D
+3.3.2.3.1.56.00.00 Passagens e Despesas com  Locomoção 81.660,02 D 13.645,01 2.892,09 92.412,94 D
+3.3.2.3.2.00.00.00 Serviços Terceiros - PJ - Intra OFSS 325.539,56 D 67.582,46 0,00 393.122,02 D
+3.3.2.3.2.99.00.00 Outros Serviços Terceiros - PJ 325.539,56 D 67.582,46 0,00 393.122,02 D
+3.3.3.0.0.00.00.00 Depreciação, Amortização e Exaustão 110.135,59 D 16.467,23 15,50 126.587,32 D
+3.3.3.1.0.00.00.00 Depreciação 110.135,59 D 16.467,23 15,50 126.587,32 D
+3.3.3.1.1.00.00.00 Depreciação - Consolidação 110.135,59 D 16.467,23 15,50 126.587,32 D
+3.3.3.1.1.01.00.00 Depreciação de Imobilizado 110.135,59 D 16.467,23 15,50 126.587,32 D
+3.3.3.1.1.01.01.00 Depreciação de Bens Móveis 110.135,59 D 16.467,23 15,50 126.587,32 D
+3.4.0.0.0.00.00.00 Variações Patrimoniais Diminutivas Financeiras 28.070,10 D 0,00 0,00 28.070,10 D
+3.4.9.0.0.00.00.00 Outras Variações Patrimoniais Diminutivas - Financeiras 28.070,10 D 0,00 0,00 28.070,10 D
+3.4.9.9.0.00.00.00 Outras Variações Patrimoniais Diminutivas Financeiras 28.070,10 D 0,00 0,00 28.070,10 D
+3.4.9.9.1.00.00.00 Outras Variações Patrimoniais Diminutivas Financeiras - 28.070,10 D 0,00 0,00 28.070,10 D
+3.4.9.9.1.01.00.00 Sentenças Judiciais Não Trabalhistas 28.070,10 D 0,00 0,00 28.070,10 D
+3.5.0.0.0.00.00.00 Transferências e Delegações Concedidas 2.908.137.964,86 D 583.716.539,89 260.472.642,60 3.231.381.862,15 D
+3.5.1.0.0.00.00.00 Transferências Intragovernamentais 2.908.137.964,86 D 583.716.539,89 260.472.642,60 3.231.381.862,15 D
+3.5.1.1.0.00.00.00 Transferências Concedidas Para a Execução 2.898.603.756,54 D 453.516.539,89 130.272.642,60 3.221.847.653,83 D
+3.5.1.1.2.00.00.00 Transferências Concedidas Para a Execução 2.898.603.756,54 D 453.516.539,89 130.272.642,60 3.221.847.653,83 D
+3.5.1.1.2.01.00.00 Cota Concedida 51.629,32 D 0,00 0,00 51.629,32 D
+3.5.1.1.2.01.01.00 Cota Tesouro Concedida 51.629,32 D 0,00 0,00 51.629,32 D
+3.5.1.1.2.03.00.00 Sub-Repasse Concedido 2.706.308.092,91 D 323.027.017,85 72.642,60 3.029.262.468,16 D
+3.5.1.1.2.03.01.00 Sub-Repasse Concedido 2.706.308.092,91 D 323.027.017,85 72.642,60 3.029.262.468,16 D
+3.5.1.1.2.13.00.00 Correspondência de Créditos - Saldos Financeiros 192.244.034,31 D 130.489.522,04 130.200.000,00 192.533.556,35 D
+3.5.1.1.2.13.01.00 Correspondência de Créditos - Saldos Financeiros 192.244.034,31 D 130.489.522,04 130.200.000,00 192.533.556,35 D
+3.5.1.2.0.00.00.00 Transferências Concedidas - Independentes de 42.920,40 D 0,00 0,00 42.920,40 D
+3.5.1.2.2.00.00.00 Transferências Concedidas Independentes de Execução 42.920,40 D 0,00 0,00 42.920,40 D
+3.5.1.2.2.02.00.00 Transferências Não Financeiras Concedidas - 42.920,40 D 0,00 0,00 42.920,40 D
+3.5.1.2.2.02.04.00 Doações Concedidas de Bens Móveis 42.920,40 D 0,00 0,00 42.920,40 D
+3.5.1.2.2.02.04.01 Doações Concedidas de Bens Móveis 42.920,40 D 0,00 0,00 42.920,40 D
+3.5.1.3.0.00.00.00 Transferências Concedidas Para Aportes de Recursos 9.491.287,92 D 130.200.000,00 130.200.000,00 9.491.287,92 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+        Página: 9 de 
+23
+
+[página 10]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+3.5.1.3.2.00.00.00 Transferências Concedidas Para Aportes de Recursos 9.491.287,92 D 130.200.000,00 130.200.000,00 9.491.287,92 D
+3.5.1.3.2.02.00.00 Plano Previdenciário 9.491.287,92 D 130.200.000,00 130.200.000,00 9.491.287,92 D
+3.5.1.3.2.02.01.00 Recursos Para Cobertura de Déficit Financeiro 9.491.287,92 D 130.200.000,00 130.200.000,00 9.491.287,92 D
+3.6.0.0.0.00.00.00 Desvalorização e Perda de Ativos e Incorporação de 2.018.695,07 D 91.297,01 0,00 2.109.992,08 D
+3.6.5.0.0.00.00.00 Desincorporação de Ativos 2.018.695,07 D 91.297,01 0,00 2.109.992,08 D
+3.6.5.1.0.00.00.00 Desncorporação de Ativos 2.018.695,07 D 91.297,01 0,00 2.109.992,08 D
+3.6.5.1.1.00.00.00 Desincorporação de Ativos - Consolidação 2.018.695,07 D 91.297,01 0,00 2.109.992,08 D
+3.6.5.1.1.03.00.00 Desincorporação de Créditos a Receber 2.018.695,07 D 91.297,01 0,00 2.109.992,08 D
+3.6.5.1.1.03.01.00 Desincorporação de Créditos a Receber 2.018.695,07 D 91.297,01 0,00 2.109.992,08 D
+3.7.0.0.0.00.00.00 Tributárias 220.779,82 D 29.437,31 0,00 250.217,13 D
+3.7.1.0.0.00.00.00 Impostos, Taxas e Contribuições de Melhoria 220.779,82 D 29.437,31 0,00 250.217,13 D
+3.7.1.1.0.00.00.00 Impostos 220.779,82 D 29.437,31 0,00 250.217,13 D
+3.7.1.1.3.00.00.00 Impostos- Inter OFSS - União 220.779,82 D 29.437,31 0,00 250.217,13 D
+3.7.1.1.3.01.00.00 Impostos- Inter OFSS - União 220.779,82 D 29.437,31 0,00 250.217,13 D
+3.9.0.0.0.00.00.00 Outras Variações Patrimoniais Diminutivas 9.555.525,88 D 1.579.725,39 0,00 11.135.251,27 D
+3.9.9.0.0.00.00.00 Diversas Variações Patrimoniais Diminutivas 9.555.525,88 D 1.579.725,39 0,00 11.135.251,27 D
+3.9.9.1.0.00.00.00 Compensação Financeira Entre RGPS /RPPS 9.528.282,98 D 1.552.492,48 0,00 11.080.775,46 D
+3.9.9.1.3.00.00.00 Compensação Financeira Entre RGPS /RPPS  - Inter 9.528.282,98 D 1.552.492,48 0,00 11.080.775,46 D
+3.9.9.1.3.01.00.00 Compensação Financeira Entre RGPS /RPPS 9.528.282,98 D 1.552.492,48 0,00 11.080.775,46 D
+3.9.9.9.0.00.00.00 Variações Patrimoniais Diminutivas Decorrentes de 27.242,90 D 27.232,91 0,00 54.475,81 D
+3.9.9.9.1.00.00.00 Variações Patrimoniais Diminutivas Decorrentes de 27.242,90 D 27.232,91 0,00 54.475,81 D
+3.9.9.9.1.05.00.00 Desincorporação de Direitos 27.242,90 D 27.232,91 0,00 54.475,81 D
+3.9.9.9.1.05.01.00 Desincorporação de Direitos de Curto Prazo 27.242,90 D 27.232,91 0,00 54.475,81 D
+3.9.9.9.1.05.01.01 Devolução de Adiantamento Através Folha de 27.242,90 D 27.232,91 0,00 54.475,81 D
+4.0.0.0.0.00.00.00 Variação Patrimonial Aumentativa 5.831.934.558,16 C 2.290.385.747,38 2.937.602.143,88 6.479.150.954,66 C
+4.2.0.0.0.00.00.00 Contribuições 2.164.098.195,80 C 1.394.298,09 233.943.873,69 2.396.647.771,40 C
+4.2.1.0.0.00.00.00 Contribuições Sociais 2.164.098.195,80 C 1.394.298,09 233.943.873,69 2.396.647.771,40 C
+4.2.1.1.0.00.00.00 Contribuições Sociais - RPPS  e Militares 2.164.098.195,80 C 1.394.298,09 233.943.873,69 2.396.647.771,40 C
+4.2.1.1.1.00.00.00 Contribuições Sociais - RPPS  e Militares - Consolidação 802.920.489,98 C 1.392.309,63 89.709.033,48 891.237.213,83 C
+4.2.1.1.1.02.00.00 Contribuição do  Segurado ao  RPPS 651.875.884,63 C 1.361.105,03 73.529.523,14 724.044.302,74 C
+4.2.1.1.1.02.01.00 Contribuição do  Servidor - RPPS 412.141.975,42 C 915.670,60 50.261.975,85 461.488.280,67 C
+4.2.1.1.1.02.01.01 Contribuição do  Servidor Ativo Civil 412.141.975,42 C 915.670,60 50.261.975,85 461.488.280,67 C
+4.2.1.1.1.02.02.00 Contribuição do  Aposentado - RPPS 210.921.773,75 C 225.534,28 20.259.233,88 230.955.473,35 C
+4.2.1.1.1.02.02.01 Contribuição do  Servidor Inativo Civil 210.921.773,75 C 225.534,28 20.259.233,88 230.955.473,35 C
+4.2.1.1.1.02.03.00 Contribuição de Pensionista-RPPS 28.812.135,46 C 219.900,15 3.008.313,41 31.600.548,72 C
+4.2.1.1.1.02.03.01 Contribuição do  Servidor Pensionsta Civil 28.812.135,46 C 219.900,15 3.008.313,41 31.600.548,72 C
+4.2.1.1.1.04.00.00 Contribuição Para Custeio das Pensões e Inatividades 151.044.605,35 C 31.204,60 16.179.510,34 167.192.911,09 C
+4.2.1.1.1.04.01.00 Contribuição Para Custeio das Pensões e Inatividades 151.044.605,35 C 31.204,60 16.179.510,34 167.192.911,09 C
+4.2.1.1.2.00.00.00 Contribuições Sociais - RPPS  e Militares - Intra OFSS 1.361.177.705,82 C 1.988,46 144.234.840,21 1.505.410.557,57 C
+4.2.1.1.2.01.00.00 Contribuições Patronais ao  RPPS 1.211.225.341,82 C 1.988,46 144.234.840,21 1.355.458.193,57 C
+4.2.1.1.2.01.01.00 Contribuição Patronal de Servidor Ativo - RPPS 824.319.381,05 C 1.988,46 98.856.144,89 923.173.537,48 C
+4.2.1.1.2.01.01.01 Contribuição Patronal de Servidor Ativo Civil - RPPS 824.319.381,05 C 1.988,46 98.856.144,89 923.173.537,48 C
+4.2.1.1.2.01.99.00 Outras Contribuições Patronais ao  RPPS 386.905.960,77 C 0,00 45.378.695,32 432.284.656,09 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 10 de 
+23
+
+[página 11]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+4.2.1.1.2.01.99.01 Outras Contribuições Patronais ao  RPPS 386.905.960,77 C 0,00 45.378.695,32 432.284.656,09 C
+4.2.1.1.2.99.00.00 Outras Contribuições Sociais - RPPS 149.952.364,00 C 0,00 0,00 149.952.364,00 C
+4.2.1.1.2.99.01.00 Outras Contribuições Sociais - RPPS 149.952.364,00 C 0,00 0,00 149.952.364,00 C
+4.3.0.0.0.00.00.00 Exploração e Vendas de Bens e Serviços e Direitos 25.045.786,80 C 5.225.120,65 8.171.044,95 27.991.711,10 C
+4.3.3.0.0.00.00.00 Exploração de Bens e Direitos e Prestação de Serviços 25.045.786,80 C 5.225.120,65 8.171.044,95 27.991.711,10 C
+4.3.3.1.0.00.00.00 Valor Bruto de Exploração de Bens e Direitos e 25.045.786,80 C 5.225.120,65 8.171.044,95 27.991.711,10 C
+4.3.3.1.1.00.00.00 Valor Bruto de Exploração de Bens, Direitos e Prestação 24.073,84 C 0,00 2.193,35 26.267,19 C
+4.3.3.1.1.02.00.00 Exploração do  Patrimônio Imobiliário 24.073,84 C 0,00 2.193,35 26.267,19 C
+4.3.3.1.1.02.04.00 Outras Receitas de Aluguéis 24.073,84 C 0,00 2.193,35 26.267,19 C
+4.3.3.1.2.00.00.00 Valor Bruto de Exploração de Bens , Direitos e 25.021.712,96 C 5.225.120,65 8.168.851,60 27.965.443,91 C
+4.3.3.1.2.97.00.00 Serviços Administrativos - FPSM - Intra OFSS 0,00 0,00 5.225.120,65 5.225.120,65 C
+4.3.3.1.2.97.01.00 Serviços Administrativos - FPSM 0,00 0,00 5.225.120,65 5.225.120,65 C
+4.3.3.1.2.98.00.00 Serviços Administrativos - RPPS  - Intra OFSS 25.021.712,96 C 5.225.120,65 2.943.730,95 22.740.323,26 C
+4.3.3.1.2.98.02.00 Serviços Administrativos Prestados Pelo RPPS 25.021.712,96 C 5.225.120,65 2.943.730,95 22.740.323,26 C
+4.4.0.0.0.00.00.00 Variações Patrimoniais Aumentativas Financeiras 12.317.782,43 C 0,00 3.959.391,17 16.277.173,60 C
+4.4.5.0.0.00.00.00 Remuneração de Depósitos Bancários e Aplicações 12.317.782,43 C 0,00 3.959.391,17 16.277.173,60 C
+4.4.5.1.0.00.00.00 Remuneração de Depósitos Bancários 12.317.782,43 C 0,00 3.959.391,17 16.277.173,60 C
+4.4.5.1.1.00.00.00 Remuneração de Depósitos Bancários - Consolidação 12.317.782,43 C 0,00 3.959.391,17 16.277.173,60 C
+4.4.5.1.1.01.00.00 Diversas Remunerações de Depósitos Bancários 12.317.782,43 C 0,00 3.959.391,17 16.277.173,60 C
+4.5.0.0.0.00.00.00 Transferências e Delegações Recebidas 3.438.984.390,07 C 260.472.642,60 664.566.668,44 3.843.078.415,91 C
+4.5.1.0.0.00.00.00 Transferências Intra Governamentais 3.438.984.390,07 C 260.472.642,60 664.566.668,44 3.843.078.415,91 C
+4.5.1.1.0.00.00.00 Transferências Recebidas Para Execução Orcamentária 3.091.239.759,02 C 130.272.642,60 534.077.146,40 3.495.044.262,82 C
+4.5.1.1.2.00.00.00 Transferências Recebidas Para Execução Orçamentária 3.091.239.759,02 C 130.272.642,60 534.077.146,40 3.495.044.262,82 C
+4.5.1.1.2.01.00.00 Cota Recebida 384.931.666,11 C 0,00 80.850.128,55 465.781.794,66 C
+4.5.1.1.2.01.01.00 Cota Tesouro Recebida 379.285.510,97 C 0,00 80.850.127,37 460.135.638,34 C
+4.5.1.1.2.01.02.00 Cota de Transferências Federais Recebidas 5.645.763,95 C 0,00 0,00 5.645.763,95 C
+4.5.1.1.2.01.16.00 Cota de Aplicação Gerada pelo Órgão em Fontes do 391,19 C 0,00 1,18 392,37 C
+4.5.1.1.2.02.00.00 Repasse Recebido 0,00 130.200.000,00 130.200.000,00 0,00
+4.5.1.1.2.02.10.00 Repasse com  Ônus Recebidos 0,00 130.200.000,00 130.200.000,00 0,00
+4.5.1.1.2.03.00.00 Sub-Repasse Recebido 2.706.308.092,91 C 72.642,60 323.027.017,85 3.029.262.468,16 C
+4.5.1.1.2.03.01.00 Sub-Repasse Recebido - Receitas Orçamentárias 2.706.308.092,91 C 72.642,60 323.027.017,85 3.029.262.468,16 C
+4.5.1.2.0.00.00.00 Transferências Recebidas - Independente de Execução 23.908.421,99 C 0,00 289.522,04 24.197.944,03 C
+4.5.1.2.2.00.00.00 Transferências Recebidas - Independente de Execução 23.908.421,99 C 0,00 289.522,04 24.197.944,03 C
+4.5.1.2.2.01.00.00 Transferências Financeiras Recebidas - Independentes 23.874.117,93 C 0,00 289.522,04 24.163.639,97 C
+4.5.1.2.2.01.03.00 Movimento de Fundos a Débito - Correspondência de 23.874.117,93 C 0,00 289.522,04 24.163.639,97 C
+4.5.1.2.2.01.03.01 Movimento de Fundos a Débito - Correspondência de 23.874.117,93 C 0,00 289.522,04 24.163.639,97 C
+4.5.1.2.2.02.00.00 Transferências  Não Financeiras Recebidas - 34.304,06 C 0,00 0,00 34.304,06 C
+4.5.1.2.2.02.04.00 Transferências Recebidas de Bens Móveis 34.304,06 C 0,00 0,00 34.304,06 C
+4.5.1.2.2.02.04.01 Doações Recebidas de Bens Móveis 34.304,06 C 0,00 0,00 34.304,06 C
+4.5.1.3.0.00.00.00 Transferências Recebidas para Aportes de Recursos 323.836.209,06 C 130.200.000,00 130.200.000,00 323.836.209,06 C
+4.5.1.3.2.00.00.00 Transferências Recebidas para Aportes de Recursos 323.836.209,06 C 130.200.000,00 130.200.000,00 323.836.209,06 C
+4.5.1.3.2.02.00.00 Fundo em Capitalização 323.836.209,06 C 130.200.000,00 130.200.000,00 323.836.209,06 C
+4.5.1.3.2.02.01.00 Recursos Para Cobertura de Déficit Financeiro 323.836.209,06 C 130.200.000,00 130.200.000,00 323.836.209,06 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 11 de 
+23
+
+[página 12]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+4.5.1.3.2.02.01.01 Recursos Para Cobertura de Déficit Financeiro-Pessoal 323.836.209,06 C 130.200.000,00 130.200.000,00 323.836.209,06 C
+4.6.0.0.0.00.00.00 Valorização e Ganhos com  Ativos e Desincorporação de 174.894.220,34 C 2.442,62 1.400.580,04 176.292.357,76 C
+4.6.3.0.0.00.00.00 Ganhos com  Incorporação de Ativos 174.894.220,34 C 2.442,62 1.400.580,04 176.292.357,76 C
+4.6.3.9.0.00.00.00 Outros Ganhos com  Incorporação de Ativos 174.894.220,34 C 2.442,62 1.400.580,04 176.292.357,76 C
+4.6.3.9.1.00.00.00 Outros Ganhos com  Incorporação de Ativos - 174.894.220,34 C 2.442,62 1.400.580,04 176.292.357,76 C
+4.6.3.9.1.05.00.00 Consignações a Compensar - Integração SEAP 682.516,71 C 0,00 51.451,86 733.968,57 C
+4.6.3.9.1.06.00.00 Créditos a Receber - Folha de Pagamento 2.190,05 C 0,00 0,00 2.190,05 C
+4.6.3.9.1.09.00.00 Outros Créditos Realizáveis 5.856.221,11 C 2.442,62 1.349.128,18 7.202.906,67 C
+4.6.3.9.1.30.00.00 Demais Ganhos com  Incorporação de Ativos 168.353.292,47 C 0,00 0,00 168.353.292,47 C
+4.9.0.0.0.00.00.00 Outras Variações Patrimoniais Aumentativas 16.594.182,72 C 2.023.291.243,42 2.025.560.585,59 18.863.524,89 C
+4.9.9.0.0.00.00.00 Diversas Variações Patrimoniais Aumentativas 16.594.182,72 C 2.023.291.243,42 2.025.560.585,59 18.863.524,89 C
+4.9.9.1.0.00.00.00 Compensação Financeira Entre RGPS /RPPS 11.713.377,69 C 0,00 1.901.627,02 13.615.004,71 C
+4.9.9.1.3.00.00.00 Compensação Financeira Entre RGPS /RPPS -Inter 11.713.377,69 C 0,00 1.901.627,02 13.615.004,71 C
+4.9.9.1.3.01.00.00 Compensação Financeira Entre RGPS /RPPS 11.713.377,69 C 0,00 1.901.627,02 13.615.004,71 C
+4.9.9.2.0.00.00.00 Compensação Financeira Entre Regimes Próprios 59.641,78 C 2.022.157.660,60 2.022.173.223,96 75.205,14 C
+4.9.9.2.4.00.00.00 Compensação Financeira Entre Regimes Próprios-Inter 1.742,40 C 51.084,52 51.084,52 1.742,40 C
+4.9.9.2.4.01.00.00 Compensação Financeira Entre Regimes Próprios 1.742,40 C 51.084,52 51.084,52 1.742,40 C
+4.9.9.2.5.00.00.00 Compensação Financeira Entre Regimes Próprios-Inter 57.899,38 C 2.022.106.576,08 2.022.122.139,44 73.462,74 C
+4.9.9.2.5.01.00.00 Compensação Financeira Entre Regimes Próprios 57.899,38 C 2.022.106.576,08 2.022.122.139,44 73.462,74 C
+4.9.9.6.0.00.00.00 Indenizações, Restituições e Ressarcimentos 4.821.163,25 C 25.140,45 377.292,24 5.173.315,04 C
+4.9.9.6.1.00.00.00 Indenizações, Restituições e Ressarcimentos - 4.821.163,25 C 25.140,45 377.292,24 5.173.315,04 C
+4.9.9.6.1.02.00.00 Restituições 4.752.999,49 C 0,00 306.917,63 5.059.917,12 C
+4.9.9.6.1.02.03.00 Restituições de Exercícios  Anteriores 612.424,09 C 0,00 7.147,77 619.571,86 C
+4.9.9.6.1.02.08.00 Restituição de Despesas ao  Tesouro 24.987,06 C 0,00 11.856,49 36.843,55 C
+4.9.9.6.1.02.09.00 Restituicao de Despesas do  Exercício 4.374,57 C 0,00 0,00 4.374,57 C
+4.9.9.6.1.02.14.00 Restituição ao  Erário - Sem Desconto Obrigatório 19.000,27 C 0,00 2.126,24 21.126,51 C
+4.9.9.6.1.02.15.00 Demais Restituições 4.092.213,50 C 0,00 285.787,13 4.378.000,63 C
+4.9.9.6.1.03.00.00 Ressarcimentos 68.163,76 C 25.140,45 70.374,61 113.397,92 C
+4.9.9.6.1.03.02.00 Ressarcimento de Despesa com  Pessoal Cedido 68.163,76 C 25.140,45 70.374,61 113.397,92 C
+4.9.9.9.0.00.00.00 Variações Patrimoniais Aumentativas Decorrentes de 0,00 1.108.442,37 1.108.442,37 0,00
+4.9.9.9.2.00.00.00 Variações Patrimoniais Aumentativas Decorrentes de 0,00 1.108.442,37 1.108.442,37 0,00
+4.9.9.9.2.92.00.00 Contrapartida Transações Ativas e Passivas Intra OFSS 0,00 1.108.442,37 1.108.442,37 0,00
+5.0.0.0.0.00.00.00 Controles da  Aprovação do  Planejamento e Orçamento 28.636.875.431,54 D 1.636.201.208,97 12.060.066,88 30.261.016.573,63 D
+5.2.0.0.0.00.00.00 Orçamento Aprovado 28.556.419.142,56 D 1.636.201.208,97 12.060.066,88 30.180.560.284,65 D
+5.2.1.0.0.00.00.00 Previsão da  Receita 3.024.873.902,00 D 0,00 0,00 3.024.873.902,00 D
+5.2.1.1.0.00.00.00 Previsão Inicial da  Receita 3.024.873.902,00 D 0,00 0,00 3.024.873.902,00 D
+5.2.1.1.1.00.00.00 Previsão Inicial da  Receita Bruta 3.024.873.902,00 D 0,00 0,00 3.024.873.902,00 D
+5.2.1.1.1.01.00.00 Previsão Inicial da  Receita Bruta Corrente Orçamentária 1.181.090.678,00 D 0,00 0,00 1.181.090.678,00 D
+5.2.1.1.1.01.02.00 Previsão Inicial da  Receita Bruta Corrente Orçamentária 1.141.631.733,00 D 0,00 0,00 1.141.631.733,00 D
+5.2.1.1.1.01.03.00 Previsão Inicial da  Receita Bruta Corrente Orçamentária 818.719,00 D 0,00 0,00 818.719,00 D
+5.2.1.1.1.01.09.00 Previsão Inicial de outras Receitas Bruta Corrente 38.640.226,00 D 0,00 0,00 38.640.226,00 D
+5.2.1.1.1.07.00.00 Previsão Inicial da  Receita Bruta Corrente Intra- 1.843.783.224,00 D 0,00 0,00 1.843.783.224,00 D
+5.2.1.1.1.07.02.00 Previsão Inicial da  Receita Bruta Corrente Intra- 1.802.337.107,00 D 0,00 0,00 1.802.337.107,00 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 12 de 
+23
+
+[página 13]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+5.2.1.1.1.07.06.00 Previsão Inicial da  Receita Bruta Corrente Intra- 41.446.117,00 D 0,00 0,00 41.446.117,00 D
+5.2.2.0.0.00.00.00 Fixação da  Despesa 25.531.545.240,56 D 1.636.201.208,97 12.060.066,88 27.155.686.382,65 D
+5.2.2.1.0.00.00.00 Dotação Orçamentária 4.052.737.418,73 D 5.301.133,29 5.301.133,29 4.052.737.418,73 D
+5.2.2.1.1.00.00.00 Dotação Inicial 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+5.2.2.1.1.01.00.00 Crédito Inicial 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+5.2.2.1.1.01.01.00 Crédito Inicial - Até Modalidade 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+5.2.2.1.2.00.00.00 Dotação Adicional por  Tipo de Crédito 5.205.333,29 D 47.900,00 0,00 5.253.233,29 D
+5.2.2.1.2.01.00.00 Crédito Adicional - Suplementar 5.205.333,29 D 47.900,00 0,00 5.253.233,29 D
+5.2.2.1.2.01.01.00 Crédito Adicional - Suplementar - por  Tipo de Recurso 5.205.333,29 D 47.900,00 0,00 5.253.233,29 D
+5.2.2.1.2.01.01.02 Crédito Adicional - Suplementar - por  Excesso de 600.379,73 D 0,00 0,00 600.379,73 D
+5.2.2.1.2.01.01.03 Crédito Adicional - Suplementar - por  Anulação 4.604.953,56 D 47.900,00 0,00 4.652.853,56 D
+5.2.2.1.3.00.00.00 Dotação Adicional por Fonte 0,00 5.253.233,29 5.253.233,29 0,00
+5.2.2.1.3.02.00.00 Excesso de Arrecadação 0,00 600.379,73 0,00 600.379,73 D
+5.2.2.1.3.03.00.00 Anulação de Dotação 0,00 4.652.853,56 0,00 4.652.853,56 D
+5.2.2.1.3.99.00.00 Valor Global da Dotação Adicional por Fonte 0,00 0,00 5.253.233,29 5.253.233,29 C
+5.2.2.1.9.00.00.00 Cancelamento/Remanejamento de dotação 4.604.953,56 C 0,00 47.900,00 4.652.853,56 C
+5.2.2.1.9.02.00.00 Alteração da  Lei Orçamentária 4.604.953,56 C 0,00 47.900,00 4.652.853,56 C
+5.2.2.1.9.02.09.00 (-) Redução 4.604.953,56 C 0,00 47.900,00 4.652.853,56 C
+5.2.2.2.0.00.00.00 Movimentação de Créditos Recebidos 8.219.235.362,35 D 42.295.800,00 0,00 8.261.531.162,35 D
+5.2.2.2.1.00.00.00 Descentralização Interna de Créditos - Provisão 8.219.235.362,35 D 42.295.800,00 0,00 8.261.531.162,35 D
+5.2.2.2.1.01.00.00 Provisão Recebida 8.219.235.362,35 D 42.295.800,00 0,00 8.261.531.162,35 D
+5.2.2.2.1.01.03.00 Provisão Recebida - Corrente 8.218.070.195,61 D 42.295.800,00 0,00 8.260.365.995,61 D
+5.2.2.2.1.01.04.00 Provisão Recebida - Capital 1.165.166,74 D 0,00 0,00 1.165.166,74 D
+5.2.2.9.0.00.00.00 Outros Controles da  Despesa Orçamentária 13.259.572.459,48 D 1.588.604.275,68 6.758.933,59 14.841.417.801,57 D
+5.2.2.9.1.00.00.00 Pré-Empenhos da  Despesa 2.680.795.748,12 D 317.398.880,99 323.720,57 2.997.870.908,54 D
+5.2.2.9.1.01.00.00 Pré-Empenhos Emitidos 2.680.795.748,12 D 317.398.880,99 323.720,57 2.997.870.908,54 D
+5.2.2.9.2.00.00.00 Empenhos por  Emissão 2.679.138.987,16 D 316.786.201,28 283.770,25 2.995.641.418,19 D
+5.2.2.9.2.01.00.00 Execução da  Despesa por  Nota de Empenho 2.679.138.987,16 D 316.786.201,28 283.770,25 2.995.641.418,19 D
+5.2.2.9.2.01.01.00 Emissão de Empenhos 2.679.138.987,16 D 316.786.201,28 283.770,25 2.995.641.418,19 D
+5.2.2.9.9.00.00.00 Demais Controles da  Despesa Orçamentária 7.899.637.724,20 D 954.419.193,41 6.151.442,77 8.847.905.474,84 D
+5.2.2.9.9.01.00.00 Contrapartida da  Emissão de Empenho 2.679.138.987,16 D 316.786.201,28 283.770,25 2.995.641.418,19 D
+5.2.2.9.9.02.00.00 Contrapartida da  Emissão de Liquidação 2.673.302.812,43 D 316.729.684,08 289.439,68 2.989.743.056,83 D
+5.2.2.9.9.03.00.00 Contrapartida da  Emissão de Pagamento 2.547.195.924,61 D 320.903.308,05 5.578.232,84 2.862.520.999,82 D
+5.3.0.0.0.00.00.00 Inscrição de Restos a Pagar 80.456.288,98 D 0,00 0,00 80.456.288,98 D
+5.3.1.0.0.00.00.00 Inscrição de RP Não Processados 2.332.620,91 D 0,00 0,00 2.332.620,91 D
+5.3.1.1.0.00.00.00 RP Não Processados - Inscritos 2.332.620,91 D 0,00 0,00 2.332.620,91 D
+5.3.2.0.0.00.00.00 Inscrição de RP Processados 78.123.668,07 D 0,00 0,00 78.123.668,07 D
+5.3.2.1.0.00.00.00 RP Processados - Inscritos 77.625.268,07 D 0,00 0,00 77.625.268,07 D
+5.3.2.1.1.00.00.00 RP Processados - Inscritos - Principal e Consignações 77.625.268,07 D 0,00 0,00 77.625.268,07 D
+5.3.2.1.1.01.00.00 RP Processados - Inscritos - Principal 189.653,32 D 0,00 0,00 189.653,32 D
+5.3.2.1.1.02.00.00 RP Processados - Inscritos - Consignações 77.435.614,75 D 0,00 0,00 77.435.614,75 D
+5.3.2.2.0.00.00.00 RP Processados - Exercícios Anteriores 498.400,00 D 0,00 0,00 498.400,00 D
+5.3.2.2.1.00.00.00 RP Processados - Exercícios Anteriores - Principal e 498.400,00 D 0,00 0,00 498.400,00 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 13 de 
+23
+
+[página 14]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+5.3.2.2.1.01.00.00 RP Processados - Exercícios Anteriores - Principal 441.084,00 D 0,00 0,00 441.084,00 D
+5.3.2.2.1.02.00.00 RP Processados - Exercícios Anteriores - Consignações 57.316,00 D 0,00 0,00 57.316,00 D
+6.0.0.0.0.00.00.00 Controles da  Execução do  Planejamento e Orçamento 28.636.875.431,54 C 3.162.450.357,52 4.786.591.499,61 30.261.016.573,63 C
+6.2.0.0.0.00.00.00 Execução do  Orçamento 28.556.419.142,56 C 3.162.450.357,52 4.786.591.499,61 30.180.560.284,65 C
+6.2.1.0.0.00.00.00 Execução da  Receita 3.024.873.902,00 C 240.249.703,79 240.249.703,79 3.024.873.902,00 C
+6.2.1.1.0.00.00.00 Receita a Realizar 885.412.741,10 C 239.986.433,48 263.270,31 645.689.577,93 C
+6.2.1.1.1.00.00.00 Receita Bruta a Realizar 885.412.741,10 C 239.986.433,48 263.270,31 645.689.577,93 C
+6.2.1.1.1.01.00.00 Receita Bruta Corrente Orçamentária a Realizar 425.512.579,54 C 93.206.948,30 263.270,31 332.568.901,55 C
+6.2.1.1.1.01.02.00 Receita Bruta Corrente Orçamentária de Contribuição a 408.067.467,60 C 88.503.726,55 238.129,86 319.801.870,91 C
+6.2.1.1.1.01.03.00 Receita Bruta corrente Orçamentária Patrimonial a 11.523.137,27 D 3.961.584,52 0,00 15.484.721,79 D
+6.2.1.1.1.01.09.00 Outras Receitas Bruta Corrente Orçamentária a Realizar 28.968.249,21 C 741.637,23 25.140,45 28.251.752,43 C
+6.2.1.1.1.07.00.00 Receita Bruta Corrente Intra-Orçamentária a Realizar 459.900.161,56 C 146.779.485,18 0,00 313.120.676,38 C
+6.2.1.1.1.07.02.00 Receita Bruta Corrente Intra-Orçamentária de 593.428.121,52 C 143.835.754,23 0,00 449.592.367,29 C
+6.2.1.1.1.07.06.00 Receita Bruta Corrente Intra-Orçamentária de Serviço a 16.424.404,04 C 2.943.730,95 0,00 13.480.673,09 C
+6.2.1.1.1.07.09.00 Outras Receitas Bruta Corrente Intra-Orçamentária a 149.952.364,00 D 0,00 0,00 149.952.364,00 D
+6.2.1.2.0.00.00.00 Receita Realizada 2.139.461.160,90 C 263.270,31 239.986.433,48 2.379.184.324,07 C
+6.2.1.2.1.00.00.00 Receita Bruta Realizada 2.139.461.160,90 C 263.270,31 239.986.433,48 2.379.184.324,07 C
+6.2.1.2.1.01.00.00 Receita Bruta Corrente Orçamentária Realizada 755.578.098,46 C 263.270,31 93.206.948,30 848.521.776,45 C
+6.2.1.2.1.01.02.00 Receita Bruta Corrente Orçamentária de Contribuição 733.564.265,40 C 238.129,86 88.503.726,55 821.829.862,09 C
+6.2.1.2.1.01.03.00 Receita Bruta Corrente Orçamentária Patrimonial 12.341.856,27 C 0,00 3.961.584,52 16.303.440,79 C
+6.2.1.2.1.01.09.00 Outras Receitas Bruta Corrente Orçamentária Realizada 9.671.976,79 C 25.140,45 741.637,23 10.388.473,57 C
+6.2.1.2.1.07.00.00 Receita Bruta Corrente Intra-Orçamentária Realizada 1.383.883.062,44 C 0,00 146.779.485,18 1.530.662.547,62 C
+6.2.1.2.1.07.02.00 Receita Bruta Corrente Intra-Orçamentária de 1.208.908.985,48 C 0,00 143.835.754,23 1.352.744.739,71 C
+6.2.1.2.1.07.06.00 Receita Bruta Corrente Intra-Orçamentária de Serviço 25.021.712,96 C 0,00 2.943.730,95 27.965.443,91 C
+6.2.1.2.1.07.09.00 Outras Receitas Bruta Corrente Intra-Orçamentária 149.952.364,00 C 0,00 0,00 149.952.364,00 C
+6.2.2.0.0.00.00.00 Execução da  Despesa 25.531.545.240,56 C 2.922.200.653,73 4.546.341.795,82 27.155.686.382,65 C
+6.2.2.1.0.00.00.00 Disponibilidades de Crédito 4.052.737.418,73 C 1.637.777.960,85 1.637.777.960,85 4.052.737.418,73 C
+6.2.2.1.1.00.00.00 Crédito Disponível 1.371.941.670,61 C 359.742.580,99 42.667.420,57 1.054.866.510,19 C
+6.2.2.1.1.01.00.00 Crédito Disponível - Até Modalidade 1.371.941.670,61 C 359.742.580,99 42.667.420,57 1.054.866.510,19 C
+6.2.2.1.2.00.00.00 Crédito Indisponível 1.656.760,96 C 317.157.821,85 317.730.551,24 2.229.490,35 C
+6.2.2.1.2.01.00.00 Bloqueio de Crédito 0,00 47.900,00 47.900,00 0,00
+6.2.2.1.2.01.02.00 Bloqueio de Crédito - Remanejamento Até Modalidade 0,00 47.900,00 47.900,00 0,00
+6.2.2.1.2.02.00.00 Crédito Pré-Empenhado  1.656.760,96 C 317.109.921,85 317.682.651,24 2.229.490,35 C
+6.2.2.1.3.00.00.00 Crédito Utilizado 2.679.138.987,16 C 960.877.558,01 1.277.379.989,04 2.995.641.418,19 C
+6.2.2.1.3.01.00.00 Crédito Empenhado a Liquidar 5.810.971,89 C 317.012.285,72 317.099.675,19 5.898.361,36 C
+6.2.2.1.3.01.01.00 Crédito Empenhado a Liquidar - dotação Orçamentária 5.810.971,89 C 317.012.285,72 317.099.675,19 5.898.361,36 C
+6.2.2.1.3.02.00.00 Crédito Empenhado em Liquidação 25.202,84 C 317.043.157,99 317.017.955,15 0,00
+6.2.2.1.3.02.01.00 Crédito Empenhado em Liquidação - dotação 25.202,84 C 317.043.157,99 317.017.955,15 0,00
+6.2.2.1.3.03.00.00 Crédito Empenhado Liquidado a Pagar 104.448.481,69 C 321.243.881,46 322.307.916,92 105.512.517,15 C
+6.2.2.1.3.03.01.00 Crédito Empenhado Liquidado a Pagar - dotação 104.448.481,69 C 321.243.881,46 322.307.916,92 105.512.517,15 C
+6.2.2.1.3.04.00.00 Crédito Empenhado Liquidado Pago 2.568.854.330,74 C 5.578.232,84 320.954.441,78 2.884.230.539,68 C
+6.2.2.1.3.04.01.00 Crédito Empenhado Liquidado Pago - dotação 2.547.195.924,61 C 5.578.232,84 320.903.308,05 2.862.520.999,82 C
+6.2.2.1.3.04.05.00 Crédito Empenhado Liquidado Pago - dotação 21.658.406,13 C 0,00 51.133,73 21.709.539,86 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 14 de 
+23
+
+[página 15]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+6.2.2.2.0.00.00.00 Movimentação de Créditos Concedidos 8.219.235.362,35 C 0,00 42.295.800,00 8.261.531.162,35 C
+6.2.2.2.1.00.00.00 Descentralização Interna de Créditos - Provisão 8.219.235.362,35 C 0,00 42.295.800,00 8.261.531.162,35 C
+6.2.2.2.1.01.00.00 Provisão Concedida 8.219.235.362,35 C 0,00 42.295.800,00 8.261.531.162,35 C
+6.2.2.2.1.01.03.00 Provisão Concedida - Corrente 8.218.070.195,61 C 0,00 42.295.800,00 8.260.365.995,61 C
+6.2.2.2.1.01.04.00 Provisão Concedida - Capital 1.165.166,74 C 0,00 0,00 1.165.166,74 C
+6.2.2.9.0.00.00.00 Outros Controles da  Despesa Orçamentária 13.259.572.459,48 C 1.284.422.692,88 2.866.268.034,97 14.841.417.801,57 C
+6.2.2.9.1.00.00.00 Despesa Pré-Empenhada 2.680.795.748,12 C 317.393.692,10 634.468.852,52 2.997.870.908,54 C
+6.2.2.9.1.01.00.00 Pré-Empenhos a Empenhar 1.656.760,96 C 317.109.921,85 317.682.651,24 2.229.490,35 C
+6.2.2.9.1.02.00.00 Pré-Empenhos Empenhados 2.679.138.987,16 C 283.770,25 316.786.201,28 2.995.641.418,19 C
+6.2.2.9.2.00.00.00 Emissão de Empenho 2.679.138.987,16 C 960.877.558,01 1.277.379.989,04 2.995.641.418,19 C
+6.2.2.9.2.01.00.00 Empenhos por  Nota de Empenho 2.679.138.987,16 C 960.877.558,01 1.277.379.989,04 2.995.641.418,19 C
+6.2.2.9.2.01.01.00 Empenhos a Liquidar 5.810.971,89 C 317.012.285,72 317.099.675,19 5.898.361,36 C
+6.2.2.9.2.01.01.01 Empenhos a Liquidar - por  Número do 5.810.971,89 C 317.012.285,72 317.099.675,19 5.898.361,36 C
+6.2.2.9.2.01.02.00 Empenhos em Liquidação 25.202,84 C 317.043.157,99 317.017.955,15 0,00
+6.2.2.9.2.01.02.01 Empenhos em Liquidação - por  Número do 25.202,84 C 317.043.157,99 317.017.955,15 0,00
+6.2.2.9.2.01.03.00 Empenhos Liquidados a Pagar 104.448.481,69 C 321.243.881,46 322.307.916,92 105.512.517,15 C
+6.2.2.9.2.01.03.01 Empenhos Liquidados a Pagar - por  Número do 104.448.481,69 C 321.243.881,46 322.307.916,92 105.512.517,15 C
+6.2.2.9.2.01.04.00 Empenhos Liquidados Pagos 2.568.854.330,74 C 5.578.232,84 320.954.441,78 2.884.230.539,68 C
+6.2.2.9.2.01.04.01 Empenhos Liquidados Pagos - por  Número do 2.547.195.924,61 C 5.578.232,84 320.903.308,05 2.862.520.999,82 C
+6.2.2.9.2.01.04.02 Empenhos Liquidados Pagos - por  Número do 21.658.406,13 C 0,00 51.133,73 21.709.539,86 C
+6.2.2.9.9.00.00.00 Demais Controles da  Despesa Orçamentária 7.899.637.724,20 C 6.151.442,77 954.419.193,41 8.847.905.474,84 C
+6.2.2.9.9.01.00.00 Demais Controles da  Despesa Orçamentária - Emissão 2.679.138.987,16 C 283.770,25 316.786.201,28 2.995.641.418,19 C
+6.2.2.9.9.02.00.00 Demais Controles da  Despesa Orçamentária - Emissão 2.673.302.812,43 C 289.439,68 316.729.684,08 2.989.743.056,83 C
+6.2.2.9.9.03.00.00 Demais Controles da  Despesa Orçamentária - Emissão 2.547.195.924,61 C 5.578.232,84 320.903.308,05 2.862.520.999,82 C
+6.3.0.0.0.00.00.00 Execução de Restos a Pagar 80.456.288,98 C 0,00 0,00 80.456.288,98 C
+6.3.1.0.0.00.00.00 Execução de RP Não Processados 2.332.620,91 C 0,00 0,00 2.332.620,91 C
+6.3.1.1.0.00.00.00 RP Não Processados a Liquidar 1.703.070,95 C 0,00 0,00 1.703.070,95 C
+6.3.1.1.1.00.00.00 RP Não Processados a Liquidar - Nº Emp+Código 1.703.070,95 C 0,00 0,00 1.703.070,95 C
+6.3.1.1.1.01.00.00 RP Não Processados a Liquidar - do  Exercício (F) 1.703.070,95 C 0,00 0,00 1.703.070,95 C
+6.3.1.2.0.00.00.00 RP Não Processados em Liquidação 7.207,60 C 0,00 0,00 7.207,60 C
+6.3.1.2.1.00.00.00 RP Não Processados em Liquidação - Nº Emp+Código 7.207,60 C 0,00 0,00 7.207,60 C
+6.3.1.2.1.01.00.00 RP Não Processados em Liquidação -Do Exercício 7.207,60 C 0,00 0,00 7.207,60 C
+6.3.1.4.0.00.00.00 RP Não Processados Pagos 599.151,59 C 0,00 0,00 599.151,59 C
+6.3.1.4.1.00.00.00 RP Não Processados Pagos - Nº Emp+Código 599.151,59 C 0,00 0,00 599.151,59 C
+6.3.1.4.1.01.00.00 RP Não Processados Pagos - do  Principal do  Exercício 368.654,95 C 0,00 0,00 368.654,95 C
+6.3.1.4.1.02.00.00 RP Não Processados Pagos - de Consignações do 230.496,64 C 0,00 0,00 230.496,64 C
+6.3.1.9.0.00.00.00 RP Não Processados Cancelados 23.190,77 C 0,00 0,00 23.190,77 C
+6.3.1.9.1.00.00.00 Cancelamentos por  Insuficiência de Recursos 23.190,77 C 0,00 0,00 23.190,77 C
+6.3.1.9.1.01.00.00 Cancelamentos por  Insuficiência de Recursos - do 23.190,77 C 0,00 0,00 23.190,77 C
+6.3.2.0.0.00.00.00 Execução de RP Processados 78.123.668,07 C 0,00 0,00 78.123.668,07 C
+6.3.2.1.0.00.00.00 RP Processados a Pagar 8.156.264,89 C 0,00 0,00 8.156.264,89 C
+6.3.2.1.1.00.00.00 RP Processados a Pagar - Nº Emp+Código 8.156.264,89 C 0,00 0,00 8.156.264,89 C
+6.3.2.1.1.02.00.00 RP Processados a Pagar - de Consignações do 7.645.296,29 C 0,00 0,00 7.645.296,29 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 15 de 
+23
+
+[página 16]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+6.3.2.1.1.03.00.00 RP Processados a Pagar - do  Principal de Exercícios 441.084,00 C 0,00 0,00 441.084,00 C
+6.3.2.1.1.04.00.00 RP Processados a Pagar - de Consignações de 69.884,60 C 0,00 0,00 69.884,60 C
+6.3.2.2.0.00.00.00 RP Processados Pagos 69.967.403,18 C 0,00 0,00 69.967.403,18 C
+6.3.2.2.1.00.00.00 RP Processados Pagos - Nº Emp+Código 69.967.403,18 C 0,00 0,00 69.967.403,18 C
+6.3.2.2.1.01.00.00 RP Processados Pagos - do  Principal do  Exercício 189.653,32 C 0,00 0,00 189.653,32 C
+6.3.2.2.1.02.00.00 RP Processados Pagos - de Consignações do  Exercício 69.777.749,86 C 0,00 0,00 69.777.749,86 C
+7.0.0.0.0.00.00.00 Controles Devedores 51.433.555.426,14 D 4.314.714.869,81 1.838.728.174,10 53.909.542.121,85 D
+7.1.0.0.0.00.00.00 Atos Potenciais 627.129.344,41 D 820.026,16 0,00 627.949.370,57 D
+7.1.1.0.0.00.00.00 Atos Potenciais Ativos 564.909.749,60 D 14.436,29 0,00 564.924.185,89 D
+7.1.1.1.0.00.00.00 Garantias e Contragarantias Recebidas 333.353,71 D 14.436,29 0,00 347.790,00 D
+7.1.1.1.1.00.00.00 Garantias e Contragarantias Recebidas - Consolidação 333.353,71 D 14.436,29 0,00 347.790,00 D
+7.1.1.1.1.01.00.00 Garantias Recebidas No País 333.353,71 D 14.436,29 0,00 347.790,00 D
+7.1.1.1.1.01.05.00 Cauções Recebidos 2.298,00 D 0,00 0,00 2.298,00 D
+7.1.1.1.1.01.08.00 Apólice de Seguro 331.055,71 D 14.436,29 0,00 345.492,00 D
+7.1.1.1.1.01.08.01 Apólice de Seguro Contratual Recebido 331.055,71 D 14.436,29 0,00 345.492,00 D
+7.1.1.9.0.00.00.00 Outros Atos Potenciais Ativos 564.576.395,89 D 0,00 0,00 564.576.395,89 D
+7.1.1.9.1.00.00.00 Outros Atos Potenciais Ativos - Consolidação 564.576.395,89 D 0,00 0,00 564.576.395,89 D
+7.1.1.9.1.01.00.00 Receitas Arrecadadas Pelo Tesouro 564.576.395,89 D 0,00 0,00 564.576.395,89 D
+7.1.2.0.0.00.00.00 Atos Potenciais Passivos 62.219.594,81 D 805.589,87 0,00 63.025.184,68 D
+7.1.2.3.0.00.00.00 Obrigações Contratuais 62.219.594,81 D 805.589,87 0,00 63.025.184,68 D
+7.1.2.3.1.00.00.00 Obrigações Contratuais - Consolidação 62.219.594,81 D 805.589,87 0,00 63.025.184,68 D
+7.1.2.3.1.04.00.00 Contratos de Fornecimento de Bens e Serviços 62.219.594,81 D 805.589,87 0,00 63.025.184,68 D
+7.2.0.0.0.00.00.00 Administração Financeira 29.051.674.110,08 D 2.357.883.065,79 1.826.948.381,63 29.582.608.794,24 D
+7.2.1.0.0.00.00.00 Disponibilidades por  Destinação 3.032.005.726,39 D 586.590.610,60 262.054.875,84 3.356.541.461,15 D
+7.2.1.1.0.00.00.00 Controle da  Disponibilidade de Recursos 3.032.005.726,39 D 586.590.610,60 262.054.875,84 3.356.541.461,15 D
+7.2.1.1.1.00.00.00 Controle da  Disponibilidade de Recursos 3.032.005.726,39 D 586.590.610,60 262.054.875,84 3.356.541.461,15 D
+7.2.1.1.1.01.00.00 Controle da  Disponibilidade de Recursos 3.032.005.726,39 D 586.590.610,60 262.054.875,84 3.356.541.461,15 D
+7.2.2.0.0.00.00.00 Programação Financeira 24.325.681.739,00 D 1.568.492.801,48 1.564.890.523,10 24.329.284.017,38 D
+7.2.2.1.0.00.00.00 Cronograma de Execução Mensal de Desembolso 24.325.681.739,00 D 1.568.492.801,48 1.564.890.523,10 24.329.284.017,38 D
+7.2.2.1.1.00.00.00 Controle de Desembolso Mensal Orçamentário 31.617.046.374,75 C 0,00 1.564.890.523,10 33.181.936.897,85 C
+7.2.2.1.1.01.00.00 Controle de Desembolso Mensal - Despesas 31.608.171.595,64 C 0,00 1.564.383.498,04 33.172.555.093,68 C
+7.2.2.1.1.01.01.00 Redução Limite para  Empenho - UG Central 4.157.793.151,60 C 0,00 42.286.534,90 4.200.079.686,50 C
+7.2.2.1.1.01.02.00 Limite para  Liquidação - Redução - UG Central 5.823.146.323,11 C 0,00 369.952.607,06 6.193.098.930,17 C
+7.2.2.1.1.01.04.00 Limite Para Pagamento - Redução - UG Central 5.823.146.323,11 C 0,00 369.952.607,06 6.193.098.930,17 C
+7.2.2.1.1.01.12.00 Limite para  Empenho - Redução - UG Executora 4.157.793.151,60 C 0,00 42.286.534,90 4.200.079.686,50 C
+7.2.2.1.1.01.14.00 Limite para  Liquidação - Redução - UG Executora 5.823.146.323,11 C 0,00 369.952.607,06 6.193.098.930,17 C
+7.2.2.1.1.01.16.00 Limite Para Pagamento - Redução - UG Executora 5.823.146.323,11 C 0,00 369.952.607,06 6.193.098.930,17 C
+7.2.2.1.1.99.00.00 Outros Controles de Desembolso Mensal Orçamentário 8.874.779,11 C 0,00 507.025,06 9.381.804,17 C
+7.2.2.1.1.99.01.00 Repasses Decorrentes do  Orçamento 1.216.689,78 C 0,00 0,00 1.216.689,78 C
+7.2.2.1.1.99.01.01 Limite de Repasse Para Empenho -  Replanejamento 405.563,26 C 0,00 0,00 405.563,26 C
+7.2.2.1.1.99.01.02 Limite Para Liquidação -  Replanejamento por  Anulação 405.563,26 C 0,00 0,00 405.563,26 C
+7.2.2.1.1.99.01.03 Repasse  Pagamento -  Replanejamento por  Anulação 405.563,26 C 0,00 0,00 405.563,26 C
+7.2.2.1.1.99.02.00 Sub-Repasses Decorrentes do  Orçamento 7.658.089,33 C 0,00 507.025,06 8.165.114,39 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 16 de 
+23
+
+[página 17]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+7.2.2.1.1.99.02.03 Conta Corrente Orçamentário - Sub-Repasse - Redução 7.658.089,33 C 0,00 507.025,06 8.165.114,39 C
+7.2.2.1.9.00.00.00 Outros Controles - Cronograma de Execução Mensal de 55.942.728.113,75 D 1.568.492.801,48 0,00 57.511.220.915,23 D
+7.2.2.1.9.01.00.00 Cotas Decorrentes do  Orçamento 55.933.855.133,64 D 1.566.184.637,23 0,00 57.500.039.770,87 D
+7.2.2.1.9.01.01.00 Controle de Empenho - UG Central 8.209.930.190,60 D 42.286.534,90 0,00 8.252.216.725,50 D
+7.2.2.1.9.01.01.01 Limite Para Concessão de Empenho - Disponível Inicial 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.2.2.1.9.01.01.02 Limite para  Empenho - Adição 4.157.793.151,60 D 42.286.534,90 0,00 4.200.079.686,50 D
+7.2.2.1.9.01.02.00 Controle  Para Liquidação -UG Central 9.875.283.362,11 D 369.952.607,06 0,00 10.245.235.969,17 D
+7.2.2.1.9.01.02.01 Limite Para Liquidação - Disponível Inicial 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.2.2.1.9.01.02.02 Limite Para Liquidação - Adição 5.823.146.323,11 D 369.952.607,06 0,00 6.193.098.930,17 D
+7.2.2.1.9.01.03.00 Controle de Pagamentos - UG Central 9.875.283.362,11 D 369.952.607,06 0,00 10.245.235.969,17 D
+7.2.2.1.9.01.03.01 Limite Para Pagamento - Disponível Inicial 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.2.2.1.9.01.03.02 Limite para  Pagamento - Adição 5.823.146.323,11 D 369.952.607,06 0,00 6.193.098.930,17 D
+7.2.2.1.9.01.05.00 Controle de Empenho -UG Executora 8.224.691.494,60 D 42.886.914,63 0,00 8.267.578.409,23 D
+7.2.2.1.9.01.05.01 Limite para  Empenho - Disponível Inicial 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.2.2.1.9.01.05.02 Limite para  Empenho - Adição 4.156.843.151,60 D 42.886.914,63 0,00 4.199.730.066,23 D
+7.2.2.1.9.01.05.08 Programação do  Conta Corrente Orçamentário Inicial 15.711.304,00 D 0,00 0,00 15.711.304,00 D
+7.2.2.1.9.01.06.00 Limite Para Liquidação -UG Executora 9.874.333.362,11 D 370.552.986,79 0,00 10.244.886.348,90 D
+7.2.2.1.9.01.06.01 Limite Para Liquidação - Disponível Inicial 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.2.2.1.9.01.06.02 Limite para  Liquidação - Adição 5.822.196.323,11 D 370.552.986,79 0,00 6.192.749.309,90 D
+7.2.2.1.9.01.07.00 Controle de Pagamento -UG Executora 9.874.333.362,11 D 370.552.986,79 0,00 10.244.886.348,90 D
+7.2.2.1.9.01.07.01 Limite Para Concessão de Pagamento - Disponível 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.2.2.1.9.01.07.02 Limite Para Concessão de Pagamento - Adição 5.822.196.323,11 D 370.552.986,79 0,00 6.192.749.309,90 D
+7.2.2.1.9.99.00.00 Outros Controles de Desembolso Mensal Orçamentário 8.872.980,11 D 2.308.164,25 0,00 11.181.144,36 D
+7.2.2.1.9.99.01.00 Repasses Decorrentes do  Orçamento 811.126,52 D 1.200.759,46 0,00 2.011.885,98 D
+7.2.2.1.9.99.01.01 Limite de Repasse para  Empenho  - Replanejamento 405.563,26 D 600.379,73 0,00 1.005.942,99 D
+7.2.2.1.9.99.01.02 Limite Para Liquidação  - Replanejamento por 405.563,26 D 600.379,73 0,00 1.005.942,99 D
+7.2.2.1.9.99.02.00 Sub-Repasses Decorrentes do  Orçamento 7.656.290,33 D 507.025,06 0,00 8.163.315,39 D
+7.2.2.1.9.99.02.03 Sub-Repasse - Cronograma de Desembolso - Adição 7.656.290,33 D 507.025,06 0,00 8.163.315,39 D
+7.2.2.1.9.99.03.00 Repasses não Decorrentes do  Orçamento 405.563,26 D 600.379,73 0,00 1.005.942,99 D
+7.2.2.1.9.99.03.01 Limite Para Concessão de Pagamento  - 405.563,26 D 600.379,73 0,00 1.005.942,99 D
+7.2.4.0.0.00.00.00 Controles da  Arrecadação 1.693.986.644,69 D 202.799.653,71 2.982,69 1.896.783.315,71 D
+7.2.4.5.0.00.00.00 Controle de Receita Realizada P/ Classif. Orç. Receita - 1.693.986.644,69 D 202.799.653,71 2.982,69 1.896.783.315,71 D
+7.2.4.5.1.00.00.00 Controle de Receita Realizada P/ Classif. Orç. Receita - 1.693.986.644,69 D 202.799.653,71 2.982,69 1.896.783.315,71 D
+7.9.0.0.0.00.00.00 Outros Controles 21.754.751.971,65 D 1.956.011.777,86 11.779.792,47 23.698.983.957,04 D
+7.9.1.0.0.00.00.00 Responsabilidade por  Valores, Títulos e Bens 1.915.308.060,12 D 208.337.162,81 2.434.377,84 2.121.210.845,09 D
+7.9.1.1.0.00.00.00 Responsabilidade com  Terceiros por  Valores, Títulos e 1.914.683.640,44 D 207.947.632,79 2.044.847,82 2.120.586.425,41 D
+7.9.1.1.3.00.00.00 Outras Responsabilidades com  Terceiros 1.914.683.640,44 D 207.947.632,79 2.044.847,82 2.120.586.425,41 D
+7.9.1.1.3.01.00.00 Execução de Responsabilidades com  Terceiros 325.535.173,06 D 5.392.080,07 2.044.847,82 328.882.405,31 D
+7.9.1.1.3.08.00.00 Direito a Receber por  Tipo de Baixa por  Pagamento - 1.589.148.467,38 D 202.555.552,72 0,00 1.791.704.020,10 D
+7.9.1.2.0.00.00.00 Responsabilidade de Terceiros por  Valores, Títulos e 624.419,68 D 389.530,02 389.530,02 624.419,68 D
+7.9.1.2.9.00.00.00 Outras Responsabilidades de Terceiros 624.419,68 D 389.530,02 389.530,02 624.419,68 D
+7.9.1.2.9.01.00.00 Responsabilidades de Terceiros 624.419,68 D 389.530,02 389.530,02 624.419,68 D
+7.9.9.0.0.00.00.00 Demais Controles 19.839.443.911,53 D 1.747.674.615,05 9.345.414,63 21.577.773.111,95 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 17 de 
+23
+
+[página 18]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+7.9.9.1.0.00.00.00 Controle do  Mov. Financeiro das Contas Extra- 9.741.187.719,66 D 1.167.508.847,97 7.302.653,95 10.901.393.913,68 D
+7.9.9.1.1.00.00.00 Ativo Financeiro 1.695.752.195,05 D 203.189.186,50 2.983,27 1.898.938.398,28 D
+7.9.9.1.1.15.00.00 Receita Própria a Receber - Movimento Devedor 1.693.986.644,69 D 202.799.656,48 2.983,27 1.896.783.317,90 D
+7.9.9.1.1.28.00.00 Depósito a Terceiros - Mov Devedor 1.765.550,36 D 389.530,02 0,00 2.155.080,38 D
+7.9.9.1.2.00.00.00 Passivo Financeiro 3.627.025.611,84 D 438.964.578,73 5.618.625,47 4.060.371.565,10 D
+7.9.9.1.2.01.00.00 Consignações do  Exercício - Movimento Devedor 843.197.766,34 D 121.491.147,65 5.413.223,13 959.275.690,86 D
+7.9.9.1.2.02.00.00 Depósitos de Diversas Origens - Movimento Devedor 40.312.088,41 D 709.115,09 0,00 41.021.203,50 D
+7.9.9.1.2.03.00.00 Despesas Liquidadas a Pagar - Movimento Devedor 2.672.949.202,32 D 316.764.315,99 205.402,34 2.989.508.115,97 D
+7.9.9.1.2.06.00.00 Restos a Pagar Processados - Movimento Devedor 189.653,32 D 0,00 0,00 189.653,32 D
+7.9.9.1.2.07.00.00 Restos a Pagar Não Processados - Movimento Devedor 368.654,95 D 0,00 0,00 368.654,95 D
+7.9.9.1.2.09.00.00 Consignações de RP Proc. do  Exercício - Mov. Devedor 69.777.749,86 D 0,00 0,00 69.777.749,86 D
+7.9.9.1.2.24.00.00 Consignações do  Exercíco de RP Não Processado - 230.496,64 D 0,00 0,00 230.496,64 D
+7.9.9.1.3.00.00.00 Controle das Contas Financeiras 4.418.409.912,77 D 525.355.082,74 1.681.045,21 4.942.083.950,30 D
+7.9.9.1.3.01.00.00 Controle das Contas do  Ativo e Passivo Financeiro - Md 4.418.409.912,77 D 525.355.082,74 1.681.045,21 4.942.083.950,30 D
+7.9.9.2.0.00.00.00 Outros Controle Orçamentário 2.752.626.011,82 D 316.729.684,08 289.439,68 3.069.066.256,22 D
+7.9.9.2.2.00.00.00 Estorno Parcial e Despesa Cancelada 2.752.025.632,09 D 316.729.684,08 289.439,68 3.068.465.876,49 D
+7.9.9.2.2.01.00.00 Estorno Parcial de Liquidação e Pagamento 2.752.025.632,09 D 316.729.684,08 289.439,68 3.068.465.876,49 D
+7.9.9.2.4.00.00.00 Limite de Créditos Adicionais 600.379,73 D 0,00 0,00 600.379,73 D
+7.9.9.2.4.02.00.00 Limite de Créditos Adicionais por  Excesso de 600.379,73 D 0,00 0,00 600.379,73 D
+7.9.9.3.0.00.00.00 Controle  de Relatórios de Previdência Servidor 244.952.557,77 D 29.751.174,46 29.934,26 274.673.797,97 D
+7.9.9.4.0.00.00.00 Controles Diversos de Resto a Pagar 8.607.469,42 D 0,00 0,00 8.607.469,42 D
+7.9.9.4.1.00.00.00 Liberação de Saldo Financeiro 6.810.014,65 D 0,00 0,00 6.810.014,65 D
+7.9.9.4.1.04.00.00 Liberação de Saldo Financeiro Pelo Ordenador 2015 e 6.810.014,65 D 0,00 0,00 6.810.014,65 D
+7.9.9.4.2.00.00.00 Controle por  Subelemento de RPNP Liquidado 1.797.454,77 D 0,00 0,00 1.797.454,77 D
+7.9.9.4.2.01.00.00 Controle por  Subelemento de RPNP Liquidado: Nº da 599.151,59 D 0,00 0,00 599.151,59 D
+7.9.9.4.2.02.00.00 Controle por  Subelemento de RPNP Liquidado: Dotação 599.151,59 D 0,00 0,00 599.151,59 D
+7.9.9.4.2.03.00.00 Controle por  Subelemento de RPNP Liquidado: Dotação 599.151,59 D 0,00 0,00 599.151,59 D
+7.9.9.5.0.00.00.00 Outros Controles Extra Orçamentaria 1.766.197.514,80 D 203.536.488,96 1.583.848,15 1.968.150.155,61 D
+7.9.9.5.1.00.00.00 Controle de Saldo Receita Extra Orçamentaria 50.937.057,36 D 5.743.578,59 1.391.605,53 55.289.030,42 D
+7.9.9.5.2.00.00.00 Controle Extra Orçamentaria - Folha de Pagamento 1.715.260.457,44 D 197.792.910,37 192.242,62 1.912.861.125,19 D
+7.9.9.5.2.01.00.00 Controle - Adiantamento Líquido Negativo 25.651,06 C 0,00 27.232,91 52.883,97 C
+7.9.9.5.2.03.00.00 Controle do  Pagamento da  OBF Parcelada 1.715.286.108,50 D 197.792.910,37 165.009,71 1.912.914.009,16 D
+7.9.9.6.0.00.00.00 Controle de Bloqueios Judiciais 20.875,98 D 0,00 0,00 20.875,98 D
+7.9.9.6.2.00.00.00 Apreensão de Recursos por  Decisão Judicial-Obrigação 20.875,98 D 0,00 0,00 20.875,98 D
+7.9.9.7.0.00.00.00 Controle das Certidões de Crédito Salariais e 1.159.523,15 D 0,00 0,00 1.159.523,15 D
+7.9.9.7.2.00.00.00 Controle de Precatórios 1.159.523,15 D 0,00 0,00 1.159.523,15 D
+7.9.9.7.2.01.00.00 Controle de Precatórios 1.159.523,15 D 0,00 0,00 1.159.523,15 D
+7.9.9.7.2.01.01.00 Controle de Precatórios Suspensos 1.159.523,15 D 0,00 0,00 1.159.523,15 D
+7.9.9.8.0.00.00.00 Controle da  Programação da  Receita 5.079.400.176,00 D 0,00 0,00 5.079.400.176,00 D
+7.9.9.8.1.00.00.00 Controle da  Programação da  Receita por  Classificação 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.9.9.8.1.01.00.00 Receita Programada Prevista - Classificação da  Receita 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.9.9.8.1.01.01.00 Receita Orçamentária Programada Prevista - 4.052.137.039,00 D 0,00 0,00 4.052.137.039,00 D
+7.9.9.8.1.01.01.01 Rec. Progr. Prevista por  Classif.Receita - Janeiro 284.863.475,42 D 0,00 0,00 284.863.475,42 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 18 de 
+23
+
+[página 19]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+7.9.9.8.1.01.01.02 Rec. Progr. Prevista por  Classif.Receita - Fevereiro 221.911.929,42 D 0,00 0,00 221.911.929,42 D
+7.9.9.8.1.01.01.03 Rec. Progr. Prevista por  Classif.Receita - Março 220.991.004,42 D 0,00 0,00 220.991.004,42 D
+7.9.9.8.1.01.01.04 Rec. Progr. Prevista por  Classif.Receita - Abril 262.759.384,42 D 0,00 0,00 262.759.384,42 D
+7.9.9.8.1.01.01.05 Rec. Progr. Prevista por  Classif.Receita - Maio 228.886.601,42 D 0,00 0,00 228.886.601,42 D
+7.9.9.8.1.01.01.06 Rec. Progr. Prevista por  Classif.Receita - Junho 322.063.883,42 D 0,00 0,00 322.063.883,42 D
+7.9.9.8.1.01.01.07 Rec. Progr. Prevista por  Classif.Receita - Julho 570.421.382,42 D 0,00 0,00 570.421.382,42 D
+7.9.9.8.1.01.01.08 Rec. Progr. Prevista por  Classif.Receita - Agosto 353.133.984,42 D 0,00 0,00 353.133.984,42 D
+7.9.9.8.1.01.01.09 Rec. Progr. Prevista por  Classif.Receita - Setembro 365.201.459,42 D 0,00 0,00 365.201.459,42 D
+7.9.9.8.1.01.01.10 Rec. Progr. Prevista por  Classif.Receita - Outubro 313.841.056,42 D 0,00 0,00 313.841.056,42 D
+7.9.9.8.1.01.01.11 Rec. Progr. Prevista por  Classif.Receita - Novembro 364.270.032,42 D 0,00 0,00 364.270.032,42 D
+7.9.9.8.1.01.01.12 Rec. Progr. Prevista por  Classif.Receita - Dezembro 543.792.845,38 D 0,00 0,00 543.792.845,38 D
+7.9.9.8.3.00.00.00 Previsão da  Receita - Cotas dos Órgãos 1.027.263.137,00 D 0,00 0,00 1.027.263.137,00 D
+7.9.9.8.3.01.00.00 Cotas de Receitas Correntes  Previsão Inicial 1.027.263.137,00 D 0,00 0,00 1.027.263.137,00 D
+7.9.9.9.0.00.00.00 Outros Demais Controles 245.292.062,93 D 30.148.419,58 139.538,59 275.300.943,92 D
+7.9.9.9.4.00.00.00 Controle de Consignações Previdência por  Credor 245.147.341,36 D 29.751.174,46 29.934,26 274.868.581,56 D
+7.9.9.9.9.00.00.00 Outros Demais Controles Diversos 144.721,57 D 397.245,12 109.604,33 432.362,36 D
+7.9.9.9.9.04.00.00 CONTROLE DE PAGAMENTOS 144.721,57 D 397.245,12 109.604,33 432.362,36 D
+8.0.0.0.0.00.00.00 Controles Credores 51.433.555.426,14 C 6.774.107.761,79 9.250.094.457,50 53.909.542.121,85 C
+8.1.0.0.0.00.00.00 Execução dos Atos Potenciais 627.129.344,41 C 1.622.135,66 2.442.161,82 627.949.370,57 C
+8.1.1.0.0.00.00.00 Execução dos Atos Potenciais Ativos 564.909.749,60 C 0,00 14.436,29 564.924.185,89 C
+8.1.1.1.0.00.00.00 Execução de Garantias e Contragarantias Recebidas 333.353,71 C 0,00 14.436,29 347.790,00 C
+8.1.1.1.1.00.00.00 Execução de Garantias e Contragarantias Recebidas - 333.353,71 C 0,00 14.436,29 347.790,00 C
+8.1.1.1.1.01.00.00 Execução de Garantias Recebidas no País 333.353,71 C 0,00 14.436,29 347.790,00 C
+8.1.1.1.1.01.09.00 Cauções a Executar 2.298,00 C 0,00 0,00 2.298,00 C
+8.1.1.1.1.01.15.00 Apólices de Seguros a Executar 331.055,71 C 0,00 14.436,29 345.492,00 C
+8.1.1.9.0.00.00.00 Execução de outros Atos Potenciais Ativos 564.576.395,89 C 0,00 0,00 564.576.395,89 C
+8.1.1.9.1.00.00.00 Execução de outros Atos Potenciais Ativos - 564.576.395,89 C 0,00 0,00 564.576.395,89 C
+8.1.1.9.1.01.00.00 Receitas Arrecadadas Pelo Tesouro a Receber 558.930.631,94 C 0,00 0,00 558.930.631,94 C
+8.1.1.9.1.02.00.00 Receitas Arrecadadas Pelo Tesouro Recebidas 5.645.763,95 C 0,00 0,00 5.645.763,95 C
+8.1.2.0.0.00.00.00 Execução dos Atos Potenciais Passivos 62.219.594,81 C 1.622.135,66 2.427.725,53 63.025.184,68 C
+8.1.2.3.0.00.00.00 Execução de Obrigações Contratuais 62.219.594,81 C 1.622.135,66 2.427.725,53 63.025.184,68 C
+8.1.2.3.1.00.00.00 Execução de Obrigações - Consolidação 62.219.594,81 C 1.622.135,66 2.427.725,53 63.025.184,68 C
+8.1.2.3.1.04.00.00 Contratos de Fornecimento de Bens e Serviços 62.219.594,81 C 1.622.135,66 2.427.725,53 63.025.184,68 C
+8.1.2.3.1.04.01.00 Contratos de Fornecimento de Bens e Serviços a 58.485.407,15 C 811.067,83 808.481,96 58.482.821,28 C
+8.1.2.3.1.04.02.00 Contratos de Fornecimento de Bens e Serviços 3.734.187,66 C 811.067,83 1.619.243,57 4.542.363,40 C
+8.1.2.3.1.04.02.01 Contratos de Fornecimento de Bens e Serviços 118.914,24 C 811.067,83 811.067,83 118.914,24 C
+8.1.2.3.1.04.02.02 Contratos de Fornecimento de Bens e Serviços Pagos 3.615.273,42 C 0,00 808.175,74 4.423.449,16 C
+8.2.0.0.0.00.00.00 Execução da  Administração Financeira 29.051.674.110,08 C 5.705.511.112,86 6.236.445.797,02 29.582.608.794,24 C
+8.2.1.0.0.00.00.00 Execução das Disponibilidades por  Destinação 3.032.005.726,39 C 2.068.280.767,66 2.392.816.502,42 3.356.541.461,15 C
+8.2.1.1.0.00.00.00 Execução da  Disponibilidade de Recursos 3.032.005.726,39 C 2.068.280.767,66 2.392.816.502,42 3.356.541.461,15 C
+8.2.1.1.1.00.00.00 Disponibilidade por  Destinação de Recursos 81.256.074,50 D 844.940.520,53 849.006.642,15 77.189.952,88 D
+8.2.1.1.1.01.00.00 Disponibilidade por  Destinação de Recursos do 159.761.200,61 C 844.940.520,53 849.006.642,15 163.827.322,23 C
+8.2.1.1.1.02.00.00 Disponibilidade por  Destinação de Recursos de 241.017.275,11 D 0,00 0,00 241.017.275,11 D
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 19 de 
+23
+
+[página 20]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+8.2.1.1.2.00.00.00 Disponibilidade por  Destinação de Recursos 7.546.453,28 C 634.055.443,71 634.117.630,34 7.608.639,91 C
+8.2.1.1.2.01.00.00 Disponibilidade por  Destinação de Recursos 7.514.042,84 C 317.012.285,72 317.099.675,19 7.601.432,31 C
+8.2.1.1.2.02.00.00 Disponibilidade por  Destinação de Recursos 32.410,44 C 317.043.157,99 317.017.955,15 7.207,60 C
+8.2.1.1.3.00.00.00 Disponibilidade por  Destinação de Recursos 438.325.238,22 C 453.506.570,58 457.917.838,29 442.736.505,93 C
+8.2.1.1.3.01.00.00 Disponibilidade por  Destinação de Recursos 112.604.958,68 C 321.243.881,46 322.307.916,92 113.668.994,14 C
+8.2.1.1.3.03.00.00 Disponibilidade por  Destinação de Recursos 325.720.279,54 C 132.262.689,12 135.609.921,37 329.067.511,79 C
+8.2.1.1.4.00.00.00 Disponibilidade por  Destinação de Recursos Utilizada 2.657.847.192,15 C 5.578.232,84 321.574.391,64 2.973.843.350,95 C
+8.2.1.1.4.01.00.00 Disponibilidade por  Destinação de Recursos Utilizada 2.657.847.192,15 C 5.578.232,84 321.574.391,64 2.973.843.350,95 C
+8.2.1.1.5.00.00.00 Disponibilidade por  Destinação de Recursos 9.542.917,24 C 130.200.000,00 130.200.000,00 9.542.917,24 C
+8.2.1.1.5.02.00.00 DDR Comprometida com  Transferência Recursos da 51.629,32 C 0,00 0,00 51.629,32 C
+8.2.1.1.5.03.00.00 DDR Comprometida com  Transferência Recursos entre 9.491.287,92 C 130.200.000,00 130.200.000,00 9.491.287,92 C
+8.2.2.0.0.00.00.00 Execução da  Programação Financeira 24.325.681.739,00 C 3.637.227.362,51 3.640.829.640,89 24.329.284.017,38 C
+8.2.2.1.0.00.00.00 Cronograma de Execução Mensal de Desembolso 24.325.681.739,00 C 3.637.227.362,51 3.640.829.640,89 24.329.284.017,38 C
+8.2.2.1.1.00.00.00 Execução do  Cronograma de Desembolso Mensal 691.172.318,43 C 83.521.356,14 166.733.595,46 774.384.557,75 C
+8.2.2.1.1.01.00.00 Programação de Desembolso Mensal - Despesas 691.172.318,43 C 83.521.356,14 166.733.595,46 774.384.557,75 C
+8.2.2.1.1.01.02.00 Programação de Desembolso Mensal - Despesas 691.172.318,43 C 83.521.356,14 166.733.595,46 774.384.557,75 C
+8.2.2.1.1.01.02.03 Cota Empenho Solicitada Aprovada a Liberar - UG 147.332,74 C 83.467.417,20 83.320.117,20 32,74 C
+8.2.2.1.1.01.02.04 Cota Empenho Solicitada Aprovada Liberada - UG 691.024.985,69 C 53.938,94 83.413.478,26 774.384.525,01 C
+8.2.2.1.9.00.00.00 Outros Controles - Cronograma de Execução Mensal de 23.634.509.420,57 C 3.553.706.006,37 3.474.096.045,43 23.554.899.459,63 C
+8.2.2.1.9.01.00.00 Recebimento de Cotas Decorrentes do  Orçamento 23.634.509.420,57 C 3.553.706.006,37 3.474.096.045,43 23.554.899.459,63 C
+8.2.2.1.9.01.01.00 Limite Para Controle de Empenho - UG Central 3.360.964.720,57 C 126.153.092,89 43.541.233,30 3.278.352.860,98 C
+8.2.2.1.9.01.01.01 Limite Para Concessão de Empenho a Programar - UG 950.000,00 C 600.379,73 600.379,73 950.000,00 C
+8.2.2.1.9.01.01.02 Limite Programado Para Empenho - UG Central 3.360.014.720,57 C 125.552.713,16 42.940.853,57 3.277.402.860,98 C
+8.2.2.1.9.01.02.00 Limite Para Controle de Liquidação - UG Central 4.052.137.039,00 C 370.552.986,79 371.153.366,52 4.052.737.418,73 C
+8.2.2.1.9.01.02.01 Limite a Programar Para Liquidação -UG Central 950.000,00 C 600.379,73 600.379,73 950.000,00 C
+8.2.2.1.9.01.02.02 Limite Programado Para Liquidação - UG Central 4.051.187.039,00 C 369.952.607,06 370.552.986,79 4.051.787.418,73 C
+8.2.2.1.9.01.03.00 Limite Para Controle de Pagamento - UG Central 4.052.137.039,00 C 370.552.986,79 371.153.366,52 4.052.737.418,73 C
+8.2.2.1.9.01.03.01 Limite a Programar Para Concessão de Pagamento -UG 950.000,00 C 600.379,73 600.379,73 950.000,00 C
+8.2.2.1.9.01.03.02 Limite Programado Para Concessão de Pagamento - UG 4.051.187.039,00 C 369.952.607,06 370.552.986,79 4.051.787.418,73 C
+8.2.2.1.9.01.05.00 Limite Para Controle de Empenho - UG Executora 4.066.896.544,00 C 1.094.990.859,73 1.095.591.239,46 4.067.496.923,73 C
+8.2.2.1.9.01.05.01 Limite Programado Para Empenho - UG Executora 1.371.960.146,72 C 358.980.348,84 43.121.629,99 1.056.101.427,87 C
+8.2.2.1.9.01.05.02 Programado a Empenhar - UG Executora 87.905,12 C 83.559.804,54 83.516.472,09 44.572,67 C
+8.2.2.1.9.01.05.03 Empenhado a Liquidar - UG Executora 5.836.174,73 C 317.013.454,33 317.075.640,96 5.898.361,36 C
+8.2.2.1.9.01.05.04 Empenho Liquidadas a Pagar - UG Executura 126.106.887,82 C 321.192.747,73 322.307.916,92 127.222.057,01 C
+8.2.2.1.9.01.05.05 Liquidadas Pagas - UG Executura 2.547.195.924,61 C 5.578.232,84 320.903.308,05 2.862.520.999,82 C
+8.2.2.1.9.01.05.11 Limite Conta Corrente Orçamentário Comprometido 9.805.502,14 C 561.379,95 1.479.572,45 10.723.694,64 C
+8.2.2.1.9.01.05.12 Limite Conta Corrente Orçamentário Comprometido 5.594.132,50 C 1.616.754,57 1.493.764,54 5.471.142,47 C
+8.2.2.1.9.01.05.13 Programação de Desembolso Liquidado 4.211.369,64 C 14.192,09 1.055.374,62 5.252.552,17 C
+8.2.2.1.9.01.05.14 Programação de Desembolso a Pagar 5.594.132,50 C 1.522.902,43 1.484.872,45 5.556.102,52 C
+8.2.2.1.9.01.05.15 Programação de Desembolso Pagos 4.211.369,64 C 5.300,00 961.522,48 5.167.592,12 C
+8.2.2.1.9.01.05.16 Limite CCO Comprometido com  Empenho a Liquidar 9.805.502,14 D 1.479.572,45 561.379,95 10.723.694,64 D
+8.2.2.1.9.01.05.17 Desembolso No Empenho a Pagar 9.805.502,14 D 1.479.572,45 561.379,95 10.723.694,64 D
+8.2.2.1.9.01.05.18 Limite de Conta Corrente Orçamentário 5.904.002,86 C 1.986.597,51 1.068.405,01 4.985.810,36 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 20 de 
+23
+
+[página 21]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+8.2.2.1.9.01.06.00 Limite Para Liquidação - UG Executora 4.051.187.039,00 C 895.021.932,22 895.622.311,95 4.051.787.418,73 C
+8.2.2.1.9.01.06.01 Limite Programado a Liquidar 1.377.884.226,57 C 790.707.391,84 474.867.527,17 1.062.044.361,90 C
+8.2.2.1.9.01.06.02 Limite Programado Liquidado 2.673.302.812,43 C 104.314.540,38 420.754.784,78 2.989.743.056,83 C
+8.2.2.1.9.01.07.00 Limite para  Pagamento - UG Executora 4.051.187.039,00 C 696.434.147,95 697.034.527,68 4.051.787.418,73 C
+8.2.2.1.9.01.07.01 Limite Programado Para Pagamento 1.503.991.114,39 C 690.855.915,11 376.131.219,63 1.189.266.418,91 C
+8.2.2.1.9.01.07.03 Concessão Para Pagamento - Liberada e Paga por NOB 2.547.195.924,61 C 5.578.232,84 320.903.308,05 2.862.520.999,82 C
+8.2.4.0.0.00.00.00 Controles da  Arrecadação 1.693.986.644,69 C 2.982,69 202.799.653,71 1.896.783.315,71 C
+8.2.4.5.0.00.00.00 Cont de Rec Realizada P/Classif Orç Receita Rss 1.693.986.644,69 C 2.982,69 202.799.653,71 1.896.783.315,71 C
+8.2.4.5.1.00.00.00 Cont de Rec Realizada P/Classif Orç Receita Rss 1.693.986.644,69 C 2.982,69 202.799.653,71 1.896.783.315,71 C
+8.9.0.0.0.00.00.00 Outros Controles 21.754.751.971,65 C 1.066.974.513,27 3.011.206.498,66 23.698.983.957,04 C
+8.9.1.0.0.00.00.00 Execução de Responsabilidade por  Valores, Títulos e 1.915.308.060,12 C 2.434.377,84 208.337.162,81 2.121.210.845,09 C
+8.9.1.1.0.00.00.00 Execução de Responsabilidade com  Terceiros por 1.914.683.640,44 C 2.044.847,82 207.947.632,79 2.120.586.425,41 C
+8.9.1.1.9.00.00.00 Outras Responsabilidades com  Terceiros 1.914.683.640,44 C 2.044.847,82 207.947.632,79 2.120.586.425,41 C
+8.9.1.1.9.01.00.00 Recebidos de Terceiros 325.535.173,06 C 2.044.847,82 5.392.080,07 328.882.405,31 C
+8.9.1.1.9.01.01.00 Depósitos em Caução 39.192,31 C 0,00 0,00 39.192,31 C
+8.9.1.1.9.01.02.00 Depósitos Judiciais 75.041,84 C 0,00 0,00 75.041,84 C
+8.9.1.1.9.01.04.00 Depósitos a Identificar 10.232,93 C 5.795,57 0,00 4.437,36 C
+8.9.1.1.9.01.45.00 Pensão Alimentícia e Decisão Judicial 580.592,23 C 233.649,24 233.649,24 580.592,23 C
+8.9.1.1.9.01.54.00 Pagamento de Faturas Referente Nob de Regularização 0,00 38.031,50 38.031,50 0,00
+8.9.1.1.9.01.62.00 Empréstimo Entre Conta Única e Conta Especial 290.411.980,26 C 1.239.041,88 4.723.154,21 293.896.092,59 C
+8.9.1.1.9.01.86.00 Depósitos Judiciais - Folha de Pagamento Rubrica 8014 141.565,83 C 434.746,32 397.245,12 104.064,63 C
+8.9.1.1.9.01.99.00 Outros Depósitos 34.276.567,66 C 93.583,31 0,00 34.182.984,35 C
+8.9.1.1.9.02.00.00 Outras Execucões de Responsabilidades com  Terceiros 1.589.148.467,38 C 0,00 202.555.552,72 1.791.704.020,10 C
+8.9.1.1.9.02.11.00 Direito a Receber pela Baixa por  Pagamento - RSS 1.589.148.467,38 C 0,00 202.555.552,72 1.791.704.020,10 C
+8.9.1.2.0.00.00.00 Execução de Responsabilidade de Terceiros por 624.419,68 C 389.530,02 389.530,02 624.419,68 C
+8.9.1.2.1.00.00.00 Execução de Adiantamentos/Suprimentos de Fundos 2.200,00 C 0,00 0,00 2.200,00 C
+8.9.1.2.1.01.00.00 Adiantamentos Concedidos a Comprovar 2.200,00 C 0,00 0,00 2.200,00 C
+8.9.1.2.9.00.00.00 Execução de outras Responsabilidades de Terceiros 622.219,68 C 389.530,02 389.530,02 622.219,68 C
+8.9.1.2.9.01.00.00 Concedidos a Terceiros 622.219,68 C 389.530,02 389.530,02 622.219,68 C
+8.9.1.2.9.01.02.00 Depósitos Judiciais 0,00 389.530,02 389.530,02 0,00
+8.9.1.2.9.01.99.00 Outros Depósitos 622.219,68 C 0,00 0,00 622.219,68 C
+8.9.9.0.0.00.00.00 Demais Controles 19.839.443.911,53 C 1.064.540.135,43 2.802.869.335,85 21.577.773.111,95 C
+8.9.9.1.0.00.00.00 Controle do  Mov. Financeiro das Contas Extra- 9.741.187.719,66 C 7.302.653,95 1.167.508.847,97 10.901.393.913,68 C
+8.9.9.1.1.00.00.00 Ativo Financeiro 1.695.142.104,77 C 0,00 203.233.318,59 1.898.375.423,36 C
+8.9.9.1.1.15.00.00 Receita Própria a Receber - Movimento Credor 1.693.942.667,34 C 0,00 202.843.788,57 1.896.786.455,91 C
+8.9.9.1.1.28.00.00 Depósito a Terceiros - Mov Credor 1.199.437,43 C 0,00 389.530,02 1.588.967,45 C
+8.9.9.1.2.00.00.00 Passivo Financeiro 3.692.218.852,05 C 1.721.437,84 439.473.919,74 4.129.971.333,95 C
+8.9.9.1.2.01.00.00 Consignações do  Exercício - Movimento Credor 968.951.044,05 C 40.392,63 117.352.155,59 1.086.262.807,01 C
+8.9.9.1.2.02.00.00 Depósitos de Diversas Origens - Movimento Credor 49.964.995,57 C 1.391.605,53 5.392.080,07 53.965.470,11 C
+8.9.9.1.2.03.00.00 Despesas Liquidadas a Pagar - Movimento Credor 2.673.298.780,72 C 289.439,68 316.729.684,08 2.989.739.025,12 C
+8.9.9.1.2.31.00.00 Outros Credores e Entidades a Curto Prazo - Mc 4.031,71 C 0,00 0,00 4.031,71 C
+8.9.9.1.3.00.00.00 Contrapartida Controle das Contas Financeiras 4.353.826.762,84 C 5.581.216,11 524.801.609,64 4.873.047.156,37 C
+8.9.9.1.3.01.00.00 Controle das Contas do  Ativo e Passivo Financeiro Mc 4.353.826.762,84 C 5.581.216,11 524.801.609,64 4.873.047.156,37 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 21 de 
+23
+
+[página 22]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+8.9.9.2.0.00.00.00 Execução de outros Controle Orçamentário 2.752.626.011,82 C 326.822.114,30 643.262.358,70 3.069.066.256,22 C
+8.9.9.2.2.00.00.00 Estorno Parcial e Despesas Cancelada 2.752.025.632,09 C 326.822.114,30 643.262.358,70 3.068.465.876,49 C
+8.9.9.2.2.01.00.00 Estorno Parcial de Liquidação 112.604.746,58 C 321.243.881,46 322.307.916,92 113.668.782,04 C
+8.9.9.2.2.02.00.00 Estorno Parcial de Pagamento 2.639.420.885,51 C 5.578.232,84 320.954.441,78 2.954.797.094,45 C
+8.9.9.2.4.00.00.00 Limite de Créditos Adicionais 600.379,73 C 0,00 0,00 600.379,73 C
+8.9.9.2.4.02.00.00 Limite de Créditos Adicionais por  Excesso de 600.379,73 C 0,00 0,00 600.379,73 C
+8.9.9.3.0.00.00.00 Controle  Para Relatórios de Previdência Servidor 244.952.557,77 C 29.934,26 29.751.174,46 274.673.797,97 C
+8.9.9.3.1.00.00.00 Controle para Relatórios de Consignação 244.952.557,77 C 29.934,26 29.751.174,46 274.673.797,97 C
+8.9.9.3.1.01.00.00 Previdência Servidor-RPPS 244.798.185,89 C 29.934,26 29.722.396,16 274.490.647,79 C
+8.9.9.3.1.02.00.00 Previdência INSS 154.371,88 C 0,00 28.778,30 183.150,18 C
+8.9.9.4.0.00.00.00 Controles Diversos de Restos a Pagar 8.607.469,42 C 0,00 0,00 8.607.469,42 C
+8.9.9.4.1.00.00.00 Liberação de Saldo Financeiro 6.810.014,65 C 0,00 0,00 6.810.014,65 C
+8.9.9.4.1.04.00.00 Liberação de Saldo Financeiro Pelo Ordenador 2015 e 6.810.014,65 C 0,00 0,00 6.810.014,65 C
+8.9.9.4.2.00.00.00 Controle por  Subelemento de RPNP Liquidado 1.797.454,77 C 0,00 0,00 1.797.454,77 C
+8.9.9.4.2.01.00.00 Controle por  Subelemento de RPNP Liquidado: Nº da 599.151,59 C 0,00 0,00 599.151,59 C
+8.9.9.4.2.02.00.00 Controle por  Subelemento de RPNP Liquidado: dotação 599.151,59 C 0,00 0,00 599.151,59 C
+8.9.9.4.2.03.00.00 Controle por  Subelemento de RPNP Liquidado: dotação 599.151,59 C 0,00 0,00 599.151,59 C
+8.9.9.5.0.00.00.00 Outros Controles Extra Orçamentaria 1.766.197.514,80 C 199.541.768,23 401.494.409,04 1.968.150.155,61 C
+8.9.9.5.1.00.00.00 Controle de Saldo Receita Extra Orçamentaria 50.937.057,36 C 1.391.605,53 5.743.578,59 55.289.030,42 C
+8.9.9.5.2.00.00.00 Controle Extra Orçamentaria - Folha de Pagamento 1.715.260.457,44 C 198.150.162,70 395.750.830,45 1.912.861.125,19 C
+8.9.9.5.2.01.00.00 Controle - Adiantamento Líquido Negativo 25.651,06 D 27.232,91 0,00 52.883,97 D
+8.9.9.5.2.04.00.00 Controle dos Pagamentos por  NOB da  OBF Parcelada 0,00 197.668.398,04 197.668.398,04 0,00
+8.9.9.5.2.05.00.00 Controle dos Pagamentos por  NOB da  OBF Parcelada 1.691.411.990,57 C 165.009,71 197.503.388,33 1.888.750.369,19 C
+8.9.9.5.2.06.00.00 Controle dos Pagamentos por  NEX da  OBF Parcelada 0,00 289.522,04 289.522,04 0,00
+8.9.9.5.2.07.00.00 Controle dos Pagamentos por  NEX da  OBF Parcelada 23.874.117,93 C 0,00 289.522,04 24.163.639,97 C
+8.9.9.6.0.00.00.00 Controle de Bloqueios Judiciais 20.875,98 C 0,00 0,00 20.875,98 C
+8.9.9.6.2.00.00.00 Apreensão de Recursos por  Decisão Judicial-Obrigação 20.875,98 C 0,00 0,00 20.875,98 C
+8.9.9.7.0.00.00.00 Controle das Certidões de Crédito Salariais e 1.159.523,15 C 0,00 0,00 1.159.523,15 C
+8.9.9.7.2.00.00.00 Controle de Precatórios 1.159.523,15 C 0,00 0,00 1.159.523,15 C
+8.9.9.7.2.01.00.00 Controle de Precatórios 1.159.523,15 C 0,00 0,00 1.159.523,15 C
+8.9.9.7.2.01.02.00 Controle de Precatórios Sobre Estado 1.159.523,15 C 0,00 0,00 1.159.523,15 C
+8.9.9.8.0.00.00.00 Controle da  Programação da  Receita 5.079.400.176,00 C 240.249.703,79 240.249.703,79 5.079.400.176,00 C
+8.9.9.8.1.00.00.00 Controle da  Programação da  Receita por  Classificação 4.052.137.039,00 C 240.249.703,79 240.249.703,79 4.052.137.039,00 C
+8.9.9.8.1.01.00.00 Receita Programada a Realizar por  Classif.Da Receita 1.912.675.878,10 C 239.986.433,48 263.270,31 1.672.952.714,93 C
+8.9.9.8.1.01.01.00 Receita Orçamentária Programada Prevista - 1.912.675.878,10 C 239.986.433,48 263.270,31 1.672.952.714,93 C
+8.9.9.8.1.01.01.01 Rec. Progr. Prevista por  Classif.Receita - Janeiro 89.429.508,10 C 0,00 0,00 89.429.508,10 C
+8.9.9.8.1.01.01.02 Rec. Progr. Prevista por  Classif.Receita - Fevereiro 39.263.039,73 D 0,00 0,00 39.263.039,73 D
+8.9.9.8.1.01.01.03 Rec. Progr. Prevista por  Classif.Receita - Março 15.212.703,34 D 0,00 0,00 15.212.703,34 D
+8.9.9.8.1.01.01.04 Rec. Progr. Prevista por  Classif.Receita - Abril 49.526.666,58 C 0,00 0,00 49.526.666,58 C
+8.9.9.8.1.01.01.05 Rec. Progr. Prevista por  Classif.Receita - Maio 31.126.309,23 D 0,00 0,00 31.126.309,23 D
+8.9.9.8.1.01.01.06 Rec. Progr. Prevista por  Classif.Receita - Junho 23.938.060,02 D 0,00 0,00 23.938.060,02 D
+8.9.9.8.1.01.01.07 Rec. Progr. Prevista por  Classif.Receita - Julho 182.697.237,88 C 0,00 0,00 182.697.237,88 C
+8.9.9.8.1.01.01.08 Rec. Progr. Prevista por  Classif.Receita - Agosto 113.457.184,22 C 0,00 0,00 113.457.184,22 C
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 22 de 
+23
+
+[página 23]
+11305 - MATO GROSSO PREVIDÊNCIA
+CÓD.CONTABIL DESCRIÇÃO SALDO ANTERIOR DÉBITO CRÉDITO SALDO ATUAL
+8.9.9.8.1.01.01.09 Rec. Progr. Prevista por  Classif.Receita - Setembro 365.201.459,42 C 239.986.433,48 263.270,31 125.478.296,25 C
+8.9.9.8.1.01.01.10 Rec. Progr. Prevista por  Classif.Receita - Outubro 313.841.056,42 C 0,00 0,00 313.841.056,42 C
+8.9.9.8.1.01.01.11 Rec. Progr. Prevista por  Classif.Receita - Novembro 364.270.032,42 C 0,00 0,00 364.270.032,42 C
+8.9.9.8.1.01.01.12 Rec. Progr. Prevista por  Classif. Receita - Dezembro 543.792.845,38 C 0,00 0,00 543.792.845,38 C
+8.9.9.8.1.02.00.00 Receita Programada Realizada - Classif. Receita 2.139.461.160,90 C 263.270,31 239.986.433,48 2.379.184.324,07 C
+8.9.9.8.1.02.01.00 Receita Orçamentária Programada Prevista Adicional - 2.139.461.160,90 C 263.270,31 239.986.433,48 2.379.184.324,07 C
+8.9.9.8.1.02.01.01 Rec. Progr. Realizada por  Classif.Receita - Janeiro 195.433.967,32 C 0,00 0,00 195.433.967,32 C
+8.9.9.8.1.02.01.02 Rec. Progr. Realizada por  Classif.Receita - Fevereiro 261.174.969,15 C 0,00 0,00 261.174.969,15 C
+8.9.9.8.1.02.01.03 Rec. Progr. Realizada por  Classif.Receita - Março 236.203.707,76 C 0,00 0,00 236.203.707,76 C
+8.9.9.8.1.02.01.04 Rec. Progr. Realizada por  Classif.Receita - Abril 213.232.717,84 C 0,00 0,00 213.232.717,84 C
+8.9.9.8.1.02.01.05 Rec. Progr. Realizada por  Classif.Receita - Maio 260.012.910,65 C 0,00 0,00 260.012.910,65 C
+8.9.9.8.1.02.01.06 Rec. Progr. Realizada por  Classif.Receita - Junho 346.001.943,44 C 0,00 0,00 346.001.943,44 C
+8.9.9.8.1.02.01.07 Rec. Progr. Realizada por  Classif.Receita - Julho 387.724.144,54 C 0,00 0,00 387.724.144,54 C
+8.9.9.8.1.02.01.08 Rec. Progr. Realizada por  Classif.Receita - Agosto 239.676.800,20 C 0,00 0,00 239.676.800,20 C
+8.9.9.8.1.02.01.09 Rec. Progr. Realizada por  Classif.Receita - Setembro 0,00 263.270,31 239.986.433,48 239.723.163,17 C
+8.9.9.8.3.00.00.00 Controle Previsão Inicial da  Receita de Cotas 1.027.263.137,00 C 0,00 0,00 1.027.263.137,00 C
+8.9.9.8.3.01.00.00 Controle Previsão Inicial da  Receita de Cotas 1.027.263.137,00 C 0,00 0,00 1.027.263.137,00 C
+8.9.9.9.0.00.00.00 Outros Demais Controles 245.292.062,93 C 290.593.960,90 320.602.841,89 275.300.943,92 C
+8.9.9.9.1.00.00.00 Controle Detalhamento de Despesas e Teto Financeiro 0,00 260.400.000,00 260.400.000,00 0,00
+8.9.9.9.1.03.00.00 Controle do  Teto Financeiro por  Grupo de Despesa a 0,00 130.200.000,00 130.200.000,00 0,00
+8.9.9.9.1.04.00.00 Controle do  Teto Financeiro por  Grupo de Despesa a 0,00 130.200.000,00 130.200.000,00 0,00
+8.9.9.9.4.00.00.00 Controle de Consignações Previdência por  Credor 245.147.341,36 C 29.761.160,07 59.482.400,27 274.868.581,56 C
+8.9.9.9.4.01.00.00 Consignações da  Previdência a Pagar 223.677,43 C 29.761.160,07 29.751.174,46 213.691,82 C
+8.9.9.9.4.02.00.00 Consignações da  Previdência Pagas 244.923.663,93 C 0,00 29.731.225,81 274.654.889,74 C
+8.9.9.9.9.00.00.00 Outros Demais Controles Diversos 144.721,57 C 432.800,83 720.441,62 432.362,36 C
+8.9.9.9.9.04.00.00 PAGAMENTOS EXTRAORÇAMENTÁRIOS POR Nº 144.721,57 C 432.800,83 720.441,62 432.362,36 C
+8.9.9.9.9.04.01.00 PAGAMENTOS EXTRAORÇAMENTÁRIOS - 144.721,57 C 432.800,83 720.441,62 432.362,36 C
+8.9.9.9.9.04.01.01 Despesas Extraorçamentárias a Pagar - por Nº Processo 137.516,03 C 432.800,83 397.245,12 101.960,32 C
+8.9.9.9.9.04.01.02 Despesas Extraorçamentárias Pagas - por Nº Processo 7.205,54 C 0,00 323.196,50 330.402,04 C
+TOTAL GERAL 0,00 23.461.392.002,82 23.461.392.002,82 0,00
+SECRETARIA ADJUNTA DA CONTADORIA GERAL DO ESTADO - SACE/SEFAZ
+FIP 215 - Balancete Mensal de Verificação
+*Exercício igual a 2022
+Unidade Orçamentária igual a 11305
+*Mês Contábil (1-Execução / 2-Apuração / 3-Execução + Apuração / 4-Encerramento) igual a Execução + Apuração
+*Mês de Referência igual a Setembro
+MTI 24/10/2022 11:13 cristinadantas
+      Página: 23 de 
+23

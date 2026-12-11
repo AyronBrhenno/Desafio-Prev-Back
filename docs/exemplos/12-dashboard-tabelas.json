@@ -1,0 +1,83 @@
+{
+  "por_servico": [
+    {
+      "codigo": "MTP03",
+      "servico": "Pensão por morte",
+      "quantidade": 4,
+      "percentual": 100.0
+    }
+  ],
+  "por_situacao": [
+    {
+      "situacao": "RESPONDIDA",
+      "rotulo": "Respondida",
+      "quantidade": 2,
+      "percentual": 50.0
+    },
+    {
+      "situacao": "REPROVADA",
+      "rotulo": "Reprovada pela revisão",
+      "quantidade": 1,
+      "percentual": 25.0
+    },
+    {
+      "situacao": "AGUARDANDO_COMPLEMENTACAO",
+      "rotulo": "Aguardando complementação",
+      "quantidade": 1,
+      "percentual": 25.0
+    }
+  ],
+  "pendencias_documentais": [
+    {
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Comprovante de endereço residencial ou declaração de residência.",
+      "abertas": 1,
+      "total": 1
+    },
+    {
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Declaração de acúmulo/não acúmulo de cargos e benefícios.",
+      "abertas": 1,
+      "total": 1
+    },
+    {
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Termo de ciência e consentimento de uso de dados pessoais.",
+      "abertas": 1,
+      "total": 1
+    },
+    {
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Documento de identificação oficial com foto (RG, CNH, CIN ou registro profissional).",
+      "abertas": 1,
+      "total": 1
+    },
+    {
+      "tipo": "documento_ausente",
+      "descricao": "Documento não identificado: Requerimento para Auxílio Pensão por Morte.",
+      "abertas": 1,
+      "total": 1
+    }
+  ],
+  "aprovacoes_reprovacoes": [
+    {
+      "codigo": "MTP03",
+      "servico": "Pensão por morte",
+      "aprovadas": 2,
+      "reprovadas": 1,
+      "correcoes": 0,
+      "taxa_aprovacao": 0.6667
+    }
+  ],
+  "tempos_por_categoria": [
+    {
+      "codigo": "MTP03",
+      "servico": "Pensão por morte",
+      "concluidas": 4,
+      "media_h": 0.0,
+      "min_h": 0.0,
+      "max_h": 0.0,
+      "media_ate_resposta_h": 0.0
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "coletado_em": "2026-12-11T12:18:13.187512+00:00",
+  "ambiente": "HTTP real no Docker; sem mocks",
+  "operacoes": [
+    {
+      "id": "1bf4ff9f-d2f3-48b8-a8e1-8759559d0bb6",
+      "ferramenta": "RAG_INDEXAR",
+      "situacao": "concluida",
+      "solicitacao_id": null,
+      "execucao_id": null,
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "RAG_INDEXAR",
+          "execucao_n8n": "246"
+        }
+      ],
+      "resultado": {
+        "chunks": 119,
+        "modelo": "openai:text-embedding-3-small:768",
+        "embeddings_novos": 0,
+        "suspeitos_injecao": 0
+      }
+    },
+    {
+      "id": "10865975-480c-4758-b123-561a08e3f99d",
+      "ferramenta": "NOTIFICAR",
+      "situacao": "concluida",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "execucao_id": null,
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "NOTIFICAR",
+          "execucao_n8n": "245"
+        }
+      ],
+      "resultado": {
+        "estado": "aguardando_aprovacao_humana",
+        "notificada": false
+      }
+    },
+    {
+      "id": "645ef23c-35a1-487a-8f5d-8bde11310d2c",
+      "ferramenta": "REVISAO",
+      "situacao": "concluida",
+      "solicitacao_id": "107d04e4-cc67-4638-88b2-f202a8f1322f",
+      "execucao_id": null,
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "REVISAO",
+          "execucao_n8n": "244"
+        }
+      ],
+      "resultado": {
+        "estado": "aguardando_aprovacao_humana",
+        "notificada": false
+      }
+    },
+    {
+      "id": "cb38d61f-e7c4-4009-8863-3958155e6d2c",
+      "ferramenta": "MONITORAR",
+      "situacao": "concluida",
+      "solicitacao_id": null,
+      "execucao_id": null,
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "MONITORAR",
+          "execucao_n8n": "243"
+        }
+      ],
+      "resultado": {
+        "estado": "concluido",
+        "falhas": 0,
+        "alterados": 0,
+        "verificados": 0,
+        "publicacao_automatica": false
+      }
+    },
+    {
+      "id": "a2bce9d5-cc35-4c35-93f8-fca244006c09",
+      "ferramenta": "RELATORIO",
+      "situacao": "concluida",
+      "solicitacao_id": null,
+      "execucao_id": null,
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "RELATORIO",
+          "execucao_n8n": "241"
+        }
+      ],
+      "resultado": {
+        "estado": "aguardando_revisao",
+        "versao": 1,
+        "relatorio_id": "3f07ff52-26c9-4c8f-93e6-48836db76b2b",
+        "revisao_humana_obrigatoria": true
+      }
+    },
+    {
+      "id": "9dd84d05-8895-4ab7-aed5-0cb13059e8c7",
+      "ferramenta": "AUDITAR",
+      "situacao": "concluida",
+      "solicitacao_id": null,
+      "execucao_id": null,
+      "tentativas": 1,
+      "workflows": [
+        {
+          "workflow": "AUDITAR",
+          "execucao_n8n": "242"
+        }
+      ],
+      "resultado": {
+        "integra": true,
+        "eventos_verificados": 744,
+        "primeiro_inconsistente": null
+      }
+    }
+  ],
+  "nota": "Monitorar retornou zero fontes cadastradas; revisao/notificacao nao aprovaram o pedido; relatorio permanece minuta para aprovacao humana."
+}

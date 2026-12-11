@@ -1,0 +1,1600 @@
+arquivo: documentos_originais/mt-prev/ALM_202509_relatório_v3_5296ef40.pdf
+
+[página 1]
+0 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MTPREV 
+ESTUDO DE ALM 2025 
+(ASSET LIABILITY MANAGEMENT) 
+08/09/2025 
+
+
+[página 2]
+1 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+ 
+ ÍNDICE 
+ 
+0 
+CONCEITO DE ALM 
+2 
+I 
+INTRODUÇÃO 
+3 
+II 
+O MODELO DE ALM 
+6 
+II.1 FRONTEIRA EFICIENTE DE MARKOWITZ 
+6 
+III 
+DIAGNÓSTICO DA SITUAÇÃO DO PLANO PREVIDENCIÁRIO  
+11 
+III.1 HEDGE (PROTEÇÃO) DO PASSIVO DO PLANO PREVIDENCIÁRIO 
+11 
+III.2 SEGMENTO DE RENDA FIXA 
+13 
+III.3 SEGMENTO DE RENDA VARIÁVEL 
+14 
+III.4 SEGMENTO DE INVESTIMENTOS NO EXTERIOR 
+15 
+III.5 SEGMENTO DE INVESTIMENTOS ESTRUTURADOS 
+16 
+III.6 SEGMENTO DE FUNDOS DE INVESTIMENTOS IMOBILIÁRIOS 
+16 
+III.7 RESULTADO DO HEDGE (PROTEÇÃO) DO PASSIVO 
+17 
+III.8 CONSOLIDAÇÃO DAS SUGESTÕES DE ALOCAÇÕES  
+17 
+IV 
+CONSIDERAÇÕES FINAIS 
+18 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+[página 3]
+2 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+O – CONCEITO DE ALM 
+O que é ALM ? 
+É a sigla para Asset Liability Management (Gerenciamento de Ativos e Passivos). O 
+significado em finanças, é uma estratégia para gerenciar riscos alinhando os ativos e 
+passivos 
+Seu objetivo é propiciar um gerenciamento dos riscos financeiros de uma organização, 
+garantindo que os ativos (investimentos) sejam suficientes para cobrir os passivos 
+(obrigações financeiras). Faz-se uma análise do fluxo de receitas e despesas futuras, 
+usando simulações e hipóteses econômicas para otimizar a carteira de investimentos e 
+garantir a solvência da organização. 
+▪ Exemplo: Um RPPS usa o ALM para escolher os investimentos mais adequados para 
+garantir que terá recursos suficientes para pagar os benefícios futuros dos seus 
+membros, considerando fatores como prazos, taxas de juros, inflação, etc. 
+ 
+O passo a passo para fazer um Estudo de ALM: 
+ 
+1. Definir objetivos do ALM 
+a. Garantir liquidez (ter dinheiro para pagar obrigações no prazo). 
+b. Reduzir riscos (juros, câmbio, crédito, mercado). 
+c. Maximizar rentabilidade com segurança. 
+ 
+2. Levantar dados financeiros 
+a. Ativos: investimentos e receitas previdenciárias 
+b. Passivos: pagamentos de aposentadorias e pensões. 
+c. Prazos, taxas de juros de cada item. 
+ 
+3. Analisar descasamentos (gaps) 
+a. Comparar prazos de vencimento dos ativos e passivos. 
+b. Usar Gap de Liquidez ou Gap de Juros para ver se falta ou sobra recursos em 
+determinados períodos. 
+ 
+4. Modelar cenários (simulações de investimentos e fluxo previdenciário) 
+a. Cenário base (atual) 
+b. Cenários projetados  
+ 
+ 
+ 
+ 
+ 
+
+
+[página 4]
+3 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+I – INTRODUÇÃO 
+ 
+O presente relatório tem como objetivo apresentar os resultados da análise de Asset  
+Liability Management (ALM), voltada à gestão integrada dos ativos garantidores e dos 
+compromissos atuariais do MTPREV. A abordagem ALM tem se consolidado como uma 
+ferramenta técnica essencial para a mensuração de riscos, definição de estratégias de 
+financiamento e sustentabilidade de longo prazo dos planos previdenciários. 
+A essência do ALM consiste na compatibilização dos fluxos de ativos e passivos ao longo 
+do tempo, permitindo avaliar a capacidade de liquidez da carteira frente às 
+exigibilidades atuariais. Neste contexto, a análise considera tanto os retornos esperados 
+dos investimentos quanto sua volatilidade, prazo médio, indexadores, riscos de crédito 
+e de mercado, confrontando-os com as projeções atuariais de benefícios futuros. Trata-
+se, portanto, de uma avaliação que busca garantir a solvência intertemporal do plano, 
+por meio de uma gestão que antecipe os desequilíbrios financeiros e otimize o uso dos 
+recursos públicos afetos à previdência. 
+Esta análise fundamenta-se em abordagem determinística, com base em cenários 
+econômicos projetados a partir de parâmetros prudenciais, tais como a taxa real de 
+juros, os índices de inflação, o crescimento real da massa salarial e a evolução 
+demográfica da população de segurados. A carteira de investimentos é avaliada sob a 
+ótica de sua aderência às metas atuariais e aos dispositivos legais vigentes, em especial 
+ao disposto no art. 9º da Portaria MTP nº 1.467/2022, bem como às diretrizes 
+estabelecidas na Política Anual de Investimentos (PAI) do RPPS. 
+Importa destacar que a consolidação da metodologia de Asset Liability Management 
+(ALM) no âmbito dos Regimes Próprios de Previdência Social representa uma resposta 
+evolutiva ao aprimoramento do arcabouço normativo brasileiro, que tem exigido maior 
+robustez técnica, controle dos riscos e fortalecimento da governança previdenciária. A 
+análise aqui apresentada contribui diretamente para a qualificação das informações 
+contábeis e atuariais, o aprimoramento dos mecanismos de governança e a ampliação 
+da transparência perante os órgãos de controle e a sociedade civil. 
+Considerando a crescente complexidade do ambiente regulatório e a exigência de 
+avaliações mais estruturadas dos riscos inerentes à gestão previdenciária, entende-se 
+que a inclusão de relatórios técnicos de ALM se torna instrumento indispensável para a 
+tomada de decisão estratégica na alocação dos recursos do RPPS. Mais do que uma peça 
+acessória, trata-se de uma ferramenta que confere base técnica e previsibilidade às 
+decisões do gestor público, ao mesmo tempo em que posiciona o ente federativo de 
+forma proativa diante das futuras exigências da Secretaria de Previdência e dos 
+Tribunais de Contas estaduais e municipais. 
+ 
+ 
+ 
+
+
+[página 5]
+4 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+Por fim, este relatório tem por finalidade demonstrar a suficiência da carteira de ativos 
+frente às obrigações futuras do plano previdenciário, com vistas à manutenção da 
+solvência técnica e ao atendimento ao princípio da responsabilidade fiscal e 
+previdenciária. Reforça-se, assim, o compromisso do ente federativo com a 
+sustentabilidade de longo prazo do regime, com a preservação do equilíbrio atuarial e 
+com a observância das melhores práticas de gestão pública no campo previdenciário. 
+As dificuldades de gerir uma carteira de investimentos com foco no longo prazo, 
+compatibilizando retornos frente compromissos futuros de pagamentos tem se 
+mostrado cada vez mais desafiadores diante da realidade brasileira. Começando pelo 
+comportamento das taxas de juros de longo prazo (10 anos) observado nos últimos 7 
+anos de acordo com o gráfico abaixo:  
+ 
+  
+ 
+Cabe fazer uma ressalva sobre essa volatilidade das taxas de juros reais de longo prazo 
+(10 anos) observadas na negociação das NTNs-B ao longo do período de 2018 a 2025. 
+Esse foi um período com diversas influências sobre esses títulos quer por aspectos 
+internos como os externos e globais como a pandemia do COVID 19. 
+Em 2017/2028 Michel Temer era presidente do Brasil terminando o mandato da 
+presidente Dilma que sofreu impeachment. Nas eleições do outubro de 2018 foi eleito 
+o Deputado Jair Bolsonaro representando assim uma alternância ideológica do poder 
+executivo. A partir desse período observamos uma queda da taxa real dos títulos 
+públicos federais, principalmente pela reforma da previdência aprovada, nos dando uma 
+perspectiva de melhora das contas públicas pelo lado das despesas obrigatórias do 
+governo. 
+Nesse momento e até pouco antes da decretação da pandemia pela OMS, em abril de 
+2020 a Taxa SELIC atingiu patamar de juro real abaixo de 3% aa. Diante dos enormes 
+gastos públicos adicionais necessários ao atendimento através de ajuda emergencial a 
+diversos setores da sociedade brasileira houve a reversão da trajetória de queda da Taxa 
+SELIC para um movimento de alta na busca de maiores volumes para a recomposição do 
+caixa do Tesouro Nacional. 
+ 
+
+
+[página 6]
+5 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+Esse movimento de “exigência” de maiores taxas de remuneração foi acelerado pelo 
+resultado das eleições presidenciais de 2022, com nova alternância de poder, assumindo 
+um governo mais voltado para gastos e ajudas sociais e assim, maiores pressões sobre 
+o endividamento do Tesouro e elevação das taxas de remuneração dos títulos públicos 
+federais. 
+O aumento verificado no gasto público e a perspectiva de elevação do endividamento 
+do governo central a preocupantes níveis percentuais do PIB brasileiro, avaliados pelos 
+agentes do mercado levaram as taxas dos títulos a patamares superiores a 7% de juros 
+real a partir de novembro de 2024 e mantido até esse momento de 2025, conforme se 
+pode verificar na tabela abaixo representativa do mercado de negociação de NTNs-B em 
+26/08/2025: 
+ 
+ 
+ 
+Diante dessas volatilidades em anos recentes, optamos no estudo a utilizar um 
+parâmetro de juro real de 3,50% aa para as NTNs-B por entendermos que esse seria um 
+nível aceito pelo mercado em momentos de equilíbrio fiscal, administrativo e político. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Mínimo 
+(D0)
+Máximo 
+(D0)
+Mínimo 
+(D+1)
+Máximo 
+(D+1)
+15/08/2026
+10,0173
+9,9804
+9,9956
+4.388,14
+9,8845
+10,5256
+9,7337
+10,3775
+15/05/2027
+8,8153
+8,787
+8,8
+4.425,96
+8,5325
+9,1352
+8,4758
+9,0779
+15/08/2028
+8,1335
+8,1091
+8,1201
+4.309,40
+7,7931
+8,4729
+7,7735
+8,4537
+15/05/2029
+7,8934
+7,8657
+7,8788
+4.360,84
+7,5562
+8,1601
+7,5449
+8,1492
+15/08/2030
+7,8383
+7,8133
+7,8265
+4.230,85
+7,5399
+8,0521
+7,526
+8,0382
+15/08/2032
+7,7533
+7,7252
+7,7408
+4.148,88
+7,5036
+7,9685
+7,4882
+7,9532
+15/05/2033
+7,683
+7,6544
+7,67
+4.201,42
+7,435
+7,8839
+7,4322
+7,8812
+15/05/2035
+7,5603
+7,5342
+7,5488
+4.162,54
+7,3422
+7,7556
+7,3433
+7,7566
+15/08/2040
+7,3443
+7,3148
+7,3295
+4.032,28
+7,1663
+7,4985
+7,1729
+7,5051
+15/05/2045
+7,3066
+7,2783
+7,29
+4.038,73
+7,1414
+7,4542
+7,1427
+7,4554
+15/08/2050
+7,2202
+7,1895
+7,2048
+3.950,63
+7,0738
+7,3828
+7,0643
+7,3732
+15/05/2055
+7,2047
+7,1752
+7,19
+3.989,09
+7,0607
+7,3703
+7,0507
+7,3603
+15/08/2060
+7,2352
+7,2078
+7,22
+3.878,57
+7,0866
+7,3969
+7,0814
+7,3917
+PU
+Intervalo Indicativo
+Data de 
+Vencimento
+Tx. 
+Compra
+Tx. 
+Venda
+Tx. 
+Indicativas
+
+
+[página 7]
+6 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+II – O MODELO DO ALM  
+ 
+O modelo do ALM é composto por duas etapas fundamentais: a primeira 
+relacionada à macroalocação das classes de ativos permitidas pela Resolução CMN nº 
+4.963/21 através da Fronteira Eficiente de Markowitz e a segunda diretamente ligada à 
+proteção do passivo atuarial (hedge) a partir da realocação dos recursos da carteira para 
+a sugestão de carteira ótima produzida pelo modelo, onde atual conjuntura 
+extremamente favorável de retornos das Notas do Tesouro Nacional Série B ficará 
+evidenciado. 
+ 
+II.1 – FRONTEIRA EFICIENTE DE MARKOWITZ1  
+ 
+O modelo de seleção de carteiras (Portfolio Selection), de Harry Markowitz, foi 
+publicado em 1952, quando ele estava fazendo seu doutorado em Economia pela 
+Universidade de Chicago, sendo que em 1990, acabou por ganhar o prêmio Nobel em 
+Economia, devido à sua contribuição com a teoria de portfólio, ou seja, da diversificação 
+(diminuição de risco) que ocorre em uma carteira de ativos. 
+O que se tem por trás de toda essa teoria é, uma vez estabelecidas as classes de 
+ativos disponíveis, com seus respectivos retornos e riscos históricos, buscar a melhor 
+alocação (ótima), combinando-se as classes de ativos de forma a maximizar o retorno 
+com o menor risco (volatilidade) possível. Em outras palavras, achar a melhor carteira, 
+a melhor combinação entre as classes de ativos disponíveis, é como se fosse “achar uma 
+agulha no meio de um palheiro”. 
+Diante da atual Resolução CMN nº 4.963/21, pode-se identificar 7 (sete) 
+possíveis classes de ativos, quais sejam:  
+(i) 
+SELIC/CDI: Taxa Básica de Juros da Economia; 
+ 
+(ii) 
+IRF-M: Índice de Renda Fixa de Mercado, benchmark da Anbima que 
+congrega todos os títulos prefixados, sejam eles as Letras do Tesouro 
+Nacional (LTN) e as Notas do Tesouro Nacional Série F (NTN-F); 
+ 
+(iii) 
+IMA-B: Índice de Mercado Anbima Série B, benchmark da Anbima que 
+congrega todas as Notas do Tesouro Nacional Série B, que são atreladas 
+à IPCA + Cupom % a.a.; 
+ 
+1 Maiores informações em Bodie, Kane & Marcus, “Investimentos”, 8ª Edição, Editora Mc Graw Hill, 
+Capítulos 6 e 7 e, ainda, no Artigo 4º: “Aplicação da Teoria da Carteira de Markowitz e seu comportamento 
+em relação à Meta Atuarial de um RPPS, publicado em 2018, no livro “Regimes Próprios Aspectos 
+Relevantes Volume 12”, da ABIPEM e da APEPREM, página 45, escrito pelo autor Eduardo Augusto 
+Reichert, CFP. 
+ 
+
+
+[página 8]
+7 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+(iv) 
+SMLL: Índice Small Caps da Bolsa Brasileira [B]3, que servirá para denotar 
+tudo aquilo que não é gestão passiva no segmento de renda variável 
+permitido pela referida Resolução CMN nº 4.963/21, ou seja, os fundos 
+de ações que fazem gestão ativa; 
+ 
+(v) 
+S&P 500: Standard & Poor’s 500, benchmark da bolsa americana que 
+congrega as 500 ações das empresas com a maior capitalização 
+(multiplicação do preço atual da ação pelo número de ações em 
+circulação), a ser utilizado para o Segmento de Investimentos 
+Estruturados, mais precisamente para os Fundos Multimercados do 
+Artigo 10, Inciso I, da Resolução CMN nº 4.963/21; 
+ 
+(vi) 
+MSCI ACWI R$: MSCI All Country World Index em Reais, é o principal 
+índice de ações globais da MSCI, congregando ações de alta e média da  
+capitalização em 23 mercados desenvolvidos e 26 mercados emergentes, 
+a ser utilizado para o Segmento de Investimentos no Exterior, Artigo 9º, 
+da Resolução CMN nº 4.963/21; 
+ 
+(vii) 
+IFIX: O Índice de Fundos de Investimentos Imobiliários (IFIX) foi criado 
+para indicar o desempenho médio das cotações dos fundos de 
+investimentos imobiliários. Ele é composto por cotas de fundos 
+negociados nos mercados de bolsa e de balcão organizado da [B]3, e, 
+demonstra o comportamento do Segmento de Fundos Imobiliário, Artigo 
+11 da Resolução CMN nº 4.963/21. 
+ 
+A utilização da fronteira eficiente neste contexto tem finalidade exploratória e 
+diagnóstica: avaliar como as diversas classes de ativos (representadas por seus 
+respectivos índices) contribuem para o risco e retorno agregado da carteira, e identificar 
+quais combinações históricas teriam posicionado a carteira mais próxima da fronteira 
+eficiente. Tal abordagem possibilita ao gestor previdenciário: 
+▪ Visualizar de forma objetiva a relação de dominância entre classes de ativos, 
+ou seja, quais oferecem melhor retorno para o mesmo nível de risco; 
+▪ Avaliar a eficiência histórica das decisões de alocação, em comparação com 
+composições mais balanceadas; 
+▪ Compreender 
+quais classes 
+apresentaram 
+correlação favorável 
+à 
+diversificação da carteira ao longo do período; 
+ 
+Desta maneira, levando-se em conta a série histórica de retornos diários de cada 
+um desses benchmarks apontados anteriormente, em um período de 15 anos (2010 a 
+2025), que entendemos foi caracterizado por relevantes eventos macroeconômicos, 
+entre eles o próprio comportamento das taxas de juros de longo prazo, apresentado na 
+introdução desse relatório, apuramos a volatilidade anual histórica para cada um deles, 
+e diante do cenário atual vigente, apresentado no Boletim Focus de 29/08/2025,  
+
+
+[página 9]
+8 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+publicado pelo Banco Central do Brasil, reunimos nossas projeções de retornos anuais 
+para cada um dos benchmarks: 
+ 
+ 
+ 
+ 
+ 
+Ainda, se faz necessário o cálculo da matriz de covariância entre as classes de 
+ativos (benchmarks), que é dada por: 
+ 
+ 
+ 
+Importante destacar que a matriz de covariância acima, que gera o efeito 
+portfolio na composição da carteira, ou seja, o efeito da diversificação, possui algumas 
+propriedades: 
+(i) 
+O valor da covariância não é uma medida padronizada entre -1 e 1 como 
+a correlação. Quando você compara um benchmark em relação a ele 
+mesmo, você está calculando a covariância de um ativo com ele mesmo.  
+SELIC
+IRF-M
+IMA-B
+SP500
+MSCI AC 
+IFIX
+SMLL
+Retornos a.a.
+1,64%
+2,50%
+3,50%
+8,50%
+11,50%
+1,50%
+18,00%
+Volatilidade a.a.
+0,87%
+2,16%
+3,82%
+7,65%
+8,17%
+5,77%
+12,55%
+2025
+2026
+29/08/2025
+29/08/2025
+IPCA
+4,85%
+4,31%
+IGPM
+1,14%
+4,23%
+CÂMBIO (US$/R$)
+5,56
+5,62
+SELIC
+15,00%
+12,50%
+PIB
+2,19%
+1,87%
+BOLETIM FOCUS BANCO CENTRAL
+INDICADORES DE 
+MERCADO
+SELIC
+IRF-M
+IMA-B
+SP500
+MSCI AC 
+IFIX
+SMLL
+SELIC
+0,00764% 0,01013%
+0,00573% 0,00235%
+0,00119%
+0,00994%
+0,01233%
+IRF-M
+0,01013%
+0,04646% 0,06423% 0,01343%
+-0,04947% 0,05897%
+0,12562%
+IMA-B
+0,00573%
+0,06423%
+0,14586% 0,05361%
+-0,07918% 0,11531%
+0,27417%
+SP500
+0,00235%
+0,01343%
+0,05361% 0,58526%
+0,33290%
+0,11976%
+0,49710%
+MSCI AC 
+0,00119% -0,04947% -0,07918% 0,33290%
+0,66780% -0,03357% -0,02511%
+IFIX
+0,00994%
+0,05897%
+0,11531% 0,11976%
+-0,03357%
+0,33275% 0,44806%
+SMLL
+0,01233%
+0,12562%
+0,27417% 0,49710%
+-0,02511% 0,44806%
+1,57522%
+MATRIZ DE COVARIÂNCIA
+
+
+[página 10]
+9 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+Isso não dá 1. O que dá 1 é a correlação de um ativo com ele mesmo. A 
+covariância de um ativo com ele mesmo é igual à sua variância. 
+ 
+(ii) 
+É uma matriz quadrada, ou seja, o número de linhas é igual ao número 
+de colunas; 
+ 
+(iii) 
+Os valores em destaque na diagonal principal (em verde), representam 
+os valores da variância de cada um dos benchmarks, ou seja, basta apenas  
+ 
+(iv) 
+extrair a raiz quadrada da variância e chegamos ao desvio padrão, que é 
+a medida de volatilidade utilizada no presente estudo; 
+ 
+(v) 
+É uma matriz triangular, pois a parte de baixo pode ser rebatida para a 
+parte de cima, fixando-se a diagonal principal, ou seja, a covariância do 
+IRF-M com a Selic é igual a 0,01013%, o que é o mesmo que dizer qual é 
+a covariância entre Selic e o IRF-M, apresentando-se o mesmo valor; 
+ 
+(vi) 
+Podemos observar a tão falada diversificação gerada pelo benchmark 
+MSCI AC que é comprovada através dos valores destacados em vermelho 
+que apresentam covariância negativa (correlação também) diante dos 
+benchmarks locais da economia brasileira. 
+ 
+Diante deste contexto, a seguir, pode-se obter a Fronteira Eficiente de 
+Markowitz, com inúmeros pontos das possíveis carteiras que combinam os benchmarks 
+anteriormente citados, cada qual com um determinado grau de risco (volatilidade anual) 
+e respectivo retorno (retorno real), dados por: 
+ 
+ 
+ 
+ 
+
+
+[página 11]
+10 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+  
+Como se pode notar acima, para cada um dos pontos se apresenta uma carteira 
+com determinado risco (anual) e respectivo retorno real (anual). Para o Plano 
+Previdenciário do MTPREV, que possui em sua respectiva avaliação atuarial e em sua 
+Política de Investimentos para o ano de 2025, a taxa de juros real de 5,13% a.a., é 
+recomendado a composição da carteira gerada pelo 4º ponto destacado em verde, ou 
+seja, aquele que apresenta risco aproximado de 3,19% ao ano e respectivo retorno 
+aproximado de 5,10% a.a.  
+ 
+ 
+ 
+Assim, diante do contexto até agora exposto, a seguir será realizado o 
+diagnóstico do Plano Previdenciário do MTPREV, tendo em vista os resultados das 
+alocações da carteira sugerida por Markowitz. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+N Retorno a.a. Risco a.a.
+SELIC
+IRF-M
+IMA-B S&P500 MSCI AC 
+IFIX
+SMLL
+1
+4,46%
+3,04%
+7,29%
+0,00% 76,73%
+5,98%
+10,00%
+0,00%
+0,00%
+2
+4,68%
+3,06%
+7,29%
+0,00% 72,49% 10,22%
+10,00%
+0,00%
+0,00%
+3
+4,89%
+3,11%
+7,29%
+0,00% 68,32% 14,36%
+10,00%
+0,00%
+0,03%
+4
+5,10%
+3,19%
+7,29%
+0,00% 66,70% 14,60%
+10,00%
+0,00%
+1,41%
+5
+5,31%
+3,27%
+7,29%
+0,00% 65,09% 14,84%
+10,00%
+0,00%
+2,79%
+6
+5,52%
+3,36%
+7,29%
+0,00% 63,52% 15,00%
+10,00%
+0,00%
+4,19%
+7
+5,73%
+3,45%
+7,29%
+0,00% 62,06% 15,00%
+10,00%
+0,00%
+5,65%
+8
+5,95%
+3,55%
+7,29%
+0,00% 60,60% 15,00%
+10,00%
+0,00%
+7,11%
+9
+6,16%
+3,65%
+7,29%
+0,00% 59,14% 15,00%
+10,00%
+0,00%
+8,57%
+10
+6,37%
+3,76%
+7,29%
+0,00% 57,68% 15,00%
+10,00%
+0,00% 10,03%
+11
+6,58%
+3,87%
+7,29%
+0,00% 56,22% 15,00%
+10,00%
+0,00% 11,49%
+12
+6,79%
+3,98%
+7,29%
+0,00% 54,76% 15,00%
+10,00%
+0,00% 12,95%
+13
+7,00%
+4,10%
+7,29%
+0,00% 53,30% 15,00%
+10,00%
+0,00% 14,41%
+14
+7,22%
+4,21%
+7,29%
+0,00% 51,84% 15,00%
+10,00%
+0,00% 15,87%
+15
+7,43%
+4,34%
+7,29%
+0,00% 50,38% 15,00%
+10,00%
+0,00% 17,33%
+16
+7,64%
+4,46%
+7,29%
+0,00% 48,92% 15,00%
+10,00%
+0,00% 18,79%
+
+
+[página 12]
+11 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+III – DIAGNÓSTICO DA SITUAÇÃO DO PLANO PREVIDENCIÁRIO  
+ 
+Levando-se em conta o patrimônio atual do Plano Previdenciário do MTPREV 
+em 31/07/2025, no valor de R$ 2.015.824.821,60 a alocação sugerida por Markowitz 
+é: 
+ 
+  
+ 
+III.1 – HEDGE (PROTEÇÃO) DO PASSIVO DO PLANO PREVIDENCIÁRIO  
+ 
+Dando seguimento, o próximo passo do Modelo de ALM, é buscar a proteção do 
+passivo atuarial (hedge), tendo em vista a alocação em títulos públicos (NTNs-B) a serem 
+necessariamente marcados na curva, pela taxa prefixada (cupom) adquirida no dia da 
+compra, através de plataforma eletrônica, desde que esteja dentro do túnel de preços 
+divulgados pela ANBIMA, no site: www.anbima.com.br. 
+Tendo em vista a Avaliação Atuarial 2025 do Plano Previdenciário do MTPREV, 
+efetuada com a data base de 31/12/2024, a seguir é apresentado o Fluxo do Resultado 
+Previdenciário (Receitas Previdenciárias - Despesas Previdenciárias) previsto de 2025 
+até 2121: 
+ 
+ 
+ 
+ 
+BENCHMARKS
+% ALOCAÇÃO
+R$
+SELIC/CDI
+7,29%
+146.953.629,50
+     
+IMA-B
+66,70%
+1.344.606.919,12
+  
+SMLL
+1,41%
+28.384.207,16
+MSCI AC
+10,00%
+201.582.482,16
+     
+S&P500
+14,60%
+294.297.583,68
+     
+IFIX
+0,00%
+0,00
+TOTAL
+100,00%
+2.015.824.821,61
+  
+ALOCAÇÃO ÓTIMA MARKOWITZ
+
+
+[página 13]
+12 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+   
+ 
+Como se pode notar, o Plano Previdenciário do MTPREV a partir de 2036, possui 
+Resultado Previdenciário negativo, ou seja, menos Receitas Previdenciárias do que 
+Despesas Previdenciárias. Dessa forma, mais do que nunca o ALM se faz necessário para 
+o MTPREV adequar sua carteira, alocando recursos de forma mais competitiva no longo 
+prazo. 
+Como já fora mencionado anteriormente, o patrimônio líquido do Plano 
+Previdenciário do MTPREV, em 31/07/2025, é R$ 2.015.824.821,60. Markowitz sugeriu 
+que 66,70% (R$ 1.344.606.919,12) do patrimônio seja alocado na classe de ativo IMA-B, 
+que deverá ser descontado das posições IMA-B já presentes na carteira. 
+Sendo assim, passa-se agora a rodar o modelo de Cash Flow Matching para a 
+escolha de quais vencimentos (vértices) de NTNs-B comprar para se proteger o passivo 
+do Plano Previdenciário do MTPREV. 
+Após realizada a modelagem, foram obtidos os seguintes percentuais de 
+alocação para cada um dos vértices, levando-se em conta os Preços Unitários (PUs) 
+divulgados pela ANBIMA em 26/08/2025, obtendo-se as seguintes quantidades de 
+títulos para cada um dos vértices (vencimentos): 
+ 
+ 
+LIÇÃO DE CASA FEITA! 
+ 
+ NTNBs 
+15/08/2026
+15/05/2027
+15/08/2028
+15/05/2029
+ALOCAÇÃO (%)
+5,49%
+7,58%
+3,96%
+10,18%
+ALOCAÇÃO (R$)
+73.818.919,86
+101.862.116,25
+53.246.434,00
+136.880.984,37
+ATUAL PREVIDENCIÁRIO MT PREV
+73.692.854,25
+101.586.039,50
+53.035.107,68
+136.745.626,51
+DIFERENÇA
+126.065,61 
+276.076,75 
+211.326,32 
+135.357,86 
+PUs em 26/08/2025
+4.388,14
+4.425,96
+4.309,40
+4.360,84
+QUANTIDADES de NTNBs
+29 
+62 
+49 
+31 
+
+
+[página 14]
+13 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+ 
+LIÇÃO DE CASA FEITA! 
+ 
+ 
+LIÇÃO DE CASA A FAZER! 
+ 
+Valendo a ressalva que a execução da compra dos referidos títulos públicos deve 
+ser feita paulatinamente, observando-se o cenário macroeconômico na data da compra 
+e principalmente a eventual abertura (aumento) da curva de juros de médio e longo 
+prazos. 
+ 
+III.2 – SEGMENTO DE RENDA FIXA 
+ 
+Analisando a carteira do Segmento de Renda Fixa do Plano Previdenciário do 
+MTPREV, Markowitz sinalizou a alocação de 7,29% do patrimônio em CDI/SELIC e a 
+alocação de 66,70% do patrimônio em IMA-B, totalizando, assim a alocação de 73,99% 
+no segmento de Renda Fixa. 
+Ocorre que em 31/07/2025, o Plano Previdenciário do MTPREV possui alocado 
+no segmento de Renda Fixa o percentual de 83,45% de seu patrimônio líquido, dividido 
+da seguinte maneira, conforme tabela adiante:  
+ 
+ 
+ 
+ NTNBs 
+15/08/2030
+15/08/2032
+15/05/2035
+ALOCAÇÃO (%)
+2,37%
+2,54%
+26,31%
+ALOCAÇÃO (R$)
+31.810.939,81
+34.214.177,49
+353.766.080,42
+ATUAL PREVIDENCIÁRIO MT PREV
+31.732.770,21
+34.085.838,11
+353.454.468,24
+DIFERENÇA
+78.169,60 
+128.339,38 
+311.612,18 
+PUs em 26/08/2025
+4.230,85
+4.148,88
+4.162,54
+QUANTIDADES de NTNBs
+18 
+31 
+75 
+ NTNBs 
+15/08/2040
+15/05/2045
+ALOCAÇÃO (%)
+19,56%
+22,01%
+ALOCAÇÃO (R$)
+263.051.639,99
+295.955.626,93
+ATUAL PREVIDENCIÁRIO MT PREV
+60.448.313,75
+249.459.401,79
+DIFERENÇA
+202.603.326,24 
+46.496.225,14 
+PUs em 26/08/2025
+4.032,28
+4.038,73
+QUANTIDADES de NTNBs
+50.245 
+11.513 
+
+
+[página 15]
+14 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+ 
+A carteira atual apresenta:  
+(i) 
+63,62% alocados no Benchmark IMA-B (Art 7º I a, Art 7º I b e Art 7º IV); 
+ 
+(ii) 
+19,83% alocados no Benchmark CDI/SELIC (Art 7º I a,  Art 7º I b e Art 7º V 
+b) 
+ 
+Pode-se concluir o seguinte diagnóstico do Segmento de Renda Fixa do Plano 
+Previdenciário do MTPREV para compor o novo total alocado no segmento Renda Fixa 
+de 74,91%:  
+ 
+(i) 
+Aumentar a alocação em IMA-B de 63,62% para 66,70% direcionando os 
+recursos para a aquisição de NTNs-B (vértices sugeridos) do Art 7º I a; 
+ 
+(ii) 
+Reduzir a alocação em SELIC/CDI de 19,83% para 7,29% diminuindo as 
+posições de fundos de investimentos do Art 7º III a e Art 7º V b;  
+ 
+(iii) 
+No total, diminuir a alocação no Segmento de Renda Fixa de 83,45% para 
+73,99%; 
+ 
+III.3 – SEGMENTO DE RENDA VARIÁVEL  
+ 
+Analisando a carteira do Segmento de Renda Variável do Plano Previdenciário do 
+MTPREV, Artigo 8º, Markowitz sinalizou a alocação de 1,41% do patrimônio em Fundos 
+de Investimentos em Ações de gestão ativa (SMLL). 
+Ocorre que em 31/07/2025, o Plano Previdenciário do MTPREV possui alocado 
+no benchmark SMLL (segmento de renda variável) o percentual de 8,97% de seu 
+patrimônio líquido, distribuídos da seguinte maneira, conforme tabela a seguir: 
+ 
+4.963/21
+Ativos
+R$
+R$ Total
+%
+% Total
+Benchmarks
+% Markowitz
+R$ Markowitz
+Diferença R$
+Diferença %
+NTN-B - 15/08/2026 
+73.692.854,25
+3,66%
+NTN-B - 15/05/2027 
+101.586.039,50
+5,04%
+NTN-B - 15/08/2028 
+53.035.107,68
+2,63%
+NTN-B - 15/05/2029 
+136.745.626,51
+6,78%
+NTN-B - 15/08/2030 
+31.732.770,21
+1,57%
+NTN-B - 15/08/2032 
+34.085.838,11
+1,69%
+NTN-B - 15/05/2035 
+353.454.468,24
+17,53%
+NTN-B - 15/08/2040 
+60.448.313,75
+3,00%
+NTN-B - 15/05/2045 
+249.459.401,79
+12,38%
+BB TP FI RF REF DI LP 
+21.143.838,76
+1,05%
+ITAÚ INSTIT LEGEND FIC RF LP 
+10.506.016,05
+0,52%
+TREND PÓS FIC RF SIMPLES 
+54.080.137,44
+2,68%
+LF BRADESCO 26/06/2028
+10.117.560,38
+0,50%
+LF BTG 07/02/2035
+10.692.392,85
+0,53%
+LF BTG 28/06/2027
+22.687.564,93
+1,13%
+LF ITAÚ UNIBANCO 01/04/2030 
+10.420.550,86
+0,52%
+LF ITAÚ UNIBANCO 12/12/2027 
+5.454.744,52
+0,27%
+LF ITAÚ UNIBANCO 14/12/2026 
+16.382.969,64
+0,81%
+LF ITAÚ UNIBANCO 31/03/2027  
+10.434.178,02
+0,52%
+LF SANTANDER 16/12/2027
+10.878.117,35
+0,54%
+LF SANTANDER 17/12/2026
+5.434.198,86
+0,27%
+LFT - 01/09/2025 
+67.770.791,27
+3,36%
+LFT - 01/03/2030 
+20.138.873,73
+1,00%
+BB ATIVA PLUS FIC RENDA FIXA LP 
+2.610.509,81
+0,13%
+BB FLUXO FIC RF SIMPLES PREVID 
+105.318.191,69
+5,22%
+BRADESCO PREMIUM FIF RF REF DI 
+61.526.699,92
+3,05%
+ITAÚ INSTIT FI RF REF DI 
+92.998.672,60
+4,61%
+SANTANDER INSTIT PREM FIF RF
+46.815.416,49
+2,32%
+7º V b
+BB ESPELHO JGP INSTIT EQUIL 30 IS 
+2.639.674,30
+0,13%
+1.682.291.519,51 1.682.291.519,51 83,45% 83,45%
+-
+73,99%
+1.491.560.548,61 -190.730.970,90
+-9,46%
+7º I a
+7º I b
+7º III a
+7º IV
+66,70%
+3,08%
+7º I a
+399.818.829,81
+19,83%
+CDI/SELIC
+7,29%
+-12,54%
+146.953.629,50
+TOTAL
+1.282.472.689,70
+63,62%
+IMA-B
+-252.865.200,31
+1.344.606.919,12
+62.134.229,42
+
+
+[página 16]
+15 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+ 
+ 
+Assim, pode-se concluir o diagnóstico abaixo do Segmento de Renda Variável do 
+Plano Previdenciário do MTPREV. Lembrando que a utilização do conceito de 
+agrupar e tratar todos os fundos de investimentos de renda variável na série 
+histórica do SMLL, visa destacar e priorizar as alternativas de fundos que fazem 
+gestão ativa neste segmento e que são permitidos pela Resolução CMN nº 
+4.963/21. 
+ 
+(i) 
+Para compor o benchmark SMLL de Markowitz: reduzir a alocação em 
+fundos de investimentos em ações, do Artigo 8º I de 8,97% para 1,41%; 
+ 
+III.4 – SEGMENTO DE INVESTIMENTOS NO EXTERIOR 
+ 
+Analisando a carteira do Segmento Investimentos no Exterior do Plano 
+Previdenciário do MTPREV, Artigo 9º III, Markowitz sinalizou a alocação de 10,00% do 
+patrimônio em MSCI AC, conforme tabela a seguir: 
+ 
+ 
+ 
+Assim, pode-se concluir o diagnóstico do Benchmark MSCI AC Segmento de 
+Investimentos no Exterior do Plano Previdenciário do MTPREV:   
+ 
+4.963/21
+Ativos
+R$
+R$ Total
+%
+% Total Benchmarks % Markowitz R$ Markowitz
+Diferença R$
+Diferença %
+AZ QUEST SMALL MID CAPS FICFIA
+9.724.247,35
+0,48%
+BB ESPELHO TRÍGONO FLAGSHIP SMALL CAPS FICFIA
+4.929.806,77
+0,24%
+BTG PACTUAL OPORTUNIDADES LISTADAS I FIA 
+17.147.960,11
+0,85%
+CAIXA EXPERT VINCI VALOR DIVIDENDOS RPPS FICFIA 10.277.732,34
+0,51%
+GUEPARDO VALOR INSTITUCIONAL FIC AÇÕES 
+22.682.225,28
+1,13%
+ITAÚ INFLATION EQUITY OPPORTUNITIES FIC AÇÕES
+4.882.259,24
+0,24%
+ITAÚ INSTIT SMART AÇÕES BRASIL 50 FICFIA 
+3.292.096,65
+0,16%
+ITAÚ PRIVATE S&P500® BRL FIC MULTIMERCADO 
+5.844.968,54
+0,29%
+KÍNITRO FI AÇÕES 
+3.177.675,41
+0,16%
+SANTANDER DIVIDENDOS FIC AÇÕES 
+10.100.183,76
+0,50%
+TARPON ATLANTICUS INST RESP LIMITADA FIC FIA
+32.277.894,32
+1,60%
+TARPON GT INSTITUCIONAL FIC AÇÕES 
+56.520.463,31
+2,80%
+180.857.513,08 180.857.513,08 8,97% 8,97%
+-
+1,41%
+28.384.207,16 -152.473.305,92
+-7,56%
+8º I
+28.384.207,16 -152.473.305,92
+TOTAL
+180.857.513,08
+8,97%
+SMLL
+1,41%
+-7,56%
+4.963/21
+Ativos
+R$
+R$ Total
+%
+% Total
+Benchmarks
+% Markowitz
+R$ Markowitz
+Diferença R$
+Diferença %
+BB GLOBAL IE FI RF CRÉDITO PRIVADO
+4.946.738,09
+0,25%
+BTG PACTUAL MULTIG GLOBAL EQUITIES IE
+5.058.638,32
+0,25%
+ITAÚ WORLD EQUITIES IE FIC AÇÕES 
+5.457.979,10
+0,27%
+OAKTREE GLOBAL CREDIT BRL FI MULTIMERCADO 
+5.360.491,75
+0,27%
+PÁTRIA MON LAT CORP CRED FIC MULTIMERCADO 8.442.736,88
+0,42%
+9º III
+ITAÚ FIC AÇÕES BDR NÍVEL 1 
+5.223.360,85
+0,26%
+34.489.944,99 34.489.944,99 1,71% 1,71%
+-
+10,00%
+201.582.482,16 167.092.537,17
+8,29%
+201.582.482,16 167.092.537,17
+9º II
+TOTAL
+34.489.944,99
+1,71%
+MSCI AC
+10,00%
+8,29%
+
+
+[página 17]
+16 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+(i) Aumentar a alocação em Fundos de Ações BDR dos Artigo 9º II e Artigo 9º III,  
+de 1,71% até 10,00%; 
+ 
+III.5 – SEGMENTO DE INVESTIMENTOS ESTRUTURADOS 
+ 
+Analisando agora o Benchmark S&P500 Segmento de Investimentos 
+Estruturados da carteira do Plano Previdenciário do MTPREV, Markowitz sinalizou a 
+alocação de 14,60% do patrimônio, conforme tabela a seguir: 
+ 
+  
+ 
+Assim, pode-se concluir o diagnóstico do Segmento de Investimentos 
+Estruturados do Plano Previdenciário do MTPREV: 
+ 
+(i) 
+Aumentar a alocação em Fundos em Fundos Multimercados do Art 10º I 
+e Art 10º II atrelados ao S&P 500, de 5,31% para 14,60%; 
+ 
+ 
+ 
+III.6 – SEGMENTO DE FUNDOS DE INVESTIMENTOS IMOBILIÁRIOS 
+ 
+Analisando agora o Benchmark IFIX Segmento de Fundos de Investimentos  
+Imobiliários, como o Plano Previdenciário do MTPREV possui pequena participação  
+nesse segmento, e como Markowitz não sinalizou a alocação de recursos neste 
+segmento, não deverá ser efetuado investimentos em Fundos de Investimentos 
+Imobiliários do Artigo 11º, conforme tabela a seguir: 
+ 
+ 
+ 
+4.963/21
+Ativos
+R$
+R$ Total
+%
+% Total Benchmarks % Markowitz
+R$ Markowitz
+Diferença R$
+Diferença %
+10º I
+FUNDOS MULTIMERCADOS S&P500
+0,00
+0,00%
+BTG PACTUAL CO INVEST LINHAS TRANSM INST 
+3.387.583,23
+0,17%
+BTG PACTUAL INFRAEST III FEEDER FIP MULTIEST
+1.214.943,12
+0,06%
+KINEA EQUITY INFRA I FEEDER INSTIT I FIP MULTIEST
+48.529.194,00
+2,41%
+PÁTRIA INFRAESTRUTURA V ADVISORY FIP MULTIEST
+6.103.779,48
+0,30%
+PÁTRIA PRIVATE EQUITY VII ADVISORY FIP MULTIEST
+29.345.591,56
+1,46%
+PERFIN INFRA II FEEDER INSTITUCIONAL FIP 
+3.942.743,08
+0,20%
+VINCI CAP PARTN IV FEEDER B FIP MULTIEST
+12.393.541,14
+0,61%
+XP INFRA V FEEDER FIP 
+2.193.095,07
+0,11%
+107.110.470,68 107.110.470,68 5,31% 5,31%
+-
+14,60%
+294.297.583,68
+187.187.113,00
+9,29%
+ 294.297.583,68  187.187.113,00 
+10º II
+TOTAL
+107.110.470,68
+5,31%
+S&P500
+14,60%
+9,29%
+4.963/21
+Ativos
+R$
+R$ Total
+%
+% Total Benchmarks % Markowitz R$ Markowitz
+Diferença R$
+Diferença %
+KINEA AQUISIÇÕES RESID FII - KRES11 
+8.073.222,41
+0,40%
+SPX SYN DES GALPÕES LOGÍST FEE INSTIT 3.000.000,00
+0,15%
+11.073.222,41 11.073.222,41 0,55% 0,55%
+-
+0,00%
+0,00
+-11.073.222,41
+-0,55%
+0,00
+-11.073.222,41
+11º
+TOTAL
+11.073.222,41
+0,55%
+IFIX
+0,00%
+-0,55%
+
+
+[página 18]
+17 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+Assim, pode-se concluir o diagnóstico do Segmento de Fundos de Investimentos 
+Imobiliários do Plano Previdenciário do MTPREV: 
+(i) Reduzir ou encerrar os investimentos no benchmark IFIX em Fundos de 
+Investimentos Imobiliários do Artigo 11º; 
+ 
+III.7 – RESULTADO DO HEDGE (PROTEÇÃO) DO PASSIVO DO PLANO 
+PREVIDENCIÁRIO 
+A seguir, o gráfico que expressa o hedge, a proteção, do Passivo do Plano 
+Previdenciário do MTPREV, a partir da realocação dos recursos sugerida pelo modelo de 
+Markowitz. 
+ 
+ 
+ 
+III.8 – CONSOLIDAÇÃO DAS SUGESTÕES DE ALOCAÇÃO  
+A seguir segue a consolidação do modelo e sugestão de alocação objetivo para 
+o Plano Previdenciário do MTPREV de acordo com Markowitz.  
+ 
+ 
+-20.000.000,00
+-15.000.000,00
+-10.000.000,00
+-5.000.000,00
+0,00
+5.000.000,00
+10.000.000,00
+15.000.000,00
+20.000.000,00
+25.000.000,00
+30.000.000,00
+35.000.000,00
+01/01/2024
+01/01/2025
+01/01/2026
+01/01/2027
+01/01/2028
+01/01/2029
+01/01/2030
+01/01/2031
+01/01/2032
+01/01/2033
+01/01/2034
+01/01/2035
+01/01/2036
+01/01/2037
+01/01/2038
+01/01/2039
+01/01/2040
+01/01/2041
+01/01/2042
+01/01/2043
+01/01/2044
+01/01/2045
+01/01/2046
+01/01/2047
+01/01/2048
+01/01/2049
+01/01/2050
+01/01/2051
+01/01/2052
+01/01/2053
+01/01/2054
+01/01/2055
+Ativo x Passivo (Milhares)
+
+
+[página 19]
+18 
+ 
+ 
+MAIS VALIA CONSULTORIA LTDA – EPP CNPJ: 22.687.467/0001-94 
+Rua General Artigas, 232 – Loja 301, Leblon, Rio de Janeiro RJ, CEP 22441-140 
+www.maisvaliaconsultoria.com.br 
+ 
+IV – CONSIDERAÇÕES FINAIS 
+ 
+Como se pôde verificar, o presente Estudo de ALM possui como principal 
+objetivo, apresentar uma proposta de ajuste fino na gestão da carteira de 
+investimentos, fazendo reduzir sua a volatilidade na busca pelo maior retorno. 
+Ressalvamos que o modelo de ALM precisa ser customizado às realidades e 
+opções da Diretoria de Investimentos reportando-se ao Comitê e Conselho do MTPREV. 
+No tocante aos investimentos em Títulos Públicos Federais, Fundos Imobiliários, 
+FIPs e em Renda Variável, o MTPREV vem utilizando essas alternativas que 
+proporcionam a captação de retornos, de médio e longo prazo, ou seja, prazo durante 
+o qual o MTPREV está somente na capitalização de recursos. 
+Com relação ao montante percentual atualmente alocado em Títulos Públicos e 
+o percentual sugerido no ALM consideramos que estão ajustados pois, ambos, estão ao 
+redor de 50% do patrimônio do MTPREV. 
+A diversificação de imóveis integrantes das carteiras dos Fundos Imobiliários 
+investidos, bem como as estratégias dos FIPs, também se insere nessa estratégia da 
+Diretoria de Investimentos de buscar retornos, no médio e longo prazo, quando a Taxa 
+SELIC e, consequentemente, também a variação do CDI, tem forte previsão de reduções 
+parciais e sucessivas. 
+Com essa perspectiva da Taxa SELIC os investimentos no segmento de renda 
+variável ganham atratividade. Entretanto, o modelo do ALM ainda está influenciado pela 
+elevada Taxa da atualidade o que, é preciso, uma vez mais, haver a customização da 
+modelagem do ALM a realidade atual, inclusive com a confecção obrigatória de política 
+de investimentos para 2026, bem como ao perfil do investidor MTPREV. 
+ 
+Rio de Janeiro, 8 de setembro de 2025 
+             
+MAIS VALIA CONSULTORIA LTDA EPP 
+Ronaldo Borges da Fonseca 
+Sócio-Diretor 
+Economista CORECON RN 1639-1 
+Consultor de Valores Mobiliários CVM 
