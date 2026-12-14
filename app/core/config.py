@@ -70,6 +70,7 @@ class Settings(BaseSettings):
     n8n_webhook_base: str | None = None  # ex.: http://n8n:5678/webhook
     n8n_secret: str | None = None
     n8n_timeout_s: float = 3.0
+    chat_n8n_habilitado: bool = False
     ai_workflows_n8n: bool = False
     ai_workflow_timeout_s: int = 120
     ai_fallback_local: bool = True

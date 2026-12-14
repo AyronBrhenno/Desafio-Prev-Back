@@ -2,7 +2,7 @@
 
 Fluxo: (1) filtro de prompt injection; (2) classificação de intenção determinística; (3) ferramentas
 autorizadas em nome do usuário autenticado (consultar_protocolo, consultar_regras, buscar_acervo);
-(4) resposta fundamentada (LLM via Agno se configurado; senão extrativa); (5) persistência e auditoria.
+(4) resposta fundamentada (n8n ou Agno conforme configuração, com alternativa extrativa); (5) persistência e auditoria.
 Memória: somente mensagens da própria conversa do usuário (isolamento por usuário/sessão).
 """
 
@@ -16,6 +16,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.chat import perfil as perfilmem
+from app.core.config import get_settings
 from app.integracoes import n8n
 from app.models.chat import Conversa, Mensagem
 from app.rag import geracao
@@ -73,6 +74,7 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
                             "aposentadoria, simulação previdenciária, averbação, análise documental e acompanhar seus protocolos. Como posso ajudar?",
                             "saudacao", None, sugestoes=SUGESTOES)
     ctx = ContextoFerramenta(db=db, ator=ator, papel="chat")
+    usar_n8n = get_settings().chat_n8n_habilitado
     if HUMANO_RE.search(texto):
         if visitante:
             return RespostaChat("Para encaminhar seu atendimento à equipe do MTPrev, entre com sua conta (ou crie uma). "
@@ -114,7 +116,7 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         consulta_s = f"pensão por morte dependentes beneficiários requisitos {texto}"
         busca_s = buscar(db, consulta_s)
         ctx.fontes += [{"identificador": e.identificador} for e in busca_s.evidencias]
-        rs = geracao.gerar(consulta_s, busca_s)
+        rs = geracao.gerar(consulta_s, busca_s, usar_n8n=usar_n8n)
         acolhimento = ("Sinto muito pela sua perda. Vou explicar com cuidado o que consta nas fontes oficiais; "
                        "pode me perguntar com calma o que precisar.")
         # Evita duplicar o acolhimento quando o próprio modelo já abre com condolências.
@@ -168,7 +170,7 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         regras = REGISTRO.executar(ctx, "consultar_regras", {"servico": servico_regras})
         if regras.documentos_exigidos:
             contexto = "Documentos exigidos no catálogo: " + "; ".join(d["rotulo"] for d in regras.documentos_exigidos)
-    r = geracao.gerar(consulta_rag, busca, contexto_extra=contexto)
+    r = geracao.gerar(consulta_rag, busca, contexto_extra=contexto, usar_n8n=usar_n8n)
     conteudo = r.texto
     if DECISAO_RE.search(texto):
         conteudo += ("\n\nImportante: não posso informar se você terá ou não direito a um benefício. Essa decisão é individual e "

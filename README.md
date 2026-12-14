@@ -255,6 +255,12 @@ Para habilitar o modelo OpenAI no agente do n8n, defina também `AI_N8N_USE_MODE
 preencha `OPENAI_API_KEY`. Guarde chaves e segredos no `.env` local.
 [Configuração da Central de IA](docs/11-mtprev-ai-command-center.md)
 
+Para gerar as respostas fundamentadas do chat pelo n8n, configure
+`CHAT_N8N_HABILITADO=true`, `N8N_SECRET` e `OPENAI_API_KEY`. A API envia a pergunta
+e os trechos autorizados ao workflow `mtprev-chat-resposta`. O chat público
+informa `modo_geracao=llm_rag_n8n` quando recebe a resposta do modelo via n8n.
+Se a geração estiver indisponível, o chat usa trechos das fontes recuperadas.
+
 ## Testes do backend
 
 Com o ambiente Python de desenvolvimento ativo e o PostgreSQL com pgvector em execução,

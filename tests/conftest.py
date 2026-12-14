@@ -15,6 +15,7 @@ import pytest
 URL = os.getenv("TEST_DATABASE_URL", "postgresql+psycopg://mtprev:mtprev-dev-local@127.0.0.1:15432/mtprev_teste")
 os.environ.update({
     "DATABASE_URL": URL, "AMBIENTE": "teste", "CELERY_EAGER": "true", "LLM_PROVEDOR": "nenhum",
+    "CHAT_N8N_HABILITADO": "false",
     "EMBEDDINGS_PROVEDOR": "hash", "TRANSCRICAO_PROVEDOR": "nenhum", "JWT_SEGREDO": "segredo-de-teste-" + "x" * 40,
     "STORAGE_DIR": tempfile.mkdtemp(prefix="mtprev-storage-"), "REDIS_URL": os.getenv("TEST_REDIS_URL", "redis://127.0.0.1:1/0"),
     "AGENTE_BACKOFF_BASE_S": "0.01",
