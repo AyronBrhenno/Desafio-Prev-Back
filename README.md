@@ -265,6 +265,30 @@ docker compose run --rm --no-deps api python -m scripts.reindexar_embeddings
 docker compose up -d --wait
 ```
 
+### Restaurar o acervo vetorial no Docker
+
+O pacote em [`artefatos/tchapia`](artefatos/tchapia) contém o dump PostgreSQL do acervo autorizado, o modelo ONNX e o tokenizador. O snapshot tem 135 documentos, 1.361 trechos e 2.722 vetores de 768 dimensões, distribuídos entre o modelo local e o modelo hash anterior. Os três arquivos são versionados com [Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage).
+
+Na raiz do backend, com o `.env` configurado e o Git LFS instalado, execute os comandos abaixo.
+
+```bash
+git lfs install
+git lfs pull
+docker compose -f docker-compose.yml -f docker-compose.acervo.yml up -d --build --wait
+```
+
+O Compose aplica as migrações, verifica os hashes SHA-256 e carrega o snapshot em um acervo vazio, em uma transação. Em um banco já preenchido, conserva os dados existentes e verifica se há embeddings do modelo local. API, worker e beat usam o modelo e o tokenizador por uma montagem somente leitura. A importação do acervo pelo seed fica desabilitada neste modo.
+
+Se o banco já existir e precisar de vetores para esse modelo, use o comando abaixo e repita a subida com o mesmo Compose.
+
+```bash
+docker compose -f docker-compose.yml -f docker-compose.acervo.yml run --rm --no-deps api python -m scripts.reindexar_embeddings
+```
+
+O [modelo ONNX](https://huggingface.co/onnx-community/multilingual-e5-base-ONNX/commit/d15bb63) vem da revisão `d15bb63` da conversão do [Multilingual E5 Base](https://huggingface.co/intfloat/multilingual-e5-base). Os avisos MIT do [E5](artefatos/tchapia/multilingual-e5-base/LICENSE-E5.txt) e do [XLM-RoBERTa](artefatos/tchapia/multilingual-e5-base/LICENSE-XLM-ROBERTA.txt) acompanham os arquivos. Use a [lista com as 11 perguntas](docs/perguntas-teste-tchapia.md) para comparar respostas e fontes depois da restauração.
+
+### Workflows do n8n
+
 Para ativar os workflows de IA, defina `AI_WORKFLOWS_N8N=true` e configure `N8N_SECRET`.
 Para habilitar o modelo OpenAI no agente do n8n, defina também `AI_N8N_USE_MODEL=true` e
 preencha `OPENAI_API_KEY`. Guarde chaves e segredos no `.env` local.

@@ -1,0 +1,57 @@
+x-embeddings-locais: &embeddings-locais
+  EMBEDDINGS_PROVEDOR: local
+  EMBEDDINGS_MODELO: multilingual-e5-base-int8-v1
+  EMBEDDINGS_DIMENSAO: "768"
+  EMBEDDINGS_MODELO_DIR: /modelos
+
+x-modelo-local: &modelo-local
+  type: bind
+  source: ./artefatos/tchapia/multilingual-e5-base
+  target: /modelos
+  read_only: true
+  bind:
+    create_host_path: false
+
+services:
+  migrar-acervo:
+    image: mtprev-digital-backend:local
+    build: .
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-mtprev}:${POSTGRES_PASSWORD:-mtprev}@db:5432/${POSTGRES_DB:-mtprev}
+      EMBEDDINGS_DIMENSAO: "768"
+    depends_on:
+      db: { condition: service_healthy }
+
+  restaurar-acervo:
+    image: pgvector/pgvector:0.8.1-pg17
+    entrypoint: ["/bin/sh", "/bootstrap/restaurar_acervo_docker.sh"]
+    environment:
+      PGHOST: db
+      PGDATABASE: ${POSTGRES_DB:-mtprev}
+      PGUSER: ${POSTGRES_USER:-mtprev}
+      PGPASSWORD: ${POSTGRES_PASSWORD:-mtprev}
+    volumes:
+      - ./artefatos/tchapia:/pacote:ro
+      - ./scripts/restaurar_acervo_docker.sh:/bootstrap/restaurar_acervo_docker.sh:ro
+    depends_on:
+      migrar-acervo: { condition: service_completed_successfully }
+
+  api:
+    environment:
+      <<: *embeddings-locais
+      SEED_ACERVO: "false"
+    volumes:
+      - *modelo-local
+    depends_on:
+      restaurar-acervo: { condition: service_completed_successfully }
+
+  worker:
+    environment: *embeddings-locais
+    volumes:
+      - *modelo-local
+
+  beat:
+    environment: *embeddings-locais
+    volumes:
+      - *modelo-local
