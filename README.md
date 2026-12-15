@@ -25,11 +25,13 @@ docker compose ps
 | Serviço | Endereço local |
 | --- | --- |
 | API FastAPI | <http://localhost:8000> |
-| Swagger UI | <http://localhost:8000/docs> |
+| Swagger UI | <http://localhost:8000/api/v1/docs> |
 | Verificação de prontidão | <http://localhost:8000/api/v1/health/ready> |
 | n8n | <http://localhost:5678> |
 
 O Compose inicia PostgreSQL com pgvector, Redis, API, Celery worker, Celery beat e n8n.
+A API e os processos Celery compartilham a imagem do backend. Recompile com
+`docker compose up --build -d` após alterar o código ou as dependências.
 Na subida, a API aplica as migrações e executa o seed. O `.env.example` habilita a
 carga do acervo e dos pedidos fictícios. Use `docker compose logs -f api` para acompanhar
 a inicialização e `docker compose down` para parar os serviços.
@@ -173,7 +175,7 @@ O **MTPREV.AI** seleciona ferramentas MTP01–MTP05 para a demanda, executa sub-
 uma minuta. A central acompanha eventos reais por SSE, com memória isolada, RAG versionado e validação Python.
 Use **Abrir pedido e revisão humana** para conferir e aprovar a versão apresentada.
 
-O Compose inclui o n8n com importação dos 13 workflows de IA.
+O Compose inclui o n8n com importação dos 14 workflows de IA após configurar a conta do proprietário.
 [Documentação da Central](docs/11-mtprev-ai-command-center.md) · [Roteiro de sete cenários para a banca](docs/12-roteiro-banca-ai.md)
 
 Com a API em execução e o ambiente virtual ativo, prepare um pedido fictício com as cinco ferramentas.
@@ -250,6 +252,19 @@ Ao mudar a configuração dos embeddings, reimporte o acervo com
 `python -m scripts.seed --acervo` ou `docker compose exec api python -m scripts.seed --acervo`.
 [Acervo e indexação](docs/05-acervo-e-indexacao.md)
 
+Para a busca semântica local, coloque o [modelo ONNX quantizado](https://huggingface.co/onnx-community/multilingual-e5-base-ONNX/blob/d15bb63/onnx/model_quantized.onnx)
+e o [tokenizador da mesma revisão](https://huggingface.co/onnx-community/multilingual-e5-base-ONNX/blob/d15bb63/tokenizer.json)
+em `.modelos/multilingual-e5-base/`, com os nomes `model_quantized.onnx` e `tokenizer.json`.
+Configure `EMBEDDINGS_PROVEDOR=local`, `EMBEDDINGS_MODELO=multilingual-e5-base-int8-v1` e
+`EMBEDDINGS_DIMENSAO=768` no `.env`. Em uma instalação existente, gere os novos vetores antes de
+trocar os contêineres em uso. A reindexação mantém os vetores anteriores.
+
+```bash
+docker compose build api
+docker compose run --rm --no-deps api python -m scripts.reindexar_embeddings
+docker compose up -d --wait
+```
+
 Para ativar os workflows de IA, defina `AI_WORKFLOWS_N8N=true` e configure `N8N_SECRET`.
 Para habilitar o modelo OpenAI no agente do n8n, defina também `AI_N8N_USE_MODEL=true` e
 preencha `OPENAI_API_KEY`. Guarde chaves e segredos no `.env` local.
@@ -295,7 +310,7 @@ python scripts/extrair_texto.py
 | Modelos de linguagem (LLM) | **API da OpenAI** com saída estruturada |
 | RAG | chunking, recuperação **híbrida** (semântica + textual, com RRF) e geração natural com evidências (`app/rag/`) |
 | Embeddings e banco vetorial | OpenAI `text-embedding-3-small` (768 dimensões) e **PostgreSQL + pgvector** |
-| Automação (workflows) | **n8n 3.5.6** — AI Agent, cinco tools e 13 workflows (`n8n/workflows/ai/`) |
+| Automação (workflows) | **n8n 3.5.6** — AI Agent, cinco tools e 14 workflows (`n8n/workflows/ai/`) |
 | Áudio | transcrição com `whisper-1` pela API da OpenAI |
 | Processamento de documentos | OCR pela OpenAI e leitura de arquivos com **PyMuPDF**, **pdfplumber**, **python-docx**, **pandas** e **openpyxl** |
 | Coleta de dados (crawler) | **requests**, **BeautifulSoup**, **pypdf** |

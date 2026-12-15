@@ -36,14 +36,19 @@ def normalizar(texto: str) -> str:
     return "".join(c for c in t if not unicodedata.combining(c))
 
 
+def referencia_analise_documental(dados: dict) -> str | None:
+    ref = dados.get("servico_referencia")
+    return ref if isinstance(ref, str) and ref != "MTP04" and servico(ref) else None
+
+
 def documentos_exigidos(codigo: str, dados: dict) -> list[dict]:
     """Lista documental aplicável, avaliando condições (ex.: ex-cônjuge exige comprovante de pensão alimentícia)."""
     s = servico(codigo)
     if not s:
         return []
     if codigo == "MTP04":  # Análise documental: confere contra a lista do serviço de referência
-        ref = dados.get("servico_referencia")
-        return documentos_exigidos(ref, dados) if ref and ref != "MTP04" else []
+        ref = referencia_analise_documental(dados)
+        return documentos_exigidos(ref, dados) if ref else []
     saida = []
     for d in s["documentos_exigidos"]:
         cond = d.get("condicao")

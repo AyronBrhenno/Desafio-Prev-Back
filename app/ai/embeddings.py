@@ -1,4 +1,4 @@
-"""Vetores semânticos da OpenAI e vetores léxicos por hash determinístico."""
+"""Embeddings semânticos (E5 local ou OpenAI) e vetores léxicos por hash."""
 
 from __future__ import annotations
 
@@ -6,6 +6,8 @@ import hashlib
 import math
 import re
 import unicodedata
+from functools import lru_cache
+from pathlib import Path
 
 from app.core.config import get_settings
 
@@ -43,13 +45,56 @@ def nome_modelo() -> str:
     return f"{s.embeddings_provedor}:{s.embeddings_modelo}:{s.embeddings_dimensao}"
 
 
-def gerar(textos: list[str]) -> list[list[float]]:
+@lru_cache(maxsize=1)
+def _carregar_e5(pasta: Path):
+    from onnxruntime import InferenceSession, SessionOptions
+    from tokenizers import Tokenizer
+
+    tokenizer = Tokenizer.from_file(str(pasta / "tokenizer.json"))
+    tokenizer.enable_truncation(max_length=512)
+    tokenizer.enable_padding(pad_id=tokenizer.token_to_id("<pad>"), pad_token="<pad>")
+    opcoes = SessionOptions()
+    opcoes.intra_op_num_threads = 4
+    sessao = InferenceSession(str(pasta / "model_quantized.onnx"), sess_options=opcoes,
+                             providers=["CPUExecutionProvider"])
+    return tokenizer, sessao
+
+
+def _gerar_e5(textos: list[str], pasta: Path, consulta: bool) -> list[list[float]]:
+    import numpy as np
+
+    tokenizer, sessao = _carregar_e5(pasta)
+    prefixo = "query: " if consulta else "passage: "
+    entradas = {i.name for i in sessao.get_inputs()}
+    vetores: list[list[float]] = []
+    for start in range(0, len(textos), 8):
+        lote = tokenizer.encode_batch([prefixo + t for t in textos[start:start + 8]])
+        mascara = np.asarray([item.attention_mask for item in lote], dtype=np.int64)
+        tensores = {
+            "input_ids": np.asarray([item.ids for item in lote], dtype=np.int64),
+            "attention_mask": mascara,
+        }
+        if "token_type_ids" in entradas:
+            tensores["token_type_ids"] = np.asarray([item.type_ids for item in lote], dtype=np.int64)
+        estados = sessao.run(["last_hidden_state"], tensores)[0]
+        ativos = mascara[..., None].astype(np.float32)
+        medios = (estados * ativos).sum(axis=1) / ativos.sum(axis=1).clip(min=1)
+        normas = np.linalg.norm(medios, axis=1, keepdims=True).clip(min=1e-12)
+        vetores.extend((medios / normas).tolist())
+    return vetores
+
+
+def gerar(textos: list[str], *, consulta: bool = False) -> list[list[float]]:
     s = get_settings()
     dim = s.embeddings_dimensao
-    if s.embeddings_provedor == "hash":
-        return [embed_hash(t, dim) for t in textos]
     if not textos:
         return []
+    if s.embeddings_provedor == "hash":
+        return [embed_hash(t, dim) for t in textos]
+    if s.embeddings_provedor == "local":
+        if s.embeddings_modelo != "multilingual-e5-base-int8-v1" or dim != 768:
+            raise ValueError("O provedor local usa o modelo multilingual-e5-base-int8-v1 e 768 dimensões.")
+        return _gerar_e5(textos, s.embeddings_modelo_dir, consulta)
     if not s.openai_api_key:
         raise RuntimeError("Configure OPENAI_API_KEY para gerar embeddings pela OpenAI.")
 

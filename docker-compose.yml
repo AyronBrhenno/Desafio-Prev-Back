@@ -6,44 +6,22 @@
 name: mtprev-digital
 
 x-backend: &backend
-  image: python:3.12-slim-bookworm
-  working_dir: /app
+  image: mtprev-digital-backend:local
+  build: .
   env_file: .env
   environment:
-    HOME: /tmp
-    PATH: /tmp/mtprev-venv/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin
-    PYTHONDONTWRITEBYTECODE: "1"
-    PYTHONUNBUFFERED: "1"
-    PIP_NO_CACHE_DIR: "1"
-    PIP_DISABLE_PIP_VERSION_CHECK: "1"
     DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-mtprev}:${POSTGRES_PASSWORD:-mtprev}@db:5432/${POSTGRES_DB:-mtprev}
     REDIS_URL: redis://redis:6379/0
     STORAGE_DIR: /data/storage
     ACERVO_DIR: /acervo
+    EMBEDDINGS_MODELO_DIR: /modelos/multilingual-e5-base
     DEMONSTRACAO_AUDIO_DIR: /data/demonstracao
     TZ: America/Cuiaba
     N8N_WEBHOOK_BASE: ${N8N_WEBHOOK_BASE:-http://n8n:5678/webhook}
-  entrypoint:
-    - /bin/sh
-    - -ec
-    - |
-      chown 10001:10001 /data/storage
-      exec setpriv --reuid 10001 --regid 10001 --clear-groups /bin/sh -ec '
-        python -m venv /tmp/mtprev-venv
-        python -c "import tomllib; print(chr(10).join(tomllib.load(open(\"pyproject.toml\", \"rb\"))[\"project\"][\"dependencies\"]))" > /tmp/mtprev-requirements.txt
-        python -m pip install -r /tmp/mtprev-requirements.txt
-        exec "$$@"
-      ' -- "$$@"
-    - --
   volumes:
     - storage:/data/storage
-    - ./pyproject.toml:/app/pyproject.toml:ro
-    - ./alembic.ini:/app/alembic.ini:ro
-    - ./alembic:/app/alembic:ro
-    - ./app:/app/app:ro
-    - ./scripts:/app/scripts:ro
-    - ./data/catalogo:/app/data/catalogo:ro
     - ./dados:/acervo:ro
+    - ./.modelos:/modelos:ro
     - ./docs/demonstracao:/data/demonstracao:ro
 
 services:

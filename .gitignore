@@ -23,6 +23,7 @@ htmlcov/
 
 # Armazenamento e coleta local
 /storage/
+/.modelos/
 /documentos_originais/
 /dados/crawl.log
 /dados/extracao.log

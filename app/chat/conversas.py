@@ -15,6 +15,7 @@ from dataclasses import dataclass, field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.chat import beneficios
 from app.chat import perfil as perfilmem
 from app.core.config import get_settings
 from app.integracoes import n8n
@@ -22,6 +23,7 @@ from app.models.chat import Conversa, Mensagem
 from app.rag import geracao
 from app.rag.recuperacao import buscar
 from app.rules import catalogo
+from app.rules import aposentadoria as regras_aposentadoria
 from app.security import injecao
 from app.security.contexto import Ator
 from app.tools import ferramentas  # noqa: F401
@@ -31,7 +33,15 @@ PROTOCOLO_RE = re.compile(r"\bMTP-\d{4}-\d{6}\b", re.IGNORECASE)
 HUMANO_RE = re.compile(r"\b(atendente|humano|pessoa de verdade|falar com algu[eé]m|servidor do mtprev)\b", re.IGNORECASE)
 SAUDACAO_RE = re.compile(r"^\s*(oi|ol[aá]|bom dia|boa tarde|boa noite|e a[ií])\W*$", re.IGNORECASE)
 DECISAO_RE = re.compile(r"(vou|serei|fui|est[aá])\s+(me\s+)?(aposentad|aprovad|deferid|indeferid)|tenho direito|meu pedido (foi|ser[aá]) (aprovado|deferido|negado)", re.IGNORECASE)
-SENSIVEL_RE = re.compile(r"pens[aã]o por morte|falec|[óo]bito|faleceu|morte d[oae]|vi[úu]v[oa]|dependente.*(falec|morte)|deixou pens", re.IGNORECASE)
+REQUISITOS_RE = re.compile(r"\b(requisit\w*|regras?|criterios?|condicoes|idade|contribuicao|quando|precis\w*|direito)\b")
+OUTRA_MODALIDADE_RE = re.compile(r"\b(compulsoria|incapacidade|invalidez|deficiencia)\b")
+AVERBACAO_RE = re.compile(r"\b(averb\w*|ctc|certidao de tempo de contribuicao)\b")
+MAGISTERIO_RE = re.compile(r"\b(professor\w*|magisterio|docencia|docentes?)\b")
+TRANSICAO_RE = re.compile(r"\b(transicao|transicoes|pedagios?|pontuacao|pontos)\b")
+REGRAS_TRANSICAO_RE = re.compile(r"\bregras? de transicao\W*$")
+PONTUACAO_RE = re.compile(r"\b(pontuacao|pontos)\b")
+VALOR_PONTOS_RE = re.compile(r"\b(20\d{2}|quantos|pontuacao minima|pontos minimos|qual (e )?a pontuacao)\b")
+OUTRA_CATEGORIA_RE = re.compile(r"\b(polici\w*|nocivos?|socioeducativ\w*)\b")
 
 SUGESTOES = ["Quais são os requisitos para minha aposentadoria?", "Quero simular minha aposentadoria",
              "Como solicitar a averbação do meu tempo de contribuição?", "Quais documentos preciso enviar para análise?",
@@ -55,6 +65,24 @@ class RespostaChat:
 def _historico(db: Session, conversa_id: uuid.UUID, n: int = 6) -> list[Mensagem]:
     msgs = db.scalars(select(Mensagem).where(Mensagem.conversa_id == conversa_id).order_by(Mensagem.criado_em.desc()).limit(n)).all()
     return list(reversed(msgs))
+
+
+def _classificar_consulta(consulta: str) -> str | None:
+    normalizada = catalogo.normalizar(consulta)
+    if AVERBACAO_RE.search(normalizada):
+        return "MTP03"
+    servico, _ = catalogo.classificar_servico(normalizada)
+    if TRANSICAO_RE.search(normalizada) and (
+        servico in perfilmem.FOCOS_APOSENTADORIA
+        or (servico is None and (MAGISTERIO_RE.search(normalizada) or REGRAS_TRANSICAO_RE.search(normalizada)))
+    ):
+        return "MTP02"
+    return servico
+
+
+def _fontes_publicas(resposta: geracao.RespostaFundamentada) -> list[dict]:
+    return [{"titulo": e.titulo, "url": e.url, "pagina": e.pagina, "identificador": e.identificador,
+             "trecho": e.trecho[:400], "situacao_vigencia": e.situacao_vigencia} for e in resposta.evidencias_usadas]
 
 
 def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None = None,
@@ -110,34 +138,32 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         return RespostaChat(f"Protocolo {p.protocolo} ({p.servico}) — situação: {p.situacao_rotulo}.\nÚltimas etapas:\n{etapas}{pend}\n{resp}",
                             "andamento", "MTP05", acoes=[{"rotulo": "Ver protocolo", "link": "/minhas-solicitacoes"}])
 
-    # Tema sensível (pensão por morte, falecimento): orientação acolhedora e fundamentada no acervo,
-    # com linguagem respeitosa e SEM conduzir um formulário de dados. Nada de decisão individual.
-    if SENSIVEL_RE.search(texto):
-        consulta_s = f"pensão por morte dependentes beneficiários requisitos {texto}"
-        busca_s = buscar(db, consulta_s)
-        ctx.fontes += [{"identificador": e.identificador} for e in busca_s.evidencias]
-        rs = geracao.gerar(consulta_s, busca_s, usar_n8n=usar_n8n)
-        acolhimento = ("Sinto muito pela sua perda. Vou explicar com cuidado o que consta nas fontes oficiais; "
-                       "pode me perguntar com calma o que precisar.")
-        # Evita duplicar o acolhimento quando o próprio modelo já abre com condolências.
-        corpo = rs.texto if rs.texto.lower().lstrip().startswith("sinto muito") else f"{acolhimento}\n\n{rs.texto}"
-        fontes_s = [{"titulo": e.titulo, "url": e.url, "pagina": e.pagina, "identificador": e.identificador,
-                     "trecho": e.trecho[:400], "situacao_vigencia": e.situacao_vigencia} for e in rs.evidencias_usadas]
-        return RespostaChat(corpo, "orientacao_sensivel", None,
-                            fontes_s, rs.encaminhar_humano, modo=rs.modo,
-                            sugestoes=["Quais documentos são necessários?", "Quem tem direito à pensão por morte?"])
-
-    # Memória controlada: perguntas curtas de continuação herdam o tema da mensagem anterior do próprio usuário.
+    # Perguntas curtas herdam o tema anterior quando não abrem outro serviço ou benefício.
     consulta = texto
-    if len(texto.split()) <= 5 and anteriores:
+    servico = _classificar_consulta(texto)
+    if (len(texto.split()) <= 5 and anteriores and servico in (None, "MTP04")
+            and not (beneficios.pensao(texto) or beneficios.incapacidade(texto))):
         consulta = f"{anteriores[-1]} {texto}"
-    servico, _ = catalogo.classificar_servico(consulta)
+        servico = _classificar_consulta(consulta)
+
+    if beneficios.pensao(consulta):
+        r = beneficios.orientar_pensao(db, texto, consulta, usar_n8n)
+        return RespostaChat(r.texto, "orientacao_sensivel", None, _fontes_publicas(r), r.encaminhar_humano, modo=r.modo,
+                            sugestoes=["Quais documentos são necessários?", "Quem pode solicitar a pensão por morte?"])
+    if beneficios.incapacidade(consulta):
+        r = beneficios.orientar_incapacidade(db, texto, consulta, usar_n8n)
+        return RespostaChat(r.texto, "orientacao" if r.suficiente else "sem_evidencia", "MTP01", _fontes_publicas(r),
+                            r.encaminhar_humano, modo=r.modo,
+                            acoes=[{"rotulo": "Consultar orientação oficial", "link": beneficios.PAGINA_INCAPACIDADE}])
+
     perfil = perfil or {}
 
     # Continuidade do atendimento de aposentadoria/simulação (seções de inteligência contextual e
     # comportamento proativo): mensagens que só trazem dados (sem serviço classificável) ou uma
     # pergunta sobre documentos herdam o foco já em curso, em vez de reiniciar o raciocínio.
-    documentos_intencao = bool(re.search(r"document|anexo|checklist|o que (preciso|levar|apresentar)|quais pap[eé]", texto, re.IGNORECASE))
+    documentos_intencao = bool(re.search(
+        r"document|anexo|checklist|o que (levar|apresentar|preciso (enviar|levar|apresentar))|quais pap[eé]",
+        texto, re.IGNORECASE))
     if not visitante and foco in perfilmem.FOCOS_APOSENTADORIA:
         if servico is None and perfilmem.tem_dados_aposentadoria(perfil):
             servico = foco
@@ -155,6 +181,57 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
             extra += " documentos necessários"
         consulta_rag = f"{extra} {consulta}"
 
+    consulta_normalizada = catalogo.normalizar(consulta)
+    magisterio = bool(MAGISTERIO_RE.search(consulta_normalizada)) or (
+        conduzir and perfil.get("categoria") == "professor")
+    transicao = bool(TRANSICAO_RE.search(consulta_normalizada))
+    requisitos = servico in perfilmem.FOCOS_APOSENTADORIA and not documentos_intencao and bool(
+        magisterio or transicao or REQUISITOS_RE.search(catalogo.normalizar(texto)))
+    outra_modalidade = OUTRA_MODALIDADE_RE.search(consulta_normalizada)
+    fontes_regras = ()
+    recorte_fonte = None
+    orientacao = None
+    if requisitos:
+        consulta_rag += " requisitos de elegibilidade condições da aposentadoria"
+        if transicao:
+            consulta_rag += " regra de transição pontuação pedágio data de ingresso"
+        if magisterio:
+            consulta_rag += " aposentadoria voluntária professores magistério ensino fundamental e médio"
+        elif not transicao and not outra_modalidade:
+            consulta_rag += " voluntária idade mínima tempo de contribuição serviço público cargo regra geral"
+        fontes_regras = (regras_aposentadoria.FONTE,)
+        if not outra_modalidade and not OUTRA_CATEGORIA_RE.search(consulta_normalizada) and (magisterio or transicao):
+            categoria = "professor" if magisterio else "geral"
+            paginas = (regras_aposentadoria.TRANSICAO_PONTOS[categoria]["pagina"],)
+            pede_total = PONTUACAO_RE.search(consulta_normalizada) and VALOR_PONTOS_RE.search(consulta_normalizada)
+            if magisterio or pede_total:
+                paginas += (regras_aposentadoria.PAGINAS_PONTUACAO[categoria],)
+            if not transicao:
+                paginas = (regras_aposentadoria.REGRA_GERAL[categoria]["pagina"], *paginas)
+            recorte_fonte = (regras_aposentadoria.FONTE, paginas)
+        orientacao = (
+            "Responda sobre requisitos de elegibilidade. Identifique a modalidade ou a regra à qual cada "
+            "requisito pertence. Regras para perfis diferentes podem coexistir. Apresente os requisitos "
+            "gerais apoiados nas fontes e pergunte apenas pelo dado que falta para orientar o próximo passo. "
+            "Quando a modalidade não for especificada, comece pela aposentadoria voluntária e indique que "
+            "o enquadramento depende do perfil. Não use documentos do requerimento como requisitos de elegibilidade. "
+            "Dê pontuações anuais apenas se a pergunta pedir. Use a linha do ano e da categoria na tabela, cite-a "
+            "e não extrapole a pontuação a partir do resumo da regra. Indique conflito quando os trechos "
+            "discordarem sobre a mesma regra, categoria e ano relevantes para a pergunta. Em perguntas "
+            "gerais de transição, explique as modalidades que as fontes sustentam e ressalve que o perfil "
+            "do servidor determina o enquadramento."
+        )
+        if magisterio and not transicao and not outra_modalidade:
+            orientacao += " Apresente a regra geral do magistério e indique quando há regras de transição, se ambas constarem."
+    elif servico == "MTP03":
+        consulta_rag += " averbação de tempo de contribuição certidão CTC regime de origem procedimento Portal do Servidor"
+        fontes_regras = tuple(f["id"] for f in (catalogo.servico("MTP03") or {}).get("fontes", []))
+        orientacao = (
+            "Identifique a etapa solicitada na pergunta. Distinga a emissão da CTC pelo regime de origem do "
+            "pedido de averbação ao MTPrev. Apresente o procedimento ou os documentos sustentados pelos trechos. "
+            "Quando a pergunta for sobre averbação, evite listar requisitos de aposentadoria."
+        )
+
     acoes = []
     if servico == "MTP02" or conduzir:
         acoes.append({"rotulo": "Abrir simulador", "link": "/simulador"})
@@ -163,14 +240,22 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
 
     # A simulação em si não exige documentos; para a lista documental use o serviço formal (MTP01).
     servico_regras = "MTP01" if (conduzir and servico == "MTP02") else servico
-    busca = buscar(db, consulta_rag, servico=servico_regras or servico)
+    servico_busca = "MTP01" if requisitos else servico_regras
+    restringir = requisitos or servico == "MTP03"
+    busca = buscar(db, consulta_rag, servico=servico_busca, restringir_servico=restringir,
+                   fontes_prioritarias=fontes_regras, recorte_fonte=recorte_fonte)
+    if recorte_fonte and not busca.suficiente:
+        busca = buscar(db, consulta_rag, servico=servico_busca, restringir_servico=restringir,
+                       fontes_prioritarias=fontes_regras)
     ctx.fontes += [{"identificador": e.identificador} for e in busca.evidencias]
     contexto = None
-    if servico_regras and servico_regras not in ("MTP05",):
+    if servico_regras and servico_regras != "MTP05" and orientacao is None:
         regras = REGISTRO.executar(ctx, "consultar_regras", {"servico": servico_regras})
         if regras.documentos_exigidos:
             contexto = "Documentos exigidos no catálogo: " + "; ".join(d["rotulo"] for d in regras.documentos_exigidos)
-    r = geracao.gerar(consulta_rag, busca, contexto_extra=contexto, usar_n8n=usar_n8n)
+    r = geracao.gerar(consulta if orientacao else consulta_rag, busca,
+                     contexto_extra=orientacao or contexto, usar_n8n=usar_n8n,
+                     consulta_extrativa=consulta_rag)
     conteudo = r.texto
     if DECISAO_RE.search(texto):
         conteudo += ("\n\nImportante: não posso informar se você terá ou não direito a um benefício. Essa decisão é individual e "
@@ -190,9 +275,7 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         sugestoes = sug_cond or sugestoes
         perfil_exibicao = perfilmem.para_exibicao(perfil)
 
-    fontes = [{"titulo": e.titulo, "url": e.url, "pagina": e.pagina, "identificador": e.identificador,
-               "trecho": e.trecho[:400], "situacao_vigencia": e.situacao_vigencia} for e in r.evidencias_usadas]
-    return RespostaChat(conteudo, intencao, servico, fontes, r.encaminhar_humano,
+    return RespostaChat(conteudo, intencao, servico, _fontes_publicas(r), r.encaminhar_humano,
                         modo=r.modo, sugestoes=sugestoes, acoes=acoes, perfil=perfil_exibicao)
 
 
@@ -208,7 +291,7 @@ def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, 
     perfil = dict(ctx_mem.get("perfil") or {})
     if not injecao.suspeito(texto):
         perfil = perfilmem.mesclar(perfil, perfilmem.extrair(texto))
-    principal, _ = catalogo.classificar_servico(texto + " " + " ".join(anteriores[-1:]))
+    principal = _classificar_consulta(texto + " " + " ".join(anteriores[-1:]))
     # Foco do atendimento: mantém a continuidade de aposentadoria/simulação entre turnos.
     foco = ctx_mem.get("foco")
     if principal in perfilmem.FOCOS_APOSENTADORIA:

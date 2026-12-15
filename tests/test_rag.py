@@ -11,6 +11,12 @@ def _ids(r):
     return {e.identificador for e in r.evidencias}
 
 
+def test_cobertura_nao_conta_apenas_referencias_temporais():
+    consulta = "Qual é o horário da sessão de cinema hoje?"
+    assert recuperacao.cobertura_termos(consulta, ["Veja as regras válidas a partir de hoje."]) == 0.0
+    assert recuperacao.cobertura_termos(consulta, ["Horário da sessão de cinema publicado hoje."]) == 1.0
+
+
 def test_recupera_fonte_vigente_com_pagina(db):
     r = recuperacao.buscar(db, "Quais documentos são exigidos para averbação de tempo de contribuição? CTC", "MTP03")
     assert "T-AVERB" in _ids(r) and r.suficiente

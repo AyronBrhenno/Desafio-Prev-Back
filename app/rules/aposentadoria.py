@@ -107,6 +107,7 @@ def _fmt(x: float) -> str:
 
 # --- Tabelas da Cartilha (fev/2026) -------------------------------------------------------------
 # Pontuação mínima — Transição 1 (art. 4º EC 103/2019). Páginas 26 (geral) e 28 (professores).
+PAGINAS_PONTUACAO = {"geral": 26, "professor": 28}
 PONTOS = {
     ("geral", "masculino"): {2020: 97, 2021: 98, 2022: 99, 2023: 100, 2024: 101, 2025: 102, 2026: 103, 2027: 104},
     ("geral", "feminino"): {2020: 87, 2021: 88, 2022: 89, 2023: 90, 2024: 91, 2025: 92, 2026: 93, 2027: 94},
@@ -208,7 +209,7 @@ def _transicao_pontos(e: EntradaSimulacao, ref: date) -> ResultadoRegra:
             Requisito("Tempo de serviço público", f"{p['publico']} anos", _fmt(s["publico"]), s["publico"] >= p["publico"], p["pagina"]),
             Requisito("Tempo no cargo efetivo", f"{p['cargo']} anos", _fmt(s["cargo"]), s["cargo"] >= p["cargo"], p["pagina"]),
             Requisito("Pontuação (idade + contribuição)", "inconclusivo (conflito na fonte)" if conflito else f"{exig_pontos} pontos em {d.year}",
-                      f"{pontos:.1f} pontos", None if conflito else pontos >= exig_pontos, 26 if cat == "geral" else 28,
+                      f"{pontos:.1f} pontos", None if conflito else pontos >= exig_pontos, PAGINAS_PONTUACAO[cat],
                       CONFLITOS.get((cat, sexo)) if conflito else None),
         ]
         if any(r.atende is False for r in reqs):

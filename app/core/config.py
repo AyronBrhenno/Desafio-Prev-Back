@@ -46,9 +46,10 @@ class Settings(BaseSettings):
     llm_provedor: Literal["nenhum", "openai"] = "nenhum"
     llm_modelo: str = MODELO_OPENAI_PADRAO
     openai_api_key: str | None = None
-    embeddings_provedor: Literal["hash", "openai"] = "hash"
+    embeddings_provedor: Literal["hash", "local", "openai"] = "hash"
     embeddings_modelo: str = "hash-768-v1"
     embeddings_dimensao: int = 768
+    embeddings_modelo_dir: Path = RAIZ_BACKEND / ".modelos" / "multilingual-e5-base"
     transcricao_provedor: Literal["nenhum", "openai"] = "nenhum"
     ocr_provedor: Literal["nenhum", "openai"] = "nenhum"
     ocr_modelo: str = MODELO_OPENAI_PADRAO

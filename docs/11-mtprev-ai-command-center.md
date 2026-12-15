@@ -86,11 +86,12 @@ O stream não inclui raciocínio privado, prompts internos, capacidades, credenc
 
 ## Infraestrutura e workflows
 
-Na pasta `backend/`, `docker compose up --build -d` aplica a migração `0006` e importa/publica os **13 workflows novos** em [`n8n/workflows/ai`](../n8n/workflows/ai). O bootstrap é idempotente e usa hash dos arquivos. A credencial OpenAI é criada no n8n em tempo de inicialização, por arquivo temporário restrito e removido ao fim. Os JSONs versionados contêm apenas referência à credencial; nenhum valor secreto. Não é necessário importar manualmente os antigos seis exemplos.
+Na raiz do backend, `docker compose up --build -d` aplica as migrações. Na primeira execução, crie a conta do proprietário no [n8n local](http://localhost:5678/setup), preencha `OPENAI_API_KEY` no `.env` e execute `docker compose up -d --force-recreate n8n` para importar e publicar os **14 workflows** de [`n8n/workflows/ai`](../n8n/workflows/ai). O bootstrap é idempotente e usa hash dos arquivos. Ele importa a credencial OpenAI por um arquivo temporário restrito que é removido ao fim.
 
 | Workflow | Função |
 | --- | --- |
 | `mtprevAiOrquestrador` | AI Agent com cinco tools e alternativa determinística explícita |
+| `mtprevAiChatResposta` | Gerar respostas do chat com os trechos do acervo selecionados pelo backend |
 | `mtprevAiMtp01` a `mtprevAiMtp05` | Sub-workflows especializados |
 | `mtprevAiOpRagIndexar` | Indexar apenas versão autorizada |
 | `mtprevAiOpMonitorar` | Verificar fontes oficiais cadastradas |

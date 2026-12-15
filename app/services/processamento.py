@@ -219,14 +219,14 @@ def identificar_pendencias(db: Session, sol: Solicitacao) -> dict:
 
 
 # ---------------------------------------------------------------- minuta (RF10)
-def _consulta_rag(sol: Solicitacao, cfg: dict) -> str:
+def _consulta_rag(sol: Solicitacao, codigo: str, cfg: dict) -> str:
     base = {
         "MTP01": "como solicitar aposentadoria voluntária documentos obrigatórios órgão de origem",
         "MTP02": "regras de aposentadoria voluntária idade tempo de contribuição transição",
         "MTP03": "averbação de tempo de contribuição documentação certidão destinação remunerações",
         "MTP04": "documentos necessários conferência checklist instrução do pedido",
         "MTP05": "andamento situação do pedido protocolo acompanhamento",
-    }.get(sol.categoria, cfg.get("nome", ""))
+    }.get(codigo, cfg.get("nome", ""))
     return f"{base}. {sol.descricao[:300]}"
 
 
@@ -236,11 +236,17 @@ def gerar_minuta(db: Session, sol: Solicitacao, execucao_id: uuid.UUID | None = 
     s = get_settings()
     cfg = catalogo.servico(sol.categoria) or {}
     dados = consolidar_dados(db, sol)
+    valores = {k: v.valor for k, v in dados.items()}
+    analise_documental = sol.categoria == "MTP04"
+    servico_rag = catalogo.referencia_analise_documental(valores) if analise_documental else sol.categoria
+    consulta = _consulta_rag(sol, servico_rag or sol.categoria, cfg)
     verifs = [VerificacaoItem(codigo=v.codigo, descricao=v.descricao, resultado=v.resultado, detalhe=v.detalhe, fonte=v.fonte)
               for v in db.scalars(select(Verificacao).where(Verificacao.solicitacao_id == sol.id).order_by(Verificacao.codigo))]
     pend = [PendenciaItem(tipo=p.tipo, descricao=p.descricao, fonte=p.fonte, visivel_cidadao=p.visivel_cidadao)
             for p in db.scalars(select(Pendencia).where(Pendencia.solicitacao_id == sol.id, Pendencia.situacao == "aberta"))]
-    busca = evidencias or recuperacao.buscar(db, _consulta_rag(sol, cfg), servico=sol.categoria)
+    if evidencias is None or analise_documental:
+        evidencias = recuperacao.buscar(db, consulta, servico=servico_rag, restringir_servico=analise_documental)
+    busca = evidencias
     fontes = [FonteItem(documento_id=e.documento_id, identificador=e.identificador, titulo=e.titulo, url=e.url, pagina=e.pagina,
                         trecho=e.trecho[:1200], situacao_vigencia=e.situacao_vigencia, pontuacao=e.pontuacao) for e in busca.evidencias]
     entrada_hash = hashlib.sha256(json.dumps({
@@ -266,9 +272,9 @@ def gerar_minuta(db: Session, sol: Solicitacao, execucao_id: uuid.UUID | None = 
     elif not busca.suficiente:
         tipo, resumo = "encaminhamento_analise_humana", "Evidência institucional insuficiente para orientação fundamentada; requer análise humana."
     else:
-        tipo, resumo = ("documentacao_completa" if catalogo.documentos_exigidos(sol.categoria, {k: v.valor for k, v in dados.items()})
+        tipo, resumo = ("documentacao_completa" if catalogo.documentos_exigidos(sol.categoria, valores)
                         else "orientacao_fundamentada"), "Documentação exigida identificada e orientação fundamentada nas fontes."
-    resp = geracao.gerar(_consulta_rag(sol, cfg), busca, contexto_extra=resumo, formal=True)
+    resp = geracao.gerar(consulta, busca, contexto_extra=resumo, formal=True)
     texto = _redigir_minuta(sol, servico_nome, tipo, resumo, pend, resp, simulacao)
     if analises:
         texto += "\n\nAnálises coordenadas pelo MTPREV.AI (sujeitas à aprovação humana):\n" + "\n".join(

@@ -9,6 +9,7 @@
 scripts/*
 !scripts/__init__.py
 !scripts/importar_acervo.py
+!scripts/reindexar_embeddings.py
 !scripts/seed.py
 !data/catalogo/
 **/__pycache__

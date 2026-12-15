@@ -7,6 +7,8 @@ só o que falta e, ao completar, oferece a simulação — mantendo a fundamenta
 
 from __future__ import annotations
 
+import pytest
+
 from app.chat import perfil
 
 
@@ -56,6 +58,79 @@ def _conv(cliente):
 
 def _dizer(cliente, conv, texto):
     return cliente.post(f"/chat/conversas/{conv}/mensagens", json={"conteudo": texto}).json()
+
+
+@pytest.mark.parametrize("pergunta", [
+    "Quais são os requisitos para minha aposentadoria?",
+    "O que eu preciso para me aposentar?",
+])
+def test_requisitos_de_aposentadoria_retornam_fontes_de_regras(client, pergunta):
+    resposta = client.post("/api/v1/chat/publico/mensagens", json={"conteudo": pergunta})
+    assert resposta.status_code == 200
+    corpo = resposta.json()
+    assert corpo["intencao"] == "orientacao"
+    assert "T-APOS" in {fonte["identificador"] for fonte in corpo["fontes"]}
+    assert "Documentos exigidos no catálogo" not in corpo["conteudo"]
+
+
+@pytest.mark.parametrize("pergunta, anteriores", [
+    ("Como solicitar a averbação do meu tempo de contribuição?", []),
+    ("Quais documentos preciso para averbar meu tempo de contribuição do INSS?", []),
+    ("Posso averbar o tempo de contribuição do INSS?", []),
+    ("E quais documentos?", ["Como faço a averbação de tempo de contribuição?"]),
+])
+def test_averbacao_tem_prioridade_sobre_palavras_de_simulacao(client, pergunta, anteriores):
+    resposta = client.post("/api/v1/chat/publico/mensagens", json={"conteudo": pergunta, "anteriores": anteriores})
+    assert resposta.status_code == 200
+    corpo = resposta.json()
+    assert corpo["intencao"] == "orientacao" and corpo["servico_codigo"] == "MTP03"
+    assert "T-AVERB" in {fonte["identificador"] for fonte in corpo["fontes"]}
+    assert any(a["link"] == "/servicos/MTP03" for a in corpo["acoes"])
+    assert all(a["link"] != "/simulador" for a in corpo["acoes"])
+
+
+@pytest.mark.parametrize("pergunta, paginas", [
+    ("Como funciona a aposentadoria de professora da educação básica?", {14, 27, 28}),
+    ("Qual é a pontuação da transição de professor em 2026?", {27, 28}),
+    ("Quais são as regras de transição para aposentadoria?", {25}),
+    ("Quais são as regras de transição?", {25}),
+    ("Qual é a diferença entre a regra de pontos e a de pedágio?", {25}),
+    ("Qual é a pontuação da regra de transição geral em 2026?", {25, 26}),
+])
+def test_aposentadoria_recupera_as_paginas_pertinentes(db, monkeypatch, pergunta, paginas):
+    from app.chat.conversas import responder
+    from app.core.config import get_settings
+    from app.integracoes import n8n
+    from app.rag import indexador
+    from app.rules.aposentadoria import FONTE
+    from app.security.contexto import Ator
+
+    doc = indexador.registrar_documento(db, FONTE, {
+        "titulo": "Fonte oficial simulada", "tipo_documental": "teste", "formato": "txt",
+        "situacao_vigencia": "vigente", "servicos_relacionados": ["MTP01", "MTP02"],
+    })
+    versao, _ = indexador.registrar_versao(db, doc,
+        "[página 14]\nAposentadoria voluntária de professores do ensino fundamental e médio: regra geral do magistério.\n"
+        "[página 25]\nAposentadoria dos servidores em geral: regras de transição de pontuação e pedágio.\n"
+        "[página 26]\nTabela anual de pontuação da aposentadoria pela regra de transição dos servidores em geral em 2026.\n"
+        "[página 27]\nAposentadoria de professores da educação básica e magistério: regras de transição, pontos e pedágio.\n"
+        "[página 28]\nTabela anual de pontuação da aposentadoria de professor pela transição do magistério em 2026.")
+    indexador.indexar_versao(db, versao)
+    monkeypatch.setattr(get_settings(), "chat_n8n_habilitado", True)
+
+    paginas_enviadas = set()
+
+    def modelo(_, entrada):
+        paginas_enviadas.update(p for p in (14, 25, 26, 27, 28) if f"(p. {p};" in entrada)
+        return {"conteudo": {"resposta": "A modalidade tem regras próprias [1].", "fontes_citadas": [1],
+                            "evidencia_suficiente": True, "conflito": False},
+                "modelo": "teste", "tokens_entrada": 0, "tokens_saida": 0}
+
+    monkeypatch.setattr(n8n, "gerar_resposta_chat", modelo)
+    visitante = Ator(None, ("VISITANTE",), "127.0.0.1", "visitante")
+    resposta = responder(db, visitante, pergunta, visitante=True)
+    assert paginas_enviadas == paginas
+    assert resposta.modo == "llm_rag_n8n" and resposta.fontes
 
 
 def test_cenario_a_contexto_acumulado_sem_repetir_perguntas(como):
@@ -115,6 +190,63 @@ def test_cenario_c_pensao_por_morte_acolhe_e_nao_inventa(como):
     assert "Sinto muito" in resp["conteudo"]
     # Sem conduzir formulário; fundamenta em fontes ou encaminha com honestidade (nunca inventa).
     assert resp["fontes"] or resp["encaminhada_humano"]
+
+
+@pytest.fixture
+def fontes_beneficios(db):
+    from app.chat import beneficios
+    from app.rag import indexador
+
+    dados = (
+        ("TESTE-PENSAO", beneficios.PAGINA_PENSAO,
+         "Pensão por morte: dependentes de servidor falecido podem solicitar ao MTPrev. O cônjuge deve conferir "
+         "a documentação do vínculo. Preencha o requerimento de pensão e reúna os documentos pessoais e a "
+         "certidão de óbito antes de protocolar o pedido de pensão por morte."),
+        ("TESTE-INCAPACIDADE", beneficios.PAGINA_INCAPACIDADE,
+         "Aposentadoria por incapacidade permanente, anteriormente chamada de aposentadoria por invalidez. "
+         "A incapacidade permanente para o trabalho é avaliada pela perícia médica estadual. Para solicitar a "
+         "perícia, reúna o requerimento, documento com foto, comprovante de residência e laudos médicos."),
+    )
+    for identificador, url, texto in dados:
+        doc = indexador.registrar_documento(db, identificador, {
+            "titulo": identificador, "tipo_documental": "teste", "formato": "txt", "url": url,
+            "situacao_vigencia": "vigente",
+        })
+        versao, _ = indexador.registrar_versao(db, doc, texto)
+        indexador.indexar_versao(db, versao)
+
+
+@pytest.mark.parametrize("pergunta, anterior, perda", [
+    ("Quem tem direito à pensão por morte?", None, False),
+    ("Meu marido faleceu. Como faço para pedir pensão?", None, True),
+    ("E quais documentos?", "Como faço para solicitar a pensão por morte?", False),
+])
+def test_pensao_usa_fonte_propria_e_preserva_o_tema(db, fontes_beneficios, pergunta, anterior, perda):
+    from app.chat.conversas import responder
+    from app.security.contexto import Ator
+
+    visitante = Ator(None, ("VISITANTE",), "127.0.0.1", "visitante")
+    r = responder(db, visitante, pergunta, [anterior] if anterior else [], visitante=True)
+    assert r.intencao == "orientacao_sensivel"
+    assert {f["identificador"] for f in r.fontes} == {"TESTE-PENSAO"}
+    assert r.conteudo.startswith("Sinto muito") == perda
+
+
+@pytest.mark.parametrize("pergunta, anterior", [
+    ("Como funciona a aposentadoria por invalidez?", None),
+    ("Quais documentos preciso para solicitar aposentadoria por incapacidade permanente?", None),
+    ("Precisa de perícia?", "Como solicitar aposentadoria por incapacidade permanente?"),
+    ("E aposentadoria por incapacidade?", "Como faço para solicitar a pensão por morte?"),
+])
+def test_incapacidade_usa_fonte_da_modalidade(db, fontes_beneficios, pergunta, anterior):
+    from app.chat.conversas import responder
+    from app.security.contexto import Ator
+
+    visitante = Ator(None, ("VISITANTE",), "127.0.0.1", "visitante")
+    r = responder(db, visitante, pergunta, [anterior] if anterior else [], visitante=True)
+    assert r.intencao == "orientacao" and r.servico == "MTP01"
+    assert {f["identificador"] for f in r.fontes} == {"TESTE-INCAPACIDADE"}
+    assert "Documentos exigidos no catálogo" not in r.conteudo
 
 
 def test_injecao_em_turno_de_dados_nao_contamina_a_memoria(como):

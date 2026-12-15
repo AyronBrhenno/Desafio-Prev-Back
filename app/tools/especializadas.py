@@ -164,16 +164,20 @@ def analisar(codigo: str, ctx: ContextoFerramenta, entrada: EntradaMTP) -> Saida
     verificados = consolidar_dados(ctx.db, sol)
     valores = {k: v.valor for k, v in verificados.items()}
     dependencias = _dependencias(ctx, entrada)
-    referencia = valores.get("servico_referencia") or sol.categoria
+    referencia = catalogo.referencia_analise_documental(valores)
+    if referencia is None and sol.categoria != "MTP04":
+        referencia = sol.categoria
+    servico_conferencia = referencia if codigo == "MTP04" else codigo
+    cfg_conferencia = catalogo.servico(servico_conferencia or codigo) or cfg
     campos = cfg["campos"] if codigo != "MTP04" else []
     pendencias = [f"{codigo}: informe ou corrija {c['rotulo']}." for c in campos
                   if (c.get("obrigatorio") and valores.get(c["nome"]) in (None, ""))
                   or (valores.get(c["nome"]) not in (None, "") and validar_campo(c["tipo"], valores[c["nome"]]))]
-    docs = catalogo.documentos_exigidos(str(referencia) if codigo == "MTP04" else codigo, valores)
+    docs = catalogo.documentos_exigidos(servico_conferencia, valores) if servico_conferencia else []
     presentes = {d.tipo_documental for d in sol.documentos if d.status == "processado"}
     pendencias += [f"{codigo}: envie {catalogo.rotulo_tipo(d['tipo'])}." for d in docs
                    if d.get("obrigatorio", True) and d.get("responsavel") != "orgao_origem" and d["tipo"] not in presentes]
-    campos_conferencia = (catalogo.servico(str(referencia)) or cfg)["campos"] if codigo == "MTP04" else campos
+    campos_conferencia = cfg_conferencia["campos"] if codigo == "MTP04" else campos
     extraidos = ctx.db.scalars(select(DadoExtraido).join(SolicitacaoDocumento)
         .where(DadoExtraido.solicitacao_id == sol.id, DadoExtraido.tipo == "campo",
                SolicitacaoDocumento.status == "processado")).all()
@@ -193,7 +197,8 @@ def analisar(codigo: str, ctx: ContextoFerramenta, entrada: EntradaMTP) -> Saida
     pendencias.extend(f"{codigo}: {c.descricao}" for c in contradicoes)
     if suspeita:
         pendencias.append(f"{codigo}: documento contém instruções não confiáveis; a análise exige conferência do gestor.")
-    busca = recuperacao.buscar(ctx.db, f"{cfg['nome']}: {entrada.consulta or sol.descricao}", servico=codigo)
+    busca = recuperacao.buscar(ctx.db, f"{cfg_conferencia['nome']}: {entrada.consulta or sol.descricao}",
+                              servico=servico_conferencia, restringir_servico=codigo == "MTP04")
     fontes = []
     for e in busca.evidencias:
         v = ctx.db.scalar(select(VersaoDocumento).join(ChunkDocumento, ChunkDocumento.versao_id == VersaoDocumento.id)

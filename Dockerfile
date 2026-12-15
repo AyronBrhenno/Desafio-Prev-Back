@@ -19,7 +19,7 @@ print('\n'.join(p['dependencies']))" > /tmp/requisitos.txt \
 COPY alembic.ini ./
 COPY alembic ./alembic
 COPY app ./app
-COPY scripts/__init__.py scripts/importar_acervo.py scripts/seed.py ./scripts/
+COPY scripts/__init__.py scripts/importar_acervo.py scripts/reindexar_embeddings.py scripts/seed.py ./scripts/
 COPY data/catalogo ./data/catalogo
 
 # Usuário sem privilégios e volume de armazenamento de anexos.

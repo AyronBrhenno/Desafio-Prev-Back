@@ -123,6 +123,24 @@ def test_demanda_multiferramenta_identifica_complementacao_e_nunca_publica(como,
     assert como("diego").get(f"/solicitacoes/{sol['id']}/resposta").status_code == 404
 
 
+def test_analise_documental_usa_apenas_fontes_do_servico_de_referencia(como, db):
+    from app.models.acervo import DocumentoAcervo
+
+    sol = _criar(como("diego"), servico="MTP04", dados={"servico_referencia": "MTP03"})
+    job = db.scalar(select(JobWorkflow).where(JobWorkflow.solicitacao_id == uuid.UUID(sol["id"]),
+                                             JobWorkflow.ferramenta == "MTP04"))
+    assert job is not None and job.situacao == "concluida"
+    resultado = como("gestor").get(f"/revisoes/individuais/{sol['id']}")
+    assert resultado.status_code == 200
+    minuta = resultado.json()["minutas"][-1]["dicionario"]
+    for fontes in (job.resultado["fontes"], minuta["fontes"]):
+        ids = {uuid.UUID(fonte["documento_id"]) for fonte in fontes}
+        assert ids
+        documentos = db.scalars(select(DocumentoAcervo).where(DocumentoAcervo.id.in_(ids))).all()
+        assert len(documentos) == len(ids)
+        assert all("MTP03" in documento.servicos_relacionados for documento in documentos)
+
+
 @pytest.mark.parametrize("url", ["http://127.0.0.1:8000", "https://mtprev.mt.gov.br.evil.example/x", "https://mtprev.mt.gov.br:8443/x", "file:///etc/passwd"])
 def test_monitoramento_bloqueia_destinos_nao_autorizados(url):
     from app.core.errors import ErroAplicacao
@@ -186,8 +204,16 @@ def test_exports_n8n_possuem_agente_cinco_tools_e_nenhum_segredo():
     from pathlib import Path
     pasta = Path(__file__).resolve().parents[1] / "n8n/workflows/ai"
     workflows = [json.loads(p.read_text(encoding="utf-8")) for p in pasta.glob("*.json")]
-    assert len(workflows) == 13
+    esperados = {
+        "mtprevAiOrquestrador", "mtprevAiChatResposta", "mtprevAiMtp01", "mtprevAiMtp02", "mtprevAiMtp03",
+        "mtprevAiMtp04", "mtprevAiMtp05", "mtprevAiOpAuditar", "mtprevAiOpMonitorar", "mtprevAiOpNotificar",
+        "mtprevAiOpRagIndexar", "mtprevAiOpRelatorio", "mtprevAiOpRetomar", "mtprevAiOpRevisao",
+    }
+    assert sorted(w["id"] for w in workflows) == sorted(esperados)
     root = next(w for w in workflows if w["id"] == "mtprevAiOrquestrador")
+    chat = next(w for w in workflows if w["id"] == "mtprevAiChatResposta")
+    assert any(n["type"] == "n8n-nodes-base.webhook" and n["parameters"]["path"] == "mtprev-chat-resposta"
+               for n in chat["nodes"])
     assert any(n["type"] == "@n8n/n8n-nodes-langchain.agent" for n in root["nodes"])
     assert {n["name"] for n in root["nodes"] if n["type"].endswith(".toolWorkflow")} == {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}
     assert not any(n["type"].endswith(".switch") for w in workflows for n in w["nodes"])

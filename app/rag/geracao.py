@@ -94,11 +94,12 @@ def gerar_extrativo(consulta: str, busca: ResultadoBusca, formal: bool = False) 
 
 
 def gerar(consulta: str, busca: ResultadoBusca, contexto_extra: str | None = None, formal: bool = False,
-          *, usar_n8n: bool = False) -> RespostaFundamentada:
+          *, usar_n8n: bool = False, consulta_extrativa: str | None = None) -> RespostaFundamentada:
     if not busca.evidencias or not busca.suficiente:
         return RespostaFundamentada(MSG_SEM_EVIDENCIA, [], False, True, "sem_evidencia", llm.nome_modelo(), busca.motivo)
+    consulta_extrativa = consulta_extrativa or consulta
     if not usar_n8n and not llm.disponivel():
-        return gerar_extrativo(consulta, busca, formal)
+        return gerar_extrativo(consulta_extrativa, busca, formal)
     blocos = [injecao.delimitar_nao_confiavel(f"TRECHO_{i}", f"Fonte: {e.titulo} (p. {e.pagina or '-'}; {e.situacao_vigencia})\n"
                                               f"{minimizar_para_provedor(e.trecho)}")
               for i, e in enumerate(busca.evidencias, start=1)]
@@ -121,7 +122,7 @@ def gerar(consulta: str, busca: ResultadoBusca, contexto_extra: str | None = Non
                         custo_estimado_usd=saida.custo_estimado_usd)
     except Exception as e:
         log.warning("falha_%s %s — usando modo extrativo", modo, type(e).__name__)
-        resp = gerar_extrativo(consulta, busca, formal)
+        resp = gerar_extrativo(consulta_extrativa, busca, formal)
         resp.avisos.append(f"Modelo indisponível ({type(e).__name__}); resposta em modo extrativo.")
         return resp
     validas = [i for i in r.fontes_citadas if 1 <= i <= len(busca.evidencias)]
