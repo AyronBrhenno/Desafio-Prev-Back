@@ -51,6 +51,10 @@ class Settings(BaseSettings):
     embeddings_dimensao: int = 768
     embeddings_modelo_dir: Path = RAIZ_BACKEND / ".modelos" / "multilingual-e5-base"
     transcricao_provedor: Literal["nenhum", "openai"] = "nenhum"
+    narracao_modelo: str = "gpt-realtime-2.1-mini"
+    narracao_voz: Literal["alloy", "ash", "ballad", "coral", "echo", "sage", "shimmer", "verse", "marin", "cedar"] = "marin"
+    narracao_timeout_s: int = Field(default=120, gt=0, le=300)
+    rate_limit_narracao_por_minuto: int = Field(default=10, gt=0)
     ocr_provedor: Literal["nenhum", "openai"] = "nenhum"
     ocr_modelo: str = MODELO_OPENAI_PADRAO
     ocr_idioma: str = "por"

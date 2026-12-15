@@ -6,6 +6,7 @@ import uuid
 from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, File, Form, Request, UploadFile
+from fastapi.responses import Response
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
@@ -21,6 +22,7 @@ from app.schemas.chat import (
     MensagemIn,
     MensagemOut,
     MensagemPublicaIn,
+    NarracaoIn,
     RespostaChatPublicaOut,
     TrocaOut,
 )
@@ -132,6 +134,16 @@ def audio_disponivel():
     from app.ai.transcricao import provedor_disponivel
 
     return {"disponivel": provedor_disponivel()}
+
+
+@router.post("/narracao", response_class=Response, summary="Narra o texto de uma resposta com voz da OpenAI",
+             responses={200: {"content": {"audio/wav": {}}}})
+async def narracao(dados: NarracaoIn, request: Request):
+    from app.ai.narracao import narrar
+
+    ratelimit.verificar(f"chat-narracao:{ip_cliente(request)}", get_settings().rate_limit_narracao_por_minuto)
+    audio = await narrar(dados.texto)
+    return Response(content=audio, media_type="audio/wav", headers={"Cache-Control": "no-store"})
 
 
 @router.post("/conversas/{conversa_id}/encerrar", response_model=ConversaOut)

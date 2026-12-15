@@ -4,7 +4,7 @@ import uuid
 from datetime import datetime
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints
 
 from app.schemas.comum import Orm
 
@@ -20,6 +20,10 @@ class ConversaOut(Orm):
 class MensagemIn(BaseModel):
     conteudo: str = Field(min_length=1, max_length=4000)
     origem: Literal["texto", "audio"] = "texto"
+
+
+class NarracaoIn(BaseModel):
+    texto: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=12000)]
 
 
 class MensagemPublicaIn(BaseModel):
