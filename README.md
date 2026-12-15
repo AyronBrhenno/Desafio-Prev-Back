@@ -269,20 +269,30 @@ docker compose up -d --wait
 
 O pacote em [`artefatos/tchapia`](artefatos/tchapia) contém o dump PostgreSQL do acervo autorizado, o modelo ONNX e o tokenizador. O snapshot tem 135 documentos, 1.361 trechos e 2.722 vetores de 768 dimensões, distribuídos entre o modelo local e o modelo hash anterior. Os três arquivos são versionados com [Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage).
 
-Na raiz do backend, com o `.env` configurado e o Git LFS instalado, execute os comandos abaixo.
+No Ubuntu, se o Git LFS ainda não estiver instalado, execute `sudo apt-get install git-lfs`.
+Na raiz do backend, com o `.env` configurado, baixe o pacote com seu usuário e valide os arquivos antes de subir os serviços.
 
 ```bash
 git lfs install
-git lfs pull
-docker compose -f docker-compose.yml -f docker-compose.acervo.yml up -d --build --wait
+git lfs pull &&
+  (cd artefatos/tchapia && sha256sum -c SHA256SUMS) &&
+  sudo docker compose -f docker-compose.yml -f docker-compose.acervo.yml up -d --build --wait
 ```
 
 O Compose aplica as migrações, verifica os hashes SHA-256 e carrega o snapshot em um acervo vazio, em uma transação. Em um banco já preenchido, conserva os dados existentes e verifica se há embeddings do modelo local. API, worker e beat usam o modelo e o tokenizador por uma montagem somente leitura. A importação do acervo pelo seed fica desabilitada neste modo.
 
-Se o banco já existir e precisar de vetores para esse modelo, use o comando abaixo e repita a subida com o mesmo Compose.
+Se o serviço `restaurar-acervo` falhar, consulte o log para identificar a causa.
 
 ```bash
-docker compose -f docker-compose.yml -f docker-compose.acervo.yml run --rm --no-deps api python -m scripts.reindexar_embeddings
+sudo docker compose -f docker-compose.yml -f docker-compose.acervo.yml logs --tail=50 restaurar-acervo
+```
+
+Se o log mostrar `Acervo sem vetores multilingual-e5-base-int8-v1`, gere os vetores para o acervo existente e suba os serviços novamente.
+
+```bash
+sudo docker compose -f docker-compose.yml -f docker-compose.acervo.yml \
+  run --rm --no-deps api python -m scripts.reindexar_embeddings &&
+sudo docker compose -f docker-compose.yml -f docker-compose.acervo.yml up -d --wait
 ```
 
 O [modelo ONNX](https://huggingface.co/onnx-community/multilingual-e5-base-ONNX/commit/d15bb63) vem da revisão `d15bb63` da conversão do [Multilingual E5 Base](https://huggingface.co/intfloat/multilingual-e5-base). Os avisos MIT do [E5](artefatos/tchapia/multilingual-e5-base/LICENSE-E5.txt) e do [XLM-RoBERTa](artefatos/tchapia/multilingual-e5-base/LICENSE-XLM-ROBERTA.txt) acompanham os arquivos. Use a [lista com as 11 perguntas](docs/perguntas-teste-tchapia.md) para comparar respostas e fontes depois da restauração.
