@@ -1,6 +1,6 @@
 # Integração com n8n — automações de atendimento
 
-**Os seis fluxos desta página são os exemplos anteriores. A implementação atual usa 13 workflows MTPREV.AI em `n8n/workflows/ai`, instalados pelo bootstrap Docker. Veja [docs/11](11-mtprev-ai-command-center.md) e [roteiro da banca](12-roteiro-banca-ai.md).**
+**Os seis fluxos de atendimento desta página são os exemplos anteriores. Os workflows MTPREV.AI em `n8n/workflows/ai` são instalados pelo bootstrap Docker. Veja [docs/11](11-mtprev-ai-command-center.md) e [roteiro da banca](12-roteiro-banca-ai.md).**
 
 O n8n orquestra automações em torno do MTPrev Digital. A integração é **bidirecional** e desacoplada:
 
@@ -25,6 +25,27 @@ No `docker-compose.yml` (já definido): `N8N_WEBHOOK_BASE=http://n8n:5678/webhoo
 O serviço `n8n` recebe `MTPREV_API_BASE=http://api:8000/api/v1` e `MTPREV_SECRET` (do `.env`),
 usados pelos workflows via `{{ $env.MTPREV_API_BASE }}` e `{{ $env.MTPREV_SECRET }}` — o segredo **não**
 fica no JSON versionado.
+
+## Agente do Robô de Investimento
+
+A aba **Banco Central — Robô de Investimento** envia perguntas à rota autenticada
+`POST /api/v1/investimentos/perguntas` com `{"pergunta":"Como a nota é calculada?"}`.
+A API encaminha a pergunta e o último ranking salvo ao webhook `mtprev-investimentos-perguntas`.
+O nó AI Agent pode consultar o ranking por meio da ferramenta `consultar_ranking` e devolve
+`{"resposta":"..."}`. O workflow usa a credencial `MTPREV.AI OpenAI` instalada pelo bootstrap.
+
+No Docker Compose, preencha `N8N_SECRET` e `OPENAI_API_KEY` no `.env`. Na raiz do backend, atualize os
+serviços e aguarde os testes de saúde antes de enviar uma pergunta pela aba.
+
+```bash
+docker compose up -d --force-recreate --wait n8n
+docker compose up -d --build --wait api
+```
+
+Se o n8n solicitar o cadastro do proprietário, conclua-o no editor local e execute
+`docker compose up -d --force-recreate --wait n8n` para repetir a importação e a publicação.
+O agente usa `LLM_MODELO` e as configurações existentes do webhook. `N8N_HABILITADO` controla a emissão
+de eventos e `CHAT_N8N_HABILITADO` controla o TchapIA.
 
 ## Os 6 workflows (`n8n/workflows/`)
 
