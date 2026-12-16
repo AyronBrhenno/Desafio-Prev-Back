@@ -239,9 +239,29 @@ selecionado e classificado o conjunto curado (`documentos_mtp/`) que alimenta o 
 ## Configuração da inteligência artificial
 
 O `.env.example` configura a API da OpenAI para geração de respostas, embeddings,
-transcrição de áudio e OCR. O modelo padrão para geração e OCR é `gpt-6.2-astra`.
+transcrição de áudio, narração e OCR. O modelo padrão para geração e OCR é `gpt-6.2-astra`.
 Preencha `OPENAI_API_KEY` no `.env`. A transcrição envia o áudio à API e o OCR envia
 as imagens anexadas ou as páginas de PDF sem texto legível.
+
+O botão **Ouvir** do frontend envia o texto para `POST /api/v1/chat/narracao`,
+disponível também para visitantes. O backend usa a [API Realtime da OpenAI](https://developers.openai.com/api/docs/guides/realtime-conversations)
+e devolve áudio WAV (PCM de 16 bits, mono, 24 kHz), sem salvar texto ou áudio.
+O modelo padrão é `gpt-realtime-2.1-mini`, com a voz `marin` e instruções de leitura
+em português brasileiro. A chave permanece exclusivamente no backend.
+
+```dotenv
+OPENAI_API_KEY=sua-chave
+NARRACAO_MODELO=gpt-realtime-2.1-mini
+NARRACAO_VOZ=marin
+NARRACAO_TIMEOUT_S=120
+RATE_LIMIT_NARRACAO_POR_MINUTO=10
+```
+
+Somente `OPENAI_API_KEY` é obrigatória; os demais valores acima são os padrões.
+Após alterar código ou dependências em Docker, execute `docker compose up --build -d api`.
+A rota aceita de 1 a 12.000 caracteres, limita chamadas por IP e devolve erros
+estruturados quando a chave está ausente (503) ou a geração falha (502).
+O frontend remove marcadores de formatação e referências antes de solicitar a leitura.
 
 Para desenvolvimento sem chave, configure `LLM_PROVEDOR=nenhum`,
 `EMBEDDINGS_PROVEDOR=hash`, `EMBEDDINGS_MODELO=hash-768-v1`,

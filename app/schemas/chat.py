@@ -4,7 +4,7 @@ import uuid
 from datetime import datetime
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints
 
 from app.schemas.comum import Orm
 
@@ -29,8 +29,13 @@ class FormularioChat(BaseModel):
     adiados: list[Annotated[str, Field(max_length=50)]] = Field(default_factory=list, max_length=12)
 
 
+class NarracaoIn(BaseModel):
+    texto: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=12000)]
+
+
 class MensagemPublicaIn(BaseModel):
     """Chat sem login: nada é gravado; o navegador envia as últimas perguntas para dar contexto."""
+
     conteudo: str = Field(min_length=1, max_length=4000)
     origem: Literal["texto", "audio"] = "texto"
     anteriores: list[Annotated[str, Field(max_length=4000)]] = Field(default_factory=list, max_length=6)

@@ -6,6 +6,7 @@ import uuid
 from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, File, Form, Request, UploadFile
+from fastapi.responses import Response
 from pydantic import ValidationError
 from sqlalchemy import select
 from sqlalchemy.orm import Session
@@ -23,6 +24,7 @@ from app.schemas.chat import (
     MensagemIn,
     MensagemOut,
     MensagemPublicaIn,
+    NarracaoIn,
     RespostaChatPublicaOut,
     TrocaOut,
 )
@@ -43,7 +45,10 @@ def _conversa(db: Session, ator: Ator, conversa_id: uuid.UUID) -> Conversa:
 
 @router.post("/conversas", response_model=ConversaOut, status_code=201)
 def nova_conversa(ator: Ator = Depends(exigir(P.CHAT_USAR)), db: Session = Depends(get_db)):
-    c = Conversa(usuario_id=ator.usuario_id, expira_em=datetime.now(UTC) + timedelta(days=get_settings().retencao_conversas_dias))
+    c = Conversa(
+        usuario_id=ator.usuario_id,
+        expira_em=datetime.now(UTC) + timedelta(days=get_settings().retencao_conversas_dias),
+    )
     db.add(c)
     db.commit()
     return c
@@ -51,11 +56,18 @@ def nova_conversa(ator: Ator = Depends(exigir(P.CHAT_USAR)), db: Session = Depen
 
 @router.get("/conversas", response_model=list[ConversaOut])
 def listar_conversas(ator: Ator = Depends(exigir(P.CHAT_USAR)), db: Session = Depends(get_db)):
-    return db.scalars(select(Conversa).where(Conversa.usuario_id == ator.usuario_id).order_by(Conversa.criado_em.desc()).limit(50)).all()
+    return db.scalars(
+        select(Conversa)
+        .where(Conversa.usuario_id == ator.usuario_id)
+        .order_by(Conversa.criado_em.desc())
+        .limit(50)
+    ).all()
 
 
 @router.get("/conversas/{conversa_id}/mensagens", response_model=list[MensagemOut])
-def mensagens(conversa_id: uuid.UUID, ator: Ator = Depends(exigir(P.CHAT_USAR)), db: Session = Depends(get_db)):
+def mensagens(
+    conversa_id: uuid.UUID, ator: Ator = Depends(exigir(P.CHAT_USAR)), db: Session = Depends(get_db)
+):
     c = _conversa(db, ator, conversa_id)
     return db.scalars(select(Mensagem).where(Mensagem.conversa_id == c.id).order_by(Mensagem.criado_em)).all()
 
@@ -65,17 +77,40 @@ def _trocar(db: Session, ator: Ator, c: Conversa, texto: str, origem: str) -> Tr
         raise ErroAplicacao("Conversa encerrada. Inicie uma nova conversa.")
     ratelimit.verificar(f"chat:{ator.usuario_id}", get_settings().rate_limit_chat_por_minuto)
     mu, ma, r = conversas.processar_mensagem(db, ator, c, texto, origem)
-    auditoria.registrar(db, "chat.mensagem", "conversa", c.id, usuario_id=ator.usuario_id, perfil=ator.perfil_principal,
-                        etapa=r.intencao, resultado="alerta" if r.alerta_seguranca else "sucesso",
-                        detalhes={"servico": r.servico, "fontes": [f["identificador"] for f in r.fontes], "modo": r.modo,
-                                  "encaminhada_humano": r.encaminhada_humano})
+    auditoria.registrar(
+        db,
+        "chat.mensagem",
+        "conversa",
+        c.id,
+        usuario_id=ator.usuario_id,
+        perfil=ator.perfil_principal,
+        etapa=r.intencao,
+        resultado="alerta" if r.alerta_seguranca else "sucesso",
+        detalhes={
+            "servico": r.servico,
+            "fontes": [f["identificador"] for f in r.fontes],
+            "modo": r.modo,
+            "encaminhada_humano": r.encaminhada_humano,
+        },
+    )
     db.commit()
-    return TrocaOut(mensagem_usuario=MensagemOut.model_validate(mu), resposta=MensagemOut.model_validate(ma),
-                    sugestoes=r.sugestoes, acoes=r.acoes, perfil=r.perfil, navegacao=r.navegacao)
+    return TrocaOut(
+        mensagem_usuario=MensagemOut.model_validate(mu),
+        resposta=MensagemOut.model_validate(ma),
+        sugestoes=r.sugestoes,
+        acoes=r.acoes,
+        perfil=r.perfil,
+        navegacao=r.navegacao,
+    )
 
 
 @router.post("/conversas/{conversa_id}/mensagens", response_model=TrocaOut, status_code=201)
-def enviar(conversa_id: uuid.UUID, dados: MensagemIn, ator: Ator = Depends(exigir(P.CHAT_USAR)), db: Session = Depends(get_db)):
+def enviar(
+    conversa_id: uuid.UUID,
+    dados: MensagemIn,
+    ator: Ator = Depends(exigir(P.CHAT_USAR)),
+    db: Session = Depends(get_db),
+):
     return _trocar(db, ator, _conversa(db, ator, conversa_id), dados.conteudo, dados.origem)
 
 
@@ -92,41 +127,96 @@ async def _transcrever_upload(arquivo: UploadFile) -> str:
     return res.texto.strip()
 
 
-@router.post("/conversas/{conversa_id}/audio", response_model=TrocaOut, status_code=201, summary="Mensagem por áudio (transcrita)")
-async def enviar_audio(conversa_id: uuid.UUID, arquivo: UploadFile = File(...), ator: Ator = Depends(exigir(P.CHAT_USAR)),
-                       db: Session = Depends(get_db)):
+@router.post(
+    "/conversas/{conversa_id}/audio",
+    response_model=TrocaOut,
+    status_code=201,
+    summary="Mensagem por áudio (transcrita)",
+)
+async def enviar_audio(
+    conversa_id: uuid.UUID,
+    arquivo: UploadFile = File(...),
+    ator: Ator = Depends(exigir(P.CHAT_USAR)),
+    db: Session = Depends(get_db),
+):
     c = _conversa(db, ator, conversa_id)
     return _trocar(db, ator, c, await _transcrever_upload(arquivo), "audio")
 
 
 # ---- atendimento sem login: orientação pública, sem persistir mensagens e sem acesso a dados de usuário
-def _responder_publico(db: Session, request: Request, texto: str, anteriores: list[str], origem: str,
-                       transcricao: str | None = None, formulario: FormularioChat | None = None) -> RespostaChatPublicaOut:
+def _responder_publico(
+    db: Session,
+    request: Request,
+    texto: str,
+    anteriores: list[str],
+    origem: str,
+    transcricao: str | None = None,
+    formulario: FormularioChat | None = None,
+) -> RespostaChatPublicaOut:
     ip = ip_cliente(request)
     ratelimit.verificar(f"chat-publico:{ip}", get_settings().rate_limit_chat_por_minuto)
     visitante = Ator(None, ("VISITANTE",), ip, "visitante")
-    r = conversas.responder(db, visitante, texto[:4000], [a[:4000] for a in anteriores[-6:]], visitante=True,
-                            formulario=formulario)
-    auditoria.registrar(db, "chat.mensagem_publica", "chat_publico", None, etapa=r.intencao, ip=ip,
-                        resultado="alerta" if r.alerta_seguranca else "sucesso",
-                        detalhes={"servico": r.servico, "fontes": [f["identificador"] for f in r.fontes], "modo": r.modo,
-                                  "origem": origem})
+    r = conversas.responder(
+        db,
+        visitante,
+        texto[:4000],
+        [a[:4000] for a in anteriores[-6:]],
+        visitante=True,
+        formulario=formulario,
+    )
+    auditoria.registrar(
+        db,
+        "chat.mensagem_publica",
+        "chat_publico",
+        None,
+        etapa=r.intencao,
+        ip=ip,
+        resultado="alerta" if r.alerta_seguranca else "sucesso",
+        detalhes={
+            "servico": r.servico,
+            "fontes": [f["identificador"] for f in r.fontes],
+            "modo": r.modo,
+            "origem": origem,
+        },
+    )
     db.commit()
-    return RespostaChatPublicaOut(conteudo=r.conteudo, transcricao=transcricao, intencao=r.intencao, servico_codigo=r.servico,
-                              fontes=r.fontes, encaminhada_humano=r.encaminhada_humano, alerta_seguranca=r.alerta_seguranca,
-                              modo_geracao=r.modo, sugestoes=r.sugestoes, acoes=r.acoes, navegacao=r.navegacao,
-                              formulario=None if r.intencao == "formulario_cancelado" else (r.formulario or formulario))
+    return RespostaChatPublicaOut(
+        conteudo=r.conteudo,
+        transcricao=transcricao,
+        intencao=r.intencao,
+        servico_codigo=r.servico,
+        fontes=r.fontes,
+        encaminhada_humano=r.encaminhada_humano,
+        alerta_seguranca=r.alerta_seguranca,
+        modo_geracao=r.modo,
+        sugestoes=r.sugestoes,
+        acoes=r.acoes,
+        navegacao=r.navegacao,
+        formulario=None if r.intencao == "formulario_cancelado" else (r.formulario or formulario),
+    )
 
 
-@router.post("/publico/mensagens", response_model=RespostaChatPublicaOut, summary="Conversa sem login (não gravada)")
+@router.post(
+    "/publico/mensagens", response_model=RespostaChatPublicaOut, summary="Conversa sem login (não gravada)"
+)
 def enviar_publico(dados: MensagemPublicaIn, request: Request, db: Session = Depends(get_db)):
-    return _responder_publico(db, request, dados.conteudo, dados.anteriores, dados.origem, formulario=dados.formulario)
+    return _responder_publico(
+        db, request, dados.conteudo, dados.anteriores, dados.origem, formulario=dados.formulario
+    )
 
 
-@router.post("/publico/audio", response_model=RespostaChatPublicaOut, summary="Áudio sem login (transcrito; não gravado)")
-async def enviar_audio_publico(request: Request, arquivo: UploadFile = File(...), anteriores: list[str] = Form(default=[]),
-                               formulario: str | None = Form(default=None, max_length=8000),
-                               db: Session = Depends(get_db)):
+@router.post(
+    "/publico/audio",
+    response_model=RespostaChatPublicaOut,
+    summary="Áudio sem login (transcrito; não gravado)",
+)
+async def enviar_audio_publico(
+    request: Request,
+    arquivo: UploadFile = File(...),
+    anteriores: list[str] = Form(default=[]),
+    formulario: str | None = Form(default=None, max_length=8000),
+    db: Session = Depends(get_db),
+):
     ratelimit.verificar(f"chat-publico-audio:{ip_cliente(request)}", 10)
     try:
         estado = FormularioChat.model_validate_json(formulario) if formulario else None
@@ -143,8 +233,24 @@ def audio_disponivel():
     return {"disponivel": provedor_disponivel()}
 
 
+@router.post(
+    "/narracao",
+    response_class=Response,
+    summary="Narra o texto de uma resposta com voz da OpenAI",
+    responses={200: {"content": {"audio/wav": {}}}},
+)
+async def narracao(dados: NarracaoIn, request: Request):
+    from app.ai.narracao import narrar
+
+    ratelimit.verificar(f"chat-narracao:{ip_cliente(request)}", get_settings().rate_limit_narracao_por_minuto)
+    audio = await narrar(dados.texto)
+    return Response(content=audio, media_type="audio/wav", headers={"Cache-Control": "no-store"})
+
+
 @router.post("/conversas/{conversa_id}/encerrar", response_model=ConversaOut)
-def encerrar(conversa_id: uuid.UUID, ator: Ator = Depends(exigir(P.CHAT_USAR)), db: Session = Depends(get_db)):
+def encerrar(
+    conversa_id: uuid.UUID, ator: Ator = Depends(exigir(P.CHAT_USAR)), db: Session = Depends(get_db)
+):
     c = _conversa(db, ator, conversa_id)
     c.ativa, c.encerrada_em = False, datetime.now(UTC)
     db.commit()

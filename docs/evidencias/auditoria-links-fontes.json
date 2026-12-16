@@ -1,0 +1,2892 @@
+{
+  "verificado_em": "2026-12-16T15:05:30.996630-04:00",
+  "escopo": "Todos os documentos ativos, autorizados e sem dados pessoais do acervo do chatbot, incluindo fontes históricas.",
+  "total": 135,
+  "resumo": {
+    "ok": 135
+  },
+  "formatos": {
+    "pdf": 101,
+    "docx": 1,
+    "html": 33
+  },
+  "comparacao_com_indice": {
+    "fontes": 135,
+    "divergencias": 0,
+    "indice": "dados/indice.jsonl",
+    "criterio": "Mesmo caminho_local e URL completa, incluindo UUID e parâmetros de consulta."
+  },
+  "historico_persistido": {
+    "referencias_com_url": 0
+  },
+  "metodo": {
+    "requisicao": "GET com leitura parcial do corpo; até 262144 bytes na primeira tentativa.",
+    "concorrencia": 4,
+    "timeout_inicial_s": 22,
+    "timeout_rechecagem_s": 40,
+    "verificacoes": [
+      "Status HTTP final e redirecionamentos.",
+      "Tipo de conteúdo retornado comparado ao formato esperado.",
+      "Assinatura %PDF- para documentos PDF.",
+      "Busca de marcadores de página não encontrada no HTML, inclusive com HTTP 200.",
+      "Nova tentativa para as duas fontes que excederam o tempo inicial."
+    ]
+  },
+  "limites": [
+    "Verificação pontual; a disponibilidade do portal pode mudar.",
+    "Não valida integralmente o conteúdo, a identidade ou a vigência jurídica de cada documento.",
+    "Não abrange todos os arquivos coletados; abrange as 135 fontes autorizadas e ativas do chatbot.",
+    "Respostas antigas guardadas no navegador podem conservar a URL anterior à correção."
+  ],
+  "fontes": [
+    {
+      "identificador": "DOC-0251d3ef6f-67393108-nota-tecnica-02-2022-aposentadoria-compul",
+      "titulo": "Nota Técnica 02 2022 - Aposentadoria compulsória",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+02_2022+-+Aposentadoria+compuls%C3%B3ria.pdf/989bb961-cfd4-133a-77b1-68ef7616fc90?t=1724429666643",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=7",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+02_2022+-+Aposentadoria+compuls%C3%B3ria.pdf/989bb961-cfd4-133a-77b1-68ef7616fc90?t=1724429666643",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-05094fdb17-56367212-censo-2023-faq-mtlogin-rev3-12dez23-95d89",
+      "titulo": "CENSO 2023 FAQ MTLOGIN rev3 12dez23",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/56367212/CENSO+2023_FAQ_MTLOGIN_rev3+12dez23.pdf/37fd11be-03f9-96b0-560e-3eff82bfcd5a?t=1705088330944",
+      "formato": "pdf",
+      "situacao_vigencia": "historico",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/censo-previdenciario-mt",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/56367212/CENSO+2023_FAQ_MTLOGIN_rev3+12dez23.pdf/37fd11be-03f9-96b0-560e-3eff82bfcd5a?t=1705088330944",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.17,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.17
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-070c3b3fbd-mt-prev-5-distribuicao-dos-servidores-por-idade-de",
+      "titulo": "5. Distribuição dos Servidores por idade de Aposentadoria Projetada",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/5-distribuicao-dos-servidores-por-idade-de-aposentadoria-projetada-5?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407759",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/5-distribuicao-dos-servidores-por-idade-de-aposentadoria-projetada-5?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-0bbd69bab6-mt-prev-6-distribuicao-dos-aposentados-por-sexo-id",
+      "titulo": "6. Distribuição dos Aposentados por Sexo Idade e Valor Médio do Benefício",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/6-distribuicao-dos-aposentados-por-sexo-idade-e-valor-medio-do-beneficio-4?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407604",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/6-distribuicao-dos-aposentados-por-sexo-idade-e-valor-medio-do-beneficio-4?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.17,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.17
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-0e0f8c0685-mt-prev-2-quantitativo-de-servidores-do-plano-f10b",
+      "titulo": "2. Quantitativo de Servidores do Plano",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/2-quantitativo-de-servidores-do-plano-3?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407721",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/2-quantitativo-de-servidores-do-plano-3?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.09,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.09
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-11ef995a25-mt-prev-pensao-conjuge-a79624ce-pdf",
+      "titulo": "PENSÃO CONJUGE",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-conjuge",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-conjuge",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-1d3c7ff9d0-70601794-portaria-no-1165-2025-mtprev-prorroga-pra",
+      "titulo": "PORTARIA Nº 1165.2025.MTPREV - Prorroga prazo recadastramento MS-MT 2025 1",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/70601794/PORTARIA+N%C2%BA+1165.2025.MTPREV+-+Prorroga+prazo+recadastramento+MS-MT+2025+%281%29.pdf/e14ac3d0-bbc0-3ab6-69d0-f97bb99952ea?t=1764000884567",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=2",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/70601794/PORTARIA+N%C2%BA+1165.2025.MTPREV+-+Prorroga+prazo+recadastramento+MS-MT+2025+%281%29.pdf/e14ac3d0-bbc0-3ab6-69d0-f97bb99952ea?t=1764000884567",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.07,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.07
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-2281ab2764-18859131-cartilha-de-comunicacao-de-acidente-de-tr",
+      "titulo": "Cartilha de Comunicação de Acidente de Trabalho e Agravos à Saúde do Servidor CASS",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/18859131/Cartilha+de+Comunica%C3%A7%C3%A3o+de+Acidente+de+Trabalho+e+Agravos+%C3%A0+Sa%C3%BAde+do+Servidor+%28CASS%29.pdf/0d5e574c-e305-ab41-a571-875c084aabfb?t=1786029226710",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/manuais-procedimentos",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/18859131/Cartilha+de+Comunica%C3%A7%C3%A3o+de+Acidente+de+Trabalho+e+Agravos+%C3%A0+Sa%C3%BAde+do+Servidor+%28CASS%29.pdf/0d5e574c-e305-ab41-a571-875c084aabfb?t=1786029226710",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-25638c5d4c-56367212-instrucao-normativa-no-01-2024-mtprev-pro",
+      "titulo": "Instrução Normativa Nº 01 2024 MTPREV Prorrogação do Censo",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/56367212/Instru%C3%A7%C3%A3o+Normativa+N%C2%BA+01_2024_MTPREV+%28Prorroga%C3%A7%C3%A3o+do+Censo%29.pdf/5c97dc78-fbc8-2fb2-72f5-c9f190fdb06e?t=1709214266021",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=5",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/56367212/Instru%C3%A7%C3%A3o+Normativa+N%C2%BA+01_2024_MTPREV+%28Prorroga%C3%A7%C3%A3o+do+Censo%29.pdf/5c97dc78-fbc8-2fb2-72f5-c9f190fdb06e?t=1709214266021",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.24,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.24
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-266254f2a0-mt-prev-requerimento-para-inclusao-de-dependente-s",
+      "titulo": "REQUERIMENTO PARA INCLUSÃO DE DEPENDENTE S atualizado 19 de maio de 2025",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-para-inclusao-de-dependente-s-atualizado-19-de-maio-de-2025?utm_source=chatgpt.com",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-para-inclusao-de-dependente-s-atualizado-19-de-maio-de-2025?utm_source=chatgpt.com",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-295d781467-mt-prev-resolucao-no-59-2023-prorroga-prazo-do-gt",
+      "titulo": "RESOLUÇÃO Nº 59 2023 - Prorroga prazo do GT isenção teto RGPS",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/20-resolucao-n-59_2023-prorroga-prazo-do-gt-isencao-teto-rgps?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/59934934",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/20-resolucao-n-59_2023-prorroga-prazo-do-gt-isencao-teto-rgps?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.19,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.19
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-2a2708a98a-74716606-manual-de-revisao-do-beneficio-de-aposent",
+      "titulo": "Manual de Revisão do Benefício de Aposentadoria",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/manuais-procedimentos",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio+de+Aposentadoria.pdf/14c554ec-e35a-c58e-ac98-7ba2314583a2?t=1786029226710",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.26,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.26
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-2c47d86f9f-17443682-atualizada-julho-2024-cartilha-mtprev-reg",
+      "titulo": "Atualizada Julho 2024 - Cartilha MTPrev - Regras de Aposentadoria e Pensão por Morte",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/17443682/Atualizada+Julho+2024+-+Cartilha+MTPrev+-+Regras+de+Aposentadoria+e+Pens%C3%A3o+por+Morte.pdf/c2afdd53-d930-450f-4a9f-8f8c74c46665?t=1720534362832",
+      "formato": "pdf",
+      "situacao_vigencia": "substituido",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/17443682/Atualizada+Julho+2024+-+Cartilha+MTPrev+-+Regras+de+Aposentadoria+e+Pens%C3%A3o+por+Morte.pdf/c2afdd53-d930-450f-4a9f-8f8c74c46665?t=1720534362832",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.05,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.05
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-2dc99f0326-17115959-manual-passo-a-passo-aposentadoria-remota",
+      "titulo": "Manual Passo a Passo - Aposentadoria Remota MT Prev",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/17115959/Manual+Passo+a+Passo+-+Aposentadoria+Remota+MT+Prev.pdf/d4b690ff-dbe7-3c31-8c60-a71f45af9958",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/17115959/Manual+Passo+a+Passo+-+Aposentadoria+Remota+MT+Prev.pdf/d4b690ff-dbe7-3c31-8c60-a71f45af9958",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-3069faa709-15220724-perguntas-frequentes-a5622db5-pdf",
+      "titulo": "Perguntas Frequentes",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/15220724/Perguntas+Frequentes/3c181ec2-e2b8-ae39-7a19-417110e1dbab",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.2,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.2
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-386edaf193-mt-prev-requerimento-de-reversao-sem-anexo-docx-80",
+      "titulo": "REQUERIMENTO DE REVERSÃO sem anexo.docx",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-de-reversao-sem-anexo-docx?utm_source=chatgpt.com",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-de-reversao-sem-anexo-docx?utm_source=chatgpt.com",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.06,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.06
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-39e9fc7c49-mt-prev-4-distribuicao-dos-servidores-ativos-por-s",
+      "titulo": "4. Distribuição dos Servidores Ativos por Sexo e Idade",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/4-distribuicao-dos-servidores-ativos-por-sexo-e-idade-3?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407409",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/4-distribuicao-dos-servidores-ativos-por-sexo-e-idade-3?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-3de92155dd-mt-prev-pensao-pai-e-mae-f4721d07-pdf",
+      "titulo": "PENSÃO PAI E MAE",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-pai-e-mae",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-pai-e-mae",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-3e68db89ec-65512203-alteracao-in-conjunta-mtprev-tj-ctc-18878",
+      "titulo": "Alteração IN Conjunta MTPrev TJ - CTC",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/65512203/Altera%C3%A7%C3%A3o++IN+Conjunta+MTPrev_TJ++-++CTC.pdf/4d06db75-e9c6-79fa-cc99-1b8c99a27064?t=1721703420173",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=5",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/65512203/Altera%C3%A7%C3%A3o++IN+Conjunta+MTPrev_TJ++-++CTC.pdf/4d06db75-e9c6-79fa-cc99-1b8c99a27064?t=1721703420173",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.16,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.16
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-40376a01e3-7815495-requerimento-padrao-ffc4b095-pdf",
+      "titulo": "Requerimento Padrão",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Padr%C3%A3o.pdf/b74b1823-8f9b-42d3-9a47-269796027a4d",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=11560964&e=11561153",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Padr%C3%A3o.pdf/b74b1823-8f9b-42d3-9a47-269796027a4d",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-465ebb273d-mt-prev-censo-recadastramento-v1-33fff860-pdf",
+      "titulo": "CENSO RECADASTRAMENTO v1",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/censo-recadastramento_v1",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=55426403&e=5939827",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/censo-recadastramento_v1",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.14,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.14
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-48d9bf70be-67393108-nota-tecnica-06-2022-isencao-da-contribui",
+      "titulo": "Nota Técnica 06 2022 - Isenção da Contribuição Previdenciária e Isenção de Imposto de Renda em casos de cegueira monocul",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+06_2022+-+Isen%C3%A7%C3%A3o+da+Contribui%C3%A7%C3%A3o+Previdenci%C3%A1ria+e+Isen%C3%A7%C3%A3o+de+Imposto+de+Renda+em+casos+de+cegueira+monocular.pdf/8a0d238d-e668-ac7a-2b72-a28a65b250f6?t=1724429961002",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=6",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+06_2022+-+Isen%C3%A7%C3%A3o+da+Contribui%C3%A7%C3%A3o+Previdenci%C3%A1ria+e+Isen%C3%A7%C3%A3o+de+Imposto+de+Renda+em+casos+de+cegueira+monocular.pdf/8a0d238d-e668-ac7a-2b72-a28a65b250f6?t=1724429961002",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-4a8417046e-7815495-requerimento-inclusao-de-dependentes-para",
+      "titulo": "Requerimento Inclusão de Dependentes para IR",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Inclus%C3%A3o+de+Dependentes+para+IR.pdf/8eafd084-51b6-4925-bb13-f8fe3aa05136",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939159&e=7840232",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Inclus%C3%A3o+de+Dependentes+para+IR.pdf/8eafd084-51b6-4925-bb13-f8fe3aa05136",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.22,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.22
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-4ada4fd4b4-7815495-requerimento-averbacao-de-tempo-de-contrib",
+      "titulo": "Requerimento Averbação de Tempo de Contribuição",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Averba%C3%A7%C3%A3o+de+Tempo+de+Contribui%C3%A7%C3%A3o.pdf/ab795bcc-d380-49c5-a4b8-3ea9dde111ca",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939380-averbacao-de-tempo-de-contribuicao",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Averba%C3%A7%C3%A3o+de+Tempo+de+Contribui%C3%A7%C3%A3o.pdf/ab795bcc-d380-49c5-a4b8-3ea9dde111ca",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.19,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.19
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-5252ca5019-43025805-maiores-informacoes-recadastramento-mt-ms",
+      "titulo": "MAIORES INFORMAÇÕES - RECADASTRAMENTO MT-MS",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/43025805/MAIORES+INFORMA%C3%87%C3%95ES+-+RECADASTRAMENTO+MT-MS.pdf/f42ecd90-d1e8-d5ce-4dae-e7acada18e69?t=1688410107509",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/recadastramento-mt-ms-2023",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/43025805/MAIORES+INFORMA%C3%87%C3%95ES+-+RECADASTRAMENTO+MT-MS.pdf/f42ecd90-d1e8-d5ce-4dae-e7acada18e69?t=1688410107509",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-550609f49c-65512251-lei-federal-no-3-765-de-4-de-maio-de-1960",
+      "titulo": "LEI FEDERAL Nº 3.765 DE 4 DE MAIO DE 1960 PENSÃO MILITARES",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/65512251/LEI+FEDERAL+N%C2%BA+3.765%2C+DE+4+DE+MAIO+DE+1960+%28PENS%C3%83O+MILITARES%29.pdf/8ce492df-85b3-fab2-7885-6382de866242?t=1721703416110",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=13",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/65512251/LEI+FEDERAL+N%C2%BA+3.765%2C+DE+4+DE+MAIO+DE+1960+%28PENS%C3%83O+MILITARES%29.pdf/8ce492df-85b3-fab2-7885-6382de866242?t=1721703416110",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-56300ea9c5-67393108-nota-tecnica-03-2020-valores-retroativos",
+      "titulo": "Nota Técnica 03 2020 - Valores Retroativos de Benefícios - Processos Administrativos e Judiciais",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+03_2020+-+Valores+Retroativos+de+Benef%C3%ADcios+-+Processos+Administrativos+e+Judiciais.pdf/ecd13e52-d402-5801-f23a-4500b2606e26?t=1724428787512",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=9",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+03_2020+-+Valores+Retroativos+de+Benef%C3%ADcios+-+Processos+Administrativos+e+Judiciais.pdf/ecd13e52-d402-5801-f23a-4500b2606e26?t=1724428787512",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.11,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.11
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-58f18dd40e-67393108-nota-tecnica-03-2022-tempo-de-servico-con",
+      "titulo": "Nota Técnica 03 2022 - Tempo de serviço contribuição servidor não efetivo",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+03_2022+-+Tempo+de+servi%C3%A7o_contribui%C3%A7%C3%A3o%3B+servidor+n%C3%A3o+efetivo.pdf/9be95d39-2cc0-418c-f24a-b525dd4fb10a?t=1724429727207",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=6",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+03_2022+-+Tempo+de+servi%C3%A7o_contribui%C3%A7%C3%A3o%3B+servidor+n%C3%A3o+efetivo.pdf/9be95d39-2cc0-418c-f24a-b525dd4fb10a?t=1724429727207",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.06,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.06
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-5d870779e0-7815495-requerimento-pensao-por-morte-b296b30d-pdf",
+      "titulo": "Requerimento Pensão Por Morte",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Pens%C3%A3o+Por+Morte.pdf/7acf3a8a-ec0d-942a-b69c-0bd29af8b33c",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939159&e=5939846",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+Pens%C3%A3o+Por+Morte.pdf/7acf3a8a-ec0d-942a-b69c-0bd29af8b33c",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.26,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.26
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-5de1e21a7e-mt-prev-5-distribuicao-dos-servidores-por-idade-de",
+      "titulo": "5. Distribuição dos Servidores por Idade de Aposentadoria Projetada",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/5-distribuicao-dos-servidores-por-idade-de-aposentadoria-projetada-3?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407423",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/5-distribuicao-dos-servidores-por-idade-de-aposentadoria-projetada-3?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 1.25,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 1.25
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-63f0e22eba-67393108-nota-tecnica-01-2021-dispoe-sobre-o-regis",
+      "titulo": "Nota Técnica 01 2021 - Dispõe sobre o registro de óbito no SEAP de inativos e pensionistas por morte vinculados ao MT Pr",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+01_2021+-+Disp%C3%B5e+sobre+o+registro+de+%C3%B3bito+no+SEAP+de+inativos+e+pensionistas+por+morte%2C+vinculados+ao+MT+Prev.pdf/b2802f8a-3248-75aa-7456-363715318f2c?t=1724429382169",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=7",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+01_2021+-+Disp%C3%B5e+sobre+o+registro+de+%C3%B3bito+no+SEAP+de+inativos+e+pensionistas+por+morte%2C+vinculados+ao+MT+Prev.pdf/b2802f8a-3248-75aa-7456-363715318f2c?t=1724429382169",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.11,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.11
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-642cdcd368-67393108-nota-tecnica-03-2021-dispoe-sobre-a-conce",
+      "titulo": "Nota Técnica 03 2021 - Dispõe sobre a concessão do benefício fiscal do dobro do teto sob égide da Emenda Constitucional",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+03_2021+-+Disp%C3%B5e+sobre+a+concess%C3%A3o+do+benef%C3%ADcio+fiscal+do+%E2%80%9Cdobro+do+teto%E2%80%9D+sob+%C3%A9gide+da+Emenda+Constitucional+Estadual+n%C2%BA+92_2020.pdf/85da87e3-8265-3a72-e859-75d3fda2968d?t=1724429509793",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=7",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+03_2021+-+Disp%C3%B5e+sobre+a+concess%C3%A3o+do+benef%C3%ADcio+fiscal+do+%E2%80%9Cdobro+do+teto%E2%80%9D+sob+%C3%A9gide+da+Emenda+Constitucional+Estadual+n%C2%BA+92_2020.pdf/85da87e3-8265-3a72-e859-75d3fda2968d?t=1724429509793",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.06,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.06
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-657ab28724-14673518-cartilha-mt-prev-regras-de-aposentadoria",
+      "titulo": "Cartilha MT Prev - Regras de Aposentadoria e Pensão Por Morte",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/14673518/Cartilha+MT+Prev+-+Regras+de+Aposentadoria+e+Pens%C3%A3o+Por+Morte.pdf/eb6c620f-3dab-473c-5579-c2de53170d39",
+      "formato": "pdf",
+      "situacao_vigencia": "substituido",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939159&e=5939846",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/14673518/Cartilha+MT+Prev+-+Regras+de+Aposentadoria+e+Pens%C3%A3o+Por+Morte.pdf/eb6c620f-3dab-473c-5579-c2de53170d39",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.07,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.07
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-663e2484ea-mt-prev-perguntas-frequentes-recadastramento-mt-ms",
+      "titulo": "Perguntas Frequentes - Recadastramento MT MS 2025",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/perguntas-frequentes-recadastramento-mt-ms-2025-pdf",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/recadastramento-mt-ms-uniao-2025",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/perguntas-frequentes-recadastramento-mt-ms-2025-pdf",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-666448174d-mt-prev-treinamento-tecnico-em-pensao-por-morte-di",
+      "titulo": "Treinamento Técnico em Pensão Por Morte - DIJUR",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/treinamento-tecnico-em-pensao-por-morte-dijur-pdf-1",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/w/mtprev-capacita",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/treinamento-tecnico-em-pensao-por-morte-dijur-pdf-1",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.18,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.18
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-6824eb6cb5-mt-prev-7-distribuicao-dos-pensionistas-por-sexo-i",
+      "titulo": "7. Distribuição dos Pensionistas por Sexo Idade e Valor Médio do Benefício",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/7-distribuicao-dos-pensionistas-por-sexo-idade-e-valor-medio-do-beneficio-4?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407616",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/7-distribuicao-dos-pensionistas-por-sexo-idade-e-valor-medio-do-beneficio-4?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.21,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.21
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-682891236d-12666481-23-resolucao-no-23-2019-autoriza-realizac",
+      "titulo": "23. RESOLUÇAO Nº 23.2019 - Autoriza realizaçao Censo Previdenciario 1",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/12666481/23.+RESOLU%C3%87AO+N%C2%BA+23.2019+-+Autoriza+realiza%C3%A7ao+Censo+Previdenciario+%281%29.pdf/b1a86b7f-9f96-d07b-fa64-851161eef740?t=1786030571119&download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/12666194",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/12666481/23.+RESOLU%C3%87AO+N%C2%BA+23.2019+-+Autoriza+realiza%C3%A7ao+Censo+Previdenciario+%281%29.pdf/b1a86b7f-9f96-d07b-fa64-851161eef740?t=1786030571119&download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.25,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.25
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-6ba63c338f-7815495-requerimento-de-juntada-355aa6df-pdf",
+      "titulo": "Requerimento de Juntada",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+de+Juntada.pdf/9d8a56b6-a77d-4334-ee99-7ac8fc9fc520?t=1786028621952",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/Requerimento+de+Juntada.pdf/9d8a56b6-a77d-4334-ee99-7ac8fc9fc520?t=1786028621952",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-6e09aa0d4f-70958259-novo-modelo-aplicado-a-gestao-informacion",
+      "titulo": "Novo Modelo Aplicado à Gestão Informacional de Óbitos",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/70958259/Novo+Modelo+Aplicado+%C3%A0+Gest%C3%A3o+Informacional+de+%C3%93bitos.pdf/b9671e9f-ff4a-f702-75ac-995555ebb85e?t=1786028621952",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/projetos-inovadores",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/70958259/Novo+Modelo+Aplicado+%C3%A0+Gest%C3%A3o+Informacional+de+%C3%93bitos.pdf/b9671e9f-ff4a-f702-75ac-995555ebb85e?t=1786028621952",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.23,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.23
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-6fcf5a4161-67393108-nota-tecnica-07-2020-dispoes-sobre-o-calc",
+      "titulo": "Nota Técnica 07 2020 - Dispões sobre o cálculo de proventos de aposentadoria - verbas transitórias",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+07_2020+-+Disp%C3%B5es+sobre+o+c%C3%A1lculo+de+proventos+de+aposentadoria+-+verbas+transit%C3%B3rias.pdf/246deabc-cce5-066c-dc0d-20ef7845eda2?t=1724429087496",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=8",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+07_2020+-+Disp%C3%B5es+sobre+o+c%C3%A1lculo+de+proventos+de+aposentadoria+-+verbas+transit%C3%B3rias.pdf/246deabc-cce5-066c-dc0d-20ef7845eda2?t=1724429087496",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.14,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.14
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-7369c8a7fb-67393108-nota-tecnica-02-2021-calculo-de-diferenca",
+      "titulo": "Nota Técnica 02 2021 - Cálculo de diferenças retroativas de benefício de pensão",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+02_2021+-+C%C3%A1lculo+de+diferen%C3%A7as+retroativas+de+benef%C3%ADcio+de+pens%C3%A3o.pdf/2823d7d6-d7f8-911c-6984-d4c206de68b2?t=1724429447244",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=7",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+02_2021+-+C%C3%A1lculo+de+diferen%C3%A7as+retroativas+de+benef%C3%ADcio+de+pens%C3%A3o.pdf/2823d7d6-d7f8-911c-6984-d4c206de68b2?t=1724429447244",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-74f15d3ff3-mt-prev-resolucao-no-68-2024-reversao-sobra-da-tax",
+      "titulo": "RESOLUÇÃO Nº 68-2024 - Reversão sobra da taxa administrativa 2023",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/resolucao-n-68-2024-reversao-sobra-da-taxa-administrativa-2023?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/64312794",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/resolucao-n-68-2024-reversao-sobra-da-taxa-administrativa-2023?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-75d5d4bf82-mt-prev-cartilha-conhecendo-a-ouvidoria-8ca645f7-p",
+      "titulo": "CARTILHA CONHECENDO A OUVIDORIA",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-conhecendo-a-ouvidoria",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/ouvidoria2",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-conhecendo-a-ouvidoria",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-7878c3ab85-67393108-nota-tecnica-05-2020-pagamento-de-residuo",
+      "titulo": "Nota Técnica 05 2020 - Pagamento de resíduo de pensão ou proventos",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+05_2020+-+Pagamento+de+res%C3%ADduo+de+pens%C3%A3o+ou+proventos.pdf/32d9de5f-c0f7-ae63-b4e4-b0aaad798b27?t=1724428931868",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=8",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+05_2020+-+Pagamento+de+res%C3%ADduo+de+pens%C3%A3o+ou+proventos.pdf/32d9de5f-c0f7-ae63-b4e4-b0aaad798b27?t=1724428931868",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-7b74ec47e7-18859141-manual-pagamento-apos-o-obito-b31b19fd-pd",
+      "titulo": "Manual Pagamento Após o Óbito",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/18859141/Manual+Pagamento+Ap%C3%B3s+o+%C3%93bito.pdf/18682dd7-a625-7a61-ac1e-e1796ec8f01c?t=1786029226710",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/manuais-procedimentos",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/18859141/Manual+Pagamento+Ap%C3%B3s+o+%C3%93bito.pdf/18682dd7-a625-7a61-ac1e-e1796ec8f01c?t=1786029226710",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.27,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.27
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-7e1098b4f8-15809398-censo-perguntas-e-respostas-32a7278f-pdf",
+      "titulo": "CENSO Perguntas e Respostas",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/15809398/%5BCENSO%5D+Perg+e+Resp_Rev3.pdf/ef104940-7f70-d9eb-f4a5-fbfec8a067a4",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939159&e=5939884",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/15809398/%5BCENSO%5D+Perg+e+Resp_Rev3.pdf/ef104940-7f70-d9eb-f4a5-fbfec8a067a4",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-8016e070ad-mt-prev-portifolio-capacitacao-scb-concessao-de-be",
+      "titulo": "Portifólio Capacitação SCB - Concessão de Benefícios Previdenciários - 16.10.2026",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/portifolio-capacitacao-scb-concessao-de-beneficios-previdenciarios-16-10-2026-pdf",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/w/mtprev-capacita",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/portifolio-capacitacao-scb-concessao-de-beneficios-previdenciarios-16-10-2026-pdf",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-8041281b48-mt-prev-2-quantitativo-de-servidores-9b5d701e-pdf",
+      "titulo": "2. Quantitativo de Servidores",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/2-quantitativo-de-servidores-1?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407385",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/2-quantitativo-de-servidores-1?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-843a310e81-7815495-18-11-requerimento-pericia-atualizado-1943",
+      "titulo": "18-11 Requerimento perícia atualizado",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/18-11+Requerimento+per%C3%ADcia+atualizado.pdf/7958ec3e-0007-92e5-ed4d-ada244788598?t=1668803423107&utm_source=chatgpt.com",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/18-11+Requerimento+per%C3%ADcia+atualizado.pdf/7958ec3e-0007-92e5-ed4d-ada244788598?t=1668803423107&utm_source=chatgpt.com",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.11,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.11
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-8668f8622b-mt-prev-pensao-irmao-7defb293-pdf",
+      "titulo": "PENSÃO IRMÃO",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-irmao",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-irmao",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.17,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.17
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-88ea5a4791-mt-prev-4-distribuicao-dos-servidores-ativos-por-s",
+      "titulo": "4. Distribuição dos Servidores Ativos por Sexo e Idade",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/4-distribuicao-dos-servidores-ativos-por-sexo-e-idade-4?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407578",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/4-distribuicao-dos-servidores-ativos-por-sexo-e-idade-4?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.19,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.19
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-8904050f4d-81479225-17-09-2026-quadro-de-servidores-1-semestr",
+      "titulo": "17.09.2026 QUADRO DE SERVIDORES 1 SEMESTRE 2026",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/81479225/17.09.2026+QUADRO+DE+SERVIDORES+1+SEMESTRE+2026.pdf/925745b4-0d54-966e-1d10-459cb2e3a23f?t=1789675536135",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/indicadores-e-lotacionogramas",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/81479225/17.09.2026+QUADRO+DE+SERVIDORES+1+SEMESTRE+2026.pdf/925745b4-0d54-966e-1d10-459cb2e3a23f?t=1789675536135",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-8919ea4846-18975255-checklist-pensao-beneficiario-ex-conjuge",
+      "titulo": "CHECKLIST PENSÃO - Beneficiário - Ex-conjuge",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/18975255/CHECKLIST+PENS%C3%83O+-+Benefici%C3%A1rio+-+Ex-conjuge.pdf/bd9dce69-75cb-a07b-6381-435f75ba0c1a?t=1678906999645",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/18975255/CHECKLIST+PENS%C3%83O+-+Benefici%C3%A1rio+-+Ex-conjuge.pdf/bd9dce69-75cb-a07b-6381-435f75ba0c1a?t=1678906999645",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.25,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.25
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-892fa33700-65511979-in-01-2021-pensao-38fae0f9-pdf",
+      "titulo": "IN 01 2021 - Pensão",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/65511979/IN+01+2021+-+Pens%C3%A3o.pdf/3faf60fc-81a1-962e-b84f-40853d91a007?t=1721703435150",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=7",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/65511979/IN+01+2021+-+Pens%C3%A3o.pdf/3faf60fc-81a1-962e-b84f-40853d91a007?t=1721703435150",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 1.2,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 1.2
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-8cfc4dc868-74716606-manual-de-revisao-do-beneficio-pensao-por",
+      "titulo": "Manual de Revisão do Benefício Pensão por Morte",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio++Pens%C3%A3o+por+Morte.pdf/4719407f-5dd1-6e71-100a-4d300eb4b8e2?t=1786029226710",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/manuais-procedimentos",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/74716606/Manual+de+Revis%C3%A3o+do+Benef%C3%ADcio++Pens%C3%A3o+por+Morte.pdf/4719407f-5dd1-6e71-100a-4d300eb4b8e2?t=1786029226710",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 1.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 1.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-8fdabb2ae6-56367212-declaracao-de-endereco-para-o-censo-33c75",
+      "titulo": "DECLARAÇÃO DE ENDEREÇO PARA O CENSO",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/56367212/DECLARA%C3%87%C3%83O+DE+ENDERE%C3%87O+PARA+O+CENSO.pdf/8ba3f44c-0ba8-706d-c703-afef6d1de7cd?t=1701974809063",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/censo-previdenciario-mt",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/56367212/DECLARA%C3%87%C3%83O+DE+ENDERE%C3%87O+PARA+O+CENSO.pdf/8ba3f44c-0ba8-706d-c703-afef6d1de7cd?t=1701974809063",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.08,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.08
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-90c5b30797-70958259-instituicao-de-uma-unidade-de-pericia-med",
+      "titulo": "Instituição de uma Unidade de Perícia Médica Especializada em Previdência com Práticas Modernas e Eficazes",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/70958259/Institui%C3%A7%C3%A3o+de+uma+Unidade+de+Per%C3%ADcia+M%C3%A9dica+Especializada+em+Previd%C3%AAncia%2C+com+Pr%C3%A1ticas+Modernas+e+Eficazes.pdf/caaa22b9-8edb-52db-fd6a-4e632241a213?t=1786028621952",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/projetos-inovadores",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/70958259/Institui%C3%A7%C3%A3o+de+uma+Unidade+de+Per%C3%ADcia+M%C3%A9dica+Especializada+em+Previd%C3%AAncia%2C+com+Pr%C3%A1ticas+Modernas+e+Eficazes.pdf/caaa22b9-8edb-52db-fd6a-4e632241a213?t=1786028621952",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-9129f0aa71-mt-prev-pensao-filho-invalido-2-59dcd92a-pdf",
+      "titulo": "PENSÃO FILHO INVALIDO 2",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-filho-invalido-2-",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-filho-invalido-2-",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.24,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.24
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-9186c343b0-72045569-decreto-no-1-559-de-18-de-julho-de-2025-a",
+      "titulo": "DECRETO Nº 1.559 DE 18 DE JULHO DE 2025 - Altera Decreto 1.202-2021 - regras exame médido pericial",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/72045569/DECRETO+N%C2%BA+1.559%2C+DE+18+DE+JULHO+DE+2025+-+Altera+Decreto+1.202-2021+-+regras+exame+m%C3%A9dido+pericial.pdf/7f174f48-bd7d-5dbe-77fe-9579ad57d131?t=1753196808092",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=3",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/72045569/DECRETO+N%C2%BA+1.559%2C+DE+18+DE+JULHO+DE+2025+-+Altera+Decreto+1.202-2021+-+regras+exame+m%C3%A9dido+pericial.pdf/7f174f48-bd7d-5dbe-77fe-9579ad57d131?t=1753196808092",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.22,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.22
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-99c5bcdb55-7815495-requerimento-padrao-1ae88e13-pdf",
+      "titulo": "REQUERIMENTO PADRÃO",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/REQUERIMENTO+PADR%C3%83O.pdf/52b36726-f36b-de5c-852f-ce4b47e04cd5?t=1786028621952&utm_source=chatgpt.com",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/REQUERIMENTO+PADR%C3%83O.pdf/52b36726-f36b-de5c-852f-ce4b47e04cd5?t=1786028621952&utm_source=chatgpt.com",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.17,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.17
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-9ab59cf2fc-mt-prev-7-distribuicao-dos-pensionistas-por-sexo-i",
+      "titulo": "7. Distribuição dos Pensionistas por Sexo Idade e Valor Médio do Benefício",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/7-distribuicao-dos-pensionistas-por-sexo-idade-e-valor-medio-do-beneficio-5?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407784",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/7-distribuicao-dos-pensionistas-por-sexo-idade-e-valor-medio-do-beneficio-5?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.17,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.17
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-9c2257c140-mt-prev-pensao-filho-menor-e-maior-2-5f7efcfd-pdf",
+      "titulo": "PENSÃO FILHO MENOR E MAIOR 2",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-filho-menor-e-maior-2-",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-filho-menor-e-maior-2-",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-9f638c6b15-65510605-03-10-2024-portaria-conjunta-058-2024-sep",
+      "titulo": "03 10 2024 - PORTARIA CONJUNTA 058.2024.SEPLAG.MTPREV - base de dados servidores calculo atuarial prazos - DOE 03.10.202",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/65510605/03+10+2024+-+PORTARIA+CONJUNTA+058.2024.SEPLAG.MTPREV+-+base+de+dados+servidores+calculo+atuarial+prazos+-+DOE+03.10.2024.pdf/ff868a8c-8872-5b65-71ff-d65c24c1b2e7?t=1734368547183",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=4",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/65510605/03+10+2024+-+PORTARIA+CONJUNTA+058.2024.SEPLAG.MTPREV+-+base+de+dados+servidores+calculo+atuarial+prazos+-+DOE+03.10.2024.pdf/ff868a8c-8872-5b65-71ff-d65c24c1b2e7?t=1734368547183",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.16,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.16
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-a35525aafa-mt-prev-21-03-2025-resolucao-no-93-2025-reversao-s",
+      "titulo": "21 03 2025 RESOLUÇÃO Nº 93 2025 - Reversão saldo taxa de administração exercício 2024",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/21-03-2025-resolucao-n-93_2025-reversao-saldo-taxa-de-administracao-exercicio-2024?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/70848466",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/21-03-2025-resolucao-n-93_2025-reversao-saldo-taxa-de-administracao-exercicio-2024?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.11,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.11
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-a6572204af-mt-prev-requerimento-declaracao-para-consgnacao-de",
+      "titulo": "Requerimento Declaração para Consgnação de Tempo de Serviço ATUALIZADO ANO 2026",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-declaracao-para-consgnacao-de-tempo-de-servico-atualizado-ano-2026-",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-declaracao-para-consgnacao-de-tempo-de-servico-atualizado-ano-2026-",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.09,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.09
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-a6ecfe7b39-12666481-14-resolucao-no-014-2019-reversao-do-sald",
+      "titulo": "14. RESOLUÇÃO Nº 014.2019 - Reversão do saldo taxa administração - 2018",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/12666481/14.+RESOLU%C3%87%C3%83O+N%C2%BA+014.2019+-+Revers%C3%A3o+do+saldo+taxa+administra%C3%A7%C3%A3o+-+2018.pdf/9ec39b8e-512a-5646-4cc2-1c9e3e30ce64?t=1786030571119&download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/12666847",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/12666481/14.+RESOLU%C3%87%C3%83O+N%C2%BA+014.2019+-+Revers%C3%A3o+do+saldo+taxa+administra%C3%A7%C3%A3o+-+2018.pdf/9ec39b8e-512a-5646-4cc2-1c9e3e30ce64?t=1786030571119&download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.07,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.07
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-a804db941c-mt-prev-pericia-de-ingresso-formulario-questionari",
+      "titulo": "Perícia de ingresso - formulário questionário e consentimento de compartilhamento de dados com a PREVCOM",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pericia-de-ingresso-formulario_questionario_e_consentimento-de-compartilhamento-de-dados-com-a-prevcom",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/ingresso-de-novos-servidores",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pericia-de-ingresso-formulario_questionario_e_consentimento-de-compartilhamento-de-dados-com-a-prevcom",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.07,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.07
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-ac391f581c-mt-prev-resolucao-no-45-2023-censo-previdenciario",
+      "titulo": "RESOLUÇÃO Nº 45 2023 - Censo Previdenciário dos servidores de MT",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/06-resolucao-n-45_2023-censo-previdenciario-dos-servidores-de-mt?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/35013438",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/06-resolucao-n-45_2023-censo-previdenciario-dos-servidores-de-mt?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-add70874fd-mt-prev-resolucao-no-42-2023-reversao-do-saldo-da",
+      "titulo": "RESOLUÇÃO Nº 42 2023 - Reversão do saldo da Taxa de Adm 2022",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/03-resolucao-n-42_2023-reversao-do-saldo-da-taxa-de-adm-2022?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/35013459",
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "estado": "inconclusivo",
+          "erro": "ReadTimeout",
+          "mensagem": "",
+          "duracao_s": 22.08
+        },
+        {
+          "http_status": 200,
+          "assinatura_pdf": true,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ],
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/03-resolucao-n-42_2023-reversao-do-saldo-da-taxa-de-adm-2022?download=true",
+      "assinatura_pdf": true
+    },
+    {
+      "identificador": "DOC-ae00bcabec-mt-prev-5-distribuicao-dos-servidores-por-idade-de",
+      "titulo": "5. Distribuição dos Servidores por Idade de Aposentadoria Projetada",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/5-distribuicao-dos-servidores-por-idade-de-aposentadoria-projetada-4?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407591",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/5-distribuicao-dos-servidores-por-idade-de-aposentadoria-projetada-4?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-b22936dd22-67393108-nota-tecnica-06-2020-aposentadoria-especi",
+      "titulo": "Nota Técnica 06 2020 - Aposentadoria especial - Tempo de serviço prestado pelo servidor policial civil cedido à administ",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+06_2020+-+Aposentadoria+especial+-+Tempo+de+servi%C3%A7o+prestado+pelo+servidor+%28policial+civil%29+cedido+%C3%A0+administra%C3%A7%C3%A3o+p%C3%BAblica+direta+e+indireta.pdf/e87e3476-d128-2e7a-07d7-e1ee4db2c7e6?t=1724429011344",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=8",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+06_2020+-+Aposentadoria+especial+-+Tempo+de+servi%C3%A7o+prestado+pelo+servidor+%28policial+civil%29+cedido+%C3%A0+administra%C3%A7%C3%A3o+p%C3%BAblica+direta+e+indireta.pdf/e87e3476-d128-2e7a-07d7-e1ee4db2c7e6?t=1724429011344",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.05,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.05
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-b4b0da2b72-11810102-guia-encaminhamento-avaliacao-medica-peri",
+      "titulo": "Guia Encaminhamento Avaliacao Medica Pericia23022016135536",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/11810102/Guia_Encaminhamento_Avaliacao_Medica_Pericia23022016135536.docx/01513e27-ad2c-a059-e20a-78e0303b58c9",
+      "formato": "docx",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=11560964&e=11561489",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/11810102/Guia_Encaminhamento_Avaliacao_Medica_Pericia23022016135536.docx/01513e27-ad2c-a059-e20a-78e0303b58c9",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-bdafbaf686-15809398-tutorial-cadastro-mtlogin-censo-2023-7a09",
+      "titulo": "TUTORIAL CADASTRO MTLOGIN - CENSO 2023",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/15809398/TUTORIAL+CADASTRO+MTLOGIN+-+CENSO+2023.pdf/482cd4b9-8e40-71df-9a38-816a34ba09ef?t=1698868255203",
+      "formato": "pdf",
+      "situacao_vigencia": "historico",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/recadastramento-mt-ms-uniao-2025",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/15809398/TUTORIAL+CADASTRO+MTLOGIN+-+CENSO+2023.pdf/482cd4b9-8e40-71df-9a38-816a34ba09ef?t=1698868255203",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.08,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.08
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-c3f182fe51-10288457-termo-de-ciencia-pensao-4f3f7747-pdf",
+      "titulo": "Termo de Ciência Pensão",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/10288457/Termo+de+Ci%C3%AAncia+Pens%C3%A3o.pdf/d4363285-1980-0fa9-9510-1b2ab70128f3?t=1786028621952",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/instrumentos-tecnicos",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/10288457/Termo+de+Ci%C3%AAncia+Pens%C3%A3o.pdf/d4363285-1980-0fa9-9510-1b2ab70128f3?t=1786028621952",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.08,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.08
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-cartilha-regras-2026-02",
+      "titulo": "Cartilha MTPrev — Regras de Aposentadoria e Pensão por Morte (versão 12/02/2026)",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-12-02-2026-pdf",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-12-02-2026-pdf",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-cb0cb651c5-15809398-declaracoes-censo-previdenciario-a23c51dd",
+      "titulo": "Declarações Censo Previdenciário",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/15809398/Declara%C3%A7%C3%B5es+Censo+Previdenci%C3%A1rio.pdf/e243fa33-3f6d-52cd-72c4-59f89a566aae",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939159&e=5939884",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/15809398/Declara%C3%A7%C3%B5es+Censo+Previdenci%C3%A1rio.pdf/e243fa33-3f6d-52cd-72c4-59f89a566aae",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-cb31617139-mt-prev-2-quantitativo-de-servidores-do-plano-dd75",
+      "titulo": "2. Quantitativo de Servidores do Plano",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/2-quantitativo-de-servidores-do-plano-2?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407553",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/2-quantitativo-de-servidores-do-plano-2?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-cd22a9fd08-mt-prev-pensao-uniao-estavel-1-2503dda3-pdf",
+      "titulo": "pensao-uniao-estavel-1-",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-uniao-estavel-1-1",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/pensao-uniao-estavel-1-1",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.14,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.14
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-cfd129f08e-67393108-nota-tecnica-08-2020-dispoe-sobre-a-obrig",
+      "titulo": "Nota Técnica 08 2020 - Dispõe sobre a obrigatoriedade da apresentação de Certidão de Nascimento ou Casamento atualizada",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+08_2020+-+Disp%C3%B5e+sobre+a+obrigatoriedade+da+apresenta%C3%A7%C3%A3o+de+Certid%C3%A3o+de+Nascimento+ou+Casamento+atualizada+no+Censo+Previdenci%C3%A1rio+do+Estado+de+Mato+Grosso.pdf/183a9f50-3ec2-45f9-cea5-585ba8e0af85?t=1724429187773",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=8",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/67393108/Nota+T%C3%A9cnica+08_2020+-+Disp%C3%B5e+sobre+a+obrigatoriedade+da+apresenta%C3%A7%C3%A3o+de+Certid%C3%A3o+de+Nascimento+ou+Casamento+atualizada+no+Censo+Previdenci%C3%A1rio+do+Estado+de+Mato+Grosso.pdf/183a9f50-3ec2-45f9-cea5-585ba8e0af85?t=1724429187773",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.16,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.16
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-d74c3de0a0-70958259-novo-censo-previdenciario-427e5126-pdf",
+      "titulo": "NOVO CENSO PREVIDENCIARIO",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/70958259/NOVO+CENSO+PREVIDENCIARIO.pdf/1d0fd635-db9c-64eb-42ed-2c9462081697?t=1786028621952",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/projetos-inovadores",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/70958259/NOVO+CENSO+PREVIDENCIARIO.pdf/1d0fd635-db9c-64eb-42ed-2c9462081697?t=1786028621952",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-d75239bc74-7841000-declaracao-de-nao-acumulo-de-beneficios-4d",
+      "titulo": "Declaração de Não Acúmulo de Benefícios",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7841000/Declara%C3%A7%C3%A3o+de+N%C3%A3o+Ac%C3%BAmulo+Ilegal.pdf/35683a5a-b607-4a33-a730-8bea8ece6e56",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939159&e=5939846",
+      "estado": "ok",
+      "duracao_s": 1.13,
+      "tentativas": [
+        {
+          "estado": "inconclusivo",
+          "erro": "ReadTimeout",
+          "mensagem": "",
+          "duracao_s": 22.04
+        },
+        {
+          "http_status": 200,
+          "assinatura_pdf": true,
+          "estado": "ok",
+          "duracao_s": 1.13
+        }
+      ],
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7841000/Declara%C3%A7%C3%A3o+de+N%C3%A3o+Ac%C3%BAmulo+Ilegal.pdf/35683a5a-b607-4a33-a730-8bea8ece6e56",
+      "assinatura_pdf": true
+    },
+    {
+      "identificador": "DOC-d9cdd528d4-mt-prev-7-distribuicao-dos-pensionistas-por-sexo-i",
+      "titulo": "7. Distribuição dos Pensionistas por Sexo Idade e Valor Médio do Benefício",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/7-distribuicao-dos-pensionistas-por-sexo-idade-e-valor-medio-do-beneficio-3?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407449",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/7-distribuicao-dos-pensionistas-por-sexo-idade-e-valor-medio-do-beneficio-3?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.07,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.07
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-df23535595-56367212-decreto-468-de-27-de-setembro-de-2023-cen",
+      "titulo": "Decreto 468 de 27 de setembro de 2023 Censo Previdenciario",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/56367212/Decreto+468%2C+de+27+de+setembro+de+2023_Censo+Previdenciario.pdf/34dc7732-09b4-7916-3c0a-c6a074490396?t=1699563795395",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=5",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/56367212/Decreto+468%2C+de+27+de+setembro+de+2023_Censo+Previdenciario.pdf/34dc7732-09b4-7916-3c0a-c6a074490396?t=1699563795395",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 1.2,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 1.2
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-e0ecef3f52-mt-prev-orientacao-tecnica-2026-03-0003-diretrizes",
+      "titulo": "ORIENTAÇÃO TÉCNICA 2026.03.0003 - Diretrizes para aplicação da isenção ICMS aquisições governamentais",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/orientacao-tecnica-2026-03-0003-diretrizes-para-aplicacao-da-isencao-icms-aquisicoes-governamentais?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/uniseci/-/document_library/1FK24c9JrfR6/view_file/81247160",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/orientacao-tecnica-2026-03-0003-diretrizes-para-aplicacao-da-isencao-icms-aquisicoes-governamentais?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.22,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.22
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-e0f97b23ca-mt-prev-resolucao-no-49-2023-regras-de-instituicao",
+      "titulo": "RESOLUÇÃO Nº 49 2023 - Regras de instituição da compensação",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/resolucao-n-49_2023-previdencia-complementar-regras-de-instituicao-da-compensacao-pdf?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/43956014",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/resolucao-n-49_2023-previdencia-complementar-regras-de-instituicao-da-compensacao-pdf?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.16,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.16
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-e3e82a9de1-mt-prev-requerimento-de-beneficios-tributarios-sob",
+      "titulo": "REQUERIMENTO DE BENEFÍCIOS TRIBUTÁRIOS SOBRE PROVENTOS",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-de-beneficios-tributarios-sobre-proventos?utm_source=chatgpt.com",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-de-beneficios-tributarios-sobre-proventos?utm_source=chatgpt.com",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.11,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.11
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-e5deb5eb2b-mt-prev-4-distribuicao-dos-servidores-ativos-por-s",
+      "titulo": "4. Distribuição dos Servidores Ativos por Sexo e Idade",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/4-distribuicao-dos-servidores-ativos-por-sexo-e-idade-5?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407746",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/4-distribuicao-dos-servidores-ativos-por-sexo-e-idade-5?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.14,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.14
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-e7f8b764bf-15809398-censo-previdenciario-documentos-35603164",
+      "titulo": "Censo Previdenciário - Documentos",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/15809398/Censo+Previdenci%C3%A1rio+-+Documentos+%282%29.pdf/4707e996-0a8d-9307-5569-67ec831ad2db",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939159&e=5939884",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/15809398/Censo+Previdenci%C3%A1rio+-+Documentos+%282%29.pdf/4707e996-0a8d-9307-5569-67ec831ad2db",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-ef6d2bb157-mt-prev-aposentadoria-especial-de-exposicao-a-agen",
+      "titulo": "Aposentadoria especial de exposição a agentes nocivos à saúde AJUSTADO",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/aposentadoria-especial-de-exposicao-a-agentes-nocivos-a-saude-ajustado",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939158&e=7638108",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/aposentadoria-especial-de-exposicao-a-agentes-nocivos-a-saude-ajustado",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.11,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.11
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-f084b9c2f6-7815495-declaracao-de-concordancia-acerca-de-possi",
+      "titulo": "DECLARAÇÃO DE CONCORDÂNCIA ACERCA DE POSSÍVEL REDUÇÃO DE PROVENTOS DE APOSENTADORIA",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/DECLARA%C3%87%C3%83O+DE+CONCORD%C3%82NCIA+ACERCA+DE+POSS%C3%8DVEL++REDU%C3%87%C3%83O+DE+PROVENTOS+DE+APOSENTADORIA.pdf/bd1d54cf-befd-095d-399a-bd7770178650?t=1786028621952",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/7815495/DECLARA%C3%87%C3%83O+DE+CONCORD%C3%82NCIA+ACERCA+DE+POSS%C3%8DVEL++REDU%C3%87%C3%83O+DE+PROVENTOS+DE+APOSENTADORIA.pdf/bd1d54cf-befd-095d-399a-bd7770178650?t=1786028621952",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.04,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.04
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-f09940dd06-mt-prev-portaria-no-476-2026-mtprev-disciplina-a-p",
+      "titulo": "Portaria nº 476 2026 MTPREV Disciplina a Prova de Vida",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/portaria-n-476-2026-mtprev-disciplina-a-prova-de-vida-",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/recadastramento-2026",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/portaria-n-476-2026-mtprev-disciplina-a-prova-de-vida-",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.06,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.06
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-f1e2a0a1a2-70601794-portaria-316-2025-suspensao-de-pagamento",
+      "titulo": "Portaria 316 2025 - Suspensão de Pagamento Censo",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/70601794/Portaria+316+2025+-+Suspens%C3%A3o+de+Pagamento+Censo.pdf/c58a5f81-95ed-f336-894b-09b0ef8b9692?t=1747687889325",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=3",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/70601794/Portaria+316+2025+-+Suspens%C3%A3o+de+Pagamento+Censo.pdf/c58a5f81-95ed-f336-894b-09b0ef8b9692?t=1747687889325",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.05,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.05
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-f399a53e53-70601794-portaria-no-1165-2025-mtprev-prorroga-pra",
+      "titulo": "PORTARIA Nº 1165.2025.MTPREV - Prorroga prazo recadastramento MS-MT 2025",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/70601794/PORTARIA+N%C2%BA+1165.2025.MTPREV+-+Prorroga+prazo+recadastramento+MS-MT+2025.pdf/736a0d3c-f5ab-1279-b4b3-f46f36bc4db1?t=1763999496463",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/legislacao?start=2",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/70601794/PORTARIA+N%C2%BA+1165.2025.MTPREV+-+Prorroga+prazo+recadastramento+MS-MT+2025.pdf/736a0d3c-f5ab-1279-b4b3-f46f36bc4db1?t=1763999496463",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.09,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.09
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-f5702e70ff-mt-prev-cartilha-mtprev-regras-de-aposentadoria-e",
+      "titulo": "Cartilha MTPrev - Regras de Aposentadoria e Pensão por Morte - versão 08 01 2026",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-08-01-2026",
+      "formato": "pdf",
+      "situacao_vigencia": "substituido",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/cartilha-mtprev-regras-de-aposentadoria-e-pensao-por-morte-versao-08-01-2026",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.06,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.06
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-f6ac97e160-18975255-in-01-2021-pensao-a93f7505-pdf",
+      "titulo": "IN 01 2021 - Pensão",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/18975255/IN+01+2021+-+Pens%C3%A3o.pdf/0fe92e94-09c2-0535-e88f-d3246d282396?t=1645627275328",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/18975255/IN+01+2021+-+Pens%C3%A3o.pdf/0fe92e94-09c2-0535-e88f-d3246d282396?t=1645627275328",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.13,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.13
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-f7ee3bec57-mt-prev-requerimento-certidao-de-tempo-de-contribu",
+      "titulo": "Requerimento Certidão de Tempo de Contribuição ATUALIZADO ANO 2026",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-certidao-de-tempo-de-contribuicao-atualizado-ano-2026-",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/requerimento-certidao-de-tempo-de-contribuicao-atualizado-ano-2026-",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-fb8b54505e-14673518-aposentadoria-pcd-documentos-8a772b7e-pdf",
+      "titulo": "Aposentadoria PCD - Documentos",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/14673518/Aposentadoria+PCD+-+Documentos.pdf/68df0a35-83d9-75a3-9b8e-57f6dddedf42?t=1681933451686",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/servicos?c=5939158&e=7638108",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/14673518/Aposentadoria+PCD+-+Documentos.pdf/68df0a35-83d9-75a3-9b8e-57f6dddedf42?t=1681933451686",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.21,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.21
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-fd5ff59ab8-mt-prev-6-distribuicao-dos-aposentados-por-sexo-id",
+      "titulo": "6. Distribuição dos Aposentados por Sexo Idade e Valor Médio do Benefício",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/6-distribuicao-dos-aposentados-por-sexo-idade-e-valor-medio-do-beneficio-3?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407436",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/6-distribuicao-dos-aposentados-por-sexo-idade-e-valor-medio-do-beneficio-3?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.09,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.09
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-fefac623fb-mt-prev-resolucao-no-81-2024-suspensao-da-pauta-pa",
+      "titulo": "RESOLUÇÃO Nº 81 2024 - Suspensão da pauta PASEP e natureza jurídica",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/resolucao-n-81_2024-suspensao-da-pauta-pasep-e-natureza-juridica?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/conselho-de-previdencia/-/document_library/eB58gd4txfd8/view_file/67981666",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/resolucao-n-81_2024-suspensao-da-pauta-pasep-e-natureza-juridica?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.16,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.16
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-ff75ea4d0d-mt-prev-6-distribuicao-dos-aposentados-por-sexo-id",
+      "titulo": "6. Distribuição dos Aposentados por Sexo Idade e Valor Médio do Benefício",
+      "url": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/6-distribuicao-dos-aposentados-por-sexo-idade-e-valor-medio-do-beneficio-5?download=true",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": "https://www.mtprev.mt.gov.br/gestao-autuarial/-/document_library/ny0lMtzbfWhe/view_file/80407772",
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/d/mt-prev/6-distribuicao-dos-aposentados-por-sexo-idade-e-valor-medio-do-beneficio-5?download=true",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.15,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.15
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-passo-a-passo-aposentadoria",
+      "titulo": "Passo a passo — solicitação de aposentadoria",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/5342272/Passo+a+passo+solicita%C3%A7%C3%A3o+de+aposentadoria/63f2d0af-2937-f8db-3f06-b0a47d813508",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/5342272/Passo+a+passo+solicita%C3%A7%C3%A3o+de+aposentadoria/63f2d0af-2937-f8db-3f06-b0a47d813508",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.17,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.17
+        }
+      ]
+    },
+    {
+      "identificador": "DOC-passo-a-passo-averbacao",
+      "titulo": "Passo a Passo — Averbação Tempo de Contribuição (atualizado 10/2023)",
+      "url": "https://www.mtprev.mt.gov.br/documents/5342163/16397391/Atualizado+10.2023+-+Passo+a+Passo+-+Averba%C3%A7%C3%A3o+Tempo+de+Contribui%C3%A7%C3%A3o.pdf/7c561333-71ce-16f9-a2ec-f71154d330d3?t=1697483098195",
+      "formato": "pdf",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/documents/5342163/16397391/Atualizado+10.2023+-+Passo+a+Passo+-+Averba%C3%A7%C3%A3o+Tempo+de+Contribui%C3%A7%C3%A3o.pdf/7c561333-71ce-16f9-a2ec-f71154d330d3?t=1697483098195",
+      "content_type": "application/pdf",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-1d148f7131-5939591-regras-de-pensao-por-morte",
+      "titulo": "Auxílio Pensão por Morte",
+      "url": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/5939591-regras-de-pensao-por-morte",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-2313d81389-recadastramento-mt-ms-2023",
+      "titulo": "RECADASTRAMENTO MT - MS 2023",
+      "url": "https://www.mtprev.mt.gov.br/recadastramento-mt-ms-2023",
+      "formato": "html",
+      "situacao_vigencia": "historico",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/recadastramento-mt-ms-2023",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.75,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.75
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-2d5089eebd-7638104-regras-para-aposentadoria",
+      "titulo": "Requerimentos de Aposentadoria",
+      "url": "https://www.mtprev.mt.gov.br/-/7638104-regras-para-aposentadoria",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/7638104-regras-para-aposentadoria",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.09,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.09
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-33039f0e6e-aposentadoria-voluntaria1",
+      "titulo": "A aposentadoria voluntária é a passagem para a inatividade remunerada, após o preenchimento de todos os requisitos legais que garantam o referido benefício, mediante manifestação de vontade do servido",
+      "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria1",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.63,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.63
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-401ffe7eec-censo-previdenciario-2027",
+      "titulo": "CENSO PREVIDENCIÁRIO DO ESTADO DE MATO GROSSO",
+      "url": "https://www.mtprev.mt.gov.br/censo-previdenci%C3%A1rio-2027",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/censo-previdenci%C3%A1rio-2027",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.06,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.06
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-428b31d40c-aposentadoria-por-incapacidade-permanente",
+      "titulo": "Servidores Civis: A aposentadoria por incapacidade permanente é um benefício devido ao servidor permanentemente incapaz de exercer qualquer atividade laborativa, de acordo com a avaliação da perícia m",
+      "url": "https://www.mtprev.mt.gov.br/aposentadoria-por-incapacidade-permanente",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/aposentadoria-por-incapacidade-permanente",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.52,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.52
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-43bd553c22-pensao-por-mor-1",
+      "titulo": "Regras de Pensão por Morte",
+      "url": "https://www.mtprev.mt.gov.br/-/pensao-por-mor-1",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/pensao-por-mor-1",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-49cf5deabd-18706310-averbacao-de-tempo-de-contribuicao-onlin",
+      "titulo": "Averbação de Tempo de Contribuição Online",
+      "url": "https://www.mtprev.mt.gov.br/-/18706310-averbacao-de-tempo-de-contribuicao-online",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/18706310-averbacao-de-tempo-de-contribuicao-online",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 1.77,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 1.77
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-4d6a92adae-5939324-certidao-e-declaracao-de-tempo-de-contrib",
+      "titulo": "Certidão de Tempo de Contribuição (CTC)",
+      "url": "https://www.mtprev.mt.gov.br/-/5939324-certidao-e-declaracao-de-tempo-de-contribuicao-ctc-/-dtc-",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/5939324-certidao-e-declaracao-de-tempo-de-contribuicao-ctc-/-dtc-",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.08,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.08
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-5420519e5a-16435090-averbacao-de-tempo-de-contribuicao-onlin",
+      "titulo": "Averbação de Tempo de Contribuição Online",
+      "url": "https://www.mtprev.mt.gov.br/-/16435090-averbacao-de-tempo-de-contribuicao-online",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/16435090-averbacao-de-tempo-de-contribuicao-online",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.21,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.21
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-694126fa00-censo-previdenciario-mt",
+      "titulo": "CENSO PREVIDENCIÁRIO DE MATO GROSSO 2023/2024",
+      "url": "https://www.mtprev.mt.gov.br/censo-previdenciario-mt",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/censo-previdenciario-mt",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.45,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.45
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-6ec6685260-5939728-atualizacao-cadastral-voluntaria",
+      "titulo": "Atualização Cadastral Voluntária de Aposentado ou Pensionista",
+      "url": "https://www.mtprev.mt.gov.br/-/5939728-atualizacao-cadastral-voluntaria",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/5939728-atualizacao-cadastral-voluntaria",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.1,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.1
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-721b2d8848-15788780-corrija-seus-documentos-pessoais-e-prepa",
+      "titulo": "Corrija seus documentos pessoais e prepare-se para o Censo Previdenciário",
+      "url": "https://www.mtprev.mt.gov.br/-/15788780-corrija-seus-documentos-pessoais-e-prepare-se-para-o-censo-previdenciario",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/15788780-corrija-seus-documentos-pessoais-e-prepare-se-para-o-censo-previdenciario",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.08,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.08
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-74215fc064-aposentadoria-invalidez1",
+      "titulo": "Servidores Civis: A aposentadoria por incapacidade permanente é um benefício devido ao servidor permanentemente incapaz de exercer qualquer atividade laborativa, de acordo com a avaliação da perícia m",
+      "url": "https://www.mtprev.mt.gov.br/aposentadoria-invalidez1",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/aposentadoria-invalidez1",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.37,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.37
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-792c449d9e-recadastramento-mt-ms-uniao-2025",
+      "titulo": "RECADASTRAMENTO MT-MS-União 2025",
+      "url": "https://www.mtprev.mt.gov.br/recadastramento-mt-ms-uniao-2025",
+      "formato": "html",
+      "situacao_vigencia": "historico",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/recadastramento-mt-ms-uniao-2025",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.64,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.64
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-85c1fc4bd7-8509304-comunicacao-de-obito-de-inativos",
+      "titulo": "Comunicação de Óbito de Aposentado ou Pensionista",
+      "url": "https://www.mtprev.mt.gov.br/-/8509304-comunicacao-de-obito-de-inativos",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/8509304-comunicacao-de-obito-de-inativos",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.09,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.09
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-86ffd68a1b-cartilhas",
+      "titulo": "10 de Fevereiro de 2026 às 17:03",
+      "url": "https://www.mtprev.mt.gov.br/cartilhas",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/cartilhas",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.11,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.11
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-aposentadoria-voluntaria",
+      "titulo": "Aposentadoria voluntária — portal MTPrev",
+      "url": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/aposentadoria-voluntaria",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.6,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.6
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-averbacao",
+      "titulo": "Averbação de Tempo de Contribuição — portal MTPrev",
+      "url": "https://www.mtprev.mt.gov.br/-/5939380-averbacao-de-tempo-de-contribuicao",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/5939380-averbacao-de-tempo-de-contribuicao",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.08,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.08
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-b2ede95bd2-ingresso-de-novos-servidores",
+      "titulo": "Orientações para avaliação de ingresso no serviço público",
+      "url": "https://www.mtprev.mt.gov.br/ingresso-de-novos-servidores",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/ingresso-de-novos-servidores",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.61,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.61
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-b52def3fd7-5939690-portal-do-servidor",
+      "titulo": "Portal do Servidor",
+      "url": "https://www.mtprev.mt.gov.br/-/5939690-portal-do-servidor",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/5939690-portal-do-servidor",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.07,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.07
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-b9454c1010-8509304-comunicacao-de-obito-de-inativos-38ff0d",
+      "titulo": "Comunicação de Óbito de Aposentado ou Pensionista",
+      "url": "https://www.mtprev.mt.gov.br/-/8509304-comunicacao-de-obito-de-inativos?ciclo=",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/8509304-comunicacao-de-obito-de-inativos?ciclo=",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.06,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.06
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-bfbd7f6f16-5939880-censo-previdenciario-2020",
+      "titulo": "Censo Previdenciário 2020",
+      "url": "https://www.mtprev.mt.gov.br/-/5939880-censo-previdenciario-2020",
+      "formato": "html",
+      "situacao_vigencia": "historico",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/5939880-censo-previdenciario-2020",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.14,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.14
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-bff1943747-simuladores-de-aposentadoria",
+      "titulo": "[Simulador do Poder Executivo](https://e-turmalinaprev.gestao.mt.gov.br/eturmalinaprev/servlet/hwtsimulaabono)",
+      "url": "https://www.mtprev.mt.gov.br/simuladores-de-aposentadoria",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/simuladores-de-aposentadoria",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.05,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.05
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-c36f58f639-recadastramento-2026",
+      "titulo": "RECADASTRAMENTO MT-MS-União 2026",
+      "url": "https://www.mtprev.mt.gov.br/recadastramento-2026",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/recadastramento-2026",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.06,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.06
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-c866993b83-aposentadoria-compulsoria1",
+      "titulo": "A aposentadoria compulsória o c o r r e aos 75 ( s e t e n ta e c i n c o) a n os, limite de idade permitido para o exercício de função no serviço público.",
+      "url": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria1",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria1",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.78,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.78
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-cd5873b931-palestra-regras-de-aposentadoria-e-pericia-medica",
+      "titulo": "Palestra - Regras de Aposentadoria e Perícia Médica PCD",
+      "url": "https://www.mtprev.mt.gov.br/-/palestra-regras-de-aposentadoria-e-per%C3%ADcia-m%C3%A9dica-pcd",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/palestra-regras-de-aposentadoria-e-per%C3%ADcia-m%C3%A9dica-pcd",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.08,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.08
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-d816178da7-5939709-declaracao-de-dependentes",
+      "titulo": "Declaração de Dependentes",
+      "url": "https://www.mtprev.mt.gov.br/-/5939709-declaracao-de-dependentes",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/5939709-declaracao-de-dependentes",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.09,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.09
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-dabdc70ddf-aposentadoria-compulsoria",
+      "titulo": "A aposentadoria compulsória o c o r r e aos 75 ( s e t e n ta e c i n c o) a n os, limite de idade permitido para o exercício de função no serviço público.",
+      "url": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/aposentadoria-compulsoria",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.57,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.57
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-e653ed4dbc-servidores-aposentados",
+      "titulo": "- Contas Anuais",
+      "url": "https://www.mtprev.mt.gov.br/servidores-aposentados",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/servidores-aposentados",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.6,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.6
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-f2b18d934a-16188206-saiba-como-retirar-a-certidao-de-casamen",
+      "titulo": "Saiba como retirar a certidão de casamento pela internet para o censo do MT Prev",
+      "url": "https://www.mtprev.mt.gov.br/-/16188206-saiba-como-retirar-a-certidao-de-casamento-pela-internet-para-o-censo-do-mt-prev",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/16188206-saiba-como-retirar-a-certidao-de-casamento-pela-internet-para-o-censo-do-mt-prev",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.12,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.12
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-f9f90aaf0e-15788938-faca-a-sua-consulta-de-qualificacao-cada",
+      "titulo": "Faça a sua Consulta de Qualificação Cadastral e prepare-se para o Censo Previdenciário",
+      "url": "https://www.mtprev.mt.gov.br/-/15788938-faca-a-sua-consulta-de-qualificacao-cadastral-e-prepare-se-para-o-censo-previdenciario",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/-/15788938-faca-a-sua-consulta-de-qualificacao-cadastral-e-prepare-se-para-o-censo-previdenciario",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.07,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.07
+        }
+      ]
+    },
+    {
+      "identificador": "PAG-requerimentos",
+      "titulo": "Requerimentos de protocolo — portal MTPrev",
+      "url": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "formato": "html",
+      "situacao_vigencia": "vigente",
+      "pagina_origem": null,
+      "http_status": 200,
+      "url_final": "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo",
+      "content_type": "text/html;charset=utf-8",
+      "redirecionamentos": [],
+      "estado": "ok",
+      "duracao_s": 0.08,
+      "tentativas": [
+        {
+          "http_status": 200,
+          "estado": "ok",
+          "duracao_s": 0.08
+        }
+      ]
+    }
+  ]
+}
