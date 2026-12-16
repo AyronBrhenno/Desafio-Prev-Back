@@ -29,6 +29,17 @@ class MensagemPublicaIn(BaseModel):
     anteriores: list[Annotated[str, Field(max_length=4000)]] = Field(default_factory=list, max_length=6)
 
 
+class RascunhoSolicitacaoChat(BaseModel):
+    servico: str
+    campos: dict[str, str]
+    descricao: str
+
+
+class NavegacaoChat(BaseModel):
+    destino: str
+    rascunho: RascunhoSolicitacaoChat | None = None
+
+
 class RespostaChatPublicaOut(BaseModel):
     conteudo: str
     transcricao: str | None = None
@@ -40,6 +51,7 @@ class RespostaChatPublicaOut(BaseModel):
     modo_geracao: str | None
     sugestoes: list[str] = []
     acoes: list[dict] = []
+    navegacao: NavegacaoChat | None = None
 
 
 class MensagemOut(Orm):
@@ -62,3 +74,4 @@ class TrocaOut(BaseModel):
     sugestoes: list[str] = []
     acoes: list[dict] = []
     perfil: list[dict] = []  # memória do atendimento (rótulo + valor) para a interface exibir
+    navegacao: NavegacaoChat | None = None

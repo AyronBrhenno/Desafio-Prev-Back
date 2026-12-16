@@ -69,7 +69,7 @@ def _trocar(db: Session, ator: Ator, c: Conversa, texto: str, origem: str) -> Tr
                                   "encaminhada_humano": r.encaminhada_humano})
     db.commit()
     return TrocaOut(mensagem_usuario=MensagemOut.model_validate(mu), resposta=MensagemOut.model_validate(ma),
-                    sugestoes=r.sugestoes, acoes=r.acoes, perfil=r.perfil)
+                    sugestoes=r.sugestoes, acoes=r.acoes, perfil=r.perfil, navegacao=r.navegacao)
 
 
 @router.post("/conversas/{conversa_id}/mensagens", response_model=TrocaOut, status_code=201)
@@ -111,7 +111,7 @@ def _responder_publico(db: Session, request: Request, texto: str, anteriores: li
     db.commit()
     return RespostaChatPublicaOut(conteudo=r.conteudo, transcricao=transcricao, intencao=r.intencao, servico_codigo=r.servico,
                               fontes=r.fontes, encaminhada_humano=r.encaminhada_humano, alerta_seguranca=r.alerta_seguranca,
-                              modo_geracao=r.modo, sugestoes=r.sugestoes, acoes=r.acoes)
+                              modo_geracao=r.modo, sugestoes=r.sugestoes, acoes=r.acoes, navegacao=r.navegacao)
 
 
 @router.post("/publico/mensagens", response_model=RespostaChatPublicaOut, summary="Conversa sem login (não gravada)")
