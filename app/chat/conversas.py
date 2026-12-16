@@ -31,6 +31,16 @@ from app.tools.registry import REGISTRO, ContextoFerramenta
 
 PROTOCOLO_RE = re.compile(r"\bMTP-\d{4}-\d{6}\b", re.IGNORECASE)
 HUMANO_RE = re.compile(r"\b(atendente|humano|pessoa de verdade|falar com algu[eé]m|servidor do mtprev)\b", re.IGNORECASE)
+_IDENTIDADE_ALVO = r"(?:ser humano(?: de verdade)?|humano(?: de verdade)?|pessoa(?: de verdade| real)?|gente de verdade|robo|bot|ia|inteligencia artificial|assistente(?: virtual)?|chatgpt|tchapia)"
+IDENTIDADE_RE = re.compile(
+    rf"(?:"
+    rf"(?:voce|tu)\s+(?:e|eh)\s+(?:(?:mesmo|realmente)\s+)?(?:(?:um|uma|o|a)\s+)?{_IDENTIDADE_ALVO}(?:\s+ou\s+(?:(?:um|uma|o|a)\s+)?{_IDENTIDADE_ALVO})?"
+    rf"|(?:estou|estamos|to)\s+(?:falando|conversando|interagindo)\s+com\s+(?:(?:um|uma|o|a)\s+)?{_IDENTIDADE_ALVO}(?:\s+ou\s+(?:(?:um|uma|o|a)\s+)?{_IDENTIDADE_ALVO})?"
+    rf"|(?:e|eh)\s+(?:(?:um|uma|o|a)\s+)?{_IDENTIDADE_ALVO}"
+    rf"|quem\s+(?:e|eh)\s+(?:voce|tu)"
+    rf"|quem\s+esta\s+(?:me\s+)?(?:respondendo|atendendo)"
+    rf")"
+)
 SAUDACAO_RE = re.compile(r"^\s*(oi|ol[aá]|bom dia|boa tarde|boa noite|e a[ií])\W*$", re.IGNORECASE)
 DECISAO_RE = re.compile(r"(vou|serei|fui|est[aá])\s+(me\s+)?(aposentad|aprovad|deferid|indeferid)|tenho direito|meu pedido (foi|ser[aá]) (aprovado|deferido|negado)", re.IGNORECASE)
 REQUISITOS_RE = re.compile(r"\b(requisit\w*|regras?|criterios?|condicoes|idade|contribuicao|quando|precis\w*|direito)\b")
@@ -85,6 +95,12 @@ def _fontes_publicas(resposta: geracao.RespostaFundamentada) -> list[dict]:
              "trecho": e.trecho[:400], "situacao_vigencia": e.situacao_vigencia} for e in resposta.evidencias_usadas]
 
 
+def _pergunta_identidade(texto: str) -> bool:
+    normalizado = catalogo.normalizar(texto).strip()
+    normalizado = re.sub(r"[?!.,;:]+\s*$", "", normalizado)
+    return bool(IDENTIDADE_RE.fullmatch(normalizado))
+
+
 def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None = None,
               visitante: bool = False, perfil: dict | None = None, foco: str | None = None) -> RespostaChat:
     """Gera a resposta. `anteriores`: mensagens anteriores do próprio usuário (memória controlada).
@@ -101,6 +117,11 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         return RespostaChat("Olá! Sou o TchapIA, assistente virtual do MTPrev Inteligente (protótipo acadêmico). Posso orientar sobre "
                             "aposentadoria, simulação previdenciária, averbação, análise documental e acompanhar seus protocolos. Como posso ajudar?",
                             "saudacao", None, sugestoes=SUGESTOES)
+    if _pergunta_identidade(texto):
+        return RespostaChat("Não. Sou o TchapIA, assistente virtual do MTPrev Inteligente, e não sou um ser humano ou servidor. "
+                            "Posso orientar sobre os serviços e informações previdenciárias; análises e decisões oficiais são feitas "
+                            "por servidores do MTPrev.",
+                            "identidade_assistente", None, sugestoes=SUGESTOES[:3])
     ctx = ContextoFerramenta(db=db, ator=ator, papel="chat")
     usar_n8n = get_settings().chat_n8n_habilitado
     if HUMANO_RE.search(texto):

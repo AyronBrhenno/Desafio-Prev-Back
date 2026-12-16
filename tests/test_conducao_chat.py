@@ -181,6 +181,23 @@ def test_perfil_e_exposto_para_a_interface(como):
     assert "30 ano(s)" in rotulos.get("Tempo de contribuição", "")
 
 
+@pytest.mark.parametrize("pergunta", [
+    "Você é um ser humano?",
+    "Você é mesmo um ser humano de verdade?",
+    "Estou falando com um ser humano?",
+    "Estou conversando com uma pessoa de verdade?",
+    "Você é uma IA ou um humano?",
+    "Quem está me respondendo?",
+])
+def test_identidade_do_assistente_responde_diretamente_sem_encaminhar_humano(client, pergunta):
+    resposta = client.post("/api/v1/chat/publico/mensagens", json={"conteudo": pergunta})
+    assert resposta.status_code == 200
+    corpo = resposta.json()
+    assert corpo["intencao"] == "identidade_assistente"
+    assert "não sou um ser humano" in corpo["conteudo"]
+    assert corpo["encaminhada_humano"] is False
+
+
 def test_cenario_c_pensao_por_morte_acolhe_e_nao_inventa(como):
     cid = como("diego")
     conv = _conv(cid)
