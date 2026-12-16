@@ -60,6 +60,16 @@ def _dizer(cliente, conv, texto):
     return cliente.post(f"/chat/conversas/{conv}/mensagens", json={"conteudo": texto}).json()
 
 
+def test_assistente_nao_abre_servicos_nem_formulario_para_gestor(como):
+    gestor = como("gestor")
+    conversa = _conv(gestor)
+    for texto in ("Abra o catálogo de serviços", "Abra o formulário de aposentadoria"):
+        resposta = _dizer(gestor, conversa, texto)
+        assert resposta["resposta"]["intencao"] == "acesso_restrito"
+        assert resposta["navegacao"] is None
+        assert resposta["acoes"] == []
+
+
 def test_averbacao_guiada_aproveita_respostas_curtas_no_rascunho(client):
     estado = None
 

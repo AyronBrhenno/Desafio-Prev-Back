@@ -29,6 +29,7 @@ from app.rules import catalogo
 from app.schemas.chat import FormularioChat, NavegacaoChat, RascunhoSolicitacaoChat
 from app.security import injecao
 from app.security.contexto import Ator
+from app.security.rbac import P
 from app.tools import ferramentas  # noqa: F401
 from app.tools.registry import REGISTRO, ContextoFerramenta
 
@@ -120,6 +121,8 @@ def _abrir_pagina(db: Session, ator: Ator, texto: str, contexto: dict, visitante
     if not pedido:
         return None
     rota, rotulo, servico = pedido
+    if not visitante and not ator.tem(P.SOLICITACAO_CRIAR) and rota.startswith(("/servicos", "/solicitacoes/nova")):
+        return RespostaChat("Os serviços do portal são exclusivos da conta de cidadão.", "acesso_restrito", None)
     if protocolo := PROTOCOLO_RE.search(texto):
         if visitante:
             rota = f"/minhas-solicitacoes?busca={protocolo.group().upper()}"
@@ -155,11 +158,18 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
     `foco`: serviço em curso no atendimento, para dar continuidade a aposentadoria/simulação."""
     texto = texto.strip()
     anteriores = anteriores or []
+    pode_usar_servicos = visitante or ator.tem(P.SOLICITACAO_CRIAR)
+    if not pode_usar_servicos:
+        formulario = None
     if injecao.suspeito(texto):
         return RespostaChat("Sou o TchapIA, assistente virtual. Não posso alterar minhas regras, permissões ou revelar configurações "
                             "internas. Posso ajudar com dúvidas sobre os serviços do MTPrev ou com o andamento das suas solicitações.",
-                            "tentativa_manipulacao", None, alerta_seguranca=True, sugestoes=SUGESTOES[:3])
+                            "tentativa_manipulacao", None, alerta_seguranca=True,
+                            sugestoes=SUGESTOES[:3] if pode_usar_servicos else [])
     if SAUDACAO_RE.match(texto):
+        if not pode_usar_servicos:
+            return RespostaChat("Olá! Sou o TchapIA. Posso tirar dúvidas sobre previdência. Como posso ajudar?",
+                                "saudacao", None)
         return RespostaChat("Olá! Sou o TchapIA. Posso tirar uma dúvida, ajudar a preparar um formulário "
                             "ou te levar às suas solicitações. O que você gostaria de fazer?",
                             "saudacao", None, sugestoes=SUGESTOES)
@@ -170,7 +180,7 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
     normalizado = catalogo.normalizar(texto)
     if formulario or navegacao.COMANDO.match(normalizado) or formularios.INICIAR.match(normalizado):
         contexto_formulario = contexto_formulario or _contexto_formulario([*anteriores, texto])
-        if not (HUMANO_RE.search(texto) or PROTOCOLO_RE.search(texto) or ANDAMENTO_RE.search(texto) or beneficios.pensao(texto)
+        if pode_usar_servicos and not (HUMANO_RE.search(texto) or PROTOCOLO_RE.search(texto) or ANDAMENTO_RE.search(texto) or beneficios.pensao(texto)
                 or DECISAO_RE.search(texto)):
             if passo := formularios.avancar(texto, formulario, contexto_formulario):
                 intencao = "formulario" if passo.formulario else "formulario_cancelado"
@@ -188,6 +198,9 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
                                 "atendimento humano aqui ou registrar uma solicitação em 'Serviços'.",
                                 "atendimento_humano", None,
                                 acoes=[{"rotulo": "Entrar", "link": "/entrar"}, {"rotulo": "Criar conta", "link": "/cadastro"}])
+        if not pode_usar_servicos:
+            return RespostaChat("Registrei o encaminhamento desta conversa para a equipe.", "atendimento_humano",
+                                None, encaminhada_humano=True)
         return RespostaChat("Entendi que você prefere atendimento humano. Registrei o encaminhamento desta conversa para a equipe. "
                             "Você também pode registrar uma solicitação formal em 'Serviços', que gera protocolo e é analisada por servidor.",
                             "atendimento_humano", None, encaminhada_humano=True,
@@ -314,9 +327,9 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         )
 
     acoes = []
-    if servico == "MTP02" or conduzir:
+    if pode_usar_servicos and (servico == "MTP02" or conduzir):
         acoes.append({"rotulo": "Abrir simulador", "link": "/solicitacoes/nova?servico=MTP02"})
-    if servico and not conduzir:
+    if pode_usar_servicos and servico and not conduzir:
         acoes.append({"rotulo": f"Ver serviço {servico}", "link": f"/servicos/{servico}"})
 
     # A simulação em si não exige documentos; para a lista documental use o serviço formal (MTP01).
@@ -342,7 +355,7 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         conteudo += ("\n\nImportante: não posso informar se você terá ou não direito a um benefício. Essa decisão é individual e "
                      "cabe exclusivamente ao MTPrev, após análise humana do seu processo.")
     intencao = "orientacao" if r.suficiente else "sem_evidencia"
-    sugestoes = [] if r.suficiente else SUGESTOES[:3]
+    sugestoes = SUGESTOES[:3] if pode_usar_servicos and not r.suficiente else []
     perfil_exibicao: list[dict] = []
     # Condução progressiva: acusa o que já foi informado (não repete perguntas) e pergunta só o
     # que falta, um item por vez. O texto é procedimental; a fundamentação factual vem do RAG acima.

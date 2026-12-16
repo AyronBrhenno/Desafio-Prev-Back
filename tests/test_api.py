@@ -79,6 +79,13 @@ def test_matriz_de_acesso(como, papel, rota, esperado):
     assert como(papel).get(rota).status_code == esperado
 
 
+def test_gestor_nao_pode_criar_solicitacao(como):
+    gestor = como("gestor")
+    assert "solicitacao:criar" not in gestor.get("/auth/me").json()["permissoes"]
+    r = gestor.post("/solicitacoes", data={"servico": "MTP03", "descricao": "Pedido de averbação.", "dados": "{}"})
+    assert r.status_code == 403
+
+
 def test_isolamento_entre_cidadaos(como):
     a, b = como("diego"), como("cidadao2")
     sol = _criar(a)

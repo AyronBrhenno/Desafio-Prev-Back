@@ -43,7 +43,7 @@ class P(StrEnum):
 
 MATRIZ: dict[Perfil, set[P]] = {
     Perfil.CIDADAO: {P.SOLICITACAO_CRIAR, P.SOLICITACAO_LER_PROPRIA, P.SOLICITACAO_COMPLEMENTAR, P.CHAT_USAR},
-    Perfil.GESTOR: set(P),
+    Perfil.GESTOR: set(P) - {P.SOLICITACAO_CRIAR},
 }
 
 DESCRICOES_PERFIS = {

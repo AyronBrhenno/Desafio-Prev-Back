@@ -79,7 +79,7 @@ def test_delimitacao_de_conteudo_nao_confiavel():
 
 def test_dois_perfis_gestor_opera_todo_painel():
     assert {p.value for p in rbac.Perfil} == {"CIDADAO", "GESTOR"}
-    assert rbac.permissoes_de(["GESTOR"]) == {p.value for p in rbac.P}
+    assert rbac.permissoes_de(["GESTOR"]) == {p.value for p in rbac.P if p != rbac.P.SOLICITACAO_CRIAR}
     for antigo in ("ANALISTA", "REVISOR", "ADMINISTRADOR"):
         assert rbac.permissoes_de([antigo]) == set()
 

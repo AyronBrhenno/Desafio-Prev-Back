@@ -105,7 +105,7 @@ def _dados_json(dados: str | None) -> dict:
 async def criar(servico: str = Form(..., pattern=r"^MTP0[1-5]$"), descricao: str = Form(..., max_length=5000),
                 dados: str | None = Form(default=None), arquivos: list[UploadFile] | None = File(default=None),
                 idempotency_key: str | None = Header(default=None, max_length=80),
-                ator: Ator = Depends(ator_atual), db: Session = Depends(get_db)):
+                ator: Ator = Depends(exigir(P.SOLICITACAO_CRIAR)), db: Session = Depends(get_db)):
     conteudos = await _ler(arquivos)
     sol, anexos, criada = svc.criar(db, ator, servico, descricao, _dados_json(dados), conteudos, idempotency_key)
     tarefa = fila.enfileirar(db, "processar_solicitacao", sol.id, sol.id) if criada else None
