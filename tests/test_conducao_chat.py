@@ -160,6 +160,19 @@ def test_cenario_a_contexto_acumulado_sem_repetir_perguntas(como):
     assert t3["resposta"]["fontes"]  # resposta ancorada em fontes do acervo
 
 
+def test_chat_nao_exige_documentos_de_aposentadoria_para_simulacao(como):
+    cid = como("diego")
+    conversa = _conv(cid)
+    turno = _dizer(cid, conversa, "Quais documentos preciso anexar para simular minha aposentadoria?")
+    resposta = turno["resposta"]
+    assert resposta["servico_codigo"] == "MTP02"
+    assert "não exige documentos" in resposta["conteudo"]
+    assert "Vida Funcional" not in resposta["conteudo"]
+    assert any(acao["link"] == "/simulador" for acao in turno["acoes"])
+    pedido = _dizer(cid, conversa, "Quais documentos preciso anexar para solicitar minha aposentadoria?")
+    assert pedido["resposta"]["servico_codigo"] == "MTP01"
+
+
 def test_memoria_de_perfil_isolada_por_conversa(como):
     cid = como("diego")
     conv1 = _conv(cid)

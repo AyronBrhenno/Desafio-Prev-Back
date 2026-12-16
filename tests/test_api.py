@@ -14,9 +14,10 @@ AVERBACAO = {"regime_origem": "INSS", "periodo_inicio": "2005-01-01", "periodo_f
 DOCS_AVERB = [d["tipo"] for d in catalogo.documentos_exigidos("MTP03", AVERBACAO) if d.get("responsavel") != "orgao_origem"]
 
 
-def _criar(s, servico="MTP03", dados=None, docs=DOCS_AVERB, chave=None):
+def _criar(s, servico="MTP03", dados=None, docs=DOCS_AVERB, chave=None,
+           descricao="Solicitação fictícia criada pelos testes automatizados."):
     arquivos = [("arquivos", (*_doc(t), "text/plain")) for t in docs]
-    r = s.post("/solicitacoes", data={"servico": servico, "descricao": "Solicitação fictícia criada pelos testes automatizados.",
+    r = s.post("/solicitacoes", data={"servico": servico, "descricao": descricao,
                                       "dados": json.dumps(dados if dados is not None else AVERBACAO)},
                files=arquivos or None, headers={"Idempotency-Key": chave or str(uuid.uuid4())})
     assert r.status_code == 201, r.text
@@ -108,6 +109,59 @@ def test_campos_invalidos_rejeitados(como):
 
 
 # ------------------------------------------------------------------ fluxo completo com revisão humana
+def test_aposentadoria_aguarda_documentos_do_orgao_e_retoma_apos_complementacao(como):
+    cid = como("diego")
+    aposentadoria = {"tipo_aposentadoria": "voluntaria", "email_contato": "ficticio@example.com",
+                     "telefone_contato": "65 90000-0000", "orgao_origem": "Secretaria Fictícia"}
+    sol = _criar(cid, "MTP01", aposentadoria, docs=("ctc",))
+    assert sol["situacao"] == "AGUARDANDO_COMPLEMENTACAO"
+    faltantes = [p["descricao"] for p in sol["pendencias"] if p["tipo"] == "documento_ausente"]
+    assert len(faltantes) == 2
+    assert any("Vida Funcional" in p for p in faltantes)
+    assert any("Licença-Prêmio" in p for p in faltantes)
+    arquivos = [("arquivos", (*_doc(t), "text/plain")) for t in ("vida_funcional", "declaracao_ferias_licenca")]
+    url = f"/solicitacoes/{sol['id']}"
+    r = cid.post(f"{url}/complementacoes", data={"texto": "Documentos emitidos pelo órgão de origem.", "dados": "{}"},
+                 files=arquivos)
+    assert r.status_code in (200, 201), r.text
+    detalhe = cid.get(url).json()
+    assert detalhe["situacao"] == "AGUARDANDO_REVISAO"
+    assert all(p["situacao"] == "resolvida" for p in detalhe["pendencias"])
+    assert cid.get(f"{url}/resposta").status_code == 404
+
+
+@pytest.mark.parametrize("campo_ausente", [None, "categoria_servidor"])
+def test_simulacao_valida_apenas_seus_dados_mesmo_quando_descricao_cita_aposentadoria(como, db, campo_ausente):
+    from sqlalchemy import select
+
+    from app.models.inteligencia import JobWorkflow
+
+    dados = {"sexo": "masculino", "data_nascimento": "1960-05-10", "data_ingresso_servico_publico": "2001-01-02",
+             "tempo_contribuicao_anos": 35, "tempo_servico_publico_anos": 25, "tempo_cargo_anos": 10,
+             "categoria_servidor": "geral"}
+    if campo_ausente:
+        dados.pop(campo_ausente)
+    sol = _criar(como("diego"), "MTP02", dados, docs=(),
+                 descricao="Quero simular minha aposentadoria e conferir se preciso anexar documentos ao protocolo.")
+    jobs = db.scalars(select(JobWorkflow).where(JobWorkflow.solicitacao_id == uuid.UUID(sol["id"]))).all()
+    assert [job.ferramenta for job in jobs] == ["MTP02"]
+    if campo_ausente:
+        assert sol["situacao"] == "AGUARDANDO_COMPLEMENTACAO"
+        assert [p["tipo"] for p in sol["pendencias"]] == ["dado_ausente"]
+        assert jobs[0].resultado["calculo"] is None
+    else:
+        assert sol["situacao"] == "AGUARDANDO_REVISAO" and not sol["pendencias"]
+        assert jobs[0].resultado["calculo"]["situacao"] == "concluida"
+
+
+def test_analise_documental_de_aposentadoria_usa_o_checklist_do_servico_de_referencia(como):
+    sol = _criar(como("diego"), "MTP04", {"servico_referencia": "MTP01"}, docs=("vida_funcional",),
+                 descricao="Conferir a documentação para aposentadoria.")
+    assert sol["situacao"] == "AGUARDANDO_COMPLEMENTACAO"
+    assert [p["tipo"] for p in sol["pendencias"]] == ["documento_ausente"]
+    assert "Licença-Prêmio" in sol["pendencias"][0]["descricao"]
+
+
 def test_fluxo_completo_aprovacao(como):
     cid, rev = como("diego"), como("gestor")
     sol = _criar(cid)
@@ -130,6 +184,23 @@ def test_fluxo_completo_aprovacao(como):
     assert not {"verificacoes", "dados_extraidos", "modelo", "revisao"} & set(pub)
     hist = [h["evento"] for h in cid.get(f"/solicitacoes/{sol['id']}/historico").json()]
     assert "processamento_iniciado" in hist and len(hist) >= 4
+
+
+def test_aprovacao_revalida_requisitos_de_minuta_ja_em_revisao(como, db):
+    from app.models.operacional import Solicitacao
+
+    cid, rev = como("diego"), como("gestor")
+    sol = _criar(cid)
+    pedido = db.get(Solicitacao, uuid.UUID(sol["id"]))
+    next(d for d in pedido.documentos if d.tipo_documental == "ctc").status = "erro"
+    db.commit()
+    url = f"/revisoes/individuais/{sol['id']}"
+    minuta = rev.get(url).json()["minuta_vigente"]
+    resultado = rev.post(f"{url}/aprovar", json={"justificativa": "Conferido pelo gestor.",
+                         "versao": minuta["versao"], "hash_conteudo": minuta["hash_conteudo"]})
+    assert resultado.status_code == 409
+    assert "Certidão de Tempo de Contribuição" in resultado.text
+    assert cid.get(f"/solicitacoes/{sol['id']}/resposta").status_code == 404
 
 
 def test_pendencias_complementacao_e_reprocessamento(como):

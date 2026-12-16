@@ -16,6 +16,12 @@ from app.core.config import Settings
 from app.core.errors import ArquivoInvalido
 from app.processors import extracao, normalizacao, validacao
 from app.rag.chunking import segmentar
+from app.rules import catalogo
+
+
+def test_nome_do_arquivo_nao_satisfaz_requisito_sem_conteudo_correspondente():
+    assert catalogo.classificar_tipo_documental("Arquivo de teste com conteúdo genérico.", "vida_funcional.txt") is None
+    assert catalogo.classificar_tipo_documental("Vida Funcional emitida pelo órgão de origem.", "anexo.txt") == "vida_funcional"
 
 
 def _pdf(texto: str | None = "Certidão de óbito do segurado. Data do óbito: 10/01/2025.", senha: str | None = None) -> bytes:

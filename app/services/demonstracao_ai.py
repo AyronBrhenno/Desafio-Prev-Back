@@ -119,6 +119,10 @@ def _entrada(d: DemoExecucao):
     if d.cenario in (2, 3):
         dados["servicos_adicionais"] = ["MTP02", "MTP03", "MTP04", "MTP05"]
         descricao = "Diego fictício solicita aposentadoria, simulação, averbação, análise dos documentos e consulta do protocolo."
+        docs.extend([
+            ("vida-funcional-ficticia.txt", b"Vida Funcional emitida pelo setor de pessoal. DOCUMENTO FICTICIO SEM VALIDADE."),
+            ("declaracao-ferias-ficticia.txt", b"Declaracao Negativa de Ferias e Licenca-Premio. DOCUMENTO FICTICIO SEM VALIDADE."),
+        ])
     elif d.cenario in (4, 7):
         servico = "MTP03"
         descricao = "Diego fictício solicita averbação de tempo do INSS."

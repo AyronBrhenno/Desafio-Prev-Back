@@ -1,5 +1,5 @@
 {
-  "versao_catalogo": "2.0.0",
+  "versao_catalogo": "2.0.1",
   "data_referencia": "2026-12-10",
   "observacao": "Catálogo do protótipo acadêmico não oficial — MTPrev Inteligente. Escopo refatorado para 5 serviços (MTP01–MTP05) especializados em aposentadoria, conforme o prompt mestre do projeto final. O campo 'codigo_original' preserva a rastreabilidade com o catálogo oficial MTP01–MTP10 do documento MTPrev_situacao_problema.pdf (ver docs/08-mapeamento-servicos-mtp01-mtp05.md). Requisitos documentais extraídos exclusivamente de páginas e documentos públicos do portal mtprev.mt.gov.br coletados em dez/2026 (pasta dados/). Itens sem evidência documental foram omitidos e registrados como limitação.",
   "tipos_documentais": {

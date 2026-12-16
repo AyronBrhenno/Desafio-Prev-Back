@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import unicodedata
 from functools import lru_cache
 from pathlib import Path
@@ -38,7 +39,8 @@ def normalizar(texto: str) -> str:
 
 def referencia_analise_documental(dados: dict) -> str | None:
     ref = dados.get("servico_referencia")
-    return ref if isinstance(ref, str) and ref != "MTP04" and servico(ref) else None
+    campo = next(c for c in servico("MTP04")["campos"] if c["nome"] == "servico_referencia")
+    return ref if ref in campo["opcoes"] else None
 
 
 def documentos_exigidos(codigo: str, dados: dict) -> list[dict]:
@@ -58,16 +60,22 @@ def documentos_exigidos(codigo: str, dados: dict) -> list[dict]:
     return saida
 
 
+def documentos_obrigatorios_faltantes(codigo: str, dados: dict, presentes: set) -> list[dict]:
+    return [d for d in documentos_exigidos(codigo, dados)
+            if d["obrigatorio"] and d["tipo"] not in presentes]
+
+
 def classificar_tipo_documental(texto: str, nome_arquivo: str = "") -> str | None:
-    """Classificação determinística por palavras-chave (texto + nome do arquivo). Maior número de ocorrências vence."""
-    alvo = normalizar(f"{nome_arquivo} {texto[:20000]}")
-    melhor, pontos = None, 0
+    """Classifica pelo conteúdo. O nome do arquivo desempata tipos com a mesma pontuação."""
+    alvo = normalizar(texto[:20000])
+    nome = normalizar(nome_arquivo).replace("_", " ").replace("-", " ")
+    melhor, pontuacao = None, (0, False)
     for tipo, cfg in tipos_documentais().items():
-        p = sum(alvo.count(normalizar(k)) for k in cfg["palavras"])
-        if normalizar(nome_arquivo) and any(normalizar(k) in normalizar(nome_arquivo) for k in cfg["palavras"]):
-            p += 3
-        if p > pontos:
-            melhor, pontos = tipo, p
+        termos = [normalizar(k) for k in cfg["palavras"]]
+        p = sum(len(re.findall(rf"\b{re.escape(t)}\b", alvo)) if len(t) <= 3 else alvo.count(t) for t in termos)
+        candidato = (p, any(t in nome for t in termos))
+        if p and candidato > pontuacao:
+            melhor, pontuacao = tipo, candidato
     return melhor
 
 

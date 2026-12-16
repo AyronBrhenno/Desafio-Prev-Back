@@ -95,7 +95,7 @@ def consolidar_dados(db: Session, sol: Solicitacao) -> dict[str, DadoVerificado]
                 dados[k] = DadoVerificado(valor=v, origem="complementacao")
     extraidos = db.execute(select(DadoExtraido, SolicitacaoDocumento.nome_original).join(SolicitacaoDocumento)
                            .where(DadoExtraido.solicitacao_id == sol.id, DadoExtraido.tipo == "campo",
-                                  DadoExtraido.campo.in_(nomes))).all()
+                                  DadoExtraido.campo.in_(nomes), SolicitacaoDocumento.status == "processado")).all()
     for de, nome_doc in extraidos:
         if de.campo not in dados or de.corrigido_por_id:
             dados[de.campo] = DadoVerificado(valor=de.valor_normalizado or de.valor,
@@ -111,7 +111,7 @@ def validar_dados(db: Session, sol: Solicitacao, execucao_id: uuid.UUID | None =
     itens: list[VerificacaoItem] = []
     for c in cfg["campos"]:
         d = dados.get(c["nome"])
-        msg = validar_campo(c["tipo"], d.valor if d else None)
+        msg = validar_campo(c["tipo"], d.valor if d else None, c.get("opcoes"))
         if msg == "ausente":
             if c.get("obrigatorio"):
                 itens.append(VerificacaoItem(codigo=f"CAMPO_{c['nome'].upper()}", descricao=f"Campo obrigatório: {c['rotulo']}",
@@ -121,9 +121,9 @@ def validar_dados(db: Session, sol: Solicitacao, execucao_id: uuid.UUID | None =
                                      resultado="nao_conforme" if msg else "conforme", detalhe=msg, fonte="catalogo"))
     # regras de consistência e de conteúdo documental
     ini, fim = dados.get("periodo_inicio"), dados.get("periodo_fim")
-    if ini and fim:
+    if sol.categoria == "MTP03" and ini and fim and not any(validar_campo("data", d.valor) for d in (ini, fim)):
         a, b = normalizar_valor("periodo_inicio", str(ini.valor)), normalizar_valor("periodo_fim", str(fim.valor))
-        itens.append(VerificacaoItem(codigo="R04-PERIODO", descricao="Fim do período posterior ao início",
+        itens.append(VerificacaoItem(codigo="R03-PERIODO", descricao="Fim do período posterior ao início",
                                      resultado="conforme" if a < b else "nao_conforme", detalhe=f"{a} → {b}", fonte="regra-de-consistencia"))
     textos_por_tipo: dict[str, str] = {}
     for doc in db.scalars(select(SolicitacaoDocumento).where(SolicitacaoDocumento.solicitacao_id == sol.id,
@@ -175,31 +175,31 @@ def verificar_duplicidade(db: Session, sol: Solicitacao) -> dict:
 
 
 # ---------------------------------------------------------------- pendências
-def identificar_pendencias(db: Session, sol: Solicitacao) -> dict:
-    """Reconcilia pendências (idempotente por chave): cria as novas, resolve as que deixaram de existir."""
-    cfg = catalogo.servico(sol.categoria) or {"campos": []}
-    dados = consolidar_dados(db, sol)
-    dados_simples = {k: v.valor for k, v in dados.items()}
-    atuais: dict[str, tuple[str, str, str | None, bool]] = {}
-    for c in cfg["campos"]:
-        if c.get("obrigatorio") and validar_campo(c["tipo"], dados_simples.get(c["nome"])) is not None:
-            atuais[f"campo:{c['nome']}"] = ("dado_ausente", f"Informe ou corrija: {c['rotulo']}.", "catalogo", True)
-    tipos_presentes = {d.tipo_documental for d in sol.documentos if d.status == "processado" and d.tipo_documental}
-    orgao = []
-    for req in catalogo.documentos_exigidos(sol.categoria, dados_simples):
-        if req["tipo"] in tipos_presentes:
-            continue
-        if req.get("responsavel") == "orgao_origem":
-            orgao.append(catalogo.rotulo_tipo(req["tipo"]))
-            continue
+def pendencias_requisitos(codigo: str, valores: dict, tipos_presentes: set[str | None]) -> dict:
+    """Aplica os mesmos requisitos à solicitação e às ferramentas especializadas."""
+    atuais = {}
+    for campo in catalogo.servico(codigo)["campos"]:
+        erro = validar_campo(campo["tipo"], valores.get(campo["nome"]), campo.get("opcoes"))
+        if erro and (campo["obrigatorio"] or erro != "ausente"):
+            atuais[f"campo:{campo['nome']}"] = ("dado_ausente", f"Informe ou corrija: {campo['rotulo']}.", "catalogo", True)
+    for req in catalogo.documentos_obrigatorios_faltantes(codigo, valores, tipos_presentes):
         atuais[f"doc:{req['tipo']}"] = ("documento_ausente", f"Documento não identificado: {catalogo.rotulo_tipo(req['tipo'])}.",
                                         req.get("fonte"), True)
+    return atuais
+
+
+def identificar_pendencias(db: Session, sol: Solicitacao) -> dict:
+    """Reconcilia pendências (idempotente por chave): cria as novas, resolve as que deixaram de existir."""
+    dados_simples = {k: v.valor for k, v in consolidar_dados(db, sol).items()}
+    tipos_presentes = {d.tipo_documental for d in sol.documentos if d.status == "processado" and d.tipo_documental}
+    atuais = pendencias_requisitos(sol.categoria, dados_simples, tipos_presentes)
+    orgao = [catalogo.rotulo_tipo(req["tipo"]) for req in
+             catalogo.documentos_obrigatorios_faltantes(sol.categoria, dados_simples, tipos_presentes)
+             if req.get("responsavel") == "orgao_origem"]
     for d in sol.documentos:
         if d.status == "erro":
             atuais[f"ilegivel:{d.sha256[:16]}"] = ("arquivo_ilegivel", f"Não foi possível ler o arquivo '{d.nome_original[:80]}'. "
                                                    "Envie uma versão legível.", None, True)
-        if d.status == "processado" and d.formato == "audio" and not d.tipo_documental:
-            pass
     existentes = {p.chave: p for p in db.scalars(select(Pendencia).where(Pendencia.solicitacao_id == sol.id))}
     agora = datetime.now(UTC)
     for chave, p in existentes.items():
@@ -245,7 +245,8 @@ def gerar_minuta(db: Session, sol: Solicitacao, execucao_id: uuid.UUID | None = 
     pend = [PendenciaItem(tipo=p.tipo, descricao=p.descricao, fonte=p.fonte, visivel_cidadao=p.visivel_cidadao)
             for p in db.scalars(select(Pendencia).where(Pendencia.solicitacao_id == sol.id, Pendencia.situacao == "aberta"))]
     if evidencias is None or analise_documental:
-        evidencias = recuperacao.buscar(db, consulta, servico=servico_rag, restringir_servico=analise_documental)
+        evidencias = recuperacao.buscar(db, consulta, servico=servico_rag,
+                                       restringir_servico=sol.categoria in ("MTP02", "MTP04"))
     busca = evidencias
     fontes = [FonteItem(documento_id=e.documento_id, identificador=e.identificador, titulo=e.titulo, url=e.url, pagina=e.pagina,
                         trecho=e.trecho[:1200], situacao_vigencia=e.situacao_vigencia, pontuacao=e.pontuacao) for e in busca.evidencias]
@@ -264,17 +265,22 @@ def gerar_minuta(db: Session, sol: Solicitacao, execucao_id: uuid.UUID | None = 
     bloqueantes = [p for p in pend if p.visivel_cidadao]
     cobertura = "completa" if busca.suficiente and busca.cobertura_termos >= 0.6 else ("parcial" if busca.suficiente else "insuficiente")
     servico_nome = cfg.get("nome", sol.categoria)
-    if sol.categoria == "MTP02" and simulacao:
+    if bloqueantes:
+        tipo, resumo = "pendencias_documentais", f"{len(bloqueantes)} pendência(s) identificada(s) para instrução do pedido."
+    elif sol.categoria == "MTP02" and simulacao:
         tipo = "simulacao_orientativa" if simulacao.get("situacao") == "concluida" else "encaminhamento_analise_humana"
         resumo = _resumo_simulacao(simulacao)
-    elif bloqueantes:
-        tipo, resumo = "pendencias_documentais", f"{len(bloqueantes)} pendência(s) identificada(s) para instrução do pedido."
     elif not busca.suficiente:
         tipo, resumo = "encaminhamento_analise_humana", "Evidência institucional insuficiente para orientação fundamentada; requer análise humana."
     else:
-        tipo, resumo = ("documentacao_completa" if catalogo.documentos_exigidos(sol.categoria, valores)
-                        else "orientacao_fundamentada"), "Documentação exigida identificada e orientação fundamentada nas fontes."
-    resp = geracao.gerar(consulta, busca, contexto_extra=resumo, formal=True)
+        if catalogo.documentos_exigidos(sol.categoria, valores):
+            tipo, resumo = "documentacao_completa", "Documentação exigida identificada e orientação fundamentada nas fontes."
+        else:
+            tipo, resumo = "orientacao_fundamentada", "Orientação fundamentada nas fontes do serviço."
+    contexto = resumo
+    if sol.categoria == "MTP02":
+        contexto += " A simulação previdenciária exige somente os dados do formulário. Não solicite documentos para a simulação."
+    resp = geracao.gerar(consulta, busca, contexto_extra=contexto, formal=True)
     texto = _redigir_minuta(sol, servico_nome, tipo, resumo, pend, resp, simulacao)
     if analises:
         texto += "\n\nAnálises coordenadas pelo MTPREV.AI (sujeitas à aprovação humana):\n" + "\n".join(

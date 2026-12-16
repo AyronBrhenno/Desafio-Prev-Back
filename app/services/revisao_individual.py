@@ -26,7 +26,7 @@ from app.repositories import solicitacoes as repo
 from app.rules import catalogo
 from app.security.contexto import Ator
 from app.security.rbac import P
-from app.services import atendimento, auditoria, notificacoes
+from app.services import atendimento, auditoria, notificacoes, processamento
 from app.services import solicitacoes as svc
 
 DECISOES = {"aprovar", "reprovar", "solicitar_correcao"}
@@ -60,6 +60,13 @@ def decidir(db: Session, ator: Ator, solicitacao_id: uuid.UUID, decisao: str, ju
     if m.versao != versao or m.hash_conteudo != hash_conteudo:
         raise Conflito("A minuta foi alterada desde que você a abriu. Recarregue e revise a versão atual.",
                        {"versao_atual": m.versao})
+    if decisao == "aprovar":
+        valores = {k: v.valor for k, v in processamento.consolidar_dados(db, sol).items()}
+        tipos = {d.tipo_documental for d in sol.documentos if d.status == "processado"}
+        requisitos = processamento.pendencias_requisitos(sol.categoria, valores, tipos)
+        if requisitos:
+            raise Conflito("Há requisitos pendentes. Solicite correção e reprocesse a solicitação antes de aprovar.",
+                           {"pendencias": [descricao for _, descricao, _, _ in requisitos.values()]})
     rev = RevisaoIndividual(minuta_id=m.id, revisor_id=ator.usuario_id, decisao=decisao, justificativa=justificativa,
                             versao_minuta=m.versao, hash_conteudo_revisado=m.hash_conteudo)
     db.add(rev)

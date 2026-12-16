@@ -86,7 +86,7 @@ def _validar_campos(servico: dict, dados: dict) -> dict:
     """Valida tipos dos campos informados. Ausências viram pendência no processamento (não bloqueiam o registro)."""
     erros = {}
     extras = dados.get("servicos_adicionais", [])
-    if not isinstance(extras, list) or len(extras) > 4 or any(c not in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"} for c in extras):
+    if not isinstance(extras, list) or len(extras) > 4 or any(c not in ("MTP01", "MTP02", "MTP03", "MTP04", "MTP05") for c in extras):
         return {"servicos_adicionais": "Selecione somente serviços MTP01–MTP05."}
     campos = {c["nome"]: c for cfg in [servico, *(catalogo.servico(cod) for cod in extras)] for c in cfg["campos"]}
     nomes = set(campos) | {"servicos_adicionais"}
@@ -97,11 +97,9 @@ def _validar_campos(servico: dict, dados: dict) -> dict:
         v = dados.get(c["nome"])
         if v in (None, ""):
             continue
-        msg = validar_campo(c["tipo"], v)
+        msg = validar_campo(c["tipo"], v, c.get("opcoes"))
         if msg:
             erros[c["nome"]] = msg
-        if c["tipo"] == "opcao" and str(v) not in c.get("opcoes", []):
-            erros[c["nome"]] = "opção inválida"
     return erros
 
 

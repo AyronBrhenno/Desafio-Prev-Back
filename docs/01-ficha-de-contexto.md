@@ -42,7 +42,7 @@ As regras são aplicadas **por código**, nunca pelo modelo de linguagem.
 
 - **RN01.** **Documentos exigidos:** a lista vem do catálogo por serviço e é avaliada com condições. Exemplo: o vínculo "ex-cônjuge" exige comprovante de pensão alimentícia. Documento obrigatório não identificado gera pendência.
 - **RN02.** **Pendência bloqueante:** se existe pendência bloqueante, a solicitação vai para **Aguardando complementação** e o cidadão é notificado. Se não existe, a minuta vai para **Aguardando revisão**.
-- **RN03.** **Documentos do órgão de origem:** são listados como orientação (ex.: Vida Funcional e Declaração Negativa de Férias e Licença-Prêmio no MTP01), sem bloquear a solicitação.
+- **RN03.** **Documentos do órgão de origem.** No MTP01, a Vida Funcional e a Declaração Negativa de Férias e Licença-Prêmio são obrigatórias. Se faltarem, o protocolo aguarda complementação.
 - **RN04.** **Verificações de conteúdo:** regras com `verificacao_texto` no catálogo são conferidas no texto extraído e registradas como `conforme`, `nao_conforme` ou `inconclusivo`. Exemplo: a CTC deve indicar destinação ao MTPrev.
 - **RN05.** **Consistência:** campos obrigatórios ausentes viram pendência. Datas precisam ser válidas e não podem estar no futuro (ex.: data de óbito). E-mail, telefone e números são validados. O fim do período precisa ser posterior ao início (MTP04/MTP05).
 - **RN06.** **Duplicidade:** arquivos com o mesmo SHA-256 já enviados pelo mesmo cidadão e solicitações dele ainda não respondidas para o mesmo serviço são **sinalizados**, não descartados, porque podem ser legítimos. O indicador `possiveis_duplicidades` conta esses casos.

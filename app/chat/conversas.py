@@ -46,6 +46,7 @@ DECISAO_RE = re.compile(r"(vou|serei|fui|est[aá])\s+(me\s+)?(aposentad|aprovad|
 REQUISITOS_RE = re.compile(r"\b(requisit\w*|regras?|criterios?|condicoes|idade|contribuicao|quando|precis\w*|direito)\b")
 OUTRA_MODALIDADE_RE = re.compile(r"\b(compulsoria|incapacidade|invalidez|deficiencia)\b")
 AVERBACAO_RE = re.compile(r"\b(averb\w*|ctc|certidao de tempo de contribuicao)\b")
+SIMULACAO_RE = re.compile(r"\b(mtp02|simul(?:ar|acao|acoes|ador))\b")
 MAGISTERIO_RE = re.compile(r"\b(professor\w*|magisterio|docencia|docentes?)\b")
 TRANSICAO_RE = re.compile(r"\b(transicao|transicoes|pedagios?|pontuacao|pontos)\b")
 REGRAS_TRANSICAO_RE = re.compile(r"\bregras? de transicao\W*$")
@@ -81,7 +82,11 @@ def _classificar_consulta(consulta: str) -> str | None:
     normalizada = catalogo.normalizar(consulta)
     if AVERBACAO_RE.search(normalizada):
         return "MTP03"
+    if SIMULACAO_RE.search(normalizada):
+        return "MTP02"
     servico, _ = catalogo.classificar_servico(normalizada)
+    if servico == "MTP04" and re.search(r"\baposentadoria\b", normalizada):
+        return "MTP01"
     if TRANSICAO_RE.search(normalizada) and (
         servico in perfilmem.FOCOS_APOSENTADORIA
         or (servico is None and (MAGISTERIO_RE.search(normalizada) or REGRAS_TRANSICAO_RE.search(normalizada)))
@@ -259,9 +264,14 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
     if servico and not conduzir:
         acoes.append({"rotulo": f"Ver serviço {servico}", "link": f"/servicos/{servico}"})
 
-    # A simulação em si não exige documentos; para a lista documental use o serviço formal (MTP01).
-    servico_regras = "MTP01" if (conduzir and servico == "MTP02") else servico
-    servico_busca = "MTP01" if requisitos else servico_regras
+    if servico == "MTP02" and documentos_intencao:
+        regras = REGISTRO.executar(ctx, "consultar_regras", {"servico": servico})
+        fontes = [{"titulo": f["titulo"], "identificador": f["id"], "url": f["url"]} for f in regras.fontes]
+        return RespostaChat("A simulação previdenciária (MTP02) não exige documentos. "
+                            "Preencha os dados obrigatórios no simulador.",
+                            "conducao_aposentadoria" if conduzir else "orientacao", servico, fontes,
+                            acoes=acoes, perfil=perfilmem.para_exibicao(perfil) if conduzir else [])
+    servico_busca = "MTP01" if requisitos else servico
     restringir = requisitos or servico == "MTP03"
     busca = buscar(db, consulta_rag, servico=servico_busca, restringir_servico=restringir,
                    fontes_prioritarias=fontes_regras, recorte_fonte=recorte_fonte)
@@ -270,8 +280,8 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
                        fontes_prioritarias=fontes_regras)
     ctx.fontes += [{"identificador": e.identificador} for e in busca.evidencias]
     contexto = None
-    if servico_regras and servico_regras != "MTP05" and orientacao is None:
-        regras = REGISTRO.executar(ctx, "consultar_regras", {"servico": servico_regras})
+    if servico and servico != "MTP05" and orientacao is None:
+        regras = REGISTRO.executar(ctx, "consultar_regras", {"servico": servico})
         if regras.documentos_exigidos:
             contexto = "Documentos exigidos no catálogo: " + "; ".join(d["rotulo"] for d in regras.documentos_exigidos)
     r = geracao.gerar(consulta if orientacao else consulta_rag, busca,

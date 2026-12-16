@@ -19,7 +19,7 @@ from datetime import UTC, datetime
 from sqlalchemy import delete, select, text
 from sqlalchemy.orm import Session
 
-from app.agents.planejamento import memoria, ondas_autorizadas, planejar
+from app.agents.planejamento import memoria, ondas_autorizadas
 from app.ai import llm
 from app.core.config import get_settings
 from app.core.logging import correlation_id_var
@@ -105,27 +105,13 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
                 REGISTRO.executar(ctx, nome, {"documento_id": doc_id})
                 db.commit()  # cada documento concluído é preservado em caso de falha posterior
         from app.models.operacional import DadoExtraido, Pendencia
-        from app.security import injecao
-        transcricoes = db.scalars(select(DadoExtraido.trecho).where(DadoExtraido.solicitacao_id == sol.id,
-            DadoExtraido.tipo == "transcricao")).all()
-        texto_contextual = sol.descricao + " " + " ".join(t or "" for t in transcricoes)[:5000]
-        if injecao.suspeito(texto_contextual):
-            telemetria.emitir("SECURITY_ALERT", {"protocolo": sol.protocolo, "motivo": "instrucoes_nao_confiaveis",
-                "categoria": "prompt_injection", "estado": "conteudo_isolado"}, execucao_id=exe.id, solicitacao_id=sol.id)
-            texto_contextual = catalogo.servico(sol.categoria)["nome"]
+        ferramentas_selecionadas = list(dict.fromkeys([sol.categoria, *(sol.dados_informados or {}).get("servicos_adicionais", [])]))
+        intencao = " + ".join(ferramentas_selecionadas)
         mem = memoria(db, Ator.de(sol.solicitante_id, ["CIDADAO"]), sol.id, solicitacao_id=sol.id)
-        p, planejador, met = planejar(texto_contextual, sol.categoria,
-            anteriores=[catalogo.servico(c)["nome"] for c in (mem.contexto or {}).get("ferramentas", [])
-                        if c in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}],
-            adicionais=(sol.dados_informados or {}).get("servicos_adicionais", []))
-        mem.contexto = {"intencao": p.intencao, "ferramentas": p.ferramentas, "protocolo": sol.protocolo}
-        sol.dados_informados = {**(sol.dados_informados or {}), "servicos_adicionais": [c for c in p.ferramentas if c != sol.categoria]}
-        exe.plano = [*plano[:-2], *[c for onda in ondas_autorizadas(p.ferramentas) for c in onda], *plano[-2:]]
-        ctx.tokens_entrada += met.get("tokens_entrada", 0)
-        ctx.tokens_saida += met.get("tokens_saida", 0)
-        ctx.custo_usd += met.get("custo_estimado_usd", 0)
-        telemetria.emitir("INTENT_CLASSIFIED", {"protocolo": sol.protocolo, "intencao": p.intencao,
-            "ferramentas": p.ferramentas, "planejador": planejador}, execucao_id=exe.id, solicitacao_id=sol.id)
+        mem.contexto = {"intencao": intencao, "ferramentas": ferramentas_selecionadas, "protocolo": sol.protocolo}
+        exe.plano = [*plano[:-2], *[c for onda in ondas_autorizadas(ferramentas_selecionadas) for c in onda], *plano[-2:]]
+        telemetria.emitir("INTENT_CLASSIFIED", {"protocolo": sol.protocolo, "intencao": intencao,
+            "ferramentas": ferramentas_selecionadas, "planejador": "selecao_solicitacao"}, execucao_id=exe.id, solicitacao_id=sol.id)
         REGISTRO.executar(ctx, "validar_dados", {"solicitacao_id": sol.id})
         dup = REGISTRO.executar(ctx, "verificar_duplicidade", {"solicitacao_id": sol.id})
         pend = REGISTRO.executar(ctx, "identificar_pendencias", {"solicitacao_id": sol.id})
@@ -135,7 +121,7 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
         from app.services.workflows_ai import executar_plano
         correcoes = db.execute(select(DadoExtraido.id, DadoExtraido.valor, DadoExtraido.corrigido_em)
             .where(DadoExtraido.solicitacao_id == sol.id, DadoExtraido.corrigido_por_id.is_not(None))).all()
-        fingerprint = hashlib.sha256(json.dumps({"dados": sol.dados_informados,
+        fingerprint = hashlib.sha256(json.dumps({"dados": sol.dados_informados, "catalogo": catalogo.carregar()["versao_catalogo"],
             "documentos": sorted(d.sha256 for d in sol.documentos), "correcoes": [tuple(x) for x in correcoes]},
             sort_keys=True, default=str).encode()).hexdigest()
         from app.models.acervo import DocumentoAcervo, VersaoDocumento
@@ -143,15 +129,17 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
             .where(VersaoDocumento.atual, DocumentoAcervo.ativo, DocumentoAcervo.status_autorizacao == "autorizado")
             .order_by(VersaoDocumento.hash)).all()
         fingerprint = hashlib.sha256((fingerprint + "".join(versoes_rag)).encode()).hexdigest()
-        analises = executar_plano(ctx, sol, p.ferramentas, fingerprint)
+        analises = executar_plano(ctx, sol, ferramentas_selecionadas, fingerprint)
         db.execute(delete(Pendencia).where(Pendencia.solicitacao_id == sol.id, Pendencia.chave.like("agente:%")))
         adicionais_pendentes = 0
+        descricoes_registradas = {p["descricao"] for p in pend.abertas}
         for analise in analises:
-            if analise["servico"] == sol.categoria and not (analise.get("interrompida") or analise.get("contradicoes")):
-                continue
             for descricao in analise["pendencias"]:
+                if descricao in descricoes_registradas:
+                    continue
+                descricoes_registradas.add(descricao)
                 chave = "agente:" + hashlib.sha256(descricao.encode()).hexdigest()[:30]
-                db.add(Pendencia(solicitacao_id=sol.id, chave=chave, tipo="documento_ausente" if "envie " in descricao else "dado_ausente",
+                db.add(Pendencia(solicitacao_id=sol.id, chave=chave, tipo="documento_ausente" if descricao.startswith("Documento não identificado:") else "dado_ausente",
                     descricao=descricao, fonte=analise["servico"], visivel_cidadao=True))
                 adicionais_pendentes += 1
         db.flush()
@@ -172,7 +160,7 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
         exe.situacao = "concluida"
         exe.encaminhado_humano = True
         exe.fontes = [{"identificador": e.identificador, "pagina": e.pagina} for e in evid.evidencias]
-        resultado = {"situacao": enc.situacao, "minuta_versao": minuta.versao, "pendencias": pend.bloqueantes,
+        resultado = {"situacao": enc.situacao, "minuta_versao": minuta.versao, "pendencias": pend.bloqueantes + adicionais_pendentes,
                      "classificacao": cls.servico_sugerido, "duplicidades": dup.solicitacoes_abertas_mesmo_servico,
                      "evidencia_suficiente": evid.suficiente}
     except Exception as e:

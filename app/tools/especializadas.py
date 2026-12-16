@@ -21,7 +21,7 @@ from app.repositories import solicitacoes as repo
 from app.rules import catalogo
 from app.rules.aposentadoria import EntradaSimulacao, simular
 from app.security import injecao
-from app.services.processamento import consolidar_dados, entrada_simulacao
+from app.services.processamento import consolidar_dados, entrada_simulacao, pendencias_requisitos
 from app.tools.registry import ContextoFerramenta, Ferramenta, Registro
 
 
@@ -164,19 +164,13 @@ def analisar(codigo: str, ctx: ContextoFerramenta, entrada: EntradaMTP) -> Saida
     verificados = consolidar_dados(ctx.db, sol)
     valores = {k: v.valor for k, v in verificados.items()}
     dependencias = _dependencias(ctx, entrada)
-    referencia = catalogo.referencia_analise_documental(valores)
-    if referencia is None and sol.categoria != "MTP04":
-        referencia = sol.categoria
+    referencia = catalogo.referencia_analise_documental(valores) if codigo == "MTP04" else None
     servico_conferencia = referencia if codigo == "MTP04" else codigo
     cfg_conferencia = catalogo.servico(servico_conferencia or codigo) or cfg
     campos = cfg["campos"] if codigo != "MTP04" else []
-    pendencias = [f"{codigo}: informe ou corrija {c['rotulo']}." for c in campos
-                  if (c.get("obrigatorio") and valores.get(c["nome"]) in (None, ""))
-                  or (valores.get(c["nome"]) not in (None, "") and validar_campo(c["tipo"], valores[c["nome"]]))]
-    docs = catalogo.documentos_exigidos(servico_conferencia, valores) if servico_conferencia else []
     presentes = {d.tipo_documental for d in sol.documentos if d.status == "processado"}
-    pendencias += [f"{codigo}: envie {catalogo.rotulo_tipo(d['tipo'])}." for d in docs
-                   if d.get("obrigatorio", True) and d.get("responsavel") != "orgao_origem" and d["tipo"] not in presentes]
+    requisitos = pendencias_requisitos(codigo, valores, presentes)
+    pendencias = [descricao for _, descricao, _, _ in requisitos.values()]
     campos_conferencia = cfg_conferencia["campos"] if codigo == "MTP04" else campos
     extraidos = ctx.db.scalars(select(DadoExtraido).join(SolicitacaoDocumento)
         .where(DadoExtraido.solicitacao_id == sol.id, DadoExtraido.tipo == "campo",
@@ -198,7 +192,7 @@ def analisar(codigo: str, ctx: ContextoFerramenta, entrada: EntradaMTP) -> Saida
     if suspeita:
         pendencias.append(f"{codigo}: documento contém instruções não confiáveis; a análise exige conferência do gestor.")
     busca = recuperacao.buscar(ctx.db, f"{cfg_conferencia['nome']}: {entrada.consulta or sol.descricao}",
-                              servico=servico_conferencia, restringir_servico=codigo == "MTP04")
+                              servico=servico_conferencia, restringir_servico=codigo in ("MTP02", "MTP04"))
     fontes = []
     for e in busca.evidencias:
         v = ctx.db.scalar(select(VersaoDocumento).join(ChunkDocumento, ChunkDocumento.versao_id == VersaoDocumento.id)
@@ -211,7 +205,7 @@ def analisar(codigo: str, ctx: ContextoFerramenta, entrada: EntradaMTP) -> Saida
         if any(d.estado == "complementacao" for d in dependencias):
             interrompida = True
             pendencias.append("MTP02: confira as pendências das análises anteriores antes de executar o cálculo.")
-        if not interrompida:
+        if not interrompida and not pendencias:
             try:
                 calculo = simular(EntradaSimulacao.model_validate(entrada_simulacao(verificados))).to_dict()
             except (ValueError, TypeError):

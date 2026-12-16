@@ -134,7 +134,7 @@ def demo() -> dict:
         if cod == "MTP04":  # Análise documental: confere contra a lista do serviço de referência
             dados["servico_referencia"] = "MTP03"
         docs = catalogo.documentos_exigidos(cod, dados)
-        arquivos = [_doc(d["tipo"]) for d in docs if d.get("responsavel") != "orgao_origem"]
+        arquivos = [_doc(d["tipo"]) for d in docs if d["obrigatorio"]]
         if not completo:
             arquivos = arquivos[: max(0, len(arquivos) - 2)]
         with sessao() as db:  # idempotente: a chave demo-<i> devolve a solicitação existente

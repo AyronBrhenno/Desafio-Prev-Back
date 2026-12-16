@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from datetime import date, datetime
+from math import isfinite
 
 from app.security.pii import cpf_valido
 
@@ -68,7 +69,7 @@ def cpfs_validos(texto: str) -> list[str]:
     return [m.group() for m in CPF_RE.finditer(texto) if cpf_valido(m.group())]
 
 
-def validar_campo(tipo: str, valor) -> str | None:
+def validar_campo(tipo: str, valor, opcoes: list[str] | None = None) -> str | None:
     """Retorna mensagem de erro ou None. Não completa valores ausentes."""
     if valor is None or (isinstance(valor, str) and not valor.strip()):
         return "ausente"
@@ -85,7 +86,10 @@ def validar_campo(tipo: str, valor) -> str | None:
         return "telefone inválido"
     elif tipo == "numero":
         try:
-            float(s.replace(",", "."))
+            if not isfinite(float(s.replace(",", "."))):
+                return "número inválido"
         except ValueError:
             return "número inválido"
+    elif tipo == "opcao" and opcoes is not None and valor not in opcoes:
+        return "opção inválida"
     return None
