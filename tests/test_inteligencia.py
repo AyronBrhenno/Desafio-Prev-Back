@@ -204,16 +204,26 @@ def test_exports_n8n_possuem_agente_cinco_tools_e_nenhum_segredo():
     from pathlib import Path
     pasta = Path(__file__).resolve().parents[1] / "n8n/workflows/ai"
     workflows = [json.loads(p.read_text(encoding="utf-8")) for p in pasta.glob("*.json")]
+    especialistas = {f"mtprevAiChatMtp{numero:02d}" for numero in range(1, 6)} | {"mtprevAiChatGeral"}
     esperados = {
         "mtprevAiOrquestrador", "mtprevAiChatResposta", "mtprevAiMtp01", "mtprevAiMtp02", "mtprevAiMtp03",
         "mtprevAiMtp04", "mtprevAiMtp05", "mtprevAiOpAuditar", "mtprevAiOpMonitorar", "mtprevAiOpNotificar",
-        "mtprevAiOpRagIndexar", "mtprevAiOpRelatorio", "mtprevAiOpRetomar", "mtprevAiOpRevisao",
+        "mtprevAiOpRagIndexar", "mtprevAiOpRelatorio", "mtprevAiOpRetomar", "mtprevAiOpRevisao", "mtprevAiInvestimentos",
     }
-    assert sorted(w["id"] for w in workflows) == sorted(esperados)
+    assert sorted(w["id"] for w in workflows) == sorted(esperados | especialistas)
     root = next(w for w in workflows if w["id"] == "mtprevAiOrquestrador")
     chat = next(w for w in workflows if w["id"] == "mtprevAiChatResposta")
     assert any(n["type"] == "n8n-nodes-base.webhook" and n["parameters"]["path"] == "mtprev-chat-resposta"
                for n in chat["nodes"])
+    executar = next(n for n in chat["nodes"] if n["type"] == "n8n-nodes-base.executeWorkflow")
+    assert executar["parameters"]["options"]["waitForSubWorkflow"] is True
+    for workflow in (w for w in workflows if w["id"] in especialistas):
+        assert workflow["settings"]["callerPolicy"] == "workflowsFromAList"
+        assert workflow["settings"]["callerIds"] == chat["id"]
+        tipos = {n["type"] for n in workflow["nodes"]}
+        assert "n8n-nodes-base.executeWorkflowTrigger" in tipos
+        assert "n8n-nodes-base.httpRequest" in tipos
+        assert "n8n-nodes-base.webhook" not in tipos
     assert any(n["type"] == "@n8n/n8n-nodes-langchain.agent" for n in root["nodes"])
     assert {n["name"] for n in root["nodes"] if n["type"].endswith(".toolWorkflow")} == {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}
     assert not any(n["type"].endswith(".switch") for w in workflows for n in w["nodes"])

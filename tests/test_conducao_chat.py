@@ -60,6 +60,52 @@ def _dizer(cliente, conv, texto):
     return cliente.post(f"/chat/conversas/{conv}/mensagens", json={"conteudo": texto}).json()
 
 
+def test_averbacao_guiada_aproveita_respostas_curtas_no_rascunho(client):
+    estado = None
+
+    def dizer(texto):
+        nonlocal estado
+        resposta = client.post("/api/v1/chat/publico/mensagens", json={"conteudo": texto, "formulario": estado})
+        assert resposta.status_code == 200
+        corpo = resposta.json()
+        estado = corpo["formulario"]
+        return corpo
+
+    assert "emitiu" in dizer("Quero solicitar averbação")["conteudo"]
+    orientacao = dizer("Quais documentos a averbação exige?")
+    assert orientacao["intencao"] == "orientacao"
+    assert "Continuar preenchimento" in orientacao["sugestoes"]
+    assert "emitiu" in dizer("Continuar preenchimento")["conteudo"]
+    assert "começou" in dizer("INSS")["conteudo"]
+    assert "terminou" in dizer("01/03/2001")["conteudo"]
+    assert "término" in dizer("01/03/1999")["conteudo"]
+    assert "descrever" in dizer("31/07/2005")["conteudo"]
+    assert "revisar" in dizer("Usar uma descrição simples")["conteudo"]
+    rascunho = dizer("Abrir formulário")["navegacao"]["rascunho"]
+    assert rascunho["servico"] == "MTP03"
+    assert rascunho["campos"] == {
+        "regime_origem": "INSS", "periodo_inicio": "2001-03-01", "periodo_fim": "2005-07-31",
+    }
+    assert "averbação" in rascunho["descricao"]
+
+
+def test_formulario_autenticado_pode_ser_aberto_com_campos_adiados(como):
+    cid = como("diego")
+    conv = _conv(cid)
+
+    assert "contato" in _dizer(cid, conv, "Quero solicitar aposentadoria voluntária")["resposta"]["conteudo"]
+    assert "telefone" in _dizer(cid, conv, "pessoa@example.com")["resposta"]["conteudo"]
+    assert "órgão" in _dizer(cid, conv, "Deixar para depois")["resposta"]["conteudo"]
+    assert "descrever" in _dizer(cid, conv, "Secretaria de Educação")["resposta"]["conteudo"]
+    _dizer(cid, conv, "Gostaria de pedir análise da minha aposentadoria voluntária.")
+
+    rascunho = _dizer(cid, conv, "Abrir formulário")["navegacao"]["rascunho"]
+    assert rascunho["campos"] == {
+        "tipo_aposentadoria": "voluntaria", "email_contato": "pessoa@example.com", "orgao_origem": "Secretaria de Educação",
+    }
+    assert "pedir análise" in rascunho["descricao"]
+
+
 def test_chat_abre_lista_de_solicitacoes(client):
     resposta = client.post("/api/v1/chat/publico/mensagens", json={"conteudo": "Pode abrir minhas solicitações?"})
     assert resposta.status_code == 200
@@ -146,7 +192,8 @@ def test_aposentadoria_recupera_as_paginas_pertinentes(db, monkeypatch, pergunta
 
     paginas_enviadas = set()
 
-    def modelo(_, entrada):
+    def modelo(_, entrada, *, servico_codigo):
+        assert servico_codigo in {"MTP01", "MTP02"}
         paginas_enviadas.update(p for p in (14, 25, 26, 27, 28) if f"(p. {p};" in entrada)
         return {"conteudo": {"resposta": "A modalidade tem regras próprias [1].", "fontes_citadas": [1],
                             "evidencia_suficiente": True, "conflito": False},

@@ -175,7 +175,7 @@ O **MTPREV.AI** seleciona ferramentas MTP01–MTP05 para a demanda, executa sub-
 uma minuta. A central acompanha eventos reais por SSE, com memória isolada, RAG versionado e validação Python.
 Use **Abrir pedido e revisão humana** para conferir e aprovar a versão apresentada.
 
-O Compose inclui o n8n com importação dos 14 workflows de IA após configurar a conta do proprietário.
+O Compose inclui o n8n com importação dos 21 workflows de IA após configurar a conta do proprietário.
 [Documentação da Central](docs/11-mtprev-ai-command-center.md) · [Roteiro de sete cenários para a banca](docs/12-roteiro-banca-ai.md)
 
 Com a API em execução e o ambiente virtual ativo, prepare um pedido fictício com as cinco ferramentas.
@@ -305,10 +305,18 @@ preencha `OPENAI_API_KEY`. Guarde chaves e segredos no `.env` local.
 [Configuração da Central de IA](docs/11-mtprev-ai-command-center.md)
 
 Para gerar as respostas fundamentadas do chat pelo n8n, configure
-`CHAT_N8N_HABILITADO=true`, `N8N_SECRET` e `OPENAI_API_KEY`. A API envia a pergunta
-e os trechos autorizados ao workflow `mtprev-chat-resposta`. O chat público
-informa `modo_geracao=llm_rag_n8n` quando recebe a resposta do modelo via n8n.
+`CHAT_N8N_HABILITADO=true`, `N8N_SECRET` e `OPENAI_API_KEY`. A API envia o código do serviço,
+a pergunta e os trechos autorizados ao webhook `mtprev-chat-resposta`. O **TchapIA — Gestor de agentes**
+chama o especialista MTP01–MTP05 correspondente ou o agente de orientação geral quando o código estiver
+ausente. O backend valida as fontes da resposta e informa `modo_geracao=llm_rag_n8n` no chat.
 Se a geração estiver indisponível, o chat usa trechos das fontes recuperadas.
+
+Para importar uma atualização dos workflows e recompilar a API em um ambiente Compose existente, execute na raiz do backend.
+
+```bash
+docker compose up -d --force-recreate --wait n8n
+docker compose up -d --build api
+```
 
 ## Testes do backend
 
@@ -344,7 +352,7 @@ python scripts/extrair_texto.py
 | Modelos de linguagem (LLM) | **API da OpenAI** com saída estruturada |
 | RAG | chunking, recuperação **híbrida** (semântica + textual, com RRF) e geração natural com evidências (`app/rag/`) |
 | Embeddings e banco vetorial | OpenAI `text-embedding-3-small` (768 dimensões) e **PostgreSQL + pgvector** |
-| Automação (workflows) | **n8n 3.5.6** — AI Agent, cinco tools e 14 workflows (`n8n/workflows/ai/`) |
+| Automação (workflows) | **n8n 3.5.6** — AI Agent, cinco tools operacionais e 21 workflows (`n8n/workflows/ai/`) |
 | Áudio | transcrição com `whisper-1` pela API da OpenAI |
 | Processamento de documentos | OCR pela OpenAI e leitura de arquivos com **PyMuPDF**, **pdfplumber**, **python-docx**, **pandas** e **openpyxl** |
 | Coleta de dados (crawler) | **requests**, **BeautifulSoup**, **pypdf** |

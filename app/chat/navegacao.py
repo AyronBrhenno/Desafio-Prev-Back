@@ -20,7 +20,7 @@ COMANDO = re.compile(
 PROTOCOLO = re.compile(r"\bMTP-\d{4}-\d{6}\b", re.IGNORECASE)
 SERVICOS = {
     "MTP02": r"simul\w*",
-    "MTP04": r"analise documental|conferir (?:a )?documentacao|analisar (?:os )?documentos",
+    "MTP04": r"analise documental|conferir (?:a )?documentacao|(?:analisar|conferir) (?:(?:os|meus) )?documentos",
     "MTP01": r"aposentadoria",
     "MTP03": r"averba\w*|averbar|ctc",
     "MTP05": r"consulta de protocolo",
@@ -103,7 +103,7 @@ DATAS = {
 }
 
 
-def _data(valor: str) -> str | None:
+def data_declarada(valor: str) -> str | None:
     try:
         if "/" in valor:
             dia, mes, ano = map(int, valor.split("/"))
@@ -145,12 +145,12 @@ def extrair(texto: str) -> dict[str, str]:
 
     for campo, rotulo in DATAS.items():
         achado = re.search(rf"\b(?:{rotulo})\s*[:=]?\s*{DATA}\b", t)
-        if achado and (valor := _data(achado[1])):
+        if achado and (valor := data_declarada(achado[1])):
             dados[campo] = valor
     periodo = re.search(rf"\b(?:averb\w*|periodo)\b[^.\n]*?\bde\s+{DATA}\s+(?:a|ate)\s+{DATA}", t)
     if periodo:
         for campo, valor in zip(("periodo_inicio", "periodo_fim"), periodo.groups(), strict=True):
-            if data := _data(valor):
+            if data := data_declarada(valor):
                 dados[campo] = data
 
     for campo, padrao in {

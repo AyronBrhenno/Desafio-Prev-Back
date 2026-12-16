@@ -4,8 +4,8 @@ Dois sentidos:
 - Saída (backend → n8n): `emitir(evento, payload)` dispara um webhook do n8n em thread separada
   (best-effort, não bloqueia a requisição; falhas só são logadas). Os payloads usam apenas
   identificadores de negócio (protocolo, serviço, situação) — NUNCA dados pessoais.
-- Geração do chat: `gerar_resposta_chat()` aguarda a resposta do workflow com a pergunta
-  e os trechos já tratados pelo gerador RAG.
+- Geração do chat: `gerar_resposta_chat()` envia o serviço identificado, a pergunta e os
+  trechos tratados pelo gerador RAG ao gestor de especialistas.
 - Robô de investimento: `gerar_resposta_investimentos()` envia a pergunta e o ranking bancário público
   ao workflow que executa o agente de investimentos.
 - Entrada (n8n → backend): `secret_valido()` valida o segredo compartilhado (comparação em tempo
@@ -52,8 +52,10 @@ def emitir(evento: str, payload: dict) -> None:
     threading.Thread(target=_enviar, args=(url, corpo, s.n8n_secret, s.n8n_timeout_s), daemon=True).start()
 
 
-def gerar_resposta_chat(instrucoes: list[str], entrada: str) -> Any:
-    return _consultar_workflow("mtprev-chat-resposta", {"instrucoes": instrucoes, "entrada": entrada})
+def gerar_resposta_chat(instrucoes: list[str], entrada: str, *, servico_codigo: str | None = None) -> Any:
+    return _consultar_workflow("mtprev-chat-resposta", {
+        "servico_codigo": servico_codigo, "instrucoes": instrucoes, "entrada": entrada,
+    })
 
 
 def gerar_resposta_investimentos(pergunta: str, ranking: dict | None) -> Any:

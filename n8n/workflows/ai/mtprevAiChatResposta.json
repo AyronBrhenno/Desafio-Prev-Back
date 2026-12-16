@@ -1,83 +1,89 @@
 {
   "id": "mtprevAiChatResposta",
-  "name": "MTPREV.AI — Resposta do chat",
+  "name": "TchapIA — Gestor de agentes",
   "nodes": [
     {
-      "id": "Entrada-chat",
-      "name": "Entrada do chat",
+      "id": "Entrada-autenticada",
+      "name": "Entrada autenticada",
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2,
-      "position": [0, 0],
+      "position": [
+        0,
+        0
+      ],
       "parameters": {
         "httpMethod": "POST",
         "path": "mtprev-chat-resposta",
         "responseMode": "lastNode",
-        "responseData": "firstEntryJson",
-        "options": {}
+        "options": {},
+        "responseData": "firstEntryJson"
       },
       "webhookId": "mtprev-chat-resposta"
     },
     {
-      "id": "Preparar-requisicao",
-      "name": "Preparar requisição",
+      "id": "Selecionar-especialista-por-MTP",
+      "name": "Selecionar especialista por MTP",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [250, 0],
+      "position": [
+        250,
+        0
+      ],
       "parameters": {
-        "jsCode": "const { headers, body } = $input.first().json;\nconst segredo = $env.MTPREV_SECRET;\nif (!segredo || headers?.['x-mtprev-secret'] !== segredo) throw new Error('Integração não autorizada');\nif (typeof body?.entrada !== 'string' || !body.entrada.trim() || !Array.isArray(body.instrucoes) || !body.instrucoes.every(item => typeof item === 'string')) throw new Error('Requisição de geração inválida');\nconst modelo = $env.MTPREV_MODEL;\nreturn [{ json: {\n  model: modelo,\n  instructions: [...body.instrucoes, 'Retorne exclusivamente um objeto JSON com resposta (texto), fontes_citadas (lista de números inteiros), evidencia_suficiente (booleano) e conflito (booleano). No texto, cite os trechos no formato [1], [2] etc.'].join('\\n'),\n  input: 'Responda no formato JSON.\\n\\n' + body.entrada,\n  text: { format: { type: 'json_object' } },\n  max_output_tokens: 2500,\n  store: false,\n  ...(modelo.startsWith('gpt-6.2-') ? { reasoning: { effort: 'low' } } : {})\n} }];"
+        "jsCode": "const destinos = {\"MTP01\": \"mtprevAiChatMtp01\", \"MTP02\": \"mtprevAiChatMtp02\", \"MTP03\": \"mtprevAiChatMtp03\", \"MTP04\": \"mtprevAiChatMtp04\", \"MTP05\": \"mtprevAiChatMtp05\", \"GERAL\": \"mtprevAiChatGeral\"};\nconst { headers, body } = $input.first().json;\nconst segredo = $env.MTPREV_SECRET;\nif (!segredo || headers?.['x-mtprev-secret'] !== segredo) throw new Error('Integração não autorizada');\nif (typeof body?.entrada !== 'string' || !body.entrada.trim()\n    || !Array.isArray(body.instrucoes) || !body.instrucoes.every(item => typeof item === 'string')) {\n  throw new Error('Requisição de geração inválida');\n}\nconst especialista = body.servico_codigo ?? 'GERAL';\nif (typeof especialista !== 'string' || !Object.hasOwn(destinos, especialista)) {\n  throw new Error('Serviço de chat inválido');\n}\nreturn [{ json: {\n  especialista,\n  workflow_id: destinos[especialista],\n  instrucoes: body.instrucoes,\n  entrada: body.entrada\n} }];"
       }
     },
     {
-      "id": "Gerar-resposta-openai",
-      "name": "Gerar resposta na OpenAI",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.5,
-      "position": [500, 0],
+      "id": "Encaminhar-ao-especialista",
+      "name": "Encaminhar ao especialista",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.2,
+      "position": [
+        500,
+        0
+      ],
       "parameters": {
-        "method": "POST",
-        "url": "https://api.openai.com/v1/responses",
-        "authentication": "predefinedCredentialType",
-        "nodeCredentialType": "openAiApi",
-        "sendBody": true,
-        "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify($json) }}",
+        "source": "database",
+        "workflowId": {
+          "__rl": true,
+          "value": "={{ $json.workflow_id }}",
+          "mode": "id"
+        },
+        "mode": "once",
         "options": {
-          "timeout": 90000
+          "waitForSubWorkflow": true
         }
-      },
-      "credentials": {
-        "openAiApi": {
-          "id": "mtprevAiOpenAi",
-          "name": "MTPREV.AI OpenAI"
-        }
-      }
-    },
-    {
-      "id": "Retornar-resposta",
-      "name": "Retornar resposta ao chat",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [750, 0],
-      "parameters": {
-        "jsCode": "const resposta = $input.first().json;\nif (resposta.status !== 'completed') throw new Error('A geração da resposta não foi concluída');\nconst texto = resposta.output\n  .filter(item => item.type === 'message')\n  .flatMap(item => item.content)\n  .filter(parte => parte.type === 'output_text')\n  .map(parte => parte.text)\n  .join('');\nif (!texto) throw new Error('O modelo não retornou texto');\nreturn [{ json: {\n  conteudo: JSON.parse(texto),\n  modelo: resposta.model,\n  tokens_entrada: resposta.usage?.input_tokens ?? 0,\n  tokens_saida: resposta.usage?.output_tokens ?? 0\n} }];"
       }
     }
   ],
   "connections": {
-    "Entrada do chat": {
-      "main": [[{"node": "Preparar requisição", "type": "main", "index": 0}]]
+    "Entrada autenticada": {
+      "main": [
+        [
+          {
+            "node": "Selecionar especialista por MTP",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
-    "Preparar requisição": {
-      "main": [[{"node": "Gerar resposta na OpenAI", "type": "main", "index": 0}]]
-    },
-    "Gerar resposta na OpenAI": {
-      "main": [[{"node": "Retornar resposta ao chat", "type": "main", "index": 0}]]
+    "Selecionar especialista por MTP": {
+      "main": [
+        [
+          {
+            "node": "Encaminhar ao especialista",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
   "settings": {
     "executionOrder": "v1",
-    "executionTimeout": 100,
+    "executionTimeout": 110,
     "saveDataSuccessExecution": "none",
     "saveDataErrorExecution": "none",
     "saveManualExecutions": false

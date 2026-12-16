@@ -11,6 +11,100 @@ IDS = {c: f"mtprevAi{c.title()}" for c in NOMES}
 OPERACOES = {"RAG_INDEXAR": "rag-indexacao", "MONITORAR": "monitoramento", "RELATORIO": "relatorio-gerencial",
              "AUDITAR": "auditoria", "RETOMAR": "falhas", "REVISAO": "revisao-humana", "NOTIFICAR": "notificacao"}
 
+GESTOR_CHAT_ID = "mtprevAiChatResposta"
+ESPECIALIDADES_CHAT = {
+    "MTP01": (
+        "Você é especialista em aposentadoria. Identifique a modalidade e a categoria a que se aplica cada regra. "
+        "Diferencie requisitos de elegibilidade, regras de transição e documentos do requerimento. Use apenas "
+        "as condições sustentadas pelos trechos e preserve o encaminhamento para análise do caso individual."
+    ),
+    "MTP02": (
+        "Você é especialista em simulação previdenciária. Explique quais dados são necessários para simular e "
+        "como interpretar um resultado orientativo. Só reproduza cálculos se houver um resultado verificado na "
+        "entrada. Não estime data, pontuação ou valor por conta própria."
+    ),
+    "MTP03": (
+        "Você é especialista em averbação. Separe a emissão da Certidão de Tempo de Contribuição (CTC) "
+        "pelo regime de origem do pedido de averbação ao MTPrev. Explique documentos e etapas de acordo com "
+        "a origem do vínculo e as exigências sustentadas pelas fontes."
+    ),
+    "MTP04": (
+        "Você é especialista em análise documental. Organize o checklist pelo serviço de referência. "
+        "Distinga documentos obrigatórios de documentos condicionais e explique quais informações precisam "
+        "ser conferidas. Não declare que recebeu, verificou ou aprovou anexos."
+    ),
+    "MTP05": (
+        "Você é especialista em orientação para acompanhamento de protocolos. Explique os canais, as etapas "
+        "e como o cidadão consulta as próprias solicitações em área autenticada. Não peça dados pessoais "
+        "nem dê situação, pendências ou decisão de um processo específico."
+    ),
+    "GERAL": (
+        "Você é o agente de orientação geral do MTPrev. Responda sobre o assunto indicado pelo contexto "
+        "e pelas fontes. Se a pergunta não identifica o serviço e os trechos não esclarecem qual é, peça "
+        "apenas a informação necessária para orientar o próximo passo."
+    ),
+}
+
+VALIDAR_CHAT = """
+const { headers, body } = $input.first().json;
+const segredo = $env.MTPREV_SECRET;
+if (!segredo || headers?.['x-mtprev-secret'] !== segredo) throw new Error('Integração não autorizada');
+if (typeof body?.entrada !== 'string' || !body.entrada.trim()
+    || !Array.isArray(body.instrucoes) || !body.instrucoes.every(item => typeof item === 'string')) {
+  throw new Error('Requisição de geração inválida');
+}
+const especialista = body.servico_codigo ?? 'GERAL';
+if (typeof especialista !== 'string' || !Object.hasOwn(destinos, especialista)) {
+  throw new Error('Serviço de chat inválido');
+}
+return [{ json: {
+  especialista,
+  workflow_id: destinos[especialista],
+  instrucoes: body.instrucoes,
+  entrada: body.entrada
+} }];
+""".strip()
+
+PREPARAR_ESPECIALISTA = r"""
+const dados = $input.first().json;
+if (dados.especialista !== especialista) throw new Error('Serviço diferente da especialidade do agente');
+const modelo = $env.MTPREV_MODEL;
+if (!modelo) throw new Error('Modelo do chat não configurado');
+return [{ json: {
+  model: modelo,
+  instructions: [
+    ...dados.instrucoes,
+    orientacao,
+    'Use parágrafos curtos e linguagem natural. Formate listas com marcadores simples quando necessário.',
+    'Retorne exclusivamente um objeto JSON com resposta (texto), fontes_citadas (lista de números inteiros), evidencia_suficiente (booleano) e conflito (booleano). No texto, cite os trechos no formato [1], [2] etc.'
+  ].join('\n'),
+  input: 'Responda no formato JSON.\n\n' + dados.entrada,
+  text: { format: { type: 'json_object' } },
+  max_output_tokens: 2500,
+  store: false,
+  ...(modelo.startsWith('gpt-6.2-') ? { reasoning: { effort: 'low' } } : {})
+} }];
+""".strip()
+
+RETORNAR_ESPECIALISTA = """
+const resposta = $input.first().json;
+if (resposta.status !== 'completed') throw new Error('A geração da resposta não foi concluída');
+const texto = resposta.output
+  .filter(item => item.type === 'message')
+  .flatMap(item => item.content)
+  .filter(parte => parte.type === 'output_text')
+  .map(parte => parte.text)
+  .join('');
+if (!texto) throw new Error('O modelo não retornou texto');
+return [{ json: {
+  especialista,
+  conteudo: JSON.parse(texto),
+  modelo: resposta.model,
+  tokens_entrada: resposta.usage?.input_tokens ?? 0,
+  tokens_saida: resposta.usage?.output_tokens ?? 0
+} }];
+""".strip()
+
 
 def node(nome, tipo, params, x, y, versao=1):
     return {"id": nome.replace(" ", "-"), "name": nome, "type": tipo, "typeVersion": versao,
@@ -31,10 +125,12 @@ def webhook(path):
     return n
 
 
-def salvar(ident, nome, nodes, connections):
+def salvar(ident, nome, nodes, connections, *, timeout=600, chamador=None):
     wf = {"id": ident, "name": nome, "nodes": nodes, "connections": connections, "active": False,
-          "settings": {"executionOrder": "v1", "executionTimeout": 600, "saveDataSuccessExecution": "none",
+          "settings": {"executionOrder": "v1", "executionTimeout": timeout, "saveDataSuccessExecution": "none",
                        "saveDataErrorExecution": "none", "saveManualExecutions": False}, "pinData": {}}
+    if chamador:
+        wf["settings"].update(callerPolicy="workflowsFromAList", callerIds=chamador)
     (PASTA / (ident + ".json")).write_text(json.dumps(wf, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
@@ -48,8 +144,55 @@ def especializado(codigo, ident, path, nome):
             "options": {"timeout": 120000}}, 520, 0, 4.2)]
     ns[-1].update({"retryOnFail": True, "maxTries": 3, "waitBetweenTries": 2000})
     cs = {}
-    ligar(cs, ns[0]["name"], ns[2]["name"]); ligar(cs, ns[1]["name"], ns[2]["name"]); ligar(cs, ns[2]["name"], ns[3]["name"])
+    ligar(cs, ns[0]["name"], ns[2]["name"])
+    ligar(cs, ns[1]["name"], ns[2]["name"])
+    ligar(cs, ns[2]["name"], ns[3]["name"])
     salvar(ident, "MTPREV.AI — " + nome, ns, cs)
+
+
+def especialista_chat(codigo: str, ident: str, orientacao: str) -> None:
+    contexto = f"const especialista = {json.dumps(codigo)};\n"
+    entrada = node("Receber pergunta do gestor", "n8n-nodes-base.executeWorkflowTrigger",
+                   {"inputSource": "passthrough"}, 0, 0, 1.1)
+    preparar = node("Aplicar especialidade", "n8n-nodes-base.code", {
+        "jsCode": contexto + f"const orientacao = {json.dumps(orientacao, ensure_ascii=False)};\n" + PREPARAR_ESPECIALISTA,
+    }, 250, 0, 2)
+    modelo = node("Gerar resposta na OpenAI", "n8n-nodes-base.httpRequest", {
+        "method": "POST", "url": "https://api.openai.com/v1/responses",
+        "authentication": "predefinedCredentialType", "nodeCredentialType": "openAiApi",
+        "sendBody": True, "specifyBody": "json", "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {"timeout": 90000},
+    }, 500, 0, 4.5)
+    modelo["credentials"] = {"openAiApi": {"id": "mtprevAiOpenAi", "name": "MTPREV.AI OpenAI"}}
+    responder = node("Retornar resposta fundamentada", "n8n-nodes-base.code",
+                     {"jsCode": contexto + RETORNAR_ESPECIALISTA}, 750, 0, 2)
+    cs = {}
+    ligar(cs, entrada["name"], preparar["name"])
+    ligar(cs, preparar["name"], modelo["name"])
+    ligar(cs, modelo["name"], responder["name"])
+    nome = f"{codigo} · {NOMES[codigo]}" if codigo in NOMES else "Orientação geral"
+    salvar(ident, f"TchapIA — {nome}", [entrada, preparar, modelo, responder], cs,
+           timeout=100, chamador=GESTOR_CHAT_ID)
+
+
+def gestor_chat() -> None:
+    destinos = {codigo: f"mtprevAiChat{codigo.title()}" for codigo in ESPECIALIDADES_CHAT}
+    for codigo, ident in destinos.items():
+        especialista_chat(codigo, ident, ESPECIALIDADES_CHAT[codigo])
+
+    entrada = webhook("mtprev-chat-resposta")
+    entrada["parameters"]["responseData"] = "firstEntryJson"
+    escolher = node("Selecionar especialista por MTP", "n8n-nodes-base.code",
+                    {"jsCode": f"const destinos = {json.dumps(destinos)};\n" + VALIDAR_CHAT}, 250, 0, 2)
+    executar = node("Encaminhar ao especialista", "n8n-nodes-base.executeWorkflow", {
+        "source": "database",
+        "workflowId": {"__rl": True, "value": "={{ $json.workflow_id }}", "mode": "id"},
+        "mode": "once", "options": {"waitForSubWorkflow": True},
+    }, 500, 0, 1.2)
+    cs = {}
+    ligar(cs, entrada["name"], escolher["name"])
+    ligar(cs, escolher["name"], executar["name"])
+    salvar(GESTOR_CHAT_ID, "TchapIA — Gestor de agentes", [entrada, escolher, executar], cs, timeout=110)
 
 
 def gerar():
@@ -74,9 +217,13 @@ def gerar():
     ns.append(node("Plano autorizado sem LLM", "n8n-nodes-base.code", {"jsCode": f"const mapa={mapa}; return $json.jobs.map(j=>({{json:{{...j,workflow_id:mapa[j.ferramenta],orquestrador_n8n:$execution.id}}}}));"}, 720, 280, 2))
     ns.append(node("Executar sub-workflow dinâmico", "n8n-nodes-base.executeWorkflow", {"source": "database",
         "workflowId": {"__rl": True, "value": "={{ $json.workflow_id }}", "mode": "id"}, "mode": "each", "options": {"waitForSubWorkflow": True}}, 1010, 280, 1.2))
-    cs = {}; ligar(cs, ns[0]["name"], "Preparar"); ligar(cs, "Preparar", "Modelo disponível")
-    ligar(cs, "Modelo disponível", "MTPREV.AI Agent", indice=0); ligar(cs, "Modelo disponível", "Plano autorizado sem LLM", indice=1)
-    ligar(cs, "Plano autorizado sem LLM", "Executar sub-workflow dinâmico"); ligar(cs, "Modelo OpenAI", "MTPREV.AI Agent", tipo="ai_languageModel")
+    cs = {}
+    ligar(cs, ns[0]["name"], "Preparar")
+    ligar(cs, "Preparar", "Modelo disponível")
+    ligar(cs, "Modelo disponível", "MTPREV.AI Agent", indice=0)
+    ligar(cs, "Modelo disponível", "Plano autorizado sem LLM", indice=1)
+    ligar(cs, "Plano autorizado sem LLM", "Executar sub-workflow dinâmico")
+    ligar(cs, "Modelo OpenAI", "MTPREV.AI Agent", tipo="ai_languageModel")
     for i, (c, nome) in enumerate(NOMES.items()):
         valor = {"job_id": f"={{{{ $('Preparar').item.json.jobs.find(j=>j.ferramenta==='{c}')?.job_id ?? '' }}}}",
                  "capability": f"={{{{ $('Preparar').item.json.jobs.find(j=>j.ferramenta==='{c}')?.capability ?? '' }}}}",
@@ -85,8 +232,10 @@ def gerar():
             "source": "database", "workflowId": {"__rl": True, "mode": "id", "value": IDS[c]},
             "workflowInputs": {"mappingMode": "defineBelow", "value": valor, "matchingColumns": [],
                 "schema": [{"id": k, "displayName": k, "type": "string", "required": True} for k in valor]}}, 450+i*190, 80, 2.2)
-        ns.append(tool); ligar(cs, c, "MTPREV.AI Agent", tipo="ai_tool")
+        ns.append(tool)
+        ligar(cs, c, "MTPREV.AI Agent", tipo="ai_tool")
     salvar("mtprevAiOrquestrador", "MTPREV.AI — Orquestrador contextual", ns, cs)
+    gestor_chat()
     print(f"{len(list(PASTA.glob('*.json')))} workflows exportados em {PASTA}")
 
 

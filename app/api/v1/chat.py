@@ -6,6 +6,7 @@ import uuid
 from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, File, Form, Request, UploadFile
+from pydantic import ValidationError
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
@@ -18,6 +19,7 @@ from app.models.chat import Conversa, Mensagem
 from app.processors import validacao
 from app.schemas.chat import (
     ConversaOut,
+    FormularioChat,
     MensagemIn,
     MensagemOut,
     MensagemPublicaIn,
@@ -99,11 +101,12 @@ async def enviar_audio(conversa_id: uuid.UUID, arquivo: UploadFile = File(...), 
 
 # ---- atendimento sem login: orientação pública, sem persistir mensagens e sem acesso a dados de usuário
 def _responder_publico(db: Session, request: Request, texto: str, anteriores: list[str], origem: str,
-                       transcricao: str | None = None) -> RespostaChatPublicaOut:
+                       transcricao: str | None = None, formulario: FormularioChat | None = None) -> RespostaChatPublicaOut:
     ip = ip_cliente(request)
     ratelimit.verificar(f"chat-publico:{ip}", get_settings().rate_limit_chat_por_minuto)
     visitante = Ator(None, ("VISITANTE",), ip, "visitante")
-    r = conversas.responder(db, visitante, texto[:4000], [a[:4000] for a in anteriores[-6:]], visitante=True)
+    r = conversas.responder(db, visitante, texto[:4000], [a[:4000] for a in anteriores[-6:]], visitante=True,
+                            formulario=formulario)
     auditoria.registrar(db, "chat.mensagem_publica", "chat_publico", None, etapa=r.intencao, ip=ip,
                         resultado="alerta" if r.alerta_seguranca else "sucesso",
                         detalhes={"servico": r.servico, "fontes": [f["identificador"] for f in r.fontes], "modo": r.modo,
@@ -111,20 +114,26 @@ def _responder_publico(db: Session, request: Request, texto: str, anteriores: li
     db.commit()
     return RespostaChatPublicaOut(conteudo=r.conteudo, transcricao=transcricao, intencao=r.intencao, servico_codigo=r.servico,
                               fontes=r.fontes, encaminhada_humano=r.encaminhada_humano, alerta_seguranca=r.alerta_seguranca,
-                              modo_geracao=r.modo, sugestoes=r.sugestoes, acoes=r.acoes, navegacao=r.navegacao)
+                              modo_geracao=r.modo, sugestoes=r.sugestoes, acoes=r.acoes, navegacao=r.navegacao,
+                              formulario=None if r.intencao == "formulario_cancelado" else (r.formulario or formulario))
 
 
 @router.post("/publico/mensagens", response_model=RespostaChatPublicaOut, summary="Conversa sem login (não gravada)")
 def enviar_publico(dados: MensagemPublicaIn, request: Request, db: Session = Depends(get_db)):
-    return _responder_publico(db, request, dados.conteudo, dados.anteriores, dados.origem)
+    return _responder_publico(db, request, dados.conteudo, dados.anteriores, dados.origem, formulario=dados.formulario)
 
 
 @router.post("/publico/audio", response_model=RespostaChatPublicaOut, summary="Áudio sem login (transcrito; não gravado)")
 async def enviar_audio_publico(request: Request, arquivo: UploadFile = File(...), anteriores: list[str] = Form(default=[]),
+                               formulario: str | None = Form(default=None, max_length=8000),
                                db: Session = Depends(get_db)):
     ratelimit.verificar(f"chat-publico-audio:{ip_cliente(request)}", 10)
+    try:
+        estado = FormularioChat.model_validate_json(formulario) if formulario else None
+    except ValidationError as e:
+        raise ErroAplicacao("Não consegui retomar os dados do formulário.") from e
     texto = await _transcrever_upload(arquivo)
-    return _responder_publico(db, request, texto, anteriores, "audio", transcricao=texto)
+    return _responder_publico(db, request, texto, anteriores, "audio", transcricao=texto, formulario=estado)
 
 
 @router.get("/audio/disponivel", summary="Indica se o servidor transcreve áudio")

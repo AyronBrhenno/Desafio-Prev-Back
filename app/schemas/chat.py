@@ -22,11 +22,19 @@ class MensagemIn(BaseModel):
     origem: Literal["texto", "audio"] = "texto"
 
 
+class FormularioChat(BaseModel):
+    servico: Literal["MTP01", "MTP02", "MTP03", "MTP04"]
+    campos: dict[str, Annotated[str, Field(max_length=200)]] = Field(default_factory=dict, max_length=12)
+    descricao: str = Field(default="", max_length=2000)
+    adiados: list[Annotated[str, Field(max_length=50)]] = Field(default_factory=list, max_length=12)
+
+
 class MensagemPublicaIn(BaseModel):
     """Chat sem login: nada é gravado; o navegador envia as últimas perguntas para dar contexto."""
     conteudo: str = Field(min_length=1, max_length=4000)
     origem: Literal["texto", "audio"] = "texto"
     anteriores: list[Annotated[str, Field(max_length=4000)]] = Field(default_factory=list, max_length=6)
+    formulario: FormularioChat | None = None
 
 
 class RascunhoSolicitacaoChat(BaseModel):
@@ -52,6 +60,7 @@ class RespostaChatPublicaOut(BaseModel):
     sugestoes: list[str] = []
     acoes: list[dict] = []
     navegacao: NavegacaoChat | None = None
+    formulario: FormularioChat | None = None
 
 
 class MensagemOut(Orm):

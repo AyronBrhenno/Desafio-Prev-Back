@@ -81,4 +81,5 @@ def orientar_incapacidade(db: Session, texto: str, contexto: str, usar_n8n: bool
         "Responda à pergunta sem presumir diagnóstico nem decidir a concessão. Explique o cálculo dos proventos "
         "apenas se perguntarem. Mencione reforma militar apenas se a pergunta indicar vínculo militar ou pedir a distinção."
     )
-    return geracao.gerar(texto, busca, contexto_extra=orientacao, usar_n8n=usar_n8n, consulta_extrativa=consulta)
+    return geracao.gerar(texto, busca, contexto_extra=orientacao, usar_n8n=usar_n8n,
+                         consulta_extrativa=consulta, servico_codigo="MTP01")

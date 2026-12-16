@@ -1,0 +1,119 @@
+{
+  "id": "mtprevAiChatGeral",
+  "name": "TchapIA — Orientação geral",
+  "nodes": [
+    {
+      "id": "Receber-pergunta-do-gestor",
+      "name": "Receber pergunta do gestor",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "inputSource": "passthrough"
+      }
+    },
+    {
+      "id": "Aplicar-especialidade",
+      "name": "Aplicar especialidade",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        250,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const especialista = \"GERAL\";\nconst orientacao = \"Você é o agente de orientação geral do MTPrev. Responda sobre o assunto indicado pelo contexto e pelas fontes. Se a pergunta não identifica o serviço e os trechos não esclarecem qual é, peça apenas a informação necessária para orientar o próximo passo.\";\nconst dados = $input.first().json;\nif (dados.especialista !== especialista) throw new Error('Serviço diferente da especialidade do agente');\nconst modelo = $env.MTPREV_MODEL;\nif (!modelo) throw new Error('Modelo do chat não configurado');\nreturn [{ json: {\n  model: modelo,\n  instructions: [\n    ...dados.instrucoes,\n    orientacao,\n    'Use parágrafos curtos e linguagem natural. Formate listas com marcadores simples quando necessário.',\n    'Retorne exclusivamente um objeto JSON com resposta (texto), fontes_citadas (lista de números inteiros), evidencia_suficiente (booleano) e conflito (booleano). No texto, cite os trechos no formato [1], [2] etc.'\n  ].join('\\n'),\n  input: 'Responda no formato JSON.\\n\\n' + dados.entrada,\n  text: { format: { type: 'json_object' } },\n  max_output_tokens: 2500,\n  store: false,\n  ...(modelo.startsWith('gpt-6.2-') ? { reasoning: { effort: 'low' } } : {})\n} }];"
+      }
+    },
+    {
+      "id": "Gerar-resposta-na-OpenAI",
+      "name": "Gerar resposta na OpenAI",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        500,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/responses",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 90000
+        }
+      },
+      "credentials": {
+        "openAiApi": {
+          "id": "mtprevAiOpenAi",
+          "name": "MTPREV.AI OpenAI"
+        }
+      }
+    },
+    {
+      "id": "Retornar-resposta-fundamentada",
+      "name": "Retornar resposta fundamentada",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        750,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const especialista = \"GERAL\";\nconst resposta = $input.first().json;\nif (resposta.status !== 'completed') throw new Error('A geração da resposta não foi concluída');\nconst texto = resposta.output\n  .filter(item => item.type === 'message')\n  .flatMap(item => item.content)\n  .filter(parte => parte.type === 'output_text')\n  .map(parte => parte.text)\n  .join('');\nif (!texto) throw new Error('O modelo não retornou texto');\nreturn [{ json: {\n  especialista,\n  conteudo: JSON.parse(texto),\n  modelo: resposta.model,\n  tokens_entrada: resposta.usage?.input_tokens ?? 0,\n  tokens_saida: resposta.usage?.output_tokens ?? 0\n} }];"
+      }
+    }
+  ],
+  "connections": {
+    "Receber pergunta do gestor": {
+      "main": [
+        [
+          {
+            "node": "Aplicar especialidade",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aplicar especialidade": {
+      "main": [
+        [
+          {
+            "node": "Gerar resposta na OpenAI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gerar resposta na OpenAI": {
+      "main": [
+        [
+          {
+            "node": "Retornar resposta fundamentada",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "executionTimeout": 100,
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false,
+    "callerPolicy": "workflowsFromAList",
+    "callerIds": "mtprevAiChatResposta"
+  },
+  "pinData": {}
+}

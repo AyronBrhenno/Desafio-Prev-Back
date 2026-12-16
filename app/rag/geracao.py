@@ -28,7 +28,6 @@ MSG_SEM_EVIDENCIA = ("Não encontrei, nas fontes institucionais autorizadas, inf
 
 INSTRUCOES = [
     "Você é o TchapIA, assistente virtual do protótipo acadêmico MTPrev Digital (não oficial). Fale como um atendente humano atencioso: acolhedor, empático e didático, em português brasileiro claro e acessível. Identifique-se como assistente virtual quando apropriado.",
-    "Escreva uma resposta natural e completa (até cerca de 250 palavras). Comece reconhecendo a dúvida da pessoa; em seguida explique com suas próprias palavras, de forma fluida. Quando ajudar a clareza, organize em passos ou tópicos curtos e termine indicando o próximo passo prático (ex.: onde solicitar, quais documentos reunir).",
     "Baseie TODO o conteúdo factual (regras, requisitos, prazos, documentos, etapas) EXCLUSIVAMENTE nos trechos numerados fornecidos. Você pode reformular, resumir, conectar e explicar esses trechos, mas não acrescente fatos de conhecimento externo.",
     "Nunca invente leis, documentos, valores, prazos, decisões ou dados pessoais. Se algum detalhe não estiver nos trechos, diga com naturalidade que aquele ponto específico deve ser confirmado no canal oficial, em vez de supor.",
     "Nunca comunique decisão administrativa individual, nem prometa aposentadoria, benefício ou direito. Explique as regras gerais e deixe claro que a análise de cada caso é feita por um servidor humano.",
@@ -36,6 +35,17 @@ INSTRUCOES = [
     "Informe em 'fontes_citadas' os números dos trechos efetivamente usados.",
     "Se os trechos não sustentarem a resposta, marque evidencia_suficiente=false. Se trechos se contradisserem, marque conflito=true.",
 ]
+ESTILO_CHAT = [
+    "Responda à última pergunta com linguagem de atendimento, em até cerca de 200 palavras. Vá direto ao ponto, "
+    "explique siglas quando necessário e use parágrafos curtos em texto simples. Indique um próximo passo concreto quando couber.",
+    "O chat conduz o preenchimento de formulários separadamente. Evite pedir dados de contato, repetir perguntas de cadastro "
+    "ou afirmar que preencheu ou enviou uma solicitação.",
+]
+ESTILO_FORMAL = (
+    "Escreva uma resposta natural e completa (até cerca de 250 palavras). Comece reconhecendo a dúvida da pessoa; em seguida "
+    "explique com suas próprias palavras, de forma fluida. Quando ajudar a clareza, organize em passos ou tópicos curtos e "
+    "termine indicando o próximo passo prático (ex.: onde solicitar, quais documentos reunir)."
+)
 
 
 class RespostaModelo(BaseModel):
@@ -50,6 +60,7 @@ class RespostaN8N(BaseModel):
     modelo: str = Field(min_length=1, max_length=150)
     tokens_entrada: int = Field(ge=0)
     tokens_saida: int = Field(ge=0)
+    especialista: str | None = None  # Compatibilidade com o workflow anterior durante a atualização.
 
 
 @dataclass
@@ -81,20 +92,26 @@ def gerar_extrativo(consulta: str, busca: ResultadoBusca, formal: bool = False) 
         if frases:
             usadas.append(e)
             ref = f"{e.titulo}" + (f", p. {e.pagina}" if e.pagina else "")
-            linhas.append(f"• {' '.join(frases)} [Fonte: {ref}]")
+            citacao = f" [Fonte: {ref}]" if formal else ""
+            linhas.append(f"• {' '.join(frases)}{citacao}")
         if len(usadas) == 3:
             break
     if not usadas:
         return RespostaFundamentada(MSG_SEM_EVIDENCIA, [], False, True, "extrativo", llm.nome_modelo(),
                                     "Nenhuma frase dos trechos corresponde à pergunta.")
-    texto = ("Sou o TchapIA, assistente virtual. Encontrei estas orientações nas fontes oficiais do MTPrev "
-             "(trechos reproduzidos literalmente):\n" + "\n".join(linhas) +
-             "\nEsta é uma orientação geral; decisões sobre casos individuais dependem de análise humana.")
+    if formal:
+        texto = ("Sou o TchapIA, assistente virtual. Encontrei estas orientações nas fontes oficiais do MTPrev "
+                 "(trechos reproduzidos literalmente):\n" + "\n".join(linhas) +
+                 "\nEsta é uma orientação geral; decisões sobre casos individuais dependem de análise humana.")
+    else:
+        texto = ("Encontrei esta orientação nas fontes do MTPrev.\n\n" + "\n".join(linhas) +
+                 "\n\nA análise do seu caso é feita pela equipe do MTPrev.")
     return RespostaFundamentada(texto, usadas, True, False, "extrativo", llm.nome_modelo())
 
 
 def gerar(consulta: str, busca: ResultadoBusca, contexto_extra: str | None = None, formal: bool = False,
-          *, usar_n8n: bool = False, consulta_extrativa: str | None = None) -> RespostaFundamentada:
+          *, usar_n8n: bool = False, consulta_extrativa: str | None = None,
+          servico_codigo: str | None = None) -> RespostaFundamentada:
     if not busca.evidencias or not busca.suficiente:
         return RespostaFundamentada(MSG_SEM_EVIDENCIA, [], False, True, "sem_evidencia", llm.nome_modelo(), busca.motivo)
     consulta_extrativa = consulta_extrativa or consulta
@@ -106,22 +123,26 @@ def gerar(consulta: str, busca: ResultadoBusca, contexto_extra: str | None = Non
     entrada = (injecao.delimitar_nao_confiavel("PERGUNTA", minimizar_para_provedor(consulta)) + "\n\n" +
                (f"Contexto verificado pela aplicação: {contexto_extra}\n\n" if contexto_extra else "") + "\n\n".join(blocos))
     modo = "llm_rag_n8n" if usar_n8n else "llm_rag"
+    instrucoes = [*INSTRUCOES, ESTILO_FORMAL] if formal else [*INSTRUCOES, *ESTILO_CHAT]
     try:
         if usar_n8n:
-            envelope = n8n.gerar_resposta_chat(INSTRUCOES, entrada)
+            envelope = n8n.gerar_resposta_chat(instrucoes, entrada, servico_codigo=servico_codigo)
             saida_n8n = RespostaN8N.model_validate(envelope, strict=True)
+            if saida_n8n.especialista is not None and saida_n8n.especialista != (servico_codigo or "GERAL"):
+                raise ValueError("O n8n respondeu com um especialista diferente do serviço solicitado.")
             r = saida_n8n.conteudo
             preco_entrada, preco_saida = llm.PRECOS_REF.get(saida_n8n.modelo, (0.0, 0.0))
             base = dict(modo=modo, modelo=f"openai:{saida_n8n.modelo}", tokens_entrada=saida_n8n.tokens_entrada,
                         tokens_saida=saida_n8n.tokens_saida, custo_estimado_usd=round(
                             (saida_n8n.tokens_entrada * preco_entrada + saida_n8n.tokens_saida * preco_saida) / 1e6, 6))
         else:
-            saida = llm.executar_agente("previa_rag", INSTRUCOES, entrada, schema=RespostaModelo, tool_call_limit=1)
+            saida = llm.executar_agente("previa_rag", instrucoes, entrada, schema=RespostaModelo, tool_call_limit=1)
             r = RespostaModelo.model_validate(saida.conteudo)
             base = dict(modo=modo, modelo=saida.modelo, tokens_entrada=saida.tokens_entrada, tokens_saida=saida.tokens_saida,
                         custo_estimado_usd=saida.custo_estimado_usd)
     except Exception as e:
-        log.warning("falha_%s %s — usando modo extrativo", modo, type(e).__name__)
+        log.warning("falha_%s %s (servico=%s) — usando modo extrativo", modo, type(e).__name__,
+                    servico_codigo or "GERAL")
         resp = gerar_extrativo(consulta_extrativa, busca, formal)
         resp.avisos.append(f"Modelo indisponível ({type(e).__name__}); resposta em modo extrativo.")
         return resp

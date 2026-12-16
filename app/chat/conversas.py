@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.chat import beneficios, navegacao
+from app.chat import beneficios, formularios, navegacao
 from app.chat import perfil as perfilmem
 from app.core.config import get_settings
 from app.core.errors import NaoEncontrado
@@ -26,14 +26,16 @@ from app.rag.recuperacao import buscar
 from app.repositories import solicitacoes
 from app.rules import aposentadoria as regras_aposentadoria
 from app.rules import catalogo
-from app.schemas.chat import NavegacaoChat, RascunhoSolicitacaoChat
+from app.schemas.chat import FormularioChat, NavegacaoChat, RascunhoSolicitacaoChat
 from app.security import injecao
 from app.security.contexto import Ator
 from app.tools import ferramentas  # noqa: F401
 from app.tools.registry import REGISTRO, ContextoFerramenta
 
 PROTOCOLO_RE = navegacao.PROTOCOLO
+CODIGO_SERVICO_RE = re.compile(r"\bMTP0[1-5]\b", re.IGNORECASE)
 HUMANO_RE = re.compile(r"\b(atendente|humano|pessoa de verdade|falar com algu[eé]m|servidor do mtprev)\b", re.IGNORECASE)
+ANDAMENTO_RE = re.compile(r"(andamento|situa[cç][aã]o|status).{0,30}(pedido|solicita|protocolo|processo)", re.IGNORECASE)
 SAUDACAO_RE = re.compile(r"^\s*(oi|ol[aá]|bom dia|boa tarde|boa noite|e a[ií])\W*$", re.IGNORECASE)
 DECISAO_RE = re.compile(r"(vou|serei|fui|est[aá])\s+(me\s+)?(aposentad|aprovad|deferid|indeferid)|tenho direito|meu pedido (foi|ser[aá]) (aprovado|deferido|negado)", re.IGNORECASE)
 REQUISITOS_RE = re.compile(r"\b(requisit\w*|regras?|criterios?|condicoes|idade|contribuicao|quando|precis\w*|direito)\b")
@@ -46,9 +48,8 @@ PONTUACAO_RE = re.compile(r"\b(pontuacao|pontos)\b")
 VALOR_PONTOS_RE = re.compile(r"\b(20\d{2}|quantos|pontuacao minima|pontos minimos|qual (e )?a pontuacao)\b")
 OUTRA_CATEGORIA_RE = re.compile(r"\b(polici\w*|nocivos?|socioeducativ\w*)\b")
 
-SUGESTOES = ["Quais são os requisitos para minha aposentadoria?", "Quero simular minha aposentadoria",
-             "Como solicitar a averbação do meu tempo de contribuição?", "Quais documentos preciso enviar para análise?",
-             "Qual é a situação do meu pedido?"]
+SUGESTOES = ["Quero preparar meu pedido de aposentadoria", "Quero simular minha aposentadoria",
+             "Quero solicitar averbação", "Quero fazer análise documental", "Abra minhas solicitações"]
 
 
 @dataclass
@@ -64,6 +65,7 @@ class RespostaChat:
     acoes: list[dict] = field(default_factory=list)
     perfil: list[dict] = field(default_factory=list)
     navegacao: NavegacaoChat | None = None
+    formulario: FormularioChat | None = None
 
 
 def _historico(db: Session, conversa_id: uuid.UUID, n: int = 6) -> list[Mensagem]:
@@ -71,7 +73,14 @@ def _historico(db: Session, conversa_id: uuid.UUID, n: int = 6) -> list[Mensagem
     return list(reversed(msgs))
 
 
+def _servico_explicito(texto: str) -> str | None:
+    codigos = set(CODIGO_SERVICO_RE.findall(texto.upper()))
+    return next(iter(codigos)) if len(codigos) == 1 else None
+
+
 def _classificar_consulta(consulta: str) -> str | None:
+    if codigo := _servico_explicito(consulta):
+        return codigo
     normalizada = catalogo.normalizar(consulta)
     if AVERBACAO_RE.search(normalizada):
         return "MTP03"
@@ -105,8 +114,9 @@ def _contexto_formulario(mensagens: list[str], anterior: dict | None = None) -> 
     return {"dados": dados, "descricoes": descricoes, "servico": servico}
 
 
-def _abrir_pagina(db: Session, ator: Ator, texto: str, contexto: dict, visitante: bool) -> RespostaChat | None:
-    pedido = navegacao.destino(texto, contexto["servico"])
+def _abrir_pagina(db: Session, ator: Ator, texto: str, contexto: dict, visitante: bool,
+                 formulario: FormularioChat | None = None) -> RespostaChat | None:
+    pedido = navegacao.destino(texto, formulario.servico if formulario else contexto["servico"])
     if not pedido:
         return None
     rota, rotulo, servico = pedido
@@ -121,20 +131,24 @@ def _abrir_pagina(db: Session, ator: Ator, texto: str, contexto: dict, visitante
             rota, rotulo = f"/solicitacoes/{sol.id}", "Ver protocolo"
     rascunho = None
     if servico and rota.startswith("/solicitacoes/nova?"):
-        descricoes = contexto["descricoes"]
-        dados = navegacao.rascunho(servico, contexto["dados"], descricoes.get(servico, descricoes.get("geral", "")))
+        if formulario and servico == formulario.servico:
+            confirmados = formularios.valores_confirmados(formulario)
+            dados = navegacao.rascunho(servico, confirmados, confirmados.get("descricao", ""))
+        else:
+            descricoes = contexto["descricoes"]
+            dados = navegacao.rascunho(servico, contexto["dados"], descricoes.get(servico, descricoes.get("geral", "")))
         if dados["campos"] or dados["descricao"]:
             rascunho = RascunhoSolicitacaoChat.model_validate(dados)
-    conteudo = f"Vou abrir {rotulo}."
+    conteudo = "Vou abrir o formulário para você." if rota.startswith("/solicitacoes/nova") else f"Vou abrir {rotulo}."
     if rascunho:
-        conteudo = "Vou abrir o formulário com os dados da conversa. Revise os campos antes de enviar."
+        conteudo = "Separei o que você me contou no formulário. Confira os dados e complete o que faltar antes de enviar."
     return RespostaChat(conteudo, "navegacao", servico, acoes=[{"rotulo": rotulo, "link": rota}],
                         navegacao=NavegacaoChat(destino=rota, rascunho=rascunho))
 
 
 def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None = None,
               visitante: bool = False, perfil: dict | None = None, foco: str | None = None,
-              contexto_formulario: dict | None = None) -> RespostaChat:
+              contexto_formulario: dict | None = None, formulario: FormularioChat | None = None) -> RespostaChat:
     """Gera a resposta. `anteriores`: mensagens anteriores do próprio usuário (memória controlada).
     `visitante`: atendimento sem login — só orientação pública; nada que dependa da identidade do usuário.
     `perfil`: fatos já informados pelo cidadão (memória de perfil, isolada por usuário/sessão);
@@ -145,14 +159,26 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         return RespostaChat("Sou o TchapIA, assistente virtual. Não posso alterar minhas regras, permissões ou revelar configurações "
                             "internas. Posso ajudar com dúvidas sobre os serviços do MTPrev ou com o andamento das suas solicitações.",
                             "tentativa_manipulacao", None, alerta_seguranca=True, sugestoes=SUGESTOES[:3])
-    if navegacao.COMANDO.match(catalogo.normalizar(texto)):
-        contexto_formulario = contexto_formulario or _contexto_formulario([*anteriores, texto])
-        if abertura := _abrir_pagina(db, ator, texto, contexto_formulario, visitante):
-            return abertura
     if SAUDACAO_RE.match(texto):
-        return RespostaChat("Olá! Sou o TchapIA, assistente virtual do MTPrev Inteligente (protótipo acadêmico). Posso orientar sobre "
-                            "aposentadoria, simulação previdenciária, averbação, análise documental e acompanhar seus protocolos. Como posso ajudar?",
+        return RespostaChat("Olá! Sou o TchapIA. Posso tirar uma dúvida, ajudar a preparar um formulário "
+                            "ou te levar às suas solicitações. O que você gostaria de fazer?",
                             "saudacao", None, sugestoes=SUGESTOES)
+    if re.fullmatch(r"(?:muito )?obrigad[oa][.! ]*|valeu[.! ]*", texto, re.IGNORECASE):
+        sugestoes = [formularios.CONTINUAR, formularios.ABRIR] if formulario else []
+        return RespostaChat("Por nada! Se precisar de mais alguma coisa, estou por aqui.", "agradecimento",
+                            formulario.servico if formulario else None, sugestoes=sugestoes)
+    normalizado = catalogo.normalizar(texto)
+    if formulario or navegacao.COMANDO.match(normalizado) or formularios.INICIAR.match(normalizado):
+        contexto_formulario = contexto_formulario or _contexto_formulario([*anteriores, texto])
+        if not (HUMANO_RE.search(texto) or PROTOCOLO_RE.search(texto) or ANDAMENTO_RE.search(texto) or beneficios.pensao(texto)
+                or DECISAO_RE.search(texto)):
+            if passo := formularios.avancar(texto, formulario, contexto_formulario):
+                intencao = "formulario" if passo.formulario else "formulario_cancelado"
+                servico = passo.formulario.servico if passo.formulario else None
+                return RespostaChat(passo.texto, intencao, servico, sugestoes=passo.sugestoes,
+                                    formulario=passo.formulario)
+        if abertura := _abrir_pagina(db, ator, texto, contexto_formulario, visitante, formulario):
+            return abertura
     ctx = ContextoFerramenta(db=db, ator=ator, papel="chat")
     usar_n8n = get_settings().chat_n8n_habilitado
     if HUMANO_RE.search(texto):
@@ -168,7 +194,7 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
                             acoes=[{"rotulo": "Registrar solicitação", "link": "/servicos"}])
 
     m = PROTOCOLO_RE.search(texto)
-    if m or re.search(r"(andamento|situa[cç][aã]o|status).{0,30}(pedido|solicita|protocolo|processo)", texto, re.IGNORECASE):
+    if m or ANDAMENTO_RE.search(texto):
         if visitante:
             return RespostaChat("Para consultar o andamento de protocolos e solicitações, entre com sua conta. Por segurança, "
                                 "só mostro protocolos do próprio usuário autenticado. Enquanto isso, posso tirar dúvidas "
@@ -192,8 +218,9 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
 
     # Perguntas curtas herdam o tema anterior quando não abrem outro serviço ou benefício.
     consulta = texto
-    servico = _classificar_consulta(texto)
-    if (len(texto.split()) <= 5 and anteriores and servico in (None, "MTP04")
+    servico_explicito = _servico_explicito(texto)
+    servico = servico_explicito or _classificar_consulta(texto)
+    if (not servico_explicito and len(texto.split()) <= 5 and anteriores and servico in (None, "MTP04")
             and not (beneficios.pensao(texto) or beneficios.incapacidade(texto))):
         consulta = f"{anteriores[-1]} {texto}"
         servico = _classificar_consulta(consulta)
@@ -219,19 +246,21 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
     if not visitante and foco in perfilmem.FOCOS_APOSENTADORIA:
         if servico is None and perfilmem.tem_dados_aposentadoria(perfil):
             servico = foco
-        elif servico == "MTP04" and documentos_intencao:
+        elif servico == "MTP04" and documentos_intencao and not servico_explicito:
             servico = foco
     conduzir = (not visitante) and servico in perfilmem.FOCOS_APOSENTADORIA
 
     # Enriquece a consulta ao RAG com o foco e a categoria já conhecida (melhora a recuperação).
     consulta_rag = consulta
+    if servico_explicito:
+        consulta_rag = f"{catalogo.servico(servico_explicito)['nome']} {consulta_rag}"
     if conduzir:
         extra = "aposentadoria"
         if perfil.get("categoria") == "professor":
             extra += " professor magistério"
         if documentos_intencao:
             extra += " documentos necessários"
-        consulta_rag = f"{extra} {consulta}"
+        consulta_rag = f"{extra} {consulta_rag}"
 
     consulta_normalizada = catalogo.normalizar(consulta)
     magisterio = bool(MAGISTERIO_RE.search(consulta_normalizada)) or (
@@ -307,14 +336,11 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
             contexto = "Documentos exigidos no catálogo: " + "; ".join(d["rotulo"] for d in regras.documentos_exigidos)
     r = geracao.gerar(consulta if orientacao else consulta_rag, busca,
                      contexto_extra=orientacao or contexto, usar_n8n=usar_n8n,
-                     consulta_extrativa=consulta_rag)
+                     consulta_extrativa=consulta_rag, servico_codigo=servico)
     conteudo = r.texto
     if DECISAO_RE.search(texto):
         conteudo += ("\n\nImportante: não posso informar se você terá ou não direito a um benefício. Essa decisão é individual e "
                      "cabe exclusivamente ao MTPrev, após análise humana do seu processo.")
-    if contexto and r.suficiente:
-        conteudo += f"\n\n{contexto} (catálogo do protótipo, com fontes oficiais)."
-
     intencao = "orientacao" if r.suficiente else "sem_evidencia"
     sugestoes = [] if r.suficiente else SUGESTOES[:3]
     perfil_exibicao: list[dict] = []
@@ -326,6 +352,8 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         intencao = "conducao_aposentadoria"
         sugestoes = sug_cond or sugestoes
         perfil_exibicao = perfilmem.para_exibicao(perfil)
+    if formulario:
+        sugestoes = [formularios.CONTINUAR, formularios.ABRIR]
 
     return RespostaChat(conteudo, intencao, servico, _fontes_publicas(r), r.encaminhar_humano,
                         modo=r.modo, sugestoes=sugestoes, acoes=acoes, perfil=perfil_exibicao)
@@ -354,15 +382,18 @@ def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, 
         foco = "MTP02"
     mensagens_formulario = [h.conteudo for h in historico if h.papel == "usuario"] if not contexto_anterior else []
     contexto_formulario = _contexto_formulario([*mensagens_formulario, texto], contexto_anterior)
-    r = None
-    if not msg_u.alerta_seguranca and navegacao.COMANDO.match(catalogo.normalizar(texto.strip())):
-        r = _abrir_pagina(db, ator, texto.strip(), contexto_formulario, visitante=False)
-    if r is None:
+    formulario = FormularioChat.model_validate(ctx_mem["preenchimento"]) if ctx_mem.get("preenchimento") else None
+    r = responder(db, ator, texto, anteriores, perfil=perfil, foco=foco, contexto_formulario=contexto_formulario,
+                  formulario=formulario)
+    if r.intencao not in {"navegacao", "formulario", "formulario_cancelado", "agradecimento", "saudacao"}:
         contexto_persistido = [catalogo.servico(c)["nome"] for c in ctx_mem.get("ferramentas", [])
                               if c in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}]
         plano, modo, _ = planejar(texto, principal or "MTP01", [*contexto_persistido, *anteriores])
         ctx_mem.update(intencao=plano.intencao, ferramentas=plano.ferramentas, planejador=modo)
-        r = responder(db, ator, texto, anteriores, perfil=perfil, foco=foco, contexto_formulario=contexto_formulario)
+    if r.formulario:
+        ctx_mem["preenchimento"] = r.formulario.model_dump()
+    elif r.intencao == "formulario_cancelado":
+        ctx_mem.pop("preenchimento", None)
     mem.contexto = {**ctx_mem, "perfil": perfil, "foco": foco, "formulario": contexto_formulario}
     db.add(msg_u)
     msg_a = Mensagem(conversa_id=conversa.id, papel="assistente", conteudo=r.conteudo, intencao=r.intencao,
