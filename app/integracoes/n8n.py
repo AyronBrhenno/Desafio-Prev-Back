@@ -6,6 +6,8 @@ Dois sentidos:
   identificadores de negócio (protocolo, serviço, situação) — NUNCA dados pessoais.
 - Geração do chat: `gerar_resposta_chat()` aguarda a resposta do workflow com a pergunta
   e os trechos já tratados pelo gerador RAG.
+- Robô de investimento: `gerar_resposta_investimentos()` envia a pergunta e o ranking bancário público
+  ao workflow que executa o agente de investimentos.
 - Entrada (n8n → backend): `secret_valido()` valida o segredo compartilhado (comparação em tempo
   constante) nas rotas de callback usadas pelos workflows agendados (cron).
 
@@ -51,12 +53,20 @@ def emitir(evento: str, payload: dict) -> None:
 
 
 def gerar_resposta_chat(instrucoes: list[str], entrada: str) -> Any:
+    return _consultar_workflow("mtprev-chat-resposta", {"instrucoes": instrucoes, "entrada": entrada})
+
+
+def gerar_resposta_investimentos(pergunta: str, ranking: dict | None) -> Any:
+    return _consultar_workflow("mtprev-investimentos-perguntas", {"pergunta": pergunta, "ranking": ranking})
+
+
+def _consultar_workflow(caminho: str, payload: dict) -> Any:
     s = get_settings()
     if not s.n8n_webhook_base or not s.n8n_secret:
-        raise ValueError("Configure N8N_WEBHOOK_BASE e N8N_SECRET para a geração do chat.")
+        raise ValueError("Configure N8N_WEBHOOK_BASE e N8N_SECRET para consultar o workflow.")
     resposta = httpx.post(
-        f"{s.n8n_webhook_base.rstrip('/')}/mtprev-chat-resposta",
-        json={"instrucoes": instrucoes, "entrada": entrada},
+        f"{s.n8n_webhook_base.rstrip('/')}/{caminho}",
+        json=payload,
         headers={HEADER_SECRET: s.n8n_secret},
         timeout=s.ai_workflow_timeout_s,
     )
