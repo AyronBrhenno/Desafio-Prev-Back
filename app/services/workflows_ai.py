@@ -246,7 +246,7 @@ def executar_plano(ctx: ContextoFerramenta, sol, ferramentas: list[str], fingerp
     with SessionLocal.begin() as db:
         salvos = {}
         for codigo in ferramentas:
-            chave = hashlib.sha256(f"etapas-v2:{sol.solicitante_id}:{sol.id}:{codigo}:{fingerprint}".encode()).hexdigest()
+            chave = hashlib.sha256(f"etapas-v3:{sol.solicitante_id}:{sol.id}:{codigo}:{fingerprint}".encode()).hexdigest()
             j = db.scalar(select(JobWorkflow).where(JobWorkflow.chave == chave))
             if j is None:
                 j = JobWorkflow(chave=chave, ferramenta=codigo, usuario_id=sol.solicitante_id, sessao_id=sol.id,
