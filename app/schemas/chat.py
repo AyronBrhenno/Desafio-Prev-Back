@@ -55,6 +55,16 @@ class NavegacaoChat(BaseModel):
     rascunho: RascunhoSolicitacaoChat | None = None
 
 
+class RetomadaEncaminhamentoIn(BaseModel):
+    token: str = Field(min_length=1, max_length=100000)
+
+
+class EncaminhamentoOut(BaseModel):
+    conversa_id: uuid.UUID
+    solicitacao_id: uuid.UUID
+    protocolo: str
+
+
 class RespostaChatPublicaOut(BaseModel):
     conteudo: str
     transcricao: str | None = None
@@ -68,6 +78,7 @@ class RespostaChatPublicaOut(BaseModel):
     acoes: list[dict] = []
     navegacao: NavegacaoChat | None = None
     formulario: FormularioChat | None = None
+    retomada_encaminhamento: str | None = None
 
 
 class MensagemOut(Orm):

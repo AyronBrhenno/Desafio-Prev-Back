@@ -56,6 +56,8 @@ def decidir(db: Session, ator: Ator, solicitacao_id: uuid.UUID, decisao: str, ju
     m = minuta_vigente(db, sol.id)
     if m is None or m.situacao != "aguardando_revisao":
         raise Conflito("Não há minuta pendente de revisão.")
+    if not m.minuta_texto.strip():
+        raise Conflito("Redija e salve a resposta ao cidadão antes de registrar a decisão.")
     atendimento.exigir_dados_atualizados(db, sol, m)
     if m.versao != versao or m.hash_conteudo != hash_conteudo:
         raise Conflito("A minuta foi alterada desde que você a abriu. Recarregue e revise a versão atual.",

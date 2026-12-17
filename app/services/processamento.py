@@ -187,12 +187,12 @@ def identificar_pendencias(db: Session, sol: Solicitacao) -> dict:
     tipos_presentes = {d.tipo_documental for d in sol.documentos if d.status == "processado" and d.tipo_documental}
     orgao = []
     for req in catalogo.documentos_exigidos(sol.categoria, dados_simples):
-        if req["tipo"] in tipos_presentes:
+        if not req.get("obrigatorio", True) or req["tipo"] in tipos_presentes:
             continue
+        rotulo = catalogo.rotulo_tipo(req["tipo"])
         if req.get("responsavel") == "orgao_origem":
-            orgao.append(catalogo.rotulo_tipo(req["tipo"]))
-            continue
-        atuais[f"doc:{req['tipo']}"] = ("documento_ausente", f"Documento não identificado: {catalogo.rotulo_tipo(req['tipo'])}.",
+            orgao.append(rotulo)
+        atuais[f"doc:{req['tipo']}"] = ("documento_ausente", f"Documento não identificado: {rotulo}.",
                                         req.get("fonte"), True)
     for d in sol.documentos:
         if d.status == "erro":

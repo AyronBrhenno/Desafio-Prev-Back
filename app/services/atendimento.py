@@ -29,7 +29,8 @@ def exigir_dados_atualizados(db: Session, sol: Solicitacao, minuta: MinutaIndivi
 def acoes_disponiveis(db: Session, ator: Ator, sol: Solicitacao, minuta: MinutaIndividual | None) -> dict:
     alterados = dados_alterados_apos_minuta(db, sol, minuta)
     decidir = (ator.tem(P.REVISAO_INDIVIDUAL_DECIDIR) and sol.situacao == Situacao.AGUARDANDO_REVISAO
-               and minuta is not None and minuta.situacao == "aguardando_revisao" and not alterados)
+               and minuta is not None and bool(minuta.minuta_texto.strip())
+               and minuta.situacao == "aguardando_revisao" and not alterados)
     orientacoes = {
         Situacao.RECEBIDA: "O pedido foi recebido e aguarda processamento.",
         Situacao.EM_PROCESSAMENTO: "O TchapIA está organizando os dados e preparando a resposta. Aguarde a conclusão.",
@@ -49,6 +50,10 @@ def acoes_disponiveis(db: Session, ator: Ator, sol: Solicitacao, minuta: MinutaI
         "reprocessar": ator.tem(P.SOLICITACAO_REPROCESSAR) and sol.situacao in PERMITE_REPROCESSAR,
         "assumir": ator.tem(P.SOLICITACAO_ATRIBUIR) and sol.responsavel_id is None
                    and sol.situacao not in {Situacao.APROVADA, Situacao.RESPONDIDA},
-        "orientacao": ("Os dados foram corrigidos. Reprocesse o pedido para atualizar a resposta."
-                       if alterados else orientacoes[Situacao(sol.situacao)]),
+        "orientacao": (
+            "Os dados foram corrigidos. Reprocesse o pedido para atualizar a resposta." if alterados
+            else "Redija e salve a resposta ao cidadão. Depois, aprove a versão para publicá-la."
+            if minuta is not None and not minuta.minuta_texto.strip()
+            else orientacoes[Situacao(sol.situacao)]
+        ),
     }

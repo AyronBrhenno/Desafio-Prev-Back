@@ -16,7 +16,7 @@ from dataclasses import dataclass, field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.chat import beneficios, formularios, navegacao
+from app.chat import beneficios, encaminhamento, formularios, navegacao
 from app.chat import perfil as perfilmem
 from app.core.config import get_settings
 from app.core.errors import NaoEncontrado
@@ -220,12 +220,10 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
                                 "atendimento_humano", None,
                                 acoes=[{"rotulo": "Entrar", "link": "/entrar"}, {"rotulo": "Criar conta", "link": "/cadastro"}])
         if not pode_usar_servicos:
-            return RespostaChat("Registrei o encaminhamento desta conversa para a equipe.", "atendimento_humano",
-                                None, encaminhada_humano=True)
-        return RespostaChat("Entendi que você prefere atendimento humano. Registrei o encaminhamento desta conversa para a equipe. "
-                            "Você também pode registrar uma solicitação formal em 'Serviços', que gera protocolo e é analisada por servidor.",
-                            "atendimento_humano", None, encaminhada_humano=True,
-                            acoes=[{"rotulo": "Registrar solicitação", "link": "/servicos"}])
+            return RespostaChat("Use uma conta de cidadão para registrar um pedido de atendimento humano.",
+                                "atendimento_humano", None)
+        return RespostaChat("Entendi que você prefere atendimento humano.", "atendimento_humano",
+                            None, encaminhada_humano=True)
 
     m = PROTOCOLO_RE.search(texto)
     if m or ANDAMENTO_RE.search(texto):
@@ -472,6 +470,12 @@ def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, 
     formulario = FormularioChat.model_validate(ctx_mem["preenchimento"]) if ctx_mem.get("preenchimento") else None
     r = responder(db, ator, texto, anteriores, perfil=perfil, foco=foco, contexto_formulario=contexto_formulario,
                   formulario=formulario)
+    if r.encaminhada_humano:
+        r.encaminhada_humano = bool(texto.strip()) and ator.tem(P.SOLICITACAO_CRIAR) and not r.alerta_seguranca
+        if r.encaminhada_humano:
+            sol = encaminhamento.registrar(db, ator, conversa, texto, r.conteudo, r.servico, anteriores[-1] if anteriores else "")
+            r.conteudo += "\n\n" + encaminhamento.confirmacao(sol)
+            r.acoes = [{"rotulo": f"Acompanhar {sol.protocolo}", "link": f"/solicitacoes/{sol.id}"}, *r.acoes]
     if r.intencao not in {"navegacao", "formulario", "formulario_cancelado", "agradecimento", "saudacao"}:
         contexto_persistido = [catalogo.servico(c)["nome"] for c in ctx_mem.get("ferramentas", [])
                               if c in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}]

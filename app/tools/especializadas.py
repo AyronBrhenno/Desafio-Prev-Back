@@ -176,7 +176,7 @@ def analisar(codigo: str, ctx: ContextoFerramenta, entrada: EntradaMTP) -> Saida
     docs = catalogo.documentos_exigidos(servico_conferencia, valores) if servico_conferencia else []
     presentes = {d.tipo_documental for d in sol.documentos if d.status == "processado"}
     pendencias += [f"{codigo}: envie {catalogo.rotulo_tipo(d['tipo'])}." for d in docs
-                   if d.get("obrigatorio", True) and d.get("responsavel") != "orgao_origem" and d["tipo"] not in presentes]
+                   if d.get("obrigatorio", True) and d["tipo"] not in presentes]
     campos_conferencia = cfg_conferencia["campos"] if codigo == "MTP04" else campos
     extraidos = ctx.db.scalars(select(DadoExtraido).join(SolicitacaoDocumento)
         .where(DadoExtraido.solicitacao_id == sol.id, DadoExtraido.tipo == "campo",
