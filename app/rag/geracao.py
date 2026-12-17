@@ -24,7 +24,7 @@ from app.security.pii import minimizar_para_provedor
 log = logging.getLogger("mtprev.rag.geracao")
 
 MSG_SEM_EVIDENCIA = ("Não encontrei, nas fontes institucionais autorizadas, informação suficiente para responder com "
-                     "segurança. Sua dúvida será encaminhada para análise de um atendente humano.")
+                     "segurança.")
 
 INSTRUCOES = [
     "Você é o TchapIA, assistente virtual do protótipo acadêmico MTPrev Digital (não oficial). Fale como um atendente humano atencioso: acolhedor, empático e didático, em português brasileiro claro e acessível. Identifique-se como assistente virtual quando apropriado.",
