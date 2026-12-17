@@ -12,7 +12,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.api.deps import exigir, ip_cliente
-from app.chat import conversas
+from app.chat import conversas, encaminhamento
 from app.core.config import get_settings
 from app.core.database import get_db
 from app.core.errors import ArquivoInvalido, ErroAplicacao, NaoEncontrado
@@ -20,12 +20,14 @@ from app.models.chat import Conversa, Mensagem
 from app.processors import validacao
 from app.schemas.chat import (
     ConversaOut,
+    EncaminhamentoOut,
     FormularioChat,
     MensagemIn,
     MensagemOut,
     MensagemPublicaIn,
     NarracaoIn,
     RespostaChatPublicaOut,
+    RetomadaEncaminhamentoIn,
     TrocaOut,
 )
 from app.security import ratelimit
@@ -164,6 +166,15 @@ def _responder_publico(
         visitante=True,
         formulario=formulario,
     )
+    retomada = None
+    if texto.strip() and not r.alerta_seguranca and (r.encaminhada_humano or r.intencao == "atendimento_humano"):
+        retomada = encaminhamento.preparar_retomada(texto, anteriores, r.conteudo, r.servico, origem)
+        if r.intencao != "atendimento_humano":
+            r.conteudo += "\n\n" + encaminhamento.MENSAGEM_LOGIN
+        r.acoes = [
+            {"rotulo": "Entrar para encaminhar", "link": "/entrar?proximo=%2Fassistente"},
+            {"rotulo": "Criar conta", "link": "/cadastro"},
+        ]
     auditoria.registrar(
         db,
         "chat.mensagem_publica",
@@ -186,13 +197,14 @@ def _responder_publico(
         intencao=r.intencao,
         servico_codigo=r.servico,
         fontes=r.fontes,
-        encaminhada_humano=r.encaminhada_humano,
+        encaminhada_humano=False,
         alerta_seguranca=r.alerta_seguranca,
         modo_geracao=r.modo,
         sugestoes=r.sugestoes,
         acoes=r.acoes,
         navegacao=r.navegacao,
         formulario=None if r.intencao == "formulario_cancelado" else (r.formulario or formulario),
+        retomada_encaminhamento=retomada,
     )
 
 
@@ -224,6 +236,14 @@ async def enviar_audio_publico(
         raise ErroAplicacao("Não consegui retomar os dados do formulário.") from e
     texto = await _transcrever_upload(arquivo)
     return _responder_publico(db, request, texto, anteriores, "audio", transcricao=texto, formulario=estado)
+
+
+@router.post("/encaminhamentos/retomar", response_model=EncaminhamentoOut)
+def retomar_encaminhamento(dados: RetomadaEncaminhamentoIn, ator: Ator = Depends(exigir(P.SOLICITACAO_CRIAR)),
+                           db: Session = Depends(get_db)):
+    conversa, sol = encaminhamento.retomar(db, ator, dados.token)
+    db.commit()
+    return EncaminhamentoOut(conversa_id=conversa.id, solicitacao_id=sol.id, protocolo=sol.protocolo)
 
 
 @router.get("/audio/disponivel", summary="Indica se o servidor transcreve áudio")
