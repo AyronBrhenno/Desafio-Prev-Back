@@ -34,6 +34,7 @@ from app.schemas.revisoes import CorrecaoDadoIn
 from app.schemas.solicitacoes import (
     AnexoResultado,
     CriacaoOut,
+    DocumentoOut,
     HistoricoOut,
     PendenciaOut,
     RespostaPublicaOut,
@@ -67,8 +68,10 @@ def _detalhe(db: Session, s: Solicitacao, ator: Ator) -> SolicitacaoDetalhe:
     if cidadao and not ator.tem(P.MINUTA_LER):
         pend = [p for p in pend if p.visivel_cidadao]
     resposta = db.scalar(select(RespostaAprovada.id).where(RespostaAprovada.solicitacao_id == s.id, RespostaAprovada.invalidada_em.is_(None)))
+    removiveis = svc.anexos_removiveis(db, ator, s)
+    documentos = [DocumentoOut.model_validate(d).model_copy(update={"pode_remover": d.id in removiveis}) for d in s.documentos]
     return SolicitacaoDetalhe(**r.model_dump(), descricao=s.descricao, dados_informados=s.dados_informados or {},
-                              documentos=list(s.documentos), pendencias=[PendenciaOut.model_validate(p) for p in pend],
+                              documentos=documentos, pendencias=[PendenciaOut.model_validate(p) for p in pend],
                               pode_complementar=cidadao and s.situacao in {x.value for x in PERMITE_COMPLEMENTACAO},
                               resposta_disponivel=bool(resposta) and s.situacao == Situacao.RESPONDIDA.value,
                               possivel_duplicata=bool(s.possivel_duplicata_de) and not cidadao,
@@ -167,6 +170,21 @@ async def anexar(solicitacao_id: uuid.UUID, arquivos: list[UploadFile] = File(..
     if tarefa:
         fila.despachar(tarefa.id)
     return [AnexoResultado(**r) for r in res]
+
+
+@router.delete("/{solicitacao_id}/documentos/{documento_id}", response_model=SolicitacaoDetalhe)
+def remover_documento(solicitacao_id: uuid.UUID, documento_id: uuid.UUID,
+                      ator: Ator = Depends(exigir(P.SOLICITACAO_COMPLEMENTAR)), db: Session = Depends(get_db)):
+    sol = repo.obter(db, ator, solicitacao_id, para_atualizar=True)
+    svc.remover_anexo(db, ator, sol, documento_id)
+    tarefa = None
+    if sol.situacao == Situacao.EM_PROCESSAMENTO:
+        tarefa = fila.enfileirar(db, "reprocessar_complementacao", sol.id, documento_id)
+    db.commit()
+    if tarefa:
+        fila.despachar(tarefa.id)
+    db.expire_all()
+    return _detalhe(db, repo.obter(db, ator, solicitacao_id), ator)
 
 
 @router.post("/{solicitacao_id}/complementacoes", response_model=SolicitacaoDetalhe, status_code=201)

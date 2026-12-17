@@ -1,9 +1,9 @@
 """MTPREV.AI — agente coordenador contextual (RF11).
 
 Percepção: gatilho (tarefa), estado da solicitação, anexos e resultados das ferramentas.
-Decisão: plano contextual estruturado e ferramentas especializadas com alternativa determinística.
+Decisão: plano de execução dos serviços selecionados e ferramentas especializadas.
 Ação: somente via ferramentas dos registros (contratos, permissões, auditoria).
-O modelo de linguagem seleciona ferramentas e atua na geração; transições de
+O modelo de linguagem atua na geração; transições de
 estado, cálculos, permissões e liberação de respostas são decididos por código.
 """
 
@@ -19,14 +19,13 @@ from datetime import UTC, datetime
 from sqlalchemy import delete, select, text
 from sqlalchemy.orm import Session
 
-from app.agents.planejamento import memoria, ondas_autorizadas, planejar
+from app.agents.planejamento import memoria, ondas_autorizadas
 from app.ai import llm
 from app.core.config import get_settings
 from app.core.logging import correlation_id_var
 from app.domain.estados import Situacao
 from app.models.auditoria import ExecucaoAgente
 from app.models.operacional import Solicitacao
-from app.rules import catalogo
 from app.security.contexto import Ator
 from app.services import auditoria, telemetria
 from app.services import solicitacoes as svc
@@ -112,22 +111,14 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
         if injecao.suspeito(texto_contextual):
             telemetria.emitir("SECURITY_ALERT", {"protocolo": sol.protocolo, "motivo": "instrucoes_nao_confiaveis",
                 "categoria": "prompt_injection", "estado": "conteudo_isolado"}, execucao_id=exe.id, solicitacao_id=sol.id)
-            texto_contextual = catalogo.servico(sol.categoria)["nome"]
         mem = memoria(db, Ator.de(sol.solicitante_id, ["CIDADAO"]), sol.id, solicitacao_id=sol.id)
-        inicio_plano = time.perf_counter()
-        p, planejador, met = planejar(texto_contextual, sol.categoria,
-            anteriores=[catalogo.servico(c)["nome"] for c in (mem.contexto or {}).get("ferramentas", [])
-                        if c in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}],
-            adicionais=(sol.dados_informados or {}).get("servicos_adicionais", []))
-        mem.contexto = {"intencao": p.intencao, "ferramentas": p.ferramentas, "protocolo": sol.protocolo}
-        sol.dados_informados = {**(sol.dados_informados or {}), "servicos_adicionais": [c for c in p.ferramentas if c != sol.categoria]}
-        exe.plano = [*plano[:-2], *[c for onda in ondas_autorizadas(p.ferramentas) for c in onda], *plano[-2:]]
-        ctx.tokens_entrada += met.get("tokens_entrada", 0)
-        ctx.tokens_saida += met.get("tokens_saida", 0)
-        ctx.custo_usd += met.get("custo_estimado_usd", 0)
-        telemetria.emitir("INTENT_CLASSIFIED", {"protocolo": sol.protocolo, "intencao": p.intencao,
-            "ferramentas": p.ferramentas, "planejador": planejador, "duracao_ms": round((time.perf_counter() - inicio_plano) * 1000, 2),
-            **met}, execucao_id=exe.id, solicitacao_id=sol.id)
+        adicionais = (sol.dados_informados or {}).get("servicos_adicionais", [])
+        servicos = list(dict.fromkeys([sol.categoria, *adicionais]))
+        intencao = " + ".join(servicos)
+        mem.contexto = {"intencao": intencao, "ferramentas": servicos, "protocolo": sol.protocolo}
+        exe.plano = [*plano[:-2], *[c for onda in ondas_autorizadas(servicos) for c in onda], *plano[-2:]]
+        telemetria.emitir("INTENT_CLASSIFIED", {"protocolo": sol.protocolo, "intencao": intencao,
+            "ferramentas": servicos, "planejador": "servicos_selecionados"}, execucao_id=exe.id, solicitacao_id=sol.id)
         REGISTRO.executar(ctx, "validar_dados", {"solicitacao_id": sol.id})
         dup = REGISTRO.executar(ctx, "verificar_duplicidade", {"solicitacao_id": sol.id})
         pend = REGISTRO.executar(ctx, "identificar_pendencias", {"solicitacao_id": sol.id})
@@ -145,7 +136,7 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
             .where(VersaoDocumento.atual, DocumentoAcervo.ativo, DocumentoAcervo.status_autorizacao == "autorizado")
             .order_by(VersaoDocumento.hash)).all()
         fingerprint = hashlib.sha256((fingerprint + "".join(versoes_rag)).encode()).hexdigest()
-        analises = executar_plano(ctx, sol, p.ferramentas, fingerprint)
+        analises = executar_plano(ctx, sol, servicos, fingerprint)
         db.execute(delete(Pendencia).where(Pendencia.solicitacao_id == sol.id, Pendencia.chave.like("agente:%")))
         adicionais_pendentes = 0
         for analise in analises:
@@ -215,7 +206,7 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
 
 def processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str = "processar_solicitacao", tentativa: int = 1) -> dict:
     from app.core.database import engine
-    chave = int.from_bytes(solicitacao_id.bytes[:8], "big", signed=True)
+    chave = svc.chave_bloqueio_processamento(solicitacao_id)
     # O lock de sessão permanece durante commits e chamadas externas, sem bloquear callbacks n8n de leitura.
     with engine.connect() as lock:
         if not lock.scalar(text("SELECT pg_try_advisory_lock(:chave)"), {"chave": chave}):

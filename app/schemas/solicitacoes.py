@@ -21,6 +21,7 @@ class DocumentoOut(Orm):
     origem: str
     criado_em: datetime
     sha256: str
+    pode_remover: bool = False
 
 
 class PendenciaOut(Orm):
