@@ -29,10 +29,11 @@ from app.repositories import solicitacoes as repo
 from app.rules import catalogo
 from app.security.contexto import Ator
 from app.security.rbac import P
-from app.services import auditoria, notificacoes, storage
+from app.services import auditoria, notificacoes, processamento, storage
 
 log = logging.getLogger("mtprev.solicitacoes")
 FINAIS = {Situacao.RESPONDIDA.value}
+SITUACOES_REMOVER_ANEXO = PERMITE_COMPLEMENTACAO | {Situacao.AGUARDANDO_REVISAO}
 
 
 def gerar_protocolo(db: Session, ano: int | None = None) -> str:
@@ -86,7 +87,7 @@ def _validar_campos(servico: dict, dados: dict) -> dict:
     """Valida tipos dos campos informados. Ausências viram pendência no processamento (não bloqueiam o registro)."""
     erros = {}
     extras = dados.get("servicos_adicionais", [])
-    if not isinstance(extras, list) or len(extras) > 4 or any(c not in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"} for c in extras):
+    if not isinstance(extras, list) or len(extras) > 4 or any(not isinstance(c, str) or c not in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"} for c in extras):
         return {"servicos_adicionais": "Selecione somente serviços MTP01–MTP05."}
     campos = {c["nome"]: c for cfg in [servico, *(catalogo.servico(cod) for cod in extras)] for c in cfg["campos"]}
     nomes = set(campos) | {"servicos_adicionais"}
@@ -195,9 +196,57 @@ def anexar(db: Session, ator: Ator, sol: Solicitacao, nome: str, conteudo: bytes
 
 def _pendencia(db: Session, sol: Solicitacao, chave: str, tipo: str, descricao: str, fonte: str | None = None,
                visivel: bool = True) -> None:
-    if db.scalar(select(Pendencia.id).where(Pendencia.solicitacao_id == sol.id, Pendencia.chave == chave)) is None:
+    pendencia = db.scalar(select(Pendencia).where(Pendencia.solicitacao_id == sol.id, Pendencia.chave == chave))
+    if pendencia is None:
         db.add(Pendencia(solicitacao_id=sol.id, chave=chave, tipo=tipo, descricao=descricao, fonte=fonte, visivel_cidadao=visivel))
-        db.flush()
+    elif pendencia.situacao == "cancelada":
+        pendencia.situacao, pendencia.resolvida_em, pendencia.descricao = "aberta", None, descricao
+    db.flush()
+
+
+def chave_bloqueio_processamento(solicitacao_id: uuid.UUID) -> int:
+    return int.from_bytes(solicitacao_id.bytes[:8], "big", signed=True)
+
+
+def anexos_removiveis(db: Session, ator: Ator, sol: Solicitacao) -> set[uuid.UUID]:
+    if sol.solicitante_id != ator.usuario_id or not ator.tem(P.SOLICITACAO_COMPLEMENTAR) or sol.situacao not in SITUACOES_REMOVER_ANEXO:
+        return set()
+    candidatos = [d for d in sol.documentos if d.status in ("processado", "erro", "rejeitado")]
+    if not candidatos:
+        return set()
+    adicionais = (sol.dados_informados or {}).get("servicos_adicionais", [])
+    servicos = {sol.categoria, *adicionais}
+    dados = {campo: dado.valor for campo, dado in processamento.consolidar_dados(db, sol).items()}
+    obrigatorios = {req["tipo"] for codigo in servicos for req in catalogo.documentos_exigidos(codigo, dados)
+                    if req.get("obrigatorio", True)}
+    return {d.id for d in candidatos if d.status != "processado" or d.tipo_documental not in obrigatorios}
+
+
+def remover_anexo(db: Session, ator: Ator, sol: Solicitacao, documento_id: uuid.UUID) -> None:
+    if sol.solicitante_id != ator.usuario_id:
+        raise AcessoNegado("Somente o solicitante pode remover documentos.")
+    doc = next((d for d in sol.documentos if d.id == documento_id), None)
+    if doc is None:
+        raise NaoEncontrado("Documento não encontrado.")
+    if documento_id not in anexos_removiveis(db, ator, sol):
+        raise Conflito("Este arquivo está em análise, atende a um requisito obrigatório ou não pode ser removido nesta etapa.")
+    if not db.scalar(text("SELECT pg_try_advisory_xact_lock(:chave)"), {"chave": chave_bloqueio_processamento(sol.id)}):
+        raise Conflito("A análise está em execução. Aguarde um momento e tente novamente.")
+
+    # O original é endereçado por conteúdo e pode ser usado em outros protocolos.
+    db.delete(doc)
+    chaves = (f"arquivo_rejeitado:{doc.sha256[:16]}", f"ilegivel:{doc.sha256[:16]}")
+    pendencias = db.scalars(select(Pendencia).where(Pendencia.solicitacao_id == sol.id, Pendencia.chave.in_(chaves),
+                                                    Pendencia.situacao == "aberta"))
+    for pendencia in pendencias:
+        pendencia.situacao, pendencia.resolvida_em = "cancelada", datetime.now(UTC)
+    descricao = f"Anexo removido pelo solicitante: {doc.nome_original}."
+    if sol.situacao != Situacao.RECEBIDA:
+        transitar(db, sol, Situacao.EM_PROCESSAMENTO, "documento_removido", descricao, ator)
+    else:
+        registrar_historico(db, sol, "documento_removido", descricao, ator)
+    auditoria.registrar(db, "documento.removido", "documento", documento_id, usuario_id=ator.usuario_id, protocolo=sol.protocolo,
+                        detalhes={"sha256": doc.sha256, "status": doc.status, "tipo_documental": doc.tipo_documental})
 
 
 def complementar(db: Session, ator: Ator, solicitacao_id: uuid.UUID, texto: str, dados: dict,
@@ -210,19 +259,31 @@ def complementar(db: Session, ator: Ator, solicitacao_id: uuid.UUID, texto: str,
         raise Conflito(f"Complementação não permitida na situação '{ROTULOS[Situacao(sol.situacao)]}'.")
     cfg = catalogo.servico(sol.categoria) or {"campos": []}
     dados = dict(dados or {})
-    dados["servicos_adicionais"] = (sol.dados_informados or {}).get("servicos_adicionais", [])
+    adicionais_atuais = (sol.dados_informados or {}).get("servicos_adicionais", [])
+    adicionais = dados.setdefault("servicos_adicionais", adicionais_atuais)
     erros = _validar_campos(cfg, dados)
     if erros:
         raise ErroAplicacao("Há campos inválidos na complementação.", {"campos": erros})
+    if not set(adicionais).issubset(adicionais_atuais):
+        raise ErroAplicacao("Na complementação, você pode desmarcar serviços adicionais do pedido.")
+    removidos = sorted(set(adicionais_atuais) - set(adicionais))
+    if not removidos:
+        dados.pop("servicos_adicionais")
+    elif not db.scalar(text("SELECT pg_try_advisory_xact_lock(:chave)"), {"chave": chave_bloqueio_processamento(sol.id)}):
+        raise Conflito("A análise está em execução. Aguarde um momento e tente novamente.")
     if not (texto or "").strip() and not dados and not arquivos:
         raise ErroAplicacao("Informe um texto, dados ou documentos para complementar.")
     if dados:
         sol.dados_informados = {**(sol.dados_informados or {}), **dados}
     db.add(Complementacao(solicitacao_id=sol.id, usuario_id=ator.usuario_id, texto=(texto or "")[:5000], dados=dados))
     resultados = [anexar(db, ator, sol, n, c, origem="complementacao") for n, c in arquivos]
-    registrar_historico(db, sol, "complementacao", "Cidadão enviou complementação de informações.", ator)
+    if removidos and sol.situacao != Situacao.RECEBIDA:
+        transitar(db, sol, Situacao.EM_PROCESSAMENTO, "complementacao", "A análise será refeita com os serviços selecionados.", ator)
+    else:
+        registrar_historico(db, sol, "complementacao", "Cidadão enviou complementação de informações.", ator)
     auditoria.registrar(db, "solicitacao.complementada", "solicitacao", sol.id, usuario_id=ator.usuario_id,
-                        protocolo=sol.protocolo, detalhes={"campos": sorted(dados), "anexos": len(arquivos)})
+                        protocolo=sol.protocolo, detalhes={"campos": sorted(dados), "anexos": len(arquivos),
+                                                          "servicos_adicionais_removidos": removidos})
     return sol, resultados
 
 

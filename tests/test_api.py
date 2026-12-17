@@ -14,9 +14,9 @@ AVERBACAO = {"regime_origem": "INSS", "periodo_inicio": "2005-01-01", "periodo_f
 DOCS_AVERB = [d["tipo"] for d in catalogo.documentos_exigidos("MTP03", AVERBACAO) if d.get("responsavel") != "orgao_origem"]
 
 
-def _criar(s, servico="MTP03", dados=None, docs=DOCS_AVERB, chave=None):
+def _criar(s, servico="MTP03", dados=None, docs=DOCS_AVERB, chave=None, descricao="Solicitação fictícia criada pelos testes automatizados."):
     arquivos = [("arquivos", (*_doc(t), "text/plain")) for t in docs]
-    r = s.post("/solicitacoes", data={"servico": servico, "descricao": "Solicitação fictícia criada pelos testes automatizados.",
+    r = s.post("/solicitacoes", data={"servico": servico, "descricao": descricao,
                                       "dados": json.dumps(dados if dados is not None else AVERBACAO)},
                files=arquivos or None, headers={"Idempotency-Key": chave or str(uuid.uuid4())})
     assert r.status_code == 201, r.text
@@ -137,6 +137,102 @@ def test_fluxo_completo_aprovacao(como):
     assert not {"verificacoes", "dados_extraidos", "modelo", "revisao"} & set(pub)
     hist = [h["evento"] for h in cid.get(f"/solicitacoes/{sol['id']}/historico").json()]
     assert "processamento_iniciado" in hist and len(hist) >= 4
+
+
+def test_averbacao_para_futura_aposentadoria_nao_inclui_outro_servico(como):
+    cid = como("diego")
+    descricao = "Quero averbar meu tempo no INSS para usar numa futura aposentadoria."
+    sol = _criar(cid, descricao=descricao)
+    assert not sol["dados_informados"].get("servicos_adicionais")
+    assert sol["situacao"] == "AGUARDANDO_REVISAO", sol
+
+
+def test_complementacao_permite_retirar_aposentadoria_de_pedido_de_averbacao(como):
+    cid = como("diego")
+    sol = _criar(cid, dados={**AVERBACAO, "servicos_adicionais": ["MTP01"]},
+                 descricao="Quero averbar meu tempo no INSS para usar numa futura aposentadoria.")
+    assert sol["situacao"] == "AGUARDANDO_COMPLEMENTACAO", sol
+    assert any(p["fonte"] == "MTP01" and p["situacao"] == "aberta" for p in sol["pendencias"])
+
+    rota = f"/solicitacoes/{sol['id']}/complementacoes"
+    r = cid.post(rota, data={"dados": json.dumps({"servicos_adicionais": ["MTP02"]})})
+    assert r.status_code == 400, r.text
+    r = cid.post(rota, data={"dados": json.dumps({"servicos_adicionais": []})})
+    assert r.status_code == 201, r.text
+    atualizado = r.json()
+    assert atualizado["dados_informados"]["servicos_adicionais"] == []
+    assert atualizado["situacao"] == "AGUARDANDO_REVISAO", atualizado
+    assert atualizado["pendencias_abertas"] == 0
+
+
+def test_remover_anexo_ilegivel_reprocessa_sem_remover_obrigatorios(como, monkeypatch):
+    from io import BytesIO
+
+    from PIL import Image
+
+    from app.processors import extracao
+
+    extrair = extracao.extrair
+
+    def extrair_com_imagem_ilegivel(formato, *args, **kwargs):
+        if formato == "imagem":
+            return extracao.ResultadoExtracao(metodo="ocr", erro="Imagem sem texto legível.")
+        return extrair(formato, *args, **kwargs)
+
+    monkeypatch.setattr(extracao, "extrair", extrair_com_imagem_ilegivel)
+    cid = como("diego")
+    dados = {"tipo_aposentadoria": "voluntaria", "email_contato": "cidadao@example.com",
+             "telefone_contato": "65912345678", "orgao_origem": "Secretaria de teste"}
+    obrigatorios = ["vida_funcional", "declaracao_ferias_licenca"]
+    arquivos = [("arquivos", (*_doc(tipo), "text/plain")) for tipo in obrigatorios]
+    imagem = BytesIO()
+    Image.new("RGB", (20, 20), "white").save(imagem, format="PNG")
+    arquivos.append(("arquivos", ("imagem.png", imagem.getvalue(), "image/png")))
+    resposta = cid.post("/solicitacoes", data={"servico": "MTP01", "descricao": "Solicito minha aposentadoria voluntária.",
+                                               "dados": json.dumps(dados)}, files=arquivos)
+    assert resposta.status_code == 201, resposta.text
+    sol = resposta.json()["solicitacao"]
+    assert sol["situacao"] == "AGUARDANDO_COMPLEMENTACAO", sol
+    docs = {d["tipo_documental"]: d for d in sol["documentos"]}
+    base = f"/solicitacoes/{sol['id']}/documentos"
+    for tipo in obrigatorios:
+        assert not docs[tipo]["pode_remover"]
+        assert cid.delete(f"{base}/{docs[tipo]['id']}").status_code == 409
+    anexo = f"{base}/{docs[None]['id']}"
+    assert docs[None]["status"] == "erro" and docs[None]["pode_remover"]
+    assert como("cidadao2").delete(anexo).status_code == 404
+
+    resposta = cid.delete(anexo)
+    assert resposta.status_code == 200, resposta.text
+    atualizado = resposta.json()
+    assert atualizado["situacao"] == "AGUARDANDO_REVISAO", atualizado
+    assert {d["tipo_documental"] for d in atualizado["documentos"]} == set(obrigatorios)
+    assert atualizado["pendencias_abertas"] == 0
+    assert cid.get(f"{anexo}/arquivo").status_code == 404
+
+
+def test_remover_documento_obrigatorio_com_erro_mantem_exigencia(como, db):
+    from app.models.operacional import SolicitacaoDocumento
+
+    cid = como("diego")
+    sol = _criar(cid)
+    ctc = next(doc for doc in sol["documentos"] if doc["tipo_documental"] == "ctc")
+    assert not ctc["pode_remover"]
+
+    doc = db.get(SolicitacaoDocumento, uuid.UUID(ctc["id"]))
+    doc.status, doc.erro = "erro", "Falha de integridade ao ler a CTC."
+    db.commit()
+
+    protocolo = f"/solicitacoes/{sol['id']}"
+    detalhe = cid.get(protocolo).json()
+    assert next(d for d in detalhe["documentos"] if d["id"] == ctc["id"])["pode_remover"]
+    resposta = cid.delete(f"{protocolo}/documentos/{ctc['id']}")
+    assert resposta.status_code == 200, resposta.text
+    atualizado = resposta.json()
+    assert atualizado["situacao"] == "AGUARDANDO_COMPLEMENTACAO", atualizado
+    assert all(d["id"] != ctc["id"] for d in atualizado["documentos"])
+    assert any(p["tipo"] == "documento_ausente" and p["situacao"] == "aberta"
+               and catalogo.rotulo_tipo("ctc") in p["descricao"] for p in atualizado["pendencias"])
 
 
 def test_pendencias_complementacao_e_reprocessamento(como):
