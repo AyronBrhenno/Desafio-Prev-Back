@@ -53,6 +53,11 @@ class ArquivoInvalido(ErroAplicacao):
     codigo = "arquivo_invalido"
 
 
+class LinguagemOfensiva(ErroAplicacao):
+    status_code = status.HTTP_422_UNPROCESSABLE_CONTENT
+    codigo = "linguagem_ofensiva"
+
+
 class LimiteExcedido(ErroAplicacao):
     status_code = status.HTTP_429_TOO_MANY_REQUESTS
     codigo = "limite_excedido"

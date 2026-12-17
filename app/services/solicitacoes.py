@@ -10,7 +10,7 @@ from sqlalchemy import func, select, text
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
-from app.core.errors import AcessoNegado, ArquivoInvalido, Conflito, ErroAplicacao, NaoEncontrado
+from app.core.errors import AcessoNegado, ArquivoInvalido, Conflito, ErroAplicacao, LinguagemOfensiva, NaoEncontrado
 from app.core.logging import correlation_id_var
 from app.domain.estados import PERMITE_COMPLEMENTACAO, ROTULOS, Situacao, validar_transicao
 from app.integracoes import n8n
@@ -27,6 +27,7 @@ from app.processors import validacao
 from app.processors.normalizacao import validar_campo
 from app.repositories import solicitacoes as repo
 from app.rules import catalogo
+from app.security import moderacao
 from app.security.contexto import Ator
 from app.security.rbac import P
 from app.services import auditoria, notificacoes, processamento, storage
@@ -110,6 +111,8 @@ def criar(db: Session, ator: Ator, codigo_servico: str, descricao: str, dados: d
           chave_idempotencia: str | None = None) -> tuple[Solicitacao, list[dict], bool]:
     """Registra a solicitação e anexos numa transação. Retorna (solicitação, resultado_anexos, criada?)."""
     ator.exigir(P.SOLICITACAO_CRIAR)
+    if moderacao.contem_ofensa(descricao, dados):
+        raise LinguagemOfensiva(moderacao.AVISO)
     if chave_idempotencia:
         existente = db.scalar(select(Solicitacao).where(Solicitacao.solicitante_id == ator.usuario_id,
                                                         Solicitacao.chave_idempotencia == chave_idempotencia))

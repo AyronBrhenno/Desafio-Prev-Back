@@ -30,7 +30,7 @@ from app.schemas.chat import (
     RetomadaEncaminhamentoIn,
     TrocaOut,
 )
-from app.security import ratelimit
+from app.security import moderacao, ratelimit
 from app.security.contexto import Ator
 from app.security.rbac import P
 from app.services import auditoria, metricas_chat
@@ -160,13 +160,14 @@ def _responder_publico(
 ) -> RespostaChatPublicaOut:
     ip = ip_cliente(request)
     ratelimit.verificar(f"chat-publico:{ip}", get_settings().rate_limit_chat_por_minuto)
+    anteriores = [mensagem[:4000] for mensagem in anteriores[-6:] if not moderacao.contem_ofensa(mensagem[:4000])]
     visitante = Ator(None, ("VISITANTE",), ip, "visitante")
     with metricas_chat.capturar() as metricas:
         r = conversas.responder(
             db,
             visitante,
-            texto[:4000],
-            [a[:4000] for a in anteriores[-6:]],
+            texto,
+            anteriores,
             visitante=True,
             formulario=formulario,
         )

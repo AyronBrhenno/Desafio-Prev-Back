@@ -346,9 +346,11 @@ def test_chat_encerrar_e_audio(como, client, monkeypatch):
     cid = como("diego")
     conv = cid.post("/chat/conversas").json()
     # áudio: transcrição simulada (o provedor real é desligado nos testes)
+    texto_audio = "Quais documentos para averbação de tempo de contribuição?"
+
     def falso(conteudo, nome="audio"):
         r = ResultadoExtracao(metodo="teste")
-        r.trechos.append(Trecho("transcricao", "Quais documentos para averbação de tempo de contribuição?", linha=1, metodo="teste"))
+        r.trechos.append(Trecho("transcricao", texto_audio, linha=1, metodo="teste"))
         return r
     monkeypatch.setattr(transcricao, "transcrever", falso)
     wav = b"RIFF$\x00\x00\x00WAVEfmt \x10\x00\x00\x00\x01\x00\x01\x00@\x1f\x00\x00\x80>\x00\x00\x02\x00\x10\x00data\x00\x00\x00\x00"
@@ -357,7 +359,14 @@ def test_chat_encerrar_e_audio(como, client, monkeypatch):
     assert r.json()["mensagem_usuario"]["origem"] == "audio" and r.json()["resposta"]["fontes"]
     r = client.post("/api/v1/chat/publico/audio", files={"arquivo": ("msg.wav", wav, "audio/wav")}, headers={"X-Requested-With": "XMLHttpRequest"})
     assert r.status_code == 200, r.text
-    assert r.json()["transcricao"] == "Quais documentos para averbação de tempo de contribuição?"
+    assert r.json()["transcricao"] == texto_audio
+    texto_audio = "Quero falar com um atendente humano. " * 150 + "Seu babaca."
+    total = cid.get("/solicitacoes").json()["total"]
+    r = cid.post(f"/chat/conversas/{conv['id']}/audio", files={"arquivo": ("msg.wav", wav, "audio/wav")})
+    assert r.status_code == 201 and r.json()["resposta"]["intencao"] == "linguagem_ofensiva"
+    r = client.post("/api/v1/chat/publico/audio", files={"arquivo": ("msg.wav", wav, "audio/wav")}, headers=H)
+    assert r.status_code == 200 and r.json()["intencao"] == "linguagem_ofensiva"
+    assert not r.json()["retomada_encaminhamento"] and cid.get("/solicitacoes").json()["total"] == total
     # ditado pelo navegador chega como texto marcado como áudio
     r = cid.post(f"/chat/conversas/{conv['id']}/mensagens", json={"conteudo": "averbação de tempo", "origem": "audio"}).json()
     assert r["mensagem_usuario"]["origem"] == "audio"
@@ -431,6 +440,73 @@ def test_chat_sem_evidencia_abre_protocolo_para_resposta_do_gestor(client, como)
     assert dialogo["resposta"]["encaminhada_humano"]
     assert gestor.get(f"{acao['link']}/analise").json()["solicitacao"]["situacao"] == "AGUARDANDO_REVISAO"
     assert cid.post(enviar, json={"conteudo": pergunta}).json()["acoes"][0] == acao
+
+
+def test_chat_avisa_antes_de_encaminhar_mensagem_ofensiva(como, monkeypatch):
+    from app.agents import planejamento
+
+    cid = como("diego")
+    total = cid.get("/solicitacoes").json()["total"]
+    conversa = cid.post("/chat/conversas").json()
+    rota = f"/chat/conversas/{conversa['id']}/mensagens"
+    ofensiva = "Quero falar com um atendente, seus IDIOTAS!"
+
+    def nao_planejar(*args, **kwargs):
+        pytest.fail("A mensagem bloqueada chegou ao planejador.")
+
+    with monkeypatch.context() as m:
+        m.setattr(planejamento, "planejar", nao_planejar)
+        r = cid.post(rota, json={"conteudo": ofensiva, "origem": "audio"})
+
+    assert r.status_code == 201, r.text
+    troca = r.json()
+    assert troca["resposta"]["intencao"] == "linguagem_ofensiva"
+    assert troca["resposta"]["alerta_seguranca"] and not troca["resposta"]["encaminhada_humano"]
+    assert "reformule" in troca["resposta"]["conteudo"]
+    assert ofensiva not in cid.get(rota).text and not troca["acoes"]
+    assert cid.get("/solicitacoes").json()["total"] == total
+
+    r = cid.post(rota, json={"conteudo": "Quero falar com um atendente humano, por favor."})
+    assert r.status_code == 201 and r.json()["resposta"]["encaminhada_humano"]
+    assert cid.get("/solicitacoes").json()["total"] == total + 1
+
+
+def test_chat_publico_descarta_ofensa_do_contexto_e_bloqueia_retomada_antiga(client, como):
+    from app.chat import encaminhamento
+
+    rota = "/api/v1/chat/publico/mensagens"
+    ofensiva = "Atendente, voce\u200b é um LÍXO."
+    r = client.post(rota, json={"conteudo": ofensiva}, headers=H)
+    assert r.status_code == 200
+    assert r.json()["intencao"] == "linguagem_ofensiva"
+    assert not r.json()["retomada_encaminhamento"]
+
+    cid = como("diego")
+    total = cid.get("/solicitacoes").json()["total"]
+    token_antigo = encaminhamento.preparar_retomada(ofensiva, [], "Vou encaminhar.", None, "texto")
+    r = cid.post("/chat/encaminhamentos/retomar", json={"token": token_antigo})
+    assert r.status_code == 422 and r.json()["erro"]["codigo"] == "linguagem_ofensiva"
+    assert cid.get("/solicitacoes").json()["total"] == total
+
+    r = client.post(rota, json={"conteudo": "Quero falar com um atendente humano.",
+                               "anteriores": [ofensiva]}, headers=H)
+    token = r.json()["retomada_encaminhamento"]
+    assert token
+    assert cid.post("/chat/encaminhamentos/retomar", json={"token": token}).status_code == 200
+
+
+@pytest.mark.parametrize(("descricao", "dados"), [
+    ("Quero solicitar averbação, seu IMBECIL.", AVERBACAO),
+    ("Solicito averbação de tempo de contribuição.", {**AVERBACAO, "observacoes": ["Que merda!"]}),
+])
+def test_portal_bloqueia_ofensa_antes_de_gerar_protocolo(como, descricao, dados):
+    cid = como("diego")
+    total = cid.get("/solicitacoes").json()["total"]
+    r = cid.post("/solicitacoes", data={"servico": "MTP03", "descricao": descricao, "dados": json.dumps(dados)})
+    assert r.status_code == 422, r.text
+    assert r.json()["erro"]["codigo"] == "linguagem_ofensiva"
+    assert "Nenhum protocolo foi criado" in r.json()["erro"]["mensagem"]
+    assert cid.get("/solicitacoes").json()["total"] == total
 
 
 # ------------------------------------------------------------------ gestão

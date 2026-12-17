@@ -28,7 +28,7 @@ from app.repositories import solicitacoes
 from app.rules import aposentadoria as regras_aposentadoria
 from app.rules import catalogo
 from app.schemas.chat import FormularioChat, NavegacaoChat, RascunhoSolicitacaoChat
-from app.security import injecao
+from app.security import injecao, moderacao
 from app.security.contexto import Ator
 from app.services import metricas_chat
 from app.security.rbac import P
@@ -160,6 +160,10 @@ def _abrir_pagina(db: Session, ator: Ator, texto: str, contexto: dict, visitante
                         navegacao=NavegacaoChat(destino=rota, rascunho=rascunho), jornada=jornada)
 
 
+def _alerta_linguagem() -> RespostaChat:
+    return RespostaChat(moderacao.AVISO, "linguagem_ofensiva", None, alerta_seguranca=True)
+
+
 def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None = None,
               visitante: bool = False, perfil: dict | None = None, foco: str | None = None,
               contexto_formulario: dict | None = None, formulario: FormularioChat | None = None) -> RespostaChat:
@@ -168,6 +172,9 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
     `perfil`: fatos já informados pelo cidadão (memória de perfil, isolada por usuário/sessão);
     `foco`: serviço em curso no atendimento, para dar continuidade a aposentadoria/simulação."""
     texto = texto.strip()
+    if moderacao.contem_ofensa(texto):
+        return _alerta_linguagem()
+    texto = texto[:4000]
     anteriores = anteriores or []
     pode_usar_servicos = visitante or ator.tem(P.SOLICITACAO_CRIAR)
     if not pode_usar_servicos:
@@ -444,7 +451,21 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
                         modo=r.modo, sugestoes=sugestoes, acoes=acoes, perfil=perfil_exibicao)
 
 
+def _persistir_troca(db: Session, msg_u: Mensagem, r: RespostaChat) -> Mensagem:
+    msg_a = Mensagem(conversa_id=msg_u.conversa_id, papel="assistente", conteudo=r.conteudo, intencao=r.intencao,
+                     servico_codigo=r.servico, fontes=r.fontes, encaminhada_humano=r.encaminhada_humano,
+                     alerta_seguranca=r.alerta_seguranca, modo_geracao=r.modo)
+    db.add_all([msg_u, msg_a])
+    db.flush()
+    return msg_a
+
+
 def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, origem: str = "texto") -> tuple[Mensagem, Mensagem, RespostaChat]:
+    if moderacao.contem_ofensa(texto):
+        msg_u = Mensagem(conversa_id=conversa.id, papel="usuario", conteudo="[Mensagem bloqueada por linguagem ofensiva.]",
+                         origem=origem, alerta_seguranca=True)
+        r = _alerta_linguagem()
+        return msg_u, _persistir_troca(db, msg_u, r), r
     texto = texto[:4000]
     msg_u = Mensagem(conversa_id=conversa.id, papel="usuario", conteudo=texto, origem=origem,
                      alerta_seguranca=injecao.suspeito(texto))
@@ -453,6 +474,9 @@ def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, 
     ctx_mem = dict(mem.contexto or {})
     contexto_anterior = ctx_mem.get("formulario")
     historico = _historico(db, conversa.id, n=6 if contexto_anterior else 80)
+    historico = [h for h in historico if not h.alerta_seguranca and not (
+        h.papel == "usuario" and moderacao.contem_ofensa(h.conteudo)
+    )]
     anteriores = [h.conteudo for h in historico[-6:] if h.papel == "usuario"]
     # Memória de perfil: acumula os fatos que o cidadão informa (nunca a partir de conteúdo suspeito).
     perfil = dict(ctx_mem.get("perfil") or {})
@@ -489,14 +513,9 @@ def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, 
     elif r.intencao == "formulario_cancelado":
         ctx_mem.pop("preenchimento", None)
     mem.contexto = {**ctx_mem, "perfil": perfil, "foco": foco, "formulario": contexto_formulario}
-    db.add(msg_u)
-    msg_a = Mensagem(conversa_id=conversa.id, papel="assistente", conteudo=r.conteudo, intencao=r.intencao,
-                     servico_codigo=r.servico, fontes=r.fontes, encaminhada_humano=r.encaminhada_humano,
-                     alerta_seguranca=r.alerta_seguranca, modo_geracao=r.modo)
-    db.add(msg_a)
     if conversa.titulo == "Nova conversa":
         conversa.titulo = texto[:80]
-    db.flush()
+    msg_a = _persistir_troca(db, msg_u, r)
     if r.encaminhada_humano:
         # Automação n8n (best-effort, sem dados pessoais): alerta a equipe sobre pedido de atendimento humano.
         n8n.emitir("chat-encaminhamento", {"conversa_id": str(conversa.id), "intencao": r.intencao,
