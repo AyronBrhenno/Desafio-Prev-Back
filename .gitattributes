@@ -4,3 +4,4 @@
 /artefatos/tchapia/SHA256SUMS text eol=lf
 /scripts/restaurar_acervo_docker.sh text eol=lf
 /artefatos/tchapia/multilingual-e5-base/LICENSE-*.txt text eol=lf
+/n8n/bootstrap/entrypoint.sh text eol=lf

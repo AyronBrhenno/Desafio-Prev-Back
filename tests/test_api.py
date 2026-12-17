@@ -152,6 +152,38 @@ def test_pendencias_complementacao_e_reprocessamento(como):
     assert r.json()["situacao"] == "AGUARDANDO_REVISAO"
 
 
+def test_aposentadoria_aguarda_todos_os_documentos_do_orgao_de_origem(como):
+    cid = como("diego")
+    dados = {
+        "tipo_aposentadoria": "voluntaria",
+        "email_contato": "pessoa@example.com",
+        "telefone_contato": "65900000000",
+        "orgao_origem": "Secretaria Fictícia",
+    }
+    vida_funcional = "vida_funcional"
+    declaracao = "declaracao_ferias_licenca"
+    sol = _criar(cid, servico="MTP01", dados=dados, docs=[])
+    rota = f"/solicitacoes/{sol['id']}"
+    det = cid.get(rota).json()
+    assert det["situacao"] == "AGUARDANDO_COMPLEMENTACAO"
+    assert det["pode_complementar"]
+    assert {p["descricao"] for p in det["pendencias"] if p["situacao"] == "aberta"} == {
+        f"Documento não identificado: {catalogo.rotulo_tipo(tipo)}." for tipo in (vida_funcional, declaracao)
+    }
+
+    parcial = cid.post(f"{rota}/complementacoes", files=[("arquivos", (*_doc(vida_funcional), "text/plain"))])
+    assert parcial.status_code == 201, parcial.text
+    assert parcial.json()["situacao"] == "AGUARDANDO_COMPLEMENTACAO"
+    assert [p["descricao"] for p in parcial.json()["pendencias"] if p["situacao"] == "aberta"] == [
+        f"Documento não identificado: {catalogo.rotulo_tipo(declaracao)}."
+    ]
+
+    completo = cid.post(f"{rota}/complementacoes", files=[("arquivos", (*_doc(declaracao), "text/plain"))])
+    assert completo.status_code == 201, completo.text
+    assert completo.json()["situacao"] == "AGUARDANDO_REVISAO"
+    assert all(p["situacao"] == "resolvida" for p in completo.json()["pendencias"])
+
+
 def test_reprovacao_bloqueia_resposta(como):
     cid, rev = como("diego"), como("gestor")
     sol = _criar(cid)

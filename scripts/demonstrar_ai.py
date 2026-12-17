@@ -46,6 +46,8 @@ def main():
         "ctc": "Certidão de Tempo de Contribuição (CTC). Destinação: Mato Grosso Previdência MTPrev. Relação das remunerações a partir de julho de 1994.",
         "requerimento_averbacao": "Requerimento para averbação de tempo de contribuição.",
         "termo_consentimento_dados": "Termo de ciência e consentimento de uso de dados pessoais.",
+        "vida_funcional": "Vida Funcional emitida pelo órgão de origem.",
+        "declaracao_ferias_licenca": "Declaração Negativa de Férias e Licença-Prêmio emitida pelo órgão de origem.",
     }
     arquivos = [("arquivos", (f"{nome}.txt", f"{texto}\nDOCUMENTO FICTÍCIO SEM VALIDADE.\nCaso: {chave}".encode(), "text/plain"))
                 for nome, texto in textos.items() if not args.incompleto or nome != "ctc"]
