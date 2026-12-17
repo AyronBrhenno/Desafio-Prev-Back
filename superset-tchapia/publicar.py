@@ -46,13 +46,19 @@ def requisitar(sessao, metodo, rota, **kwargs):
 
 
 def obter_ou_criar(sessao, rota, corpo, corresponde, atualizar=False):
-    encontrados = requisitar(sessao, "GET", rota, params={"q": "(page_size:100)"})["result"]
-    existente = next((obj for obj in encontrados if corresponde(obj)), None)
-    if existente:
-        ident = existente["id"]
-        if atualizar:
-            requisitar(sessao, "PUT", f"{rota}{ident}", json=corpo)
-        return ident
+    tamanho = 100
+    pagina = 0
+    while True:
+        resposta = requisitar(sessao, "GET", rota, params={"q": f"(page:{pagina},page_size:{tamanho})"})
+        existente = next((obj for obj in resposta["result"] if corresponde(obj)), None)
+        if existente:
+            ident = existente["id"]
+            if atualizar:
+                requisitar(sessao, "PUT", f"{rota}{ident}", json=corpo)
+            return ident
+        pagina += 1
+        if pagina * tamanho >= resposta["count"]:
+            break
     return requisitar(sessao, "POST", rota, json=corpo)["id"]
 
 
@@ -99,7 +105,8 @@ def main():
         sessao.headers["X-CSRFToken"] = requisitar(sessao, "GET", "security/csrf_token/")["result"]
         sessao.headers["Referer"] = BASE + "/"
         uri = URL.create("postgresql+psycopg2", username="tchapia_bi", password=os.environ["MTPREV_BI_PASSWORD"],
-                         host="db", port=5432, database=os.environ["MTPREV_BI_DATABASE"])
+                         host=os.getenv("MTPREV_BI_HOST", "db"), port=int(os.getenv("MTPREV_BI_PORT", "5432")),
+                         database=os.environ["MTPREV_BI_DATABASE"])
         banco = obter_ou_criar(sessao, "database/", {"database_name": BANCO,
             "sqlalchemy_uri": uri.render_as_string(hide_password=False), "expose_in_sqllab": False, "allow_dml": False},
             lambda d: d["database_name"] == BANCO, atualizar=True)
