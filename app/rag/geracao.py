@@ -20,6 +20,7 @@ from app.integracoes import n8n
 from app.rag.recuperacao import Evidencia, ResultadoBusca
 from app.security import injecao
 from app.security.pii import minimizar_para_provedor
+from app.services.metricas_chat import medir
 
 log = logging.getLogger("mtprev.rag.geracao")
 
@@ -109,6 +110,7 @@ def gerar_extrativo(consulta: str, busca: ResultadoBusca, formal: bool = False) 
     return RespostaFundamentada(texto, usadas, True, False, "extrativo", llm.nome_modelo())
 
 
+@medir("geracao_chat")
 def gerar(consulta: str, busca: ResultadoBusca, contexto_extra: str | None = None, formal: bool = False,
           *, usar_n8n: bool = False, consulta_extrativa: str | None = None,
           servico_codigo: str | None = None) -> RespostaFundamentada:

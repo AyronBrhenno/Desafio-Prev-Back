@@ -300,7 +300,7 @@ def gerar_minuta(db: Session, sol: Solicitacao, execucao_id: uuid.UUID | None = 
     db.add(m)
     db.flush()
     return {"minuta_id": str(m.id), "versao": numero, "resultado_proposto": tipo, "cobertura": cobertura,
-            "fontes": len(fontes), "modo_geracao": resp.modo, "tokens_entrada": resp.tokens_entrada,
+            "fontes": len(fontes), "modo_geracao": resp.modo, "modelo": resp.modelo, "tokens_entrada": resp.tokens_entrada,
             "tokens_saida": resp.tokens_saida, "custo_estimado_usd": resp.custo_estimado_usd, "reaproveitada": False}
 
 

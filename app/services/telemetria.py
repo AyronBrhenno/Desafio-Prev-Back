@@ -26,7 +26,7 @@ PERMITIDOS = {"protocolo", "ferramenta", "ferramentas", "estado", "intencao", "p
     "duracao_ms", "resultado", "pendencias", "fontes", "versao", "minuta_id", "erro", "workflow", "execucao_n8n",
     "orquestrador_n8n", "tokens_entrada", "tokens_saida", "custo_estimado_usd", "documento_id", "versao_id", "hash",
     "quantidade", "decisao", "relatorio_id", "job_id", "total", "modo", "motivo"}
-PERMITIDOS |= {"categoria", "situacao", "dependencias", "contradicoes", "interrompida", "cenario", "demonstracao_id"}
+PERMITIDOS |= {"categoria", "situacao", "dependencias", "contradicoes", "interrompida", "cenario", "demonstracao_id", "modelo"}
 
 
 def envelope(tipo: str, dados: dict) -> dict:

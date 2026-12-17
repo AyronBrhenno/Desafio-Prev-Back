@@ -114,6 +114,7 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
                 "categoria": "prompt_injection", "estado": "conteudo_isolado"}, execucao_id=exe.id, solicitacao_id=sol.id)
             texto_contextual = catalogo.servico(sol.categoria)["nome"]
         mem = memoria(db, Ator.de(sol.solicitante_id, ["CIDADAO"]), sol.id, solicitacao_id=sol.id)
+        inicio_plano = time.perf_counter()
         p, planejador, met = planejar(texto_contextual, sol.categoria,
             anteriores=[catalogo.servico(c)["nome"] for c in (mem.contexto or {}).get("ferramentas", [])
                         if c in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}],
@@ -125,7 +126,8 @@ def _processar_solicitacao(db: Session, solicitacao_id: uuid.UUID, tarefa: str =
         ctx.tokens_saida += met.get("tokens_saida", 0)
         ctx.custo_usd += met.get("custo_estimado_usd", 0)
         telemetria.emitir("INTENT_CLASSIFIED", {"protocolo": sol.protocolo, "intencao": p.intencao,
-            "ferramentas": p.ferramentas, "planejador": planejador}, execucao_id=exe.id, solicitacao_id=sol.id)
+            "ferramentas": p.ferramentas, "planejador": planejador, "duracao_ms": round((time.perf_counter() - inicio_plano) * 1000, 2),
+            **met}, execucao_id=exe.id, solicitacao_id=sol.id)
         REGISTRO.executar(ctx, "validar_dados", {"solicitacao_id": sol.id})
         dup = REGISTRO.executar(ctx, "verificar_duplicidade", {"solicitacao_id": sol.id})
         pend = REGISTRO.executar(ctx, "identificar_pendencias", {"solicitacao_id": sol.id})

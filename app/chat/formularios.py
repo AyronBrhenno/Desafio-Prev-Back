@@ -192,5 +192,6 @@ def avancar(texto: str, atual: FormularioChat | None, contexto: dict) -> Passo |
                     if incompleto else "Reuni os dados do formulário. Agora você pode abrir o rascunho, revisar os dados e enviar.")
         sugestoes = [ABRIR]
     descricao = valores.pop("descricao", "")
-    formulario = FormularioChat(servico=atual.servico, campos=valores, descricao=descricao, adiados=adiados)
+    formulario = FormularioChat(servico=atual.servico, jornada_id=atual.jornada_id,
+                                campos=valores, descricao=descricao, adiados=adiados)
     return Passo("\n\n".join(filter(None, [abertura, pergunta])), formulario, sugestoes)

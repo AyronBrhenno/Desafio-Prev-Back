@@ -24,6 +24,7 @@ class MensagemIn(BaseModel):
 
 class FormularioChat(BaseModel):
     servico: Literal["MTP01", "MTP02", "MTP03", "MTP04"]
+    jornada_id: uuid.UUID = Field(default_factory=uuid.uuid4)
     campos: dict[str, Annotated[str, Field(max_length=200)]] = Field(default_factory=dict, max_length=12)
     descricao: str = Field(default="", max_length=2000)
     adiados: list[Annotated[str, Field(max_length=50)]] = Field(default_factory=list, max_length=12)
@@ -46,6 +47,7 @@ class RascunhoSolicitacaoChat(BaseModel):
     servico: str
     campos: dict[str, str]
     descricao: str
+    jornada_id: uuid.UUID | None = None
 
 
 class NavegacaoChat(BaseModel):

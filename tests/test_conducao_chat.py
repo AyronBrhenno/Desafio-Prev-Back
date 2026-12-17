@@ -122,6 +122,33 @@ def test_chat_abre_lista_de_solicitacoes(client):
     assert resposta.json()["navegacao"]["destino"] == "/minhas-solicitacoes"
 
 
+def test_chat_mede_busca_e_custo_sem_guardar_pergunta(client, db, monkeypatch):
+    from sqlalchemy import select
+
+    from app.core.config import get_settings
+    from app.integracoes import n8n
+    from app.models.auditoria import EventoAuditoria
+
+    monkeypatch.setattr(get_settings(), "chat_n8n_habilitado", True)
+
+    def modelo(*args, **kwargs):
+        return {"conteudo": {"resposta": "Consulte a CTC [1].", "fontes_citadas": [1],
+                            "evidencia_suficiente": True, "conflito": False},
+                "modelo": "gpt-6.2-astra", "tokens_entrada": 1000, "tokens_saida": 200}
+
+    monkeypatch.setattr(n8n, "gerar_resposta_chat", modelo)
+    pergunta = "Quais documentos preciso para averbar o tempo do INSS?"
+    r = client.post("/api/v1/chat/publico/mensagens", json={"conteudo": pergunta})
+    assert r.status_code == 200 and r.json()["fontes"]
+    evento = db.scalar(select(EventoAuditoria).where(EventoAuditoria.acao == "chat.mensagem_publica")
+                       .order_by(EventoAuditoria.seq.desc()).limit(1))
+    etapas = {e["etapa"]: e for e in evento.detalhes["metricas"]["etapas"]}
+    assert etapas["busca_rag"]["tokens_entrada"] is None
+    assert etapas["geracao_chat"]["tokens_saida"] == 200
+    assert etapas["geracao_chat"]["custo_estimado_usd"] == pytest.approx(0.016)
+    assert pergunta not in str(evento.detalhes)
+
+
 def test_chat_publico_aproveita_dados_declarados_no_formulario(client):
     resposta = client.post("/api/v1/chat/publico/mensagens", json={
         "conteudo": "Abra o formulário de simulação previdenciária.",

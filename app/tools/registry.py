@@ -123,8 +123,14 @@ class Registro:
                 self._registrar(ctx, f, dados, saida, True, None, tentativa, inicio)
                 if ctx.monitorar:
                     from app.services.telemetria import resultado_publicavel
+                    consumo = {}
+                    if nome == "gerar_minuta_individual" and not saida.reaproveitada and saida.modo_geracao in {"llm_rag", "llm_rag_n8n"}:
+                        from app.ai.llm import estimar_custo
+                        consumo = {"modelo": saida.modelo, "tokens_entrada": saida.tokens_entrada,
+                                   "tokens_saida": saida.tokens_saida, "custo_estimado_usd": estimar_custo(
+                                       saida.modelo, saida.tokens_entrada, saida.tokens_saida)}
                     emitir("ferramenta.concluida", {"ferramenta": nome, "tentativas": tentativa,
-                        "duracao_ms": int((time.perf_counter() - inicio) * 1000), "resultado": resultado_publicavel(saida)},
+                        "duracao_ms": int((time.perf_counter() - inicio) * 1000), "resultado": resultado_publicavel(saida), **consumo},
                         execucao_id=evento_execucao_id, solicitacao_id=ctx.solicitacao_id)
                     extra = {"extrair_documento": "DOCUMENT_EXTRACTED", "transcrever_audio": "DOCUMENT_EXTRACTED",
                         "buscar_acervo": "RAG_RETRIEVAL_COMPLETED", "validar_dados": "VALIDATION_COMPLETED",

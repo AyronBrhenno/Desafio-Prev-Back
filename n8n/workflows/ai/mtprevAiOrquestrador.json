@@ -15,7 +15,8 @@
         "httpMethod": "POST",
         "path": "mtprev-ai-orquestrador",
         "responseMode": "lastNode",
-        "options": {}
+        "options": {},
+        "responseData": "firstEntryJson"
       },
       "webhookId": "mtprev-ai-orquestrador"
     },
@@ -137,6 +138,19 @@
           "waitForSubWorkflow": true
         }
       }
+    },
+    {
+      "id": "Retornar-uso-do-planejador",
+      "name": "Retornar uso do planejador",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1400,
+        100
+      ],
+      "parameters": {
+        "jsCode": "const { usar_modelo } = $('Preparar').first().json;\nconst r = usar_modelo ? $('Modelo OpenAI').first().json : null;\nconst u = r?.usage;\nreturn [{ json: { uso_ia: u ? {\n  modelo: r.model, tokens_entrada: u.input_tokens, tokens_saida: u.output_tokens\n} : null } }];"
+      }
     }
   ],
   "connections": {
@@ -207,6 +221,17 @@
         [
           {
             "node": "Executar sub-workflow dinâmico",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Executar sub-workflow dinâmico": {
+      "main": [
+        [
+          {
+            "node": "Retornar uso do planejador",
             "type": "main",
             "index": 0
           }

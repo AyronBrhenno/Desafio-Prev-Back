@@ -31,7 +31,7 @@ from app.schemas.chat import (
 from app.security import ratelimit
 from app.security.contexto import Ator
 from app.security.rbac import P
-from app.services import auditoria
+from app.services import auditoria, metricas_chat
 
 router = APIRouter(prefix="/chat", tags=["Assistente TchapIA"])
 
@@ -76,7 +76,8 @@ def _trocar(db: Session, ator: Ator, c: Conversa, texto: str, origem: str) -> Tr
     if not c.ativa:
         raise ErroAplicacao("Conversa encerrada. Inicie uma nova conversa.")
     ratelimit.verificar(f"chat:{ator.usuario_id}", get_settings().rate_limit_chat_por_minuto)
-    mu, ma, r = conversas.processar_mensagem(db, ator, c, texto, origem)
+    with metricas_chat.capturar() as metricas:
+        mu, ma, r = conversas.processar_mensagem(db, ator, c, texto, origem)
     auditoria.registrar(
         db,
         "chat.mensagem",
@@ -91,6 +92,8 @@ def _trocar(db: Session, ator: Ator, c: Conversa, texto: str, origem: str) -> Tr
             "fontes": [f["identificador"] for f in r.fontes],
             "modo": r.modo,
             "encaminhada_humano": r.encaminhada_humano,
+            "metricas": metricas,
+            "jornada": r.jornada,
         },
     )
     db.commit()
@@ -156,14 +159,11 @@ def _responder_publico(
     ip = ip_cliente(request)
     ratelimit.verificar(f"chat-publico:{ip}", get_settings().rate_limit_chat_por_minuto)
     visitante = Ator(None, ("VISITANTE",), ip, "visitante")
-    r = conversas.responder(
-        db,
-        visitante,
-        texto[:4000],
-        [a[:4000] for a in anteriores[-6:]],
-        visitante=True,
-        formulario=formulario,
-    )
+    with metricas_chat.capturar() as metricas:
+        r = conversas.responder(
+            db, visitante, texto[:4000], [a[:4000] for a in anteriores[-6:]],
+            visitante=True, formulario=formulario,
+        )
     auditoria.registrar(
         db,
         "chat.mensagem_publica",
@@ -177,6 +177,8 @@ def _responder_publico(
             "fontes": [f["identificador"] for f in r.fontes],
             "modo": r.modo,
             "origem": origem,
+            "metricas": metricas,
+            "jornada": r.jornada,
         },
     )
     db.commit()

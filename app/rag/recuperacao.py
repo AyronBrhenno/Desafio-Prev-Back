@@ -14,6 +14,7 @@ from sqlalchemy.orm import Session
 from app.ai import embeddings
 from app.ai.embeddings import _radical, _tokens
 from app.core.config import get_settings
+from app.services.metricas_chat import medir
 
 K_RRF = 60
 VIGENCIAS_ATUAIS = ("vigente", "indeterminada")
@@ -68,6 +69,7 @@ def _tsquery(consulta: str) -> str | None:
     return " | ".join(f"{t}:*" for t in termos) if termos else None
 
 
+@medir("busca_rag")
 def buscar(db: Session, consulta: str, servico: str | None = None, k: int | None = None,
            historico: bool = False, *, restringir_servico: bool = False,
            fontes_prioritarias: tuple[str, ...] = (),

@@ -252,6 +252,15 @@ return plano.map(j => ({ json: { ...j, workflow_id: mapa[j.ferramenta], orquestr
 """.strip()}, 1130, 100, 2))
     ns.append(node("Executar sub-workflow dinâmico", "n8n-nodes-base.executeWorkflow", {"source": "database",
         "workflowId": {"__rl": True, "value": "={{ $json.workflow_id }}", "mode": "id"}, "mode": "each", "options": {"waitForSubWorkflow": True}}, 1010, 280, 1.2))
+    ns.append(node("Retornar uso do planejador", "n8n-nodes-base.code", {"jsCode": """
+const { usar_modelo } = $('Preparar').first().json;
+const r = usar_modelo ? $('Modelo OpenAI').first().json : null;
+const u = r?.usage;
+return [{ json: { uso_ia: u ? {
+  modelo: r.model, tokens_entrada: u.input_tokens, tokens_saida: u.output_tokens
+} : null } }];
+""".strip()}, 1400, 100, 2))
+    ns[0]["parameters"]["responseData"] = "firstEntryJson"
     cs = {}
     ligar(cs, ns[0]["name"], "Preparar")
     ligar(cs, "Preparar", "Modelo disponível")
@@ -260,6 +269,7 @@ return plano.map(j => ({ json: { ...j, workflow_id: mapa[j.ferramenta], orquestr
     ligar(cs, "Modelo OpenAI", "Validar plano autorizado")
     ligar(cs, "Modelo disponível", "Validar plano autorizado", indice=1)
     ligar(cs, "Validar plano autorizado", "Executar sub-workflow dinâmico")
+    ligar(cs, "Executar sub-workflow dinâmico", "Retornar uso do planejador")
     salvar("mtprevAiOrquestrador", "MTPREV.AI — Orquestrador contextual", ns, cs)
     gestor_chat()
     print(f"{len(list(PASTA.glob('*.json')))} workflows exportados em {PASTA}")

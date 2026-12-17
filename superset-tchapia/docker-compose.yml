@@ -1,0 +1,51 @@
+name: mtprev-superset
+
+services:
+  metadados:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: superset
+      POSTGRES_DB: superset
+      POSTGRES_PASSWORD: ${SUPERSET_DB_PASSWORD:?Execute preparar.ps1}
+    volumes:
+      - metadados:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "superset", "-d", "superset"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+
+  superset:
+    image: mtprev-superset:local
+    build: .
+    restart: unless-stopped
+    entrypoint: ["/bin/bash", "/opt/tchapia/iniciar.sh"]
+    env_file: .env
+    environment:
+      SUPERSET_CONFIG_PATH: /opt/tchapia/superset_config.py
+    ports:
+      - "127.0.0.1:8088:8088"
+    volumes:
+      - ./iniciar.sh:/opt/tchapia/iniciar.sh:ro
+      - ./superset_config.py:/opt/tchapia/superset_config.py:ro
+      - ./publicar.py:/opt/tchapia/publicar.py:ro
+    networks:
+      - default
+      - tchapia
+    depends_on:
+      metadados: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8088/health', timeout=5)"]
+      interval: 8s
+      timeout: 6s
+      retries: 15
+      start_period: 60s
+
+networks:
+  tchapia:
+    external: true
+    name: mtprev-digital_default
+
+volumes:
+  metadados:

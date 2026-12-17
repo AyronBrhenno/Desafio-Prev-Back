@@ -11,6 +11,7 @@ import jwt
 from sqlalchemy import select
 
 from app.agents.planejamento import etapas_autorizadas, ondas_autorizadas
+from app.ai.llm import estimar_custo
 from app.core.config import get_settings
 from app.core.database import SessionLocal
 from app.core.errors import Conflito, NaoAutorizado
@@ -273,11 +274,24 @@ def executar_plano(ctx: ContextoFerramenta, sol, ferramentas: list[str], fingerp
             try:
                 if not s.n8n_webhook_base or not s.n8n_secret:
                     raise ValueError("Integração n8n não configurada.")
+                inicio_onda = time.perf_counter()
                 resposta = httpx.post(s.n8n_webhook_base.rstrip("/") + "/mtprev-ai-orquestrador",
                     json={"jobs": pendentes, "intencao": " + ".join(onda),
                           "contexto_publico": _contexto_publico(ctx, sol, onda, etapas, resultados)},
                     headers={"X-MTPrev-Secret": s.n8n_secret}, timeout=min(s.ai_workflow_timeout_s, restantes))
                 resposta.raise_for_status()
+                try:
+                    envelope = resposta.json()
+                except ValueError:
+                    envelope = None
+                dados_onda = {"duracao_ms": round((time.perf_counter() - inicio_onda) * 1000, 2), "modo": "n8n"}
+                uso = envelope.get("uso_ia") if isinstance(envelope, dict) else None
+                if isinstance(uso, dict):
+                    modelo, entrada, saida = uso.get("modelo"), uso.get("tokens_entrada"), uso.get("tokens_saida")
+                    if isinstance(modelo, str) and all(type(v) is int and v >= 0 for v in (entrada, saida)):
+                        dados_onda.update(modelo=modelo, tokens_entrada=entrada, tokens_saida=saida,
+                                          custo_estimado_usd=estimar_custo(modelo, entrada, saida))
+                emitir("ORQUESTRACAO_N8N_MEDIDA", dados_onda, execucao_id=ctx.execucao_id, solicitacao_id=sol.id)
             except Exception as e:
                 emitir("workflow.falha", {"workflow": "orquestrador", "erro": type(e).__name__, "modo": "n8n"},
                        execucao_id=ctx.execucao_id, solicitacao_id=sol.id)

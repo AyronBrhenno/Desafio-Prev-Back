@@ -9,6 +9,7 @@ Memória: somente mensagens da própria conversa do usuário (isolamento por usu
 from __future__ import annotations
 
 import re
+import time
 import uuid
 from dataclasses import dataclass, field
 
@@ -29,6 +30,7 @@ from app.rules import catalogo
 from app.schemas.chat import FormularioChat, NavegacaoChat, RascunhoSolicitacaoChat
 from app.security import injecao
 from app.security.contexto import Ator
+from app.services import metricas_chat
 from app.security.rbac import P
 from app.tools import ferramentas  # noqa: F401
 from app.tools.registry import REGISTRO, ContextoFerramenta
@@ -69,6 +71,7 @@ class RespostaChat:
     perfil: list[dict] = field(default_factory=list)
     navegacao: NavegacaoChat | None = None
     formulario: FormularioChat | None = None
+    jornada: dict | None = None
 
 
 def _historico(db: Session, conversa_id: uuid.UUID, n: int = 6) -> list[Mensagem]:
@@ -144,13 +147,17 @@ def _abrir_pagina(db: Session, ator: Ator, texto: str, contexto: dict, visitante
         else:
             descricoes = contexto["descricoes"]
             dados = navegacao.rascunho(servico, contexto["dados"], descricoes.get(servico, descricoes.get("geral", "")))
-        if dados["campos"] or dados["descricao"]:
+        if formulario and servico == formulario.servico:
+            dados["jornada_id"] = formulario.jornada_id
+        if dados["campos"] or dados["descricao"] or dados.get("jornada_id"):
             rascunho = RascunhoSolicitacaoChat.model_validate(dados)
     conteudo = "Vou abrir o formulário para você." if rota.startswith("/solicitacoes/nova") else f"Vou abrir {rotulo}."
     if rascunho:
         conteudo = "Separei o que você me contou no formulário. Confira os dados e complete o que faltar antes de enviar."
+    jornada = ({"id": str(rascunho.jornada_id), "servico": servico, "etapa": "aberto_portal"}
+               if rascunho and rascunho.jornada_id else None)
     return RespostaChat(conteudo, "navegacao", servico, acoes=[{"rotulo": rotulo, "link": rota}],
-                        navegacao=NavegacaoChat(destino=rota, rascunho=rascunho))
+                        navegacao=NavegacaoChat(destino=rota, rascunho=rascunho), jornada=jornada)
 
 
 def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None = None,
@@ -189,8 +196,18 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
             if passo := formularios.avancar(texto, formulario, contexto_formulario):
                 intencao = "formulario" if passo.formulario else "formulario_cancelado"
                 servico = passo.formulario.servico if passo.formulario else None
+                atual = passo.formulario or formulario
+                jornada = None
+                if atual:
+                    valores = formularios.valores_confirmados(atual)
+                    completo = bool(atual.descricao) and all(
+                        c["nome"] in valores for c in catalogo.servico(atual.servico)["campos"] if c["obrigatorio"]
+                    )
+                    jornada = {"id": str(atual.jornada_id), "servico": atual.servico,
+                               "etapa": "cancelado" if not passo.formulario else "preenchendo",
+                               "completo": completo}
                 return RespostaChat(passo.texto, intencao, servico, sugestoes=passo.sugestoes,
-                                    formulario=passo.formulario)
+                                    formulario=passo.formulario, jornada=jornada)
         if abertura := _abrir_pagina(db, ator, texto, contexto_formulario, visitante, formulario):
             return abertura
     ctx = ContextoFerramenta(db=db, ator=ator, papel="chat")
@@ -458,10 +475,13 @@ def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, 
     if r.intencao not in {"navegacao", "formulario", "formulario_cancelado", "agradecimento", "saudacao"}:
         contexto_persistido = [catalogo.servico(c)["nome"] for c in ctx_mem.get("ferramentas", [])
                               if c in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}]
-        plano, modo, _ = planejar(texto, principal or "MTP01", [*contexto_persistido, *anteriores])
+        inicio_plano = time.perf_counter()
+        plano, modo, consumo = planejar(texto, principal or "MTP01", [*contexto_persistido, *anteriores])
+        metricas_chat.registrar("planejamento_chat", inicio_plano, consumo.get("modelo"),
+                               consumo.get("tokens_entrada"), consumo.get("tokens_saida"))
         ctx_mem.update(intencao=plano.intencao, ferramentas=plano.ferramentas, planejador=modo)
     if r.formulario:
-        ctx_mem["preenchimento"] = r.formulario.model_dump()
+        ctx_mem["preenchimento"] = r.formulario.model_dump(mode="json")
     elif r.intencao == "formulario_cancelado":
         ctx_mem.pop("preenchimento", None)
     mem.contexto = {**ctx_mem, "perfil": perfil, "foco": foco, "formulario": contexto_formulario}

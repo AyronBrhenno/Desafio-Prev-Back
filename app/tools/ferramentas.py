@@ -248,6 +248,7 @@ class MinutaOut(BaseModel):
     cobertura: str | None = None
     fontes: int | None = None
     modo_geracao: str | None = None
+    modelo: str | None = None
     tokens_entrada: int = 0
     tokens_saida: int = 0
     custo_estimado_usd: float = 0.0

@@ -27,6 +27,20 @@ PRECOS_REF = {
 }
 
 
+def estimar_custo(modelo: str | None, entrada: int | None, saida: int | None) -> float | None:
+    if not modelo or entrada is None or saida is None:
+        return None
+    nome = modelo.removeprefix("openai:")
+    tarifa = PRECOS_REF.get(nome)
+    if tarifa is None:
+        # A API pode retornar o snapshot datado do modelo solicitado.
+        tarifa = next((v for k, v in reversed(PRECOS_REF.items()) if nome.startswith(k + "-")
+                       and nome[len(k) + 1:len(k) + 5].isdigit()), None)
+    if tarifa is None:
+        return None
+    return round((entrada * tarifa[0] + saida * tarifa[1]) / 1_000_000, 8)
+
+
 @dataclass
 class SaidaLLM:
     conteudo: Any
