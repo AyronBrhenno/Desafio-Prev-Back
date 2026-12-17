@@ -28,5 +28,7 @@ RUN useradd --uid 10001 --create-home --shell /usr/sbin/nologin mtprev \
  && chown -R mtprev:mtprev /data
 USER mtprev
 
+LABEL org.opencontainers.image.title="MTPrev Digital Backend"
+
 EXPOSE 8000
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers"]
