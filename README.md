@@ -372,7 +372,7 @@ python scripts/extrair_texto.py
 | Modelos de linguagem (LLM) | **API da OpenAI** com saída estruturada |
 | RAG | chunking, recuperação **híbrida** (semântica + textual, com RRF) e geração natural com evidências (`app/rag/`) |
 | Embeddings e banco vetorial | OpenAI `text-embedding-3-small` (768 dimensões) e **PostgreSQL + pgvector** |
-| Automação (workflows) | **n8n 3.5.6** — AI Agent, cinco tools operacionais e 21 workflows (`n8n/workflows/ai/`) |
+| Automação (workflows) | **n8n 3.5.6** — orquestração com a OpenAI, cinco serviços MTP e 21 workflows (`n8n/workflows/ai/`) |
 | Áudio | transcrição com `whisper-1` pela API da OpenAI |
 | Processamento de documentos | OCR pela OpenAI e leitura de arquivos com **PyMuPDF**, **pdfplumber**, **python-docx**, **pandas** e **openpyxl** |
 | Coleta de dados (crawler) | **requests**, **BeautifulSoup**, **pypdf** |

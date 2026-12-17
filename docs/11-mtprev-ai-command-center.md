@@ -17,8 +17,8 @@ flowchart LR
   C[Cidadão: formulário, documentos e áudio] --> B[Python: protocolo e validação]
   B --> P[MTPREV.AI: plano estruturado]
   P <--> M[(PostgreSQL: memória por usuário e sessão)]
-  P --> N[n8n AI Agent]
-  N --> T[Cinco tools / sub-workflows]
+  P --> N[Orquestrador n8n e modelo OpenAI]
+  N --> T[Cinco sub-workflows MTP]
   T --> V[Backend: escopo, contratos e cálculos]
   V <--> R[(RAG autorizado e versionado)]
   V --> D[Minuta e pendências]
@@ -33,7 +33,7 @@ flowchart LR
 
 O processamento existente de extração, OCR, normalização, checklist, duplicidades e RAG foi reaproveitado. O planejador usa saída estruturada do modelo, se disponível, com catálogo fechado MTP01–MTP05; regras contextuais explícitas mantêm a operação quando o provedor falha. O serviço principal e os serviços adicionais escolhidos pelo cidadão são preservados. Não existe um Switch fixo como única decisão.
 
-O n8n recebe apenas intenção classificada, identificadores e capacidades de curta duração, sem documentos ou mensagens pessoais brutas no prompt do Agent. O AI Agent tem cinco conexões `ai_tool` para `toolWorkflow`. Cada ferramenta chama um sub-workflow real, que chama o backend. As capacidades não são argumentos livres do modelo: expressões do workflow vinculam os valores emitidos pelo backend. O modelo pode selecionar a ordem das ferramentas autorizadas; não pode ampliar a autorização. O backend confirma a conclusão de cada job. Ferramentas não concluídas podem ser retomadas em Python, conforme configuração; essa recuperação é identificada como Python, sem inventar execução n8n.
+O n8n recebe a intenção classificada e as capacidades de curta duração emitidas pelo backend. A OpenAI recebe apenas a intenção, o contexto público e os códigos autorizados para ordenar os serviços da etapa. O orquestrador valida a ordem proposta e envia cada capacidade diretamente ao sub-workflow correspondente. Se o modelo retornar uma ordem inválida, o n8n usa a ordem autorizada pelo backend. O backend confirma a conclusão de cada job e pode retomar em Python os casos incompletos, conforme a configuração.
 
 No modo sem LLM, o workflow usa `Execute Sub-workflow` com identificador dinâmico sobre o plano validado. Isso é coordenação determinística, e não é apresentado como decisão de um modelo. TchapIA continua como nome do assistente do portal; MTPREV.AI identifica o orquestrador. Conversas gerais não executam silenciosamente um pedido formal: os cinco serviços operam sobre uma solicitação autenticada com protocolo.
 
@@ -90,7 +90,7 @@ Na raiz do backend, `docker compose up --build -d` aplica as migrações. Na pri
 
 | Workflow | Função |
 | --- | --- |
-| `mtprevAiOrquestrador` | AI Agent com cinco tools e alternativa determinística explícita |
+| `mtprevAiOrquestrador` | Ordenação com a OpenAI e execução dos sub-workflows autorizados |
 | `mtprevAiChatResposta` | Autenticar o webhook do chat e encaminhar o serviço ao especialista |
 | `mtprevAiChatMtp01` a `mtprevAiChatMtp05` | Responder sobre aposentadoria, simulação previdenciária, averbação, análise documental e orientação para consulta de protocolo |
 | `mtprevAiChatGeral` | Responder sobre temas sem código MTP, com as fontes selecionadas pela API |

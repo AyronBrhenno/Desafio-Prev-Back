@@ -42,6 +42,8 @@ DECISAO_RE = re.compile(r"(vou|serei|fui|est[aá])\s+(me\s+)?(aposentad|aprovad|
 REQUISITOS_RE = re.compile(r"\b(requisit\w*|regras?|criterios?|condicoes|idade|contribuicao|quando|precis\w*|direito)\b")
 OUTRA_MODALIDADE_RE = re.compile(r"\b(compulsoria|incapacidade|invalidez|deficiencia)\b")
 AVERBACAO_RE = re.compile(r"\b(averb\w*|ctc|certidao de tempo de contribuicao)\b")
+ANALISE_DOCUMENTAL_RE = re.compile(r"\banalise documental\b")
+PAGINA_REQUERIMENTOS = "https://www.mtprev.mt.gov.br/requerimentos-de-protocolo"
 MAGISTERIO_RE = re.compile(r"\b(professor\w*|magisterio|docencia|docentes?)\b")
 TRANSICAO_RE = re.compile(r"\b(transicao|transicoes|pedagios?|pontuacao|pontos)\b")
 REGRAS_TRANSICAO_RE = re.compile(r"\bregras? de transicao\W*$")
@@ -83,6 +85,8 @@ def _classificar_consulta(consulta: str) -> str | None:
     if codigo := _servico_explicito(consulta):
         return codigo
     normalizada = catalogo.normalizar(consulta)
+    if ANALISE_DOCUMENTAL_RE.search(normalizada):
+        return "MTP04"
     if AVERBACAO_RE.search(normalizada):
         return "MTP03"
     servico, _ = catalogo.classificar_servico(normalizada)
@@ -283,8 +287,10 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         magisterio or transicao or REQUISITOS_RE.search(catalogo.normalizar(texto)))
     outra_modalidade = OUTRA_MODALIDADE_RE.search(consulta_normalizada)
     fontes_regras = ()
+    urls_fontes = ()
     recorte_fonte = None
     orientacao = None
+    analise_sem_referencia = False
     if requisitos:
         consulta_rag += " requisitos de elegibilidade condições da aposentadoria"
         if transicao:
@@ -294,6 +300,8 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         elif not transicao and not outra_modalidade:
             consulta_rag += " voluntária idade mínima tempo de contribuição serviço público cargo regra geral"
         fontes_regras = (regras_aposentadoria.FONTE,)
+        if not (outra_modalidade or OUTRA_CATEGORIA_RE.search(consulta_normalizada) or magisterio or transicao):
+            recorte_fonte = (regras_aposentadoria.FONTE, (regras_aposentadoria.REGRA_GERAL["geral"]["pagina"],))
         if not outra_modalidade and not OUTRA_CATEGORIA_RE.search(consulta_normalizada) and (magisterio or transicao):
             categoria = "professor" if magisterio else "geral"
             paginas = (regras_aposentadoria.TRANSICAO_PONTOS[categoria]["pagina"],)
@@ -317,6 +325,46 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         )
         if magisterio and not transicao and not outra_modalidade:
             orientacao += " Apresente a regra geral do magistério e indique quando há regras de transição, se ambas constarem."
+        if servico == "MTP02":
+            orientacao += (
+                " Quando a pergunta for sobre uma regra usada na simulação, explique a regra com as citações "
+                "da cartilha. A explicação geral pode ser dada sem os dados do cidadão e sem produzir uma "
+                "simulação individual. Qualquer cálculo individual depende do simulador e do perfil informado."
+            )
+    elif servico == "MTP02":
+        campos = ", ".join(c["rotulo"] for c in catalogo.servico("MTP02")["campos"] if c["obrigatorio"])
+        consulta_rag += " aposentadoria voluntária idade tempo de contribuição serviço público tempo no cargo data de ingresso"
+        recorte_fonte = (regras_aposentadoria.FONTE, (
+            regras_aposentadoria.REGRA_GERAL["geral"]["pagina"], regras_aposentadoria.TRANSICAO_PONTOS["geral"]["pagina"],
+        ))
+        orientacao = (
+            f"Os campos obrigatórios verificados do formulário do protótipo são {campos}. "
+            "Ao explicar como simular, descreva esses campos como dados do formulário do protótipo. "
+            "Cite a cartilha para explicar por que idade, ingresso e tempos são relevantes nas regras "
+            "previdenciárias. A cartilha não precisa listar os campos do protótipo para sustentar a explicação "
+            "das regras. Aproveite os trechos que respondem parte da pergunta e indique o que depende do perfil."
+        )
+    elif servico == "MTP04":
+        referencia = ("MTP03" if AVERBACAO_RE.search(consulta_normalizada) else
+                      "MTP01" if re.search(r"\b(?:aposent\w*|mtp01)\b", consulta_normalizada) else None)
+        analise_sem_referencia = referencia is None
+        urls_fontes = tuple(f["url"] for f in catalogo.servico(referencia)["fontes"]) if referencia else (PAGINA_REQUERIMENTOS,)
+        consulta_rag += " requerimentos formulários lista de documentos exigidos para o serviço"
+        orientacao = (
+            "No protótipo, a análise documental confere a documentação segundo o serviço de referência, "
+            "aposentadoria ou averbação, e indica pendências para revisão humana. Use esse contexto para explicar o "
+            "funcionamento do protótipo. Cite os trechos oficiais ao orientar sobre onde consultar os requerimentos "
+            "ou quais documentos compõem a lista do serviço identificado. Se o serviço de referência não estiver "
+            "claro, peça que o cidadão escolha entre aposentadoria e averbação. Não atribua ao portal do MTPrev o "
+            "funcionamento interno do protótipo e não declare a validade dos documentos."
+        )
+        if analise_sem_referencia:
+            orientacao += (
+                " Para explicar o serviço em geral, use a descrição verificada acima e cite a página de "
+                "requerimentos como referência para encontrar os formulários oficiais. A página não precisa "
+                "descrever o protótipo para sustentar esse próximo passo. Dê essa orientação parcial mesmo "
+                "quando não for possível listar os documentos específicos sem identificar o serviço."
+            )
     elif servico == "MTP03":
         consulta_rag += " averbação de tempo de contribuição certidão CTC regime de origem procedimento Portal do Servidor"
         fontes_regras = tuple(f["id"] for f in (catalogo.servico("MTP03") or {}).get("fontes", []))
@@ -334,10 +382,10 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
 
     # A simulação em si não exige documentos; para a lista documental use o serviço formal (MTP01).
     servico_regras = "MTP01" if (conduzir and servico == "MTP02") else servico
-    servico_busca = "MTP01" if requisitos else servico_regras
-    restringir = requisitos or servico == "MTP03"
+    servico_busca = "MTP01" if requisitos or servico == "MTP02" else servico_regras
+    restringir = requisitos or servico in ("MTP02", "MTP03")
     busca = buscar(db, consulta_rag, servico=servico_busca, restringir_servico=restringir,
-                   fontes_prioritarias=fontes_regras, recorte_fonte=recorte_fonte)
+                   fontes_prioritarias=fontes_regras, recorte_fonte=recorte_fonte, urls_fontes=urls_fontes)
     if recorte_fonte and not busca.suficiente:
         busca = buscar(db, consulta_rag, servico=servico_busca, restringir_servico=restringir,
                        fontes_prioritarias=fontes_regras)
@@ -350,6 +398,15 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
     r = geracao.gerar(consulta if orientacao else consulta_rag, busca,
                      contexto_extra=orientacao or contexto, usar_n8n=usar_n8n,
                      consulta_extrativa=consulta_rag, servico_codigo=servico)
+    if analise_sem_referencia and not r.suficiente and busca.suficiente:
+        fonte = next((e for e in busca.evidencias if e.url == PAGINA_REQUERIMENTOS), None)
+        if fonte:
+            r = geracao.RespostaFundamentada(
+                "A análise documental do protótipo confere o que você anexou com a lista do serviço escolhido "
+                "e indica pendências para revisão humana. Consulte os formulários na página de requerimentos "
+                "do MTPrev. Você quer conferir os documentos de aposentadoria ou de averbação?",
+                [fonte], True, False, "deterministico", r.modelo,
+            )
     conteudo = r.texto
     if DECISAO_RE.search(texto):
         conteudo += ("\n\nImportante: não posso informar se você terá ou não direito a um benefício. Essa decisão é individual e "

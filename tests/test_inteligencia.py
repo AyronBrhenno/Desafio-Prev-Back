@@ -200,7 +200,7 @@ def test_monitor_detecta_nova_versao_e_exige_autorizacao_para_indexar(como, db, 
     assert monitorar(db)["alterados"] == 0
 
 
-def test_exports_n8n_possuem_agente_cinco_tools_e_nenhum_segredo():
+def test_exports_n8n_possuem_orquestrador_e_cinco_especialidades_sem_segredo():
     from pathlib import Path
     pasta = Path(__file__).resolve().parents[1] / "n8n/workflows/ai"
     workflows = [json.loads(p.read_text(encoding="utf-8")) for p in pasta.glob("*.json")]
@@ -224,8 +224,15 @@ def test_exports_n8n_possuem_agente_cinco_tools_e_nenhum_segredo():
         assert "n8n-nodes-base.executeWorkflowTrigger" in tipos
         assert "n8n-nodes-base.httpRequest" in tipos
         assert "n8n-nodes-base.webhook" not in tipos
-    assert any(n["type"] == "@n8n/n8n-nodes-langchain.agent" for n in root["nodes"])
-    assert {n["name"] for n in root["nodes"] if n["type"].endswith(".toolWorkflow")} == {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}
+    modelo = next(n for n in root["nodes"] if n["name"] == "Modelo OpenAI")
+    assert modelo["type"] == "n8n-nodes-base.httpRequest"
+    assert modelo["parameters"]["url"] == "https://api.openai.com/v1/responses"
+    preparar = next(n for n in root["nodes"] if n["name"] == "Preparar plano para OpenAI")
+    assert "input: 'Responda em JSON. '" in preparar["parameters"]["jsCode"]
+    assert root["connections"]["Modelo OpenAI"]["main"][0][0]["node"] == "Validar plano autorizado"
+    executar = next(n for n in root["nodes"] if n["type"] == "n8n-nodes-base.executeWorkflow")
+    assert executar["parameters"]["mode"] == "each"
+    assert executar["parameters"]["options"]["waitForSubWorkflow"] is True
     assert not any(n["type"].endswith(".switch") for w in workflows for n in w["nodes"])
     for w in workflows:
         assert not w.get("pinData")

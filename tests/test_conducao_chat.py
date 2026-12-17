@@ -178,6 +178,8 @@ def test_averbacao_tem_prioridade_sobre_palavras_de_simulacao(client, pergunta, 
     ("Quais são as regras de transição?", {25}),
     ("Qual é a diferença entre a regra de pontos e a de pedágio?", {25}),
     ("Qual é a pontuação da regra de transição geral em 2026?", {25, 26}),
+    ("Quais regras de transição por pontos são consideradas na simulação previdenciária MTP02?", {25}),
+    ("Quais são os dados necessários para a simulação previdenciária MTP02?", {13, 25}),
 ])
 def test_aposentadoria_recupera_as_paginas_pertinentes(db, monkeypatch, pergunta, paginas):
     from app.chat.conversas import responder
@@ -192,6 +194,7 @@ def test_aposentadoria_recupera_as_paginas_pertinentes(db, monkeypatch, pergunta
         "situacao_vigencia": "vigente", "servicos_relacionados": ["MTP01", "MTP02"],
     })
     versao, _ = indexador.registrar_versao(db, doc,
+        "[página 13]\nAposentadoria voluntária dos servidores em geral: idade, data de ingresso, contribuição, serviço público e tempo no cargo.\n"
         "[página 14]\nAposentadoria voluntária de professores do ensino fundamental e médio: regra geral do magistério.\n"
         "[página 25]\nAposentadoria dos servidores em geral: regras de transição de pontuação e pedágio.\n"
         "[página 26]\nTabela anual de pontuação da aposentadoria pela regra de transição dos servidores em geral em 2026.\n"
@@ -204,7 +207,9 @@ def test_aposentadoria_recupera_as_paginas_pertinentes(db, monkeypatch, pergunta
 
     def modelo(_, entrada, *, servico_codigo):
         assert servico_codigo in {"MTP01", "MTP02"}
-        paginas_enviadas.update(p for p in (14, 25, 26, 27, 28) if f"(p. {p};" in entrada)
+        if "MTP02" in pergunta:
+            assert servico_codigo == "MTP02"
+        paginas_enviadas.update(p for p in (13, 14, 25, 26, 27, 28) if f"(p. {p};" in entrada)
         return {"conteudo": {"resposta": "A modalidade tem regras próprias [1].", "fontes_citadas": [1],
                             "evidencia_suficiente": True, "conflito": False},
                 "modelo": "teste", "tokens_entrada": 0, "tokens_saida": 0}
