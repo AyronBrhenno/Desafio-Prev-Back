@@ -20,7 +20,6 @@ log = logging.getLogger("mtprev.llm")
 # Preços de referência (USD por 1M tokens) apenas para ESTIMATIVA de custo; conferir tabela oficial vigente.
 PRECOS_REF = {
     "gpt-6.2-astra": (8.00, 40.00),
-    "gpt-5.6-luna": (0.20, 1.20),
     "gpt-4.1": (2.00, 8.00),
     "gpt-4.1-mini": (0.40, 1.60),
     "gpt-4.1-nano": (0.10, 0.40),
