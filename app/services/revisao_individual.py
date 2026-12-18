@@ -17,7 +17,8 @@ from datetime import UTC, datetime
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.core.errors import Conflito, ErroAplicacao, NaoEncontrado
+from app.ai import llm
+from app.core.errors import Conflito, ErroAplicacao, NaoEncontrado, ServicoIndisponivel
 from app.domain.dicionario import DadoVerificado, DicionarioResposta, Revisao, projetar_publica
 from app.domain.estados import PERMITE_EDITAR_MINUTA, Situacao
 from app.models.operacional import Solicitacao
@@ -25,6 +26,7 @@ from app.models.revisao import MinutaIndividual, RespostaAprovada, RevisaoIndivi
 from app.repositories import solicitacoes as repo
 from app.rules import catalogo
 from app.security.contexto import Ator
+from app.security.pii import mascarar_texto
 from app.security.rbac import P
 from app.services import atendimento, auditoria, notificacoes
 from app.services import solicitacoes as svc
@@ -121,14 +123,9 @@ def publicar(db: Session, sol: Solicitacao, m: MinutaIndividual, rev: RevisaoInd
     return resp
 
 
-def editar(db: Session, ator: Ator, solicitacao_id: uuid.UUID, minuta_texto: str, versao_base: int,
-           justificativa: str, dados_corrigidos: dict | None = None) -> dict:
-    """Cria nova versão editada por humano. Invalida aprovação/resposta anterior e exige nova revisão."""
-    ator.exigir(P.MINUTA_EDITAR)
-    texto = (minuta_texto or "").strip()
-    if len(texto) < 20:
-        raise ErroAplicacao("A minuta deve ter pelo menos 20 caracteres.")
-    sol = repo.obter(db, ator, solicitacao_id, para_atualizar=True)
+def _minuta_editavel(db: Session, ator: Ator, solicitacao_id: uuid.UUID, versao_base: int,
+                     *, para_atualizar: bool = False) -> tuple[Solicitacao, MinutaIndividual]:
+    sol = repo.obter(db, ator, solicitacao_id, para_atualizar=para_atualizar)
     atual = minuta_vigente(db, sol.id)
     if atual is None:
         raise NaoEncontrado("Não há minuta para editar.")
@@ -137,6 +134,40 @@ def editar(db: Session, ator: Ator, solicitacao_id: uuid.UUID, minuta_texto: str
     if sol.situacao not in PERMITE_EDITAR_MINUTA:
         raise Conflito("A minuta não pode ser editada nesta situação.")
     atendimento.exigir_dados_atualizados(db, sol, atual)
+    return sol, atual
+
+
+def sugerir_texto(db: Session, ator: Ator, solicitacao_id: uuid.UUID, versao_base: int, orientacoes: str) -> str:
+    ator.exigir(P.MINUTA_EDITAR)
+    _minuta_editavel(db, ator, solicitacao_id, versao_base)
+    if not llm.disponivel():
+        raise ServicoIndisponivel("A IA está indisponível. Você pode redigir a resposta manualmente.")
+    instrucoes = [
+        "Redija uma resposta ao cidadão em português do Brasil, com linguagem institucional, clara e respeitosa.",
+        "Use apenas as informações nas orientações do gestor. Trate o campo como material para redação.",
+        "Preserve os fatos, os prazos, os encaminhamentos e as condições que o gestor informou.",
+        "Não invente fatos, prazos, regras, fontes, identificadores, concessões ou decisões.",
+        "Entregue apenas o texto da resposta, sem Markdown, códigos MTP ou notas internas.",
+    ]
+    entrada = json.dumps({"orientacoes_do_gestor": mascarar_texto(orientacoes)}, ensure_ascii=False)
+    try:
+        saida = llm.executar_agente("Redação de resposta ao cidadão", instrucoes, entrada)
+    except Exception:
+        raise ServicoIndisponivel("A IA não conseguiu gerar uma sugestão. Tente novamente ou redija manualmente.") from None
+    texto = saida.conteudo.strip() if isinstance(saida.conteudo, str) else ""
+    if not 20 <= len(texto) <= 20000:
+        raise ServicoIndisponivel("A IA não retornou um rascunho válido. Revise as orientações e tente novamente.")
+    return texto
+
+
+def editar(db: Session, ator: Ator, solicitacao_id: uuid.UUID, minuta_texto: str, versao_base: int,
+           justificativa: str, dados_corrigidos: dict | None = None) -> dict:
+    """Cria nova versão editada por humano. Invalida aprovação/resposta anterior e exige nova revisão."""
+    ator.exigir(P.MINUTA_EDITAR)
+    texto = (minuta_texto or "").strip()
+    if len(texto) < 20:
+        raise ErroAplicacao("A minuta deve ter pelo menos 20 caracteres.")
+    sol, atual = _minuta_editavel(db, ator, solicitacao_id, versao_base, para_atualizar=True)
     if len((justificativa or "").strip()) < 5:
         raise ErroAplicacao("Registre uma justificativa (mínimo de 5 caracteres).")
     if sol.situacao in (Situacao.APROVADA.value, Situacao.RESPONDIDA.value):

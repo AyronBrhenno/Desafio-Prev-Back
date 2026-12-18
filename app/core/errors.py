@@ -63,6 +63,11 @@ class LimiteExcedido(ErroAplicacao):
     codigo = "limite_excedido"
 
 
+class ServicoIndisponivel(ErroAplicacao):
+    status_code = status.HTTP_503_SERVICE_UNAVAILABLE
+    codigo = "servico_indisponivel"
+
+
 def _corpo(codigo: str, mensagem: str, detalhes: object | None = None) -> dict:
     return {"erro": {"codigo": codigo, "mensagem": mensagem, "detalhes": detalhes,
                      "correlation_id": correlation_id_var.get()}}

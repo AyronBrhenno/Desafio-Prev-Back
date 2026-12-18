@@ -25,6 +25,46 @@ def test_resumo_do_gestor_e_busca_por_cidadao(como, db):
     assert sol["id"] in {s["id"] for s in resultados["itens"]}
 
 
+def test_sugestao_para_minuta_vazia_so_reformula_as_orientacoes(como, monkeypatch):
+    import json
+
+    from app.ai import llm
+    from app.chat import encaminhamento
+
+    cid, gestor = como("diego"), como("gestor")
+    conversa = cid.post("/chat/conversas").json()
+    encaminhado = cid.post(f"/chat/conversas/{conversa['id']}/mensagens",
+                           json={"conteudo": encaminhamento.PEDIR_ATENDIMENTO}).json()
+    assert encaminhado["resposta"]["encaminhada_humano"]
+    link = encaminhado["acoes"][0]["link"]
+    id_sol = link.rsplit("/", 1)[-1]
+    detalhe = f"/revisoes/individuais/{id_sol}"
+    analise = gestor.get(detalhe).json()
+    minuta = analise["minuta_vigente"]
+    assert analise["acoes"]["editar_minuta"] and not analise["acoes"]["decidir"]
+    rota = f"{detalhe}/minuta/sugestao"
+    dados = {"versao_base": minuta["versao"], "orientacoes": "Certidão recebida. Acompanhar a análise pelo portal. diego@example.org"}
+    registro = []
+
+    def gerar(nome, instrucoes, entrada):
+        registro.append(json.loads(entrada))
+        return llm.SaidaLLM("Sua certidão foi recebida. Acompanhe a análise pelo portal.", "teste", 10, 12, 0, 10)
+
+    monkeypatch.setattr(llm, "disponivel", lambda: True)
+    monkeypatch.setattr(llm, "executar_agente", gerar)
+    assert cid.post(rota, json=dados).status_code == 403
+    assert gestor.post(rota, json={**dados, "orientacoes": "   "}).status_code == 422
+    assert gestor.post(rota, json={**dados, "versao_base": minuta["versao"] + 1}).status_code == 409
+    assert gestor.post(rota, json=dados).json() == {
+        "texto": "Sua certidão foi recebida. Acompanhe a análise pelo portal.",
+    }
+    assert registro == [{"orientacoes_do_gestor": "Certidão recebida. Acompanhar a análise pelo portal. [EMAIL]"}]
+    assert gestor.get(detalhe).json()["minuta_vigente"] == minuta
+    assert cid.get(f"{link}/resposta").status_code in (404, 409)
+    monkeypatch.setattr(llm, "disponivel", lambda: False)
+    assert gestor.post(rota, json=dados).status_code == 503
+
+
 def test_gestor_corrige_reprovacao_na_mesma_tela_e_aprova(como):
     cid, gestor = como("diego"), como("gestor")
     sol = _criar(cid)

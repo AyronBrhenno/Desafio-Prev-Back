@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 from app.api.deps import exigir
 from app.core.database import get_db
 from app.schemas.comum import Pagina
-from app.schemas.revisoes import DecisaoIn, EdicaoMinutaIn
+from app.schemas.revisoes import DecisaoIn, EdicaoMinutaIn, SugestaoMinutaIn, SugestaoMinutaOut
 from app.schemas.solicitacoes import SolicitacaoResumo
 from app.security.contexto import Ator
 from app.security.rbac import P
@@ -52,6 +52,13 @@ def _decidir(decisao: str):
 router.add_api_route("/{solicitacao_id}/aprovar", _decidir("aprovar"), methods=["POST"], summary="Aprova a versão vista (libera resposta)")
 router.add_api_route("/{solicitacao_id}/reprovar", _decidir("reprovar"), methods=["POST"], summary="Reprova (bloqueia publicação)")
 router.add_api_route("/{solicitacao_id}/solicitar-correcao", _decidir("solicitar_correcao"), methods=["POST"], summary="Solicita correção")
+
+
+@router.post("/{solicitacao_id}/minuta/sugestao", response_model=SugestaoMinutaOut, summary="Sugere uma redação para a minuta")
+def sugerir_minuta(solicitacao_id: uuid.UUID, dados: SugestaoMinutaIn, ator: Ator = Depends(exigir(P.MINUTA_EDITAR)),
+                   db: Session = Depends(get_db)):
+    texto = rev.sugerir_texto(db, ator, solicitacao_id, dados.versao_base, dados.orientacoes)
+    return SugestaoMinutaOut(texto=texto)
 
 
 @router.post("/{solicitacao_id}/minuta", summary="Edita a minuta (nova versão; invalida aprovação anterior)")
