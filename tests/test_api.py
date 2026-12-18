@@ -295,8 +295,16 @@ def test_edicao_exige_nova_aprovacao_do_gestor(como):
     cid, rev = como("diego"), como("gestor")
     sol = _criar(cid)
     m = rev.get(f"/revisoes/individuais/{sol['id']}").json()["minuta_vigente"]
+    minuta = (
+        "**Orientação revisada**\n\n"
+        "* Confira sua certidão.\n\n"
+        "**Análises coordenadas pelo MTPREV.AI (sujeitas à aprovação humana):**\n"
+        "MTP01: Análise preliminar concluída; exige conferência do gestor.\n"
+        "* MTP04: Análise preliminar concluída.\n\n"
+        f"Acompanhe o protocolo {sol['protocolo']}."
+    )
     r = rev.post(f"/revisoes/individuais/{sol['id']}/minuta",
-                 json={"minuta_texto": "Prezado(a), segue orientação revisada pelo servidor responsável.", "versao_base": m["versao"],
+                 json={"minuta_texto": minuta, "versao_base": m["versao"],
                        "justificativa": "Ajuste de redação."})
     assert r.status_code == 200, r.text
     nova = rev.get(f"/revisoes/individuais/{sol['id']}").json()["minuta_vigente"]
@@ -305,6 +313,12 @@ def test_edicao_exige_nova_aprovacao_do_gestor(como):
     assert cid.get(f"/solicitacoes/{sol['id']}/resposta").status_code in (404, 409)
     assert rev.post(f"/revisoes/individuais/{sol['id']}/aprovar", json={**corpo, "versao": m["versao"]}).status_code == 409
     assert rev.post(f"/revisoes/individuais/{sol['id']}/aprovar", json=corpo).status_code == 200
+    pub = cid.get(f"/solicitacoes/{sol['id']}/resposta").json()
+    assert pub["resposta"] == (
+        "Orientação revisada\n\n\u2022 Confira sua certidão.\n\n"
+        f"Acompanhe o protocolo {sol['protocolo']}."
+    )
+    assert pub["fontes"] and pub["versao"] == nova["versao"]
 
 
 def test_upload_invalido_gera_pendencia_sem_armazenar(como):

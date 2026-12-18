@@ -1,9 +1,10 @@
 from __future__ import annotations
 
+import re
 import uuid
 from datetime import datetime
 
-from pydantic import BaseModel
+from pydantic import BaseModel, field_validator
 
 from app.schemas.comum import Orm
 
@@ -92,3 +93,21 @@ class RespostaPublicaOut(BaseModel):
     versao: int
     aprovada_em: datetime
     aviso: str
+
+    @field_validator("resposta")
+    @classmethod
+    def formatar_para_cidadao(cls, texto: str) -> str:
+        texto = re.sub(r"(?m)^([ \t]*)\*[ \t]+", r"\1• ", texto).replace("*", "")
+        texto = re.sub(
+            r"(?im)^[ \t]*(?:#{1,6}[ \t]+)?"
+            r"Análises coordenadas pelo MTPREV\.AI"
+            r"(?:[ \t]*\(sujeitas à aprovação humana\))?[ \t]*:[ \t]*(?:\r?\n|$)",
+            "",
+            texto,
+        )
+        texto = re.sub(
+            r"(?im)^[ \t]*(?:[-•][ \t]+)?MTP0[1-5][ \t]*:[^\r\n]*(?:\r?\n|$)",
+            "",
+            texto,
+        )
+        return re.sub(r"\r?\n(?:[ \t]*\r?\n){2,}", "\n\n", texto).strip()
