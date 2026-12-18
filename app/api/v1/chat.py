@@ -172,14 +172,9 @@ def _responder_publico(
             formulario=formulario,
         )
     retomada = None
-    if (
-        texto.strip()
-        and not r.alerta_seguranca
-        and (r.encaminhada_humano or r.intencao == "atendimento_humano")
-    ):
-        retomada = encaminhamento.preparar_retomada(texto, anteriores, r.conteudo, r.servico, origem)
-        if r.intencao != "atendimento_humano":
-            r.conteudo += "\n\n" + encaminhamento.MENSAGEM_LOGIN
+    if r.intencao == "atendimento_humano" and not r.alerta_seguranca:
+        anterior = encaminhamento.contexto_anterior(anteriores)
+        retomada = encaminhamento.preparar_retomada(texto, [anterior] if anterior else [], r.conteudo, r.servico, origem)
         r.acoes = [
             {"rotulo": "Entrar para encaminhar", "link": "/entrar?proximo=%2Fassistente"},
             {"rotulo": "Criar conta", "link": "/cadastro"},

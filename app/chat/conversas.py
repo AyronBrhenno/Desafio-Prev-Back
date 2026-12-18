@@ -37,7 +37,6 @@ from app.tools.registry import REGISTRO, ContextoFerramenta
 
 PROTOCOLO_RE = navegacao.PROTOCOLO
 CODIGO_SERVICO_RE = re.compile(r"\bMTP0[1-5]\b", re.IGNORECASE)
-HUMANO_RE = re.compile(r"\b(atendente|humano|pessoa de verdade|falar com algu[eé]m|servidor do mtprev)\b", re.IGNORECASE)
 ANDAMENTO_RE = re.compile(r"(andamento|situa[cç][aã]o|status).{0,30}(pedido|solicita|protocolo|processo)", re.IGNORECASE)
 SAUDACAO_RE = re.compile(r"^\s*(oi|ol[aá]|bom dia|boa tarde|boa noite|e a[ií])\W*$", re.IGNORECASE)
 DECISAO_RE = re.compile(r"(vou|serei|fui|est[aá])\s+(me\s+)?(aposentad|aprovad|deferid|indeferid)|tenho direito|meu pedido (foi|ser[aá]) (aprovado|deferido|negado)", re.IGNORECASE)
@@ -164,6 +163,13 @@ def _alerta_linguagem() -> RespostaChat:
     return RespostaChat(moderacao.AVISO, "linguagem_ofensiva", None, alerta_seguranca=True)
 
 
+def _oferecer_atendimento(resposta: RespostaChat, oferecer: bool) -> RespostaChat:
+    if oferecer:
+        resposta.conteudo += "\n\nSe quiser abrir um protocolo, escolha “Quero atendimento humano”."
+        resposta.sugestoes.insert(0, encaminhamento.PEDIR_ATENDIMENTO)
+    return resposta
+
+
 def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None = None,
               visitante: bool = False, perfil: dict | None = None, foco: str | None = None,
               contexto_formulario: dict | None = None, formulario: FormularioChat | None = None) -> RespostaChat:
@@ -195,10 +201,23 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
         sugestoes = [formularios.CONTINUAR, formularios.ABRIR] if formulario else []
         return RespostaChat("Por nada! Se precisar de mais alguma coisa, estou por aqui.", "agradecimento",
                             formulario.servico if formulario else None, sugestoes=sugestoes)
+    if encaminhamento.solicitado(texto):
+        anterior = encaminhamento.contexto_anterior(anteriores)
+        servico = (_classificar_consulta(anterior) if anterior else None) or foco
+        if visitante:
+            return RespostaChat("Para registrar seu pedido de atendimento humano e receber um protocolo, "
+                                "entre com sua conta de cidadão ou crie uma conta.",
+                                "atendimento_humano", servico)
+        if not pode_usar_servicos:
+            return RespostaChat("Use uma conta de cidadão para registrar um pedido de atendimento humano.",
+                                "atendimento_humano", servico)
+        return RespostaChat("Entendi que você prefere atendimento humano.", "atendimento_humano",
+                            servico, encaminhada_humano=True)
+
     normalizado = catalogo.normalizar(texto)
     if formulario or navegacao.COMANDO.match(normalizado) or formularios.INICIAR.match(normalizado):
         contexto_formulario = contexto_formulario or _contexto_formulario([*anteriores, texto])
-        if pode_usar_servicos and not (HUMANO_RE.search(texto) or PROTOCOLO_RE.search(texto) or ANDAMENTO_RE.search(texto) or beneficios.pensao(texto)
+        if pode_usar_servicos and not (PROTOCOLO_RE.search(texto) or ANDAMENTO_RE.search(texto) or beneficios.pensao(texto)
                 or DECISAO_RE.search(texto)):
             if passo := formularios.avancar(texto, formulario, contexto_formulario):
                 intencao = "formulario" if passo.formulario else "formulario_cancelado"
@@ -219,19 +238,6 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
             return abertura
     ctx = ContextoFerramenta(db=db, ator=ator, papel="chat")
     usar_n8n = get_settings().chat_n8n_habilitado
-    if HUMANO_RE.search(texto):
-        if visitante:
-            return RespostaChat("Para encaminhar seu atendimento à equipe do MTPrev, entre com sua conta (ou crie uma). "
-                                "Assim a equipe consegue identificar você e responder com segurança. Depois é só pedir "
-                                "atendimento humano aqui ou registrar uma solicitação em 'Serviços'.",
-                                "atendimento_humano", None,
-                                acoes=[{"rotulo": "Entrar", "link": "/entrar"}, {"rotulo": "Criar conta", "link": "/cadastro"}])
-        if not pode_usar_servicos:
-            return RespostaChat("Use uma conta de cidadão para registrar um pedido de atendimento humano.",
-                                "atendimento_humano", None)
-        return RespostaChat("Entendi que você prefere atendimento humano.", "atendimento_humano",
-                            None, encaminhada_humano=True)
-
     m = PROTOCOLO_RE.search(texto)
     if m or ANDAMENTO_RE.search(texto):
         if visitante:
@@ -266,13 +272,15 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
 
     if beneficios.pensao(consulta):
         r = beneficios.orientar_pensao(db, texto, consulta, usar_n8n)
-        return RespostaChat(r.texto, "orientacao_sensivel", None, _fontes_publicas(r), r.encaminhar_humano, modo=r.modo,
-                            sugestoes=["Quais documentos são necessários?", "Quem pode solicitar a pensão por morte?"])
+        resposta = RespostaChat(r.texto, "orientacao_sensivel", None, _fontes_publicas(r), modo=r.modo,
+                               sugestoes=["Quais documentos são necessários?", "Quem pode solicitar a pensão por morte?"])
+        return _oferecer_atendimento(resposta, pode_usar_servicos and not r.suficiente)
     if beneficios.incapacidade(consulta):
         r = beneficios.orientar_incapacidade(db, texto, consulta, usar_n8n)
-        return RespostaChat(r.texto, "orientacao" if r.suficiente else "sem_evidencia", "MTP01", _fontes_publicas(r),
-                            r.encaminhar_humano, modo=r.modo,
-                            acoes=[{"rotulo": "Consultar orientação oficial", "link": beneficios.PAGINA_INCAPACIDADE}])
+        resposta = RespostaChat(r.texto, "orientacao" if r.suficiente else "sem_evidencia", "MTP01", _fontes_publicas(r),
+                               modo=r.modo, acoes=[{"rotulo": "Consultar orientação oficial",
+                                                    "link": beneficios.PAGINA_INCAPACIDADE}])
+        return _oferecer_atendimento(resposta, pode_usar_servicos and not r.suficiente)
 
     perfil = perfil or {}
 
@@ -447,8 +455,9 @@ def responder(db: Session, ator: Ator, texto: str, anteriores: list[str] | None 
     if formulario:
         sugestoes = [formularios.CONTINUAR, formularios.ABRIR]
 
-    return RespostaChat(conteudo, intencao, servico, _fontes_publicas(r), r.encaminhar_humano,
-                        modo=r.modo, sugestoes=sugestoes, acoes=acoes, perfil=perfil_exibicao)
+    resposta = RespostaChat(conteudo, intencao, servico, _fontes_publicas(r), modo=r.modo,
+                           sugestoes=sugestoes, acoes=acoes, perfil=perfil_exibicao)
+    return _oferecer_atendimento(resposta, pode_usar_servicos and not r.suficiente)
 
 
 def _persistir_troca(db: Session, msg_u: Mensagem, r: RespostaChat) -> Mensagem:
@@ -473,11 +482,14 @@ def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, 
     mem = memoria(db, ator, conversa.id)
     ctx_mem = dict(mem.contexto or {})
     contexto_anterior = ctx_mem.get("formulario")
-    historico = _historico(db, conversa.id, n=6 if contexto_anterior else 80)
+    pediu_atendimento = encaminhamento.solicitado(texto)
+    historico = _historico(db, conversa.id, n=6 if contexto_anterior and not pediu_atendimento else 80)
     historico = [h for h in historico if not h.alerta_seguranca and not (
         h.papel == "usuario" and moderacao.contem_ofensa(h.conteudo)
     )]
     anteriores = [h.conteudo for h in historico[-6:] if h.papel == "usuario"]
+    if pediu_atendimento:
+        anteriores = [h.conteudo for h in historico if h.papel == "usuario"]
     # Memória de perfil: acumula os fatos que o cidadão informa (nunca a partir de conteúdo suspeito).
     perfil = dict(ctx_mem.get("perfil") or {})
     if not injecao.suspeito(texto):
@@ -494,13 +506,13 @@ def processar_mensagem(db: Session, ator: Ator, conversa: Conversa, texto: str, 
     formulario = FormularioChat.model_validate(ctx_mem["preenchimento"]) if ctx_mem.get("preenchimento") else None
     r = responder(db, ator, texto, anteriores, perfil=perfil, foco=foco, contexto_formulario=contexto_formulario,
                   formulario=formulario)
+    r.encaminhada_humano = pediu_atendimento and r.encaminhada_humano
     if r.encaminhada_humano:
-        r.encaminhada_humano = bool(texto.strip()) and ator.tem(P.SOLICITACAO_CRIAR) and not r.alerta_seguranca
-        if r.encaminhada_humano:
-            sol = encaminhamento.registrar(db, ator, conversa, texto, r.conteudo, r.servico, anteriores[-1] if anteriores else "")
-            r.conteudo += "\n\n" + encaminhamento.confirmacao(sol)
-            r.acoes = [{"rotulo": f"Acompanhar {sol.protocolo}", "link": f"/solicitacoes/{sol.id}"}, *r.acoes]
-    if r.intencao not in {"navegacao", "formulario", "formulario_cancelado", "agradecimento", "saudacao"}:
+        assunto = encaminhamento.contexto_anterior(anteriores) or texto
+        sol = encaminhamento.registrar(db, ator, conversa, assunto, r.conteudo, r.servico)
+        r.conteudo += "\n\n" + encaminhamento.confirmacao(sol)
+        r.acoes = [{"rotulo": f"Acompanhar {sol.protocolo}", "link": f"/solicitacoes/{sol.id}"}]
+    if r.intencao not in {"navegacao", "formulario", "formulario_cancelado", "agradecimento", "saudacao", "atendimento_humano"}:
         contexto_persistido = [catalogo.servico(c)["nome"] for c in ctx_mem.get("ferramentas", [])
                               if c in {"MTP01", "MTP02", "MTP03", "MTP04", "MTP05"}]
         inicio_plano = time.perf_counter()

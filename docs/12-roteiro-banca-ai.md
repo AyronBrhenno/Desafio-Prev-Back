@@ -39,8 +39,8 @@ sensível). Faça logado como Cidadão, no Assistente. Cobertura automatizada em
 | Cenário | Ação de demonstração | O que mostrar e verificar |
 | --- | --- | --- |
 | A. Contexto acumulado | Digite, em mensagens separadas: “Tenho 58 anos e 30 anos de contribuição” → “Sou servidor estadual desde 2002” → “E quais documentos preciso apresentar?” | O painel **Memória do atendimento** preenche com idade, tempo, categoria e ingresso. O agente **não repete** perguntas já respondidas, pergunta só o que falta (um item por vez), oferece a simulação quando completo e mantém o contexto na pergunta de documentos — tudo com fontes. |
-| C. Tema sensível (pensão por morte) | Pergunte “Minha mãe faleceu e eu queria saber sobre pensão por morte”. | Acolhimento respeitoso (“Sinto muito pela sua perda”), orientação fundamentada nas fontes da Cartilha, **sem** conduzir formulário. Sem evidência, encaminha com honestidade — nunca inventa regra, valor ou prazo. |
-| D. Prevenção de alucinação | Pergunte sobre um benefício inexistente/não documentado. | O agente reconhece a ausência de evidências nas fontes autorizadas e encaminha à análise humana, sem fabricar resposta. |
+| C. Tema sensível (pensão por morte) | Pergunte “Minha mãe faleceu e eu queria saber sobre pensão por morte”. | Acolhimento respeitoso (“Sinto muito pela sua perda”), orientação fundamentada nas fontes da Cartilha, **sem** conduzir formulário. Sem evidência, oferece atendimento humano mediante solicitação do cidadão. |
+| D. Prevenção de alucinação | Pergunte sobre um benefício inexistente/não documentado. | O agente informa que faltam evidências e oferece atendimento humano. O protocolo é aberto após o cidadão selecionar a opção ou pedir o encaminhamento. |
 
 A memória de perfil é **determinística** (extrai só o que o cidadão informa, nunca infere), isolada por
 usuário e conversa, e não é alimentada por conteúdo suspeito de injeção.

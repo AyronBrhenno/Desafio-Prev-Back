@@ -303,8 +303,8 @@ def test_cenario_c_pensao_por_morte_acolhe_e_nao_inventa(como):
     resp = t["resposta"]
     assert resp["intencao"] == "orientacao_sensivel"
     assert "Sinto muito" in resp["conteudo"]
-    # Sem conduzir formulário; fundamenta em fontes ou encaminha com honestidade (nunca inventa).
-    assert resp["fontes"] or resp["encaminhada_humano"]
+    assert not resp["encaminhada_humano"]
+    assert resp["fontes"] or "Quero atendimento humano" in t["sugestoes"]
 
 
 @pytest.fixture

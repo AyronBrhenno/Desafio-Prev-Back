@@ -1,9 +1,10 @@
-"""Abre protocolos para as conversas que precisam de resposta humana."""
+"""Abre protocolos quando o cidadão solicita atendimento humano pelo chat."""
 
 from __future__ import annotations
 
 import hashlib
 import hmac
+import re
 import uuid
 from datetime import UTC, datetime, timedelta
 
@@ -12,17 +13,41 @@ from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 
 from app.core.config import get_settings
-from app.core.errors import ErroAplicacao, NaoEncontrado
+from app.core.errors import ErroAplicacao, LinguagemOfensiva, NaoEncontrado
 from app.domain.dicionario import DicionarioResposta, ResultadoProposto
 from app.domain.estados import Situacao
 from app.models.chat import Conversa, Mensagem
 from app.models.operacional import Solicitacao
 from app.models.revisao import MinutaIndividual
+from app.rules import catalogo
+from app.security import moderacao
 from app.security.contexto import Ator
 from app.services import notificacoes, solicitacoes
 
 TIPO = "encaminhamento_chat"
-MENSAGEM_LOGIN = "Entre com sua conta de cidadão para registrar esta conversa e receber um protocolo de atendimento humano."
+PEDIR_ATENDIMENTO = "Quero atendimento humano"
+
+_PEDIDO = re.compile(
+    r"(?:(?:oi|ola|bom dia|boa tarde|boa noite|sim|por favor|eu) )*"
+    r"(?:(?:quero(?: que(?: voce)?)?|gostaria de|preciso(?: de)?|solicito|peco|pode|poderia) )?"
+    r"(?:(?:um |uma )?(?:atendimento humano|atendente(?: humano)?)"
+    r"|(?:falar|conversar|ser atendid[oa]) (?:com|por) (?:um |uma )?"
+    r"(?:atendente(?: humano)?|humano|pessoa(?: de verdade)?|servidor do mtprev|alguem(?: do mtprev)?)"
+    r"|(?:me )?encaminh(?:ar|e) (?:para|ao) (?:o |um )?(?:atendimento humano|atendente(?: humano)?)"
+    r"|(?:(?:me )?(?:abrir|abr[ae]|gerar|ger[ae]|criar|cri[ae]|registrar|registr[ae])|"
+    r"quero|gostaria de|preciso de|solicito|peco) (?:um |o )?protocolo(?: de atendimento(?: humano)?)?)"
+    r"(?: para mim| por favor| obrigad[oa])*"
+)
+
+
+def solicitado(texto: str) -> bool:
+    """Distingue um pedido feito pelo cidadão de uma simples menção ao atendimento."""
+    normalizado = re.sub(r"[,!?.;]+", " ", catalogo.normalizar(texto))
+    return _PEDIDO.fullmatch(" ".join(normalizado.split())) is not None
+
+
+def contexto_anterior(anteriores: list[str]) -> str:
+    return next((mensagem for mensagem in reversed(anteriores) if mensagem.strip() and not solicitado(mensagem)), "")
 
 
 def preparar_retomada(pergunta: str, anteriores: list[str], resposta: str, servico: str | None, origem: str) -> str:
@@ -80,11 +105,16 @@ def retomar(db: Session, ator: Ator, token: str) -> tuple[Conversa, Solicitacao]
     s = get_settings()
     try:
         dados = jwt.decode(token, s.jwt_segredo, algorithms=[s.jwt_algoritmo], options={"require": ["exp", "jti"]})
-        if dados.get("typ") != TIPO:
+        if dados.get("typ") != TIPO or not isinstance(dados.get("pergunta"), str):
             raise jwt.InvalidTokenError("tipo de token inválido")
         conversa_id = uuid.UUID(dados["jti"])
     except (jwt.InvalidTokenError, ValueError) as e:
         raise ErroAplicacao("O encaminhamento expirou ou é inválido. Envie a pergunta novamente no chat.") from e
+
+    if moderacao.contem_ofensa(dados["pergunta"], dados.get("anterior")):
+        raise LinguagemOfensiva(moderacao.AVISO)
+    if not solicitado(dados["pergunta"]):
+        raise ErroAplicacao("Peça atendimento humano no chat para registrar um protocolo.")
 
     _bloquear(db, str(conversa_id))
     conversa = db.get(Conversa, conversa_id)

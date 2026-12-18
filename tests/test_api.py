@@ -396,14 +396,27 @@ def test_chat_publico_sem_login_orienta_mas_nao_expoe_protocolos(client, como):
     assert client.post(url, json={"conteudo": "oi", "anteriores": ["x"] * 7}, headers=h).status_code == 422
 
 
-def test_chat_sem_evidencia_abre_protocolo_para_resposta_do_gestor(client, como):
+def test_chat_sem_evidencia_so_abre_protocolo_apos_pedido_explicito(client, como):
+    from app.chat import encaminhamento
+
     cid, gestor, outro = como("diego"), como("gestor"), como("cidadao2")
     pergunta = "Como funciona o benefício almanaque quasar rutilante?"
-    anterior = "Quero saber sobre o procedimento fictício do meu caso."
-    publico = client.post("/api/v1/chat/publico/mensagens",
-                          json={"conteudo": pergunta, "anteriores": [anterior]}).json()
-    assert not publico["encaminhada_humano"] and publico["retomada_encaminhamento"]
+    pedido = encaminhamento.PEDIR_ATENDIMENTO
+    total = cid.get("/solicitacoes").json()["total"]
+    publico = client.post("/api/v1/chat/publico/mensagens", json={"conteudo": pergunta}).json()
+    assert not publico["encaminhada_humano"] and not publico["retomada_encaminhamento"]
+    assert pedido in publico["sugestoes"]
+
     url = "/chat/encaminhamentos/retomar"
+    token_antigo = encaminhamento.preparar_retomada(pergunta, [], "Resposta sem evidências.", None, "texto")
+    recusado = cid.post(url, json={"token": token_antigo})
+    assert recusado.status_code == 400 and "Peça atendimento humano" in recusado.json()["erro"]["mensagem"]
+    assert cid.get("/solicitacoes").json()["total"] == total
+
+    publico = client.post("/api/v1/chat/publico/mensagens",
+                          json={"conteudo": pedido, "anteriores": [pergunta]}).json()
+    assert not publico["encaminhada_humano"] and publico["retomada_encaminhamento"]
+    assert cid.get("/solicitacoes").json()["total"] == total
     dados = {"token": publico["retomada_encaminhamento"]}
     assert client.post(f"/api/v1{url}", json=dados).status_code == 401
     assert gestor.post(url, json=dados).status_code == 403
@@ -415,11 +428,11 @@ def test_chat_sem_evidencia_abre_protocolo_para_resposta_do_gestor(client, como)
     assert cid.post(url, json=dados).json() == enc
     assert outro.post(url, json=dados).status_code == 404
     historico = cid.get(f"/chat/conversas/{enc['conversa_id']}/mensagens").json()
-    assert historico[0]["conteudo"] == pergunta and enc["protocolo"] in historico[1]["conteudo"]
+    assert historico[0]["conteudo"] == pedido and enc["protocolo"] in historico[1]["conteudo"]
     id_sol = enc["solicitacao_id"]
     analise = gestor.get(f"/solicitacoes/{id_sol}/analise").json()
     assert analise["solicitacao"]["situacao"] == "AGUARDANDO_REVISAO"
-    assert all(mensagem in analise["solicitacao"]["descricao"] for mensagem in (pergunta, anterior))
+    assert all(mensagem in analise["solicitacao"]["descricao"] for mensagem in (pergunta, pedido))
     assert analise["acoes"]["editar_minuta"] and not analise["acoes"]["decidir"]
     base = f"/revisoes/individuais/{id_sol}"
     minuta = analise["minuta_vigente"]
@@ -436,10 +449,39 @@ def test_chat_sem_evidencia_abre_protocolo_para_resposta_do_gestor(client, como)
     conversa = cid.post("/chat/conversas").json()
     enviar = f"/chat/conversas/{conversa['id']}/mensagens"
     dialogo = cid.post(enviar, json={"conteudo": pergunta}).json()
+    assert not dialogo["resposta"]["encaminhada_humano"] and pedido in dialogo["sugestoes"]
+    assert cid.get("/solicitacoes").json()["total"] == total + 1
+
+    dialogo = cid.post(enviar, json={"conteudo": pedido}).json()
     acao = dialogo["acoes"][0]
     assert dialogo["resposta"]["encaminhada_humano"]
-    assert gestor.get(f"{acao['link']}/analise").json()["solicitacao"]["situacao"] == "AGUARDANDO_REVISAO"
-    assert cid.post(enviar, json={"conteudo": pergunta}).json()["acoes"][0] == acao
+    analise = gestor.get(f"{acao['link']}/analise").json()["solicitacao"]
+    assert analise["situacao"] == "AGUARDANDO_REVISAO" and pergunta in analise["descricao"]
+    assert cid.post(enviar, json={"conteudo": pedido}).json()["acoes"][0] == acao
+    assert cid.get("/solicitacoes").json()["total"] == total + 2
+
+    outro_assunto = "Qual é o benefício quimera tangará cristalino?"
+    assert not cid.post(enviar, json={"conteudo": outro_assunto}).json()["resposta"]["encaminhada_humano"]
+    novo = cid.post(enviar, json={"conteudo": pedido}).json()
+    assert novo["resposta"]["encaminhada_humano"] and novo["acoes"][0] != acao
+    assert cid.get("/solicitacoes").json()["total"] == total + 3
+
+
+@pytest.mark.parametrize(("mensagem", "esperado"), [
+    ("Atendimento humano", True),
+    ("Quero um protocolo, por favor.", True),
+    ("Pode me encaminhar para atendimento humano?", True),
+    ("Me abre um protocolo, por favor!", True),
+    ("Quero que você abra um protocolo.", True),
+    ("Não quero atendimento humano.", False),
+    ("Como funciona o atendimento humano?", False),
+    ("Posso abrir um protocolo de atendimento?", False),
+    ("O atendente me explicou como consultar o protocolo.", False),
+])
+def test_identifica_pedido_explicito_de_atendimento(mensagem, esperado):
+    from app.chat.encaminhamento import solicitado
+
+    assert solicitado(mensagem) is esperado
 
 
 def test_chat_avisa_antes_de_encaminhar_mensagem_ofensiva(como, monkeypatch):
