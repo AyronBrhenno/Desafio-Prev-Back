@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 
 from app.api.deps import exigir
 from app.core.database import get_db
+from app.core.errors import ServicoIndisponivel
 from app.schemas.comum import Pagina
 from app.schemas.revisoes import DecisaoIn, EdicaoMinutaIn, SugestaoMinutaIn, SugestaoMinutaOut
 from app.schemas.solicitacoes import SolicitacaoResumo
@@ -57,7 +58,12 @@ router.add_api_route("/{solicitacao_id}/solicitar-correcao", _decidir("solicitar
 @router.post("/{solicitacao_id}/minuta/sugestao", response_model=SugestaoMinutaOut, summary="Sugere uma redação para a minuta")
 def sugerir_minuta(solicitacao_id: uuid.UUID, dados: SugestaoMinutaIn, ator: Ator = Depends(exigir(P.MINUTA_EDITAR)),
                    db: Session = Depends(get_db)):
-    texto = rev.sugerir_texto(db, ator, solicitacao_id, dados.versao_base, dados.orientacoes)
+    try:
+        texto = rev.sugerir_texto(db, ator, solicitacao_id, dados.versao_base, dados.orientacoes)
+    except ServicoIndisponivel:
+        db.commit()
+        raise
+    db.commit()
     return SugestaoMinutaOut(texto=texto)
 
 

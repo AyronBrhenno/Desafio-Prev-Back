@@ -139,7 +139,19 @@ def _minuta_editavel(db: Session, ator: Ator, solicitacao_id: uuid.UUID, versao_
 
 def sugerir_texto(db: Session, ator: Ator, solicitacao_id: uuid.UUID, versao_base: int, orientacoes: str) -> str:
     ator.exigir(P.MINUTA_EDITAR)
-    _minuta_editavel(db, ator, solicitacao_id, versao_base)
+    sol, minuta = _minuta_editavel(db, ator, solicitacao_id, versao_base)
+    resultado = "falha"
+    try:
+        texto = _gerar_sugestao(orientacoes)
+        resultado = "sucesso"
+        return texto
+    finally:
+        auditoria.registrar(db, "minuta.sugestao_ia", "minuta", minuta.id, usuario_id=ator.usuario_id,
+                            perfil=ator.perfil_principal, protocolo=sol.protocolo, etapa=sol.situacao,
+                            resultado=resultado, versao_artefato=minuta.versao, ip=ator.ip)
+
+
+def _gerar_sugestao(orientacoes: str) -> str:
     if not llm.disponivel():
         raise ServicoIndisponivel("A IA está indisponível. Você pode redigir a resposta manualmente.")
     instrucoes = [

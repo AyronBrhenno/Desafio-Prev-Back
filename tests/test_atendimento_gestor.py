@@ -63,6 +63,14 @@ def test_sugestao_para_minuta_vazia_so_reformula_as_orientacoes(como, monkeypatc
     assert cid.get(f"{link}/resposta").status_code in (404, 409)
     monkeypatch.setattr(llm, "disponivel", lambda: False)
     assert gestor.post(rota, json=dados).status_code == 503
+    eventos = gestor.get("/auditoria/eventos", params={
+        "protocolo": analise["solicitacao"]["protocolo"], "acao": "minuta.sugestao_ia",
+    }).json()["itens"]
+    assert [(ev["resultado"], ev["versao_artefato"]) for ev in eventos] == [
+        ("falha", minuta["versao"]), ("sucesso", minuta["versao"]),
+    ]
+    assert all(ev["perfil"] == "GESTOR" and ev["usuario_id"] and ev["detalhes"] == {} for ev in eventos)
+    assert gestor.get("/auditoria/integridade").json()["integra"]
 
 
 def test_gestor_corrige_reprovacao_na_mesma_tela_e_aprova(como):
